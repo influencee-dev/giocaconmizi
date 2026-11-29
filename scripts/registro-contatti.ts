@@ -74,7 +74,7 @@ export function leggiCsv(testo: string): string[][] {
 const csv = (righe: string[][]) =>
   righe.map((r) => r.map((c) => (/[",\n]/.test(c) ? `"${c.replace(/"/g, '""')}"` : c)).join(",")).join("\n") + "\n";
 
-const STATI_AUTOMATICI = new Set(["Pronta da inviare", "Senza email: chiamare o scrivere dal sito", "Contatto da trovare"]);
+const STATI_AUTOMATICI = new Set(["Pronta da inviare", "Senza email: chiamare o scrivere dal sito", "Contatto da trovare", "Tolta dal sito: non scrivere"]);
 
 /** La mail per un'attività: una sola richiesta, i tre link, la nota privacy. */
 export function mail(nome: string, citta: string, link: string): { oggetto: string; testo: string } {
@@ -261,6 +261,7 @@ function principale() {
   righeGm.sort((a, b) => a.Rif.localeCompare(b.Rif));
 
   // Contatti nuovi: riempiono solo le celle vuote.
+  const sulSito = new Set(schede.map((x) => x.link));
   for (const r of righe) {
     const c = perLink.get(r["Link scheda"]);
     if (c) {
@@ -273,8 +274,12 @@ function principale() {
     }
     // Gli stati automatici si ricalcolano (un'email trovata oggi rende la riga
     // «Pronta»); quelli scritti a mano («Inviata», «Ha risposto»…) restano.
+    // Una scheda tolta dal sito (content/directory-tolte.json) resta nel registro,
+    // ma la mail parlerebbe di una pagina che non c'è più: non si scrive.
     if (!r.Stato || STATI_AUTOMATICI.has(r.Stato))
-      r.Stato = r.Email ? "Pronta da inviare" : r.Telefono ? "Senza email: chiamare o scrivere dal sito" : "Contatto da trovare";
+      r.Stato = !sulSito.has(r["Link scheda"])
+        ? "Tolta dal sito: non scrivere"
+        : r.Email ? "Pronta da inviare" : r.Telefono ? "Senza email: chiamare o scrivere dal sito" : "Contatto da trovare";
   }
 
   const uscita = [[...COLONNE], ...righe.map((r) => COLONNE.map((c) => r[c]))];

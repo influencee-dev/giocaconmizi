@@ -257,7 +257,7 @@ for (let r = 0; r < 8; r++) {
   await banco.waitFor({ timeout: 5000 }).catch(() => null);
   if (!(await banco.count())) break;
   const [n, d] = (await banco.getAttribute("data-frazione")).split("/").map(Number);
-  const tipo = await banco.getAttribute("data-round");
+  const tipo = await banco.getAttribute("data-tipo");
   if (tipo === "leggi") {
     if (!aiutoLeggi) {
       const bottoni = banco.locator("button");
@@ -291,6 +291,126 @@ ok("pizza delle frazioni: risposta sbagliata → aiuto, il round resta", aiutoLe
 ok("pizza delle frazioni: una fetta di troppo → «Sono troppe» → togli", aiutoFai);
 ok("pizza delle frazioni: otto pizze fino alla festa",
   pizzeFatte === 8 && (await page.locator("[data-festa]").isVisible().catch(() => false)), `${pizzeFatte}/8`);
+
+// La pizza sul nucleo (29/11/2026): lo smemorato sbaglia due volte per round,
+// poi segue l'aiuto (in "leggi" dondola la giusta, in "fai" si accendono le
+// fette da toccare); ogni risposta giusta arriva con due tocchi nello stesso
+// istante, e il round deve avanzare di uno solo.
+await page.goto(`${BASE}/giochi/pizza-delle-frazioni/gioca`, { waitUntil: "networkidle" });
+await page.waitForTimeout(800);
+let aiutiPizza = 0;
+let saltiPizza = 0;
+let roundPizza = 0;
+for (let r = 1; r <= 8; r++) {
+  const banco = page.locator("[data-pizza]");
+  const pronto = await page.waitForFunction((k) => { const c = document.querySelector("[data-pizza]"); return c?.getAttribute("data-round") === String(k) && c?.getAttribute("data-partita") === "gioca"; }, r, { timeout: 8000 }).then(() => true, () => false);
+  if (!pronto) { saltiPizza++; break; }
+  const [n, d] = (await banco.getAttribute("data-frazione")).split("/").map(Number);
+  const tipo = await banco.getAttribute("data-tipo");
+  for (let e = 0; e < 2; e++) {
+    if (tipo === "leggi") {
+      const bottoni = banco.locator("button");
+      for (let i = 0; i < (await bottoni.count()); i++) {
+        if ((await bottoni.nth(i).getAttribute("aria-label")) !== aVoce(n, d)) { await bottoni.nth(i).tap(); break; }
+      }
+    } else {
+      await page.getByRole("button", { name: "Fatto" }).tap();
+    }
+    await page.waitForTimeout(250);
+  }
+  if (tipo === "leggi") {
+    const giusta = page.locator("[data-aiuto-opzione='si']");
+    if ((await giusta.count()) === 1 && (await giusta.getAttribute("aria-label")) === aVoce(n, d)) aiutiPizza++;
+    await giusta.evaluate((el) => { el.click(); el.click(); }).catch(() => {});
+  } else {
+    if ((await page.locator("[data-aiuto-fetta='si']").count()) === n) aiutiPizza++;
+    for (let k = 0; k < 10; k++) {
+      const accesa = page.locator("[data-aiuto-fetta='si']").first();
+      if (!(await accesa.count())) break;
+      await accesa.dispatchEvent("click");
+      await page.waitForTimeout(80);
+    }
+    await page.getByRole("button", { name: "Fatto" }).evaluate((el) => { el.click(); el.click(); });
+  }
+  await page.waitForTimeout(500);
+  const dopo = Number((await banco.getAttribute("data-round").catch(() => null)) ?? 0);
+  if (r < 8 && dopo > r + 1) saltiPizza++;
+  roundPizza++;
+}
+await page.waitForTimeout(1600);
+ok("pizza delle frazioni: dopo due errori l'aiuto indica la giusta (dondola, o fette accese)", aiutiPizza === 8, `${aiutiPizza}/8`);
+ok("pizza delle frazioni: lo smemorato arriva alla festa, due tocchi insieme non saltano round",
+  roundPizza === 8 && saltiPizza === 0 && (await page.locator("[data-festa]").isVisible().catch(() => false)), `${roundPizza}/8, salti ${saltiPizza}`);
+
+// I punti di Mizi (29/11/2026, richiesta di Giorgia): nei giochi a punti il
+// contatore sale di 10 a ogni livello, la festa dice i punti guadagnati
+// (10 per livello + 20 per stella) e il totale si somma partita dopo partita,
+// sul telefono. Senza profilo stanno nel salvadanaio «ospite», che passa al
+// bambino quando si crea il profilo. Niente punti nella demo e negli altri giochi.
+{
+  const ctxP = await b.newContext({ viewport: { width: 390, height: 664 }, isMobile: true, hasTouch: true });
+  await ctxP.addInitScript(() => { try { localStorage.setItem("mizi.form-proposto-2", "1"); } catch {} });
+  const pp = await ctxP.newPage();
+  const partitaSalto = async () => {
+    await pp.goto(`${BASE}/giochi/salto-di-mizi/gioca`, { waitUntil: "networkidle" });
+    await pp.waitForTimeout(600);
+    const viste = [];
+    for (let r = 1; r <= 6; r++) {
+      await pp.waitForFunction((k) => { const c = document.querySelector("[data-partita]"); return c?.getAttribute("data-round") === String(k) && c?.getAttribute("data-partita") === "gioca"; }, r, { timeout: 8000 }).catch(() => {});
+      viste.push(Number(await pp.locator("[data-punti-live]").getAttribute("data-punti-live").catch(() => -1)));
+      const opzioni = pp.locator("[data-opzione]");
+      for (let i = 0; i < (await opzioni.count()); i++) {
+        await opzioni.nth(i).tap();
+        await pp.waitForTimeout(350);
+        if ((await pp.locator("[data-partita]").getAttribute("data-partita").catch(() => "finito")) !== "gioca") break;
+      }
+    }
+    await pp.locator("[data-festa]").waitFor({ timeout: 8000 }).catch(() => {});
+    const esito = pp.locator("[data-esito-punti]");
+    return {
+      viste,
+      guadagnati: Number(await esito.getAttribute("data-esito-punti").catch(() => -1)),
+      totale: Number(await esito.getAttribute("data-punti-totale").catch(() => -1)),
+      stelle: Number(await pp.locator("[data-stelle]").getAttribute("data-stelle").catch(() => 0)),
+    };
+  };
+  const p1 = await partitaSalto();
+  ok("punti: il contatore sale di 10 a ogni livello", p1.viste.join(",") === "0,10,20,30,40,50", p1.viste.join(","));
+  ok("punti: alla festa 10 per livello e 20 per stella", p1.guadagnati === 60 + 20 * p1.stelle && p1.totale === p1.guadagnati, JSON.stringify(p1));
+  const p2 = await partitaSalto();
+  ok("punti: la seconda partita si somma alla prima", p2.viste[0] === p1.totale && p2.totale === p1.totale + p2.guadagnati, `${p1.totale} + ${p2.guadagnati} = ${p2.totale}`);
+  await pp.evaluate(() => localStorage.setItem("giocamizi-profilo", JSON.stringify({ mamma: "Prova", bimbi: [{ nome: "Lia", eta: 8 }], attivo: 0, email: "", posta: false, creato: "2026-11-29" })));
+  await pp.goto(`${BASE}/giochi/missione-ghiaccio/gioca`, { waitUntil: "networkidle" });
+  await pp.waitForTimeout(800);
+  const salvadanaio = await pp.evaluate(() => JSON.parse(localStorage.getItem("giocamizi-punti") || "{}"));
+  ok("punti: col profilo nuovo i punti dell'ospite passano al bambino",
+    Number(await pp.locator("[data-punti-live]").getAttribute("data-punti-live").catch(() => -1)) === p2.totale && salvadanaio.bimbi?.["bimbo:lia"]?.totale === p2.totale && !salvadanaio.bimbi?.ospite);
+  await pp.goto(`${BASE}/profilo`, { waitUntil: "networkidle" });
+  pp.once("dialog", (d) => d.accept());
+  await pp.locator("[data-cancella]").tap().catch(() => {});
+  await pp.waitForTimeout(400);
+  const dopoCancella = await pp.evaluate(() => localStorage.getItem("giocamizi-punti") || "");
+  ok("punti: «Cancella i miei dati» toglie i nomi ma non i punti", !dopoCancella.includes("lia") && JSON.parse(dopoCancella).bimbi?.ospite?.totale === p2.totale);
+  await pp.goto(`${BASE}/giochi/pizza-delle-frazioni/gioca`, { waitUntil: "networkidle" });
+  const inPizza = await pp.locator("[data-punti-live]").count();
+  await pp.goto(`${BASE}/giochi/vesti-mizi/gioca?demo=1`, { waitUntil: "networkidle" });
+  ok("punti: niente punti negli altri giochi e nella demo", inPizza === 0 && (await pp.locator("[data-punti-live]").count()) === 0);
+  // La home: dopo il riquadro viola del gioco di oggi, tutti i giochi che scorrono da soli.
+  await pp.goto(`${BASE}/`, { waitUntil: "networkidle" });
+  const caro = pp.locator("[data-home-app] [data-giochi-per-tutti]");
+  const dopoIlViola = await pp.evaluate(() => {
+    const oggi = document.querySelector("[data-home-app] [data-gioca-oggi]");
+    const c = document.querySelector("[data-home-app] [data-giochi-per-tutti]");
+    return Boolean(oggi && c && oggi.compareDocumentPosition(c) & Node.DOCUMENT_POSITION_FOLLOWING);
+  });
+  const nelCarosello = await caro.locator("[data-gioco-carosello]").evaluateAll((els) => els.map((e) => ({ slug: e.getAttribute("data-gioco-carosello"), punti: e.getAttribute("data-a-punti") })));
+  ok("home: «Giochi per tutti» dopo il gioco di oggi, con tutti i giochi e quelli a punti davanti",
+    dopoIlViola && nelCarosello.length >= 50 && nelCarosello.slice(0, 3).every((g) => g.punti === "si"), `${nelCarosello.length} giochi`);
+  const x0 = await caro.locator("ul").evaluate((u) => u.scrollLeft);
+  await pp.waitForTimeout(7000);
+  ok("home: il carosello scorre da solo", (await caro.locator("ul").evaluate((u) => u.scrollLeft)) > x0);
+  await ctxP.close();
+}
 
 // Il catalogo dei giochi: il filtro per competenza restringe la griglia
 await page.goto(`${BASE}/giochi`, { waitUntil: "networkidle" });
@@ -1203,7 +1323,7 @@ ok("og:image di una città", await ogServita("/feste/milano"));
   await ctx.addInitScript(() => { try { localStorage.setItem("mizi.form-proposto-2", "1"); } catch {} });
   const pg = await ctx.newPage();
   const fuori = [];
-  for (const slug of ["abbina-i-colori", "trova-la-forma", "le-parti-della-pianta", "l-orologio", "salvadanaio", "puzzle-facile", "labirinto-a-blocchi", "colora-con-mizi"]) {
+  for (const slug of ["abbina-i-colori", "trova-la-forma", "le-parti-della-pianta", "l-orologio", "salvadanaio", "puzzle-facile", "labirinto-a-blocchi", "colora-con-mizi", "pizza-delle-frazioni"]) {
     await pg.goto(`${BASE}/giochi/${slug}/gioca?eta=6`, { waitUntil: "networkidle" });
     await pg.waitForTimeout(900);
     const sotto = await pg.evaluate(() => [...document.querySelectorAll("[data-campo-di-gioco] button")]

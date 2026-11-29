@@ -40,6 +40,7 @@ const LIB = {
   foto: "registro delle foto, prenotazioni, misure, caricatore delle immagini",
   giochi: "album di Mizi, voce, suoni, conto delle partite",
   natale: "letterina, biglietti ed eventi di Natale",
+  pagamenti: "contributi con Stripe: ricerca AI delle mamme, compilazione AI delle schede",
   protezione: "limiti e difese contro gli abusi",
   risorse: "la directory delle risorse educative",
   seo: "dominio, date delle pagine, immagini di anteprima, Search Console",
@@ -50,7 +51,7 @@ for (const f of file("lib")) ko(`«lib/${f}» è sciolto in lib/: va in una cart
 for (const c of cartelle("lib")) if (!LIB[c]) ko(`cartella «lib/${c}/» non prevista: gli argomenti di lib sono ${Object.keys(LIB).join(", ")}.`);
 
 // 3. components/: una cartella per zona del sito, più tre file condivisi da tutti.
-const COMPONENTI = [
+const COMPONENTI = ["cerca", 
   "app", "biglietti", "directory", "feste", "font-switcher", "form", "game-shell", "genitori", "giochi", "guide", "legal", "mappa",
   "natale", "progress", "risorse", "seo", "storie", "tutorial", "ui", "vetrina",
 ];
@@ -104,6 +105,27 @@ for (const c of ["app", "components", "games", "lib", "scripts", "content", "doc
     }
   };
   giro(c);
+}
+
+// 8. Database (lotto 1 dell'architettura, 28/11/2026): un client Supabase si crea solo in
+// lib/supabase/ (dbServizio per il server), e nessuna migrazione riapre qualcosa alla chiave pubblica.
+for (const c of ["app", "components", "games", "lib"]) {
+  const giro = (dir) => {
+    for (const v of voci(dir)) {
+      const p = `${dir}/${v.name}`;
+      if (v.isDirectory()) giro(p);
+      else if (/\.(ts|tsx)$/.test(v.name) && !p.startsWith("lib/supabase/") && /from "@supabase\/(supabase-js|ssr)"/.test(readFileSync(p, "utf8")) && /\bcreate(Server|Browser)?Client\(/.test(readFileSync(p, "utf8")))
+        ko(`«${p}» crea un client Supabase: si usa quello di lib/supabase/ (dbServizio sul server).`);
+    }
+  };
+  giro(c);
+}
+if (existsSync("supabase/migrazioni")) {
+  for (const f of file("supabase/migrazioni")) {
+    const n = Number(f.slice(0, 4));
+    if (/\.sql$/.test(f) && n > 2 && /\bto\s+(public|anon)\b/i.test(readFileSync(`supabase/migrazioni/${f}`, "utf8").replace(/--.*$/gm, "")))
+      ko(`«supabase/migrazioni/${f}» apre qualcosa alla chiave pubblica (to anon / to public): le funzioni le chiama il server.`);
+  }
 }
 
 if (problemi.length) {

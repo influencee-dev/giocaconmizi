@@ -128,6 +128,92 @@
           "a": "/parchi-avventura/fiumicino/parco-avventura-fregene"
         }
       ]
+    },
+    {
+      "data": "2026-11-29",
+      "motivo": "14 schede tolte perché l'attività non ha nessuna traccia online o risulta chiusa (decisione di Giorgia del 29/11/2026, testi in content/directory-tolte.json); gli elenchi rimasti con un solo locale portano alla pagina feste della città",
+      "indirizzi": [
+        {
+          "da": "/parchi-all-aperto/roma/il-pozzo-ai-massimi",
+          "a": "/feste/roma"
+        },
+        {
+          "da": "/ludoteche/roma/mondo-caramella",
+          "a": "/ludoteche/roma"
+        },
+        {
+          "da": "/ludoteche/napoli/universita-del-divertimento",
+          "a": "/ludoteche/napoli"
+        },
+        {
+          "da": "/sale-feste/napoli/spac-eventi",
+          "a": "/feste/napoli"
+        },
+        {
+          "da": "/ludoteche/napoli/butterfly-party",
+          "a": "/ludoteche/napoli"
+        },
+        {
+          "da": "/ludoteche/genova/giocomondo",
+          "a": "/feste/genova"
+        },
+        {
+          "da": "/animatori-per-feste/bari/playhouse",
+          "a": "/feste/bari"
+        },
+        {
+          "da": "/sale-feste/bari/fuori-di-festa",
+          "a": "/sale-feste/bari"
+        },
+        {
+          "da": "/ludoteche/venezia/bimbiland",
+          "a": "/feste/venezia"
+        },
+        {
+          "da": "/parchi-giochi-al-coperto/padova/danilandia",
+          "a": "/feste/padova"
+        },
+        {
+          "da": "/ludoteche/trieste/ludoteca-piccole-canaglie",
+          "a": "/feste/trieste"
+        },
+        {
+          "da": "/sale-feste/trieste/sala-magicoloso",
+          "a": "/sale-feste/trieste"
+        },
+        {
+          "da": "/ludoteche/brescia/ludoteca-gatto-matto",
+          "a": "/feste/brescia"
+        },
+        {
+          "da": "/ludoteche/taranto/il-paese-dei-balocchi",
+          "a": "/feste/taranto"
+        },
+        {
+          "da": "/ludoteche/brescia",
+          "a": "/feste/brescia"
+        },
+        {
+          "da": "/ludoteche/genova",
+          "a": "/feste/genova"
+        },
+        {
+          "da": "/ludoteche/taranto",
+          "a": "/feste/taranto"
+        },
+        {
+          "da": "/ludoteche/venezia",
+          "a": "/feste/venezia"
+        },
+        {
+          "da": "/parchi-giochi-al-coperto/padova",
+          "a": "/feste/padova"
+        },
+        {
+          "da": "/sale-feste/napoli",
+          "a": "/feste/napoli"
+        }
+      ]
     }
   ]
 }

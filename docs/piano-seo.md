@@ -16,16 +16,16 @@ Stati: **fatto** · **in corso** · **da fare** · **da decidere** (serve una ri
 |---|---|---|---|
 | 1 | Titoli per Google dei giochi | tabelline 90.500, disegni da colorare 110.000, sottrazioni… | **fatto** 23/11 |
 | 2 | Natale | auguri 40.500, disegni di Natale 27.100, lavoretti 18.100 | fatto il 24-26/11/2026 (co-work), restano le guide della routine articoli |
-| 3 | Elenchi scritti nelle pagine dei giochi | tabelline dal 1 al 10 18.100, doppie 4.400+3.600+3.600, MB e MP 1.600 | da fare |
+| 3 | Elenchi scritti nelle pagine dei giochi | tabelline dal 1 al 10 18.100, doppie 4.400+3.600+3.600, MB e MP 1.600 | fatto il 27/11/2026 (restano i suoni difficili) |
 | 4 | Una pagina per tabellina | tabelline 7 18.100, del 3 9.900 (e le altre) | da fare |
 | 5 | Le pagine delle classi tutto l'anno | esercizi seconda elementare 1.600+720, prima 1.600, terza 1.000 | **fatto** 23/11 |
 | 6 | «Vicino a me» negli hub della directory | parco avventura vicino a me 5.400, ludoteca 4.400, parco acquatico 3.600… | fatto il 26/11/2026 |
 | 7 | Inviti e biglietti: le parole che mancano | inviti digitali 1.900, frasi per inviti 880, cosa scrivere 390 | fatto il 27/11/2026 |
-| 8 | Storie: «favole della buonanotte» | 12.100 + 720 | da fare |
+| 8 | Storie: «favole della buonanotte» | 12.100 + 720 | fatto il 27/11/2026 |
 | 9 | Stampabili veri (PDF) | disegni da colorare da stampare 40.500, puntini 880 | da fare |
 | 10 | Autorità: bollino per i locali e link dalle scuole | tutte (autorità oggi 1/100) | da fare |
-| 11 | Search Console, Bing e IndexNow | tutte | da fare (serve la chiave) |
-| 12 | Entità per le AI: chi c'è dietro Giocamizi | tutte le risposte AI | da fare |
+| 11 | Search Console, Bing e IndexNow | tutte | in corso: IndexNow fatto il 29/11/2026; Search Console e Bing Webmaster da Giorgia |
+| 12 | Entità per le AI: chi c'è dietro Giocamizi | tutte le risposte AI | fatto il 29/11/2026 |
 | 13 | Misura mensile della visibilità nelle risposte AI | tutte | da fare (primo giro a dicembre) |
 
 ## 1. Titoli per Google dei giochi · fatto il 23/11/2026
@@ -63,6 +63,12 @@ elenchi: la tabella delle tabelline dal 1 al 10 (`tabelline`), parole con le dop
 lettera e parole con due e tre doppie (`le-doppie`), parole con MB e MP (`mb-o-mp`), i gruppi
 BR, PR, STR… con esempi (`i-suoni-difficili`). Parole scelte da noi, mai copiate da un libro.
 Sono anche il testo che le AI citano.
+
+Fatto il 27/11/2026: «Le tabelline dal 1 al 10» (una riga per tabellina e tre trucchi) in
+`tabelline`, «Parole con le doppie, lettera per lettera» e «Parole con due e tre doppie» in
+`le-doppie`, «Parole con MB e MP» in `mb-o-mp`. Resta `i-suoni-difficili` (gruppi BR, PR, STR).
+Insieme al cantiere 8 e alla ricerca «laser game» collegata a /laser-game: ricerche nel titolo
+da 47 a 50 su 81 (dal 63% al 66% del volume), presenti nella pagina da 61 a 66.
 
 ## 4. Una pagina per tabellina
 
@@ -109,6 +115,10 @@ quattro frasi d'invito e cinque di auguri comuni in `cards/registry.ts`.
 `/storie` si chiama «Storie per bambini da leggere»: la ricerca grande è «favole della
 buonanotte» (12.100). Titolo e prima frase con la durata di lettura delle storie brevi.
 
+Fatto il 27/11/2026: titolo «Favole della buonanotte brevi: storie per bambini da leggere», H1
+«Favole della buonanotte e storie da leggere», prima frase col numero delle storie e i minuti di
+lettura (calcolati dalle storie, non scritti a mano).
+
 ## 9. Stampabili veri
 
 «Disegni da colorare da stampare» (40.500, difficoltà 15) è la ricerca facile più grande:
@@ -142,3 +152,19 @@ Il primo lunedì del mese: le ricerche principali in forma di domanda a ChatGPT,
 Gemini e Google (AI Overviews), e con Ubersuggest (`brand_prompts`, `brand_citation_gaps`).
 Si annota chi viene citato e quale pagina nostra potrebbe esserlo; il riassunto va in
 2 Aree → Sito e SEO su Drive con la data.
+
+## 11 e 12 · 29/11/2026
+
+Diagnosi: il 29/11 giocamizi.it non risultava in nessun indice (nemmeno cercando il nome),
+con robots, sitemap (848 indirizzi) e verifica di Google a posto. Dominio nuovo (24/10) e zero
+link in entrata: i motori non sono ancora passati.
+
+- **IndexNow** (Bing, e da lì ChatGPT, Copilot, DuckDuckGo; Yandex, Seznam, Naver): chiave in
+  `public/<chiave>.txt`, invio con `npm run seo:indexnow` dopo ogni deploy READY che aggiunge o
+  cambia pagine (`-- --solo /percorso` per una sola). Il primo invio di tutta la sitemap è del 29/11.
+- **Entità**: `jsonLdSito()` è un @graph con WebSite e Organization (`@id` …/#organizzazione):
+  nome e «Gioca con Mizi», logo, fondatrice Giorgia Palazzo (Person `@id` …/chi-siamo#giorgia-palazzo,
+  la stessa che firma le guide), Partidea SRL come `parentOrganization`, Instagram in `sameAs`.
+  Tutti i `publisher` puntano allo stesso `@id`.
+- **Da Giorgia** (non si fa da qui): in Search Console mandare la sitemap e chiedere
+  l'indicizzazione della home; in Bing Webmaster Tools importare il sito da Search Console.

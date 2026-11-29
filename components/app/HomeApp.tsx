@@ -3,6 +3,7 @@
 import { BookOpen, Gift, PartyPopper, Sparkles } from "lucide-react";
 import Link from "next/link";
 import { IconaGioco } from "@/components/icone";
+import { CaroselloGiochi, type GiocoCarosello } from "@/components/app/CaroselloGiochi";
 import type { Skill } from "@/games/registry";
 import { bimboAttivo, ETA, EVENTO_APRI_BENVENUTO, salvaProfilo, useProfilo } from "@/lib/famiglia/profilo";
 
@@ -56,11 +57,14 @@ export function HomeApp({
   inVetrina,
   recenti = [],
   letture = [],
+  perTutti = [],
 }: {
   giochi: GiocoBreve[];
   inVetrina: string[];
   recenti?: string[];
   letture?: LetturaBreve[];
+  /** «Giochi per tutti»: tutti i giochi, i giochi a punti davanti (29/11/2026). */
+  perTutti?: GiocoCarosello[];
 }) {
   const { profilo, pronto } = useProfilo();
   const bimbo = bimboAttivo(profilo);
@@ -134,6 +138,9 @@ export function HomeApp({
           </div>
         </div>
       )}
+
+      {/* Subito dopo il gioco educativo di oggi: tutti i giochi, che scorrono da soli. */}
+      {perTutti.length > 0 && <CaroselloGiochi giochi={perTutti} className="mt-5" />}
 
       {ultimi.length > 0 && (
         <div className="mt-5" data-ultimi-arrivati-app>
