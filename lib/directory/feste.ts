@@ -85,6 +85,16 @@
 // locale in città); Imperia (parco a Pontedassio); Cascina (già sotto Pisa).
 // Rieti: ancora un solo locale. Da provare: Vibo Valentia, Nuoro, Gorizia,
 // Belluno, Sondrio.
+// Il 29/11/2026: Gorizia aperta (piscina comunale e Kinemax; Kids WOW, via De
+// Morelli, fa feste ma il sito non ha date 2025/2026). Scartate: Vibo Valentia
+// (La Bacchetta Magica senza date), Sondrio (Family Hub di Forme senza date),
+// Belluno (la piscina non fa feste), Nuoro, Enna (nessun locale col sito),
+// Oristano (Bubble Bobble solo Facebook). Campi Bisenzio e Rieti: ancora un
+// solo locale (a Campi, Spazio Reale ha il sito ma niente feste).
+// Di riserva nelle città aperte (29/11): Museo del Sannio (Benevento) e Museo
+// Lavinium (Pomezia), laboratori 2025 datati solo su cultura.gov.it; Biblioteca
+// dei Ragazzi Canzi (Sesto San Giovanni), il sito del Comune dice di non essere
+// più aggiornato; Teatro delle Arti (Salerno), stagione solo su siti di eventi.
 // COME SI VERIFICA: i siti dei locali NON si aprono dalle sessioni (la rete
 // ammette solo un elenco di siti). Si leggono con la ricerca web limitata al
 // dominio ufficiale del locale (allowed_domains): è il metodo usato dall'inizio.
@@ -2072,12 +2082,13 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "bolzano",
     citta: "Bolzano",
-    aggiornata: "2026-11-01",
+    aggiornata: "2026-11-29",
     rispostaBreve: "A Bolzano la festa di compleanno per bambini si fa soprattutto al Kuni Kids Park, il parco giochi al coperto di 500 m² dentro il centro commerciale Twenty, pensato per bambini dai 3 agli 11 anni, con feste senza animazione oppure a tema con lo staff; a pochi minuti, a Pineta di Laives, la Ludoteca Il Bruco mette a disposizione la sua sala nel weekend con pacchetti personalizzabili per bambini da 0 a 12 anni. Prenotate per tempo e, per il Kuni, mettete nello zaino i calzini antiscivolo.",
     intro: "Bolzano è una città bilingue e a misura di famiglia, dove d'inverno fa freddo presto e la festa si sposta volentieri al chiuso. Per il compleanno ci sono un grande parco giochi al coperto in città e una ludoteca appena fuori, a Pineta di Laives, adatta anche ai più piccoli.",
     locali: [
       { nome: "Kuni Kids Park", zona: "Bolzano (centro commerciale Twenty, via Galilei)", tipo: "parco giochi al coperto", descrizione: "Parco giochi al coperto dentro il centro commerciale Twenty di Bolzano, gestito dalla cooperativa sociale Ki.Ba. Project, per bambini dai 3 agli 11 anni. Per il compleanno si può avere la sola sala, con gli amici e due adulti, oppure una festa con animazione seguita dal personale, per gruppi fino a 12 o fino a 18 bambini. I temi cambiano con l'età: principesse e cavalieri, magia, animali, circo, sirene e pirati, dinosauri, spazio, musica e sport. Il catering non è incluso. Si prenota almeno 7 giorni prima, chiamando il parco per la data.", sito: "https://www.kibaproject.it/" },
       { nome: "Ludoteca Il Bruco", zona: "Pineta di Laives", tipo: "ludoteca", descrizione: "Ludoteca a Pineta di Laives, nella zona produttiva Vurza, per bambini da 0 a 12 anni. Ha un'Area Soft per i più piccoli, un playground e una vasca di palline. Dal lunedì al venerdì fa baby sitting dalle 7 alle 18; d'estate c'è l'«Estate al Bruco». Nel weekend la sala si riserva per i compleanni: il pacchetto base comprende 3 ore negli spazi, l'allestimento con le decorazioni portate dalla famiglia, un piccolo buffet e le pulizie finali. Truccabimbi, mago e mascotte sono extra. Conviene prenotare un mese prima.", sito: "https://www.ludotecailbruco.it/" },
+      { nome: "Museo di Scienze Naturali Alto Adige", zona: "Bolzano, via Bottai 1 (centro storico)", tipo: "museo con laboratori per bambini", descrizione: "Museo di scienze naturali della Provincia, in via Bottai 1 nel centro di Bolzano, aperto dal martedì alla domenica dalle 10 alle 18, festivi compresi tranne 1 gennaio, 1 maggio e 25 dicembre. Ha una sezione di appuntamenti per bambini e famiglie, con laboratori, conferenze e una settimana di attività in autunno (nel 2025 la «Settimana autunnale»), in italiano e in tedesco. Per i laboratori la prenotazione è obbligatoria: il calendario aggiornato è sul sito.", sito: "https://www.natura.museum/it/", festa: false },
     ],
     faq: [
       { domanda: "Dove si festeggia un compleanno al coperto a Bolzano?", risposta: "In città c'è il Kuni Kids Park, il parco giochi al coperto del centro commerciale Twenty, per bambini dai 3 agli 11 anni. Appena fuori, a Pineta di Laives, la Ludoteca Il Bruco riserva la sua sala alle feste nel fine settimana." },
@@ -2233,12 +2244,13 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "varese",
     citta: "Varese",
-    aggiornata: "2026-11-04",
+    aggiornata: "2026-11-29",
     rispostaBreve: "A Varese la festa di compleanno per bambini si fa soprattutto a Gazzada Schianno, appena fuori città: al Gatto e la Volpe, un parco giochi al coperto di circa 600 m² con gonfiabili, playground e un'area per i bimbi fino a 3 anni, dove la festa ha un'area riservata e un menu a scelta da almeno 10 bambini, oppure allo SmashX3 Club Bellavista, un centro sportivo con gonfiabili, piscina interna riscaldata e animatore. Prenotate per tempo e chiedete cosa è compreso nel menu.",
     intro: "Intorno a Varese le feste dei bambini si concentrano a Gazzada Schianno, a pochi minuti dall'uscita Varese Sud. Si può scegliere tra un parco giochi al coperto, pensato apposta per le feste, e un centro sportivo dove il compleanno si fa tra gonfiabili, piscina e campi da calcetto, con qualsiasi tempo.",
     locali: [
       { nome: "Il Gatto e la Volpe", zona: "Gazzada Schianno, alle porte di Varese", tipo: "parco giochi al coperto", descrizione: "Parco giochi al coperto di 600 m² in via Gallarate a Gazzada Schianno, alle porte di Varese. Ha un'area recintata con giochi morbidi per i bimbi da 0 a 3 anni e una zona per i 3–11 anni con gonfiabili, scivoli, percorsi a ostacoli, tappeto elastico, vasca con le palline e un percorso di equilibrio; per gli adulti c'è un bar. Per la festa c'è un'area riservata con l'uso di tutti i giochi e diversi menu, quasi tutti da minimo 10 bambini, dal solo affitto della sala ai menu completi. Apre dal mercoledì alla domenica, dalle 15 alle 19.", sito: "https://www.ilgattoelavolpesrl.com/" },
       { nome: "SmashX3 Club Bellavista", zona: "Gazzada Schianno (località Campagnola), vicino all'uscita Varese Sud", tipo: "centro sportivo con gonfiabili e piscina", descrizione: "Centro sportivo che organizza compleanni per bambini con gonfiabili a tema, giochi in acqua nella piscina interna riscaldata (d'estate anche in quella esterna), campi da calcetto e un animatore con giochi adatti all'età. Si festeggia con qualsiasi tempo; catering o grigliata, torta, bevande, palloncini e foto si aggiungono a richiesta.", sito: "https://smashx3.com/compleanni-bambini/" },
+      { nome: "Cinema Teatro Nuovo", zona: "Varese, viale dei Mille 39", tipo: "cinema teatro con rassegna per famiglie", descrizione: "Sala storica di Varese, inaugurata nel 1959 e gestita da Filmstudio 90 dal 2006, in viale dei Mille 39. La domenica pomeriggio ospita Cinemakids, la rassegna di film per famiglie: l'edizione 2026 va dal 4 ottobre al 13 dicembre, con inizio alle 15 e biglietto unico di 5 euro nel 2026. Nella stagione 2025 la sala ha ospitato anche spettacoli teatrali per famiglie, la domenica alle 15. Il programma di ogni domenica è sul sito di Filmstudio 90.", sito: "https://www.filmstudio90.it/cinema-teatro-nuovo/", festa: false },
     ],
     faq: [
       { domanda: "Dove si festeggia un compleanno per bambini a Varese?", risposta: "Appena fuori città, a Gazzada Schianno: al Gatto e la Volpe, un parco giochi al coperto con area riservata per la festa, oppure allo SmashX3 Club Bellavista, con gonfiabili, piscina interna e animatore." },
@@ -2446,12 +2458,13 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "carpi",
     citta: "Carpi",
-    aggiornata: "2026-11-09",
+    aggiornata: "2026-11-29",
     rispostaBreve: "A Carpi la festa di compleanno per bambini si fa al coperto al BabyCSI di via Lombardia, con castello gioco, tappeti elastici, gonfiabili, saletta riservata e buffet con torta; chi ama l'acqua può scegliere la festa in piscina con Coopernuoto alla piscina Campedelli, la domenica mattina da settembre a maggio. Prenotate con qualche settimana di anticipo e chiedete cosa comprende il pacchetto.",
     intro: "A Carpi ci sono un centro giochi al coperto con le salette per le feste e una piscina comunale che organizza compleanni anche d'inverno. Conviene prenotare con anticipo per il fine settimana.",
     locali: [
       { nome: "BabyCSI", zona: "Carpi, via Lombardia", tipo: "parco giochi al coperto con sale feste", descrizione: "Centro ludico motorio di Csi Carpi Sport in via Lombardia, a Carpi, per bambini fino a 11 anni. In 850 metri quadri ci sono un castello gioco su tre piani, tre tappeti elastici, due gonfiabili, un campo da calcio e un'area soft fino a 6 anni con percorso di psicomotricità e scivolo nella piscina di palline. Le feste si prenotano dal martedì alla domenica pomeriggio con almeno 10 bambini paganti, in salette riservate: i pacchetti comprendono allestimento, buffet e torta personalizzata, con invito digitale e un gadget per ogni bambino.", sito: "https://www.babycsi.it/wp/", },
       { nome: "Coopernuoto, piscina Campedelli", zona: "Carpi, piazzale delle Piscine", tipo: "piscina con corsi di nuoto e feste di compleanno", descrizione: "Piscina di Carpi in piazzale delle Piscine, gestita da Coopernuoto, con vasche coperte (anche una vasca bambini a 31 gradi) e d'estate un impianto all'aperto con vasca ludica e scivolo. Le feste di compleanno si fanno da settembre a maggio la domenica mattina in vasca coperta, nella vasca baby o in quella dei corsi, con scivoli e ciambelloni. Nella stagione 2026/27 costa 6 euro a bambino da 4 a 13 anni e 8 euro da 14 a 17; il festeggiato entra gratis. Il buffet si concorda con il bar della piscina.", sito: "https://www.coopernuoto.it/carpi/", },
+      { nome: "Musei di Palazzo dei Pio", zona: "Carpi, centro storico (piazza dei Martiri)", tipo: "museo con laboratori per bambini", descrizione: "I musei civici di Carpi, nel Palazzo dei Pio in centro storico, aperti venerdì, sabato, domenica e festivi dalle 10 alle 18. Per le famiglie con bambini dai 5 agli 11 anni propongono «Un amuleto contro il Caos», una visita sui miti egizi seguita da un laboratorio creativo, a 3 euro a bambino nella stagione 2026/27 e su prenotazione. La prima domenica del mese l'ingresso è gratuito e per i cittadini UE sotto i 18 anni è sempre gratuito. Tra le attività per bambini c'è anche una parete ludica digitale.", sito: "https://www.palazzodeipio.it/", festa: false },
     ],
     faq: [
       { domanda: "C'è un posto al coperto per una festa d'inverno a Carpi?", risposta: "Sì: il BabyCSI è un centro giochi al coperto con gonfiabili e salette per le feste, e Coopernuoto organizza feste in piscina coperta la domenica mattina, da settembre a maggio." },
@@ -2481,12 +2494,13 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "pordenone",
     citta: "Pordenone",
-    aggiornata: "2026-11-10",
+    aggiornata: "2026-11-29",
     rispostaBreve: "A Pordenone la festa di compleanno per bambini si fa al New Joy Village, in zona via Nuova di Corva, con ludoteche riservate al solo gruppo della festa e un coordinatore di sala; a pochi minuti, a Fontanafredda, c'è Fable Table, una pizzeria con un'area giochi di oltre 100 metri quadri. Per il sabato e la domenica conviene prenotare con largo anticipo.",
     intro: "Intorno a Pordenone ci sono locali al coperto pensati per le feste dei più piccoli, utili soprattutto nei mesi freddi. Conviene prenotare con anticipo per il fine settimana.",
     locali: [
       { nome: "New Joy Village", zona: "Pordenone, zona via Nuova di Corva", tipo: "ludoteca con sale feste riservate", descrizione: "Centro con ludoteche per le feste in via Di Vittorio 1/E a Pordenone, per bambini fino a 11 anni. La festa è in esclusiva, con una coordinatrice di sala dedicata. Nelle sale ci sono in tutto 9 gonfiabili, 3 playground con scivoli e vasca di palline, tappeti elastici, air hockey, calcetti e un percorso laser; la ludoteca verde, di 350 mq, ha anche pareti di arrampicata e una zona baby. Ci sono formule con pizza o hamburger, e pulizie e inviti sono inclusi. Si riceve solo su appuntamento, tutti i giorni fino alle 22:30.", sito: "https://newjoyvillage.it/", },
       { nome: "Fable Table", zona: "Fontanafredda, viale Venezia, a pochi minuti da Pordenone", tipo: "pizzeria con area bimbi e feste di compleanno", descrizione: "Pizzeria per famiglie in viale Venezia 85 a Fontanafredda, a pochi minuti da Pordenone, con pizze, piatti, dolci fatti in casa e, nel fine settimana, colazioni e brunch. L'area giochi interna supera i 100 metri quadri, con gonfiabili, playground e mattoncini giganti; d'estate c'è anche un'area giochi esterna con tavoli e sedie. Per i compleanni ci sono proposte già pronte o su misura, con pulizie incluse; la torta si porta da casa o si ordina al locale. C'è un ampio parcheggio. Area giochi e feste sono su prenotazione.", sito: "https://fabletable.it/", },
+      { nome: "Immaginario Scientifico Pordenone", zona: "Pordenone, quartiere Torre (via Vittorio Veneto 31)", tipo: "museo della scienza con laboratori per bambini", descrizione: "Museo della scienza interattivo nel quartiere di Torre, in via Vittorio Veneto 31, aperto al pubblico la domenica dalle 10 alle 18 e nei feriali su prenotazione per scuole e gruppi. La domenica propone attività e laboratori per famiglie, di solito compresi nel biglietto e senza prenotazione, come quelli del 10 e del 24 maggio 2026. D'estate organizza lo Science Camp per bambini dai 6 ai 10 anni, che nel 2026 si è svolto tra fine giugno e inizio luglio. Il programma di ogni domenica è sul sito.", sito: "https://www.immaginarioscientifico.it/", festa: false },
     ],
     faq: [
       { domanda: "C'è un posto al coperto per una festa d'inverno a Pordenone?", risposta: "Sì: il New Joy Village ha ludoteche al coperto riservate al gruppo della festa, e Fable Table a Fontanafredda ha un'area giochi interna di oltre 100 metri quadri con gonfiabili." },
@@ -2695,12 +2709,13 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "asti",
     citta: "Asti",
-    aggiornata: "2026-11-18",
+    aggiornata: "2026-11-29",
     rispostaBreve: "Ad Asti la festa di compleanno per bambini si fa al coperto, in centro: da Kids' Republic, in vicolo Monticone, una ludoteca con una sala con playground e gonfiabili, oppure da Happy Games, in via Assauto, un circolo con laser game dove si festeggia dai 4 anni in su. Chiedete per tempo le date libere e fatevi scrivere cosa comprende il prezzo.",
     intro: "Ad Asti i posti privati per i compleanni dei bambini sono due, tutti e due in centro e al chiuso. Sono molto diversi: uno è una ludoteca per i più piccoli, l'altro un laser game per chi ha già voglia di correre e fare squadra.",
     locali: [
       { nome: "Kids' Republic", zona: "Asti, centro (vicolo Monticone)", tipo: "ludoteca con sala feste e baby parking", sito: "https://kidsrepublic.it/", descrizione: "Ludoteca in centro ad Asti, in vicolo Monticone, che fa anche baby parking a ore. Per i compleanni il sito descrive una sala di 300 mq con playground e gonfiabili, uno spazio riservato per la festa e pacchetti a tema, con un'animatrice per tre ore nella formula di base; la festa nella sala allestita si fa con almeno 12 bambini e comprende il rinfresco. I prezzi non sono pubblicati: si chiedono alla ludoteca, insieme alle date libere." },
       { nome: "Happy Games Asti", zona: "Asti, centro (via Assauto)", tipo: "laser game con sala giochi e feste di compleanno", sito: "https://www.happygamesasti.it/", descrizione: "Circolo con laser game, ludoteca e sala giochi con biliardi e calciobalilla in via Assauto 5, nel cortile interno, ad Asti. I compleanni sono per bambini dai 4 anni in su; se giocano bambini sotto i 6 anni in arena entra anche un adulto. La formula comprende partite di laser game, bibite, patatine, pop corn e caramelle, area riservata e pulizia; si può aggiungere la pizza. Le attività sono per i soci, con tessera annuale. Le date libere si controllano passando di persona al circolo." },
+      { nome: "Biblioteca Astense Giorgio Faletti", zona: "Asti, corso Alfieri 375", tipo: "biblioteca con letture per bambini", descrizione: "Biblioteca civica di Asti, in corso Alfieri 375, con una sezione per bambini e ragazzi e una sala dedicata ai più piccoli, da 0 a 6 anni. Aderisce a Nati per Leggere e propone letture ad alta voce e incontri per bambini e famiglie. Il programma Crescerleggendo 2025/26 va da ottobre 2025 a maggio 2026, con appuntamenti il sabato in biblioteca. Le iscrizioni passano dalla sezione ragazzi del sito o dalla mail della sezione.", sito: "https://bibliotecastense.it/bibliobimbi/", festa: false },
     ],
     faq: [
       { domanda: "Dove si fa una festa di compleanno per bambini ad Asti?", risposta: "In centro e al coperto: da Kids' Republic in vicolo Monticone, una ludoteca con sala feste, playground e gonfiabili, oppure da Happy Games in via Assauto, dove la festa è una sfida a laser game." },
@@ -2786,12 +2801,13 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "rovigo",
     citta: "Rovigo",
-    aggiornata: "2026-11-21",
+    aggiornata: "2026-11-29",
     rispostaBreve: "A Rovigo la festa di compleanno per bambini si fa da Ludosfera, una ludoteca con playground, area per i più piccoli, sale per le feste e pizzeria, oppure al Bosco delle Meraviglie, in via del Commercio, una sala compleanni con ludoteca dove la festa può avere laboratori creativi e un'animatrice. Chiedete per tempo le date libere.",
     intro: "A Rovigo trovate due posti al chiuso con il loro sito ufficiale: una ludoteca grande, dove si va anche solo a giocare il pomeriggio e la sera si può cenare, e una sala compleanni più raccolta, che punta sui laboratori e sulle fiabe animate.",
     locali: [
       { nome: "Ludosfera", zona: "Rovigo", tipo: "ludoteca con playground e sale feste", sito: "https://ludosfera.net/", descrizione: "Family park in viale del Lavoro a Rovigo, accanto al Brico, con un ampio parcheggio. Ci sono un playground su tre livelli con scivoli, percorsi sospesi e reti elastiche, un'area montessoriana per i bimbi da 0 a 4 anni, due sale feste, una sala laboratori, il bar e la pizzeria nelle sere del fine settimana. Per giocare non serve prenotare. Per i compleanni ci sono due formule, Base e Deluxe, da personalizzare; ogni festa ha il suo spazio delimitato anche quando ce ne sono altre. Apre ogni giorno dalle 16, fino alle 23 dal venerdì alla domenica." },
       { nome: "Il Bosco delle Meraviglie", zona: "Rovigo, via del Commercio", tipo: "sala feste con ludoteca e laboratori", sito: "https://www.boscomeraviglie.it/", descrizione: "Sala compleanni con ludoteca in via del Commercio; la stessa gestione ha una sede anche a Ferrara. Il sito elenca laboratori, ludoteca, sala compleanni e intrattenimento per i bambini; per le feste propone pacchetti di animazione fino a tre ore con un'animatrice, con giochi, laboratori creativi e fiabe animate. I prezzi non sono pubblicati: si chiedono alla struttura." },
+      { nome: "Teatro Sociale di Rovigo", zona: "Rovigo, centro", tipo: "teatro per bambini", descrizione: "Il teatro comunale di Rovigo, con una stagione che comprende anche il Teatroragazzi e spettacoli per famiglie. Il tariffario del Comune del 2025 prevede per gli spettacoli per famiglie un posto unico da 5 euro e il biglietto Ticketfamily per quattro persone, due delle quali sotto i 15 anni. La stagione 2026/27 è stata presentata il 25 settembre 2026: titoli, età consigliate e date degli spettacoli per famiglie si controllano sul sito del Comune.", sito: "https://www.comune.rovigo.it/teatrosociale/stagione_teatrale/concertistica", festa: false },
     ],
     faq: [
       { domanda: "Dove si fa una festa di compleanno per bambini a Rovigo?", risposta: "Al chiuso: da Ludosfera, una ludoteca con playground, sale feste e pizzeria, oppure al Bosco delle Meraviglie in via del Commercio, una sala compleanni con ludoteca e laboratori." },
@@ -2804,12 +2820,13 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "collegno",
     citta: "Collegno",
-    aggiornata: "2026-11-22",
+    aggiornata: "2026-11-29",
     rispostaBreve: "A Collegno la festa di compleanno per bambini si fa da Allegropolis, in via Tommaseo, uno spazio per feste ed eventi privati con giochi per bambini da 0 a 12 anni, oppure da Mi Ci Porti, il baby parking di via Vittorio Sassi che affitta la sala in esclusiva con addobbi, inviti e musica compresi. Chiedete per tempo le date libere.",
     intro: "A Collegno, alle porte di Torino, trovate due posti al chiuso con il loro sito ufficiale: uno spazio per eventi privati pensato per le famiglie, e un baby parking che nei momenti liberi diventa una sala feste per i più piccoli.",
     locali: [
       { nome: "Allegropolis", zona: "Collegno, via Tommaseo", tipo: "sala feste con area giochi per bambini", sito: "https://www.allegropolis.it/", descrizione: "Spazio per bambini da 0 a 12 anni in via Tommaseo 3/1, a Collegno, che si affitta per eventi privati: feste di compleanno, battesimi, baby shower, gender reveal e pranzi o cene di classe. Le famiglie con bambini piccoli possono usare la struttura anche per corsi e attività, e il sito propone un corso di ludo-fitness, attività di fitness per mamme e laboratori su prenotazione. Il listino prezzi è un file da scaricare dal sito; per pacchetti e disponibilità si chiede alla struttura." },
       { nome: "Mi Ci Porti Baby Parking", zona: "Collegno, via Vittorio Sassi", tipo: "sala feste in un baby parking", sito: "https://babyparkingmiciporti.it/", descrizione: "Baby parking in via Vittorio Sassi, a Collegno, per bambini dai 13 mesi ai 6 anni, che affitta la sala in esclusiva per compleanni, battesimi, baby shower e feste a tema, nei giorni festivi o in settimana dopo le 16. Il compleanno comprende la sala con frigorifero per le bibite, addobbi, tavoli e sedie, inviti di carta o digitali, la musica, il «Tanti auguri» all'arrivo della torta e la pulizia prima e dopo. A parte si aggiunge l'animazione con baby dance, giochi, trucchi e palloncini. I prezzi non sono pubblicati: si chiedono alla struttura." },
+      { nome: "Lavanderia a Vapore", zona: "Collegno, corso Pastrengo 51", tipo: "centro di danza con laboratori per famiglie", descrizione: "Centro per la danza contemporanea di Collegno, in corso Pastrengo 51, che oltre agli spettacoli propone attività per bambini e famiglie. Con l'Associazione Didee organizza Tanz Tanz, laboratori mensili per bambini e famiglie che uniscono una parte di esperienza a un momento finale di costruzione coreografica o di visione di uno spettacolo. Nell'autunno 2026 ha cercato dieci bambini tra i 5 e gli 11 anni per un laboratorio di tre pomeriggi a novembre, gratuito su prenotazione. Date e iscrizioni vanno controllate sul sito, perché cambiano di mese in mese.", sito: "https://www.lavanderiaavapore.eu/", festa: false },
     ],
     faq: [
       { domanda: "Dove si fa una festa di compleanno per bambini a Collegno?", risposta: "Al chiuso: da Allegropolis in via Tommaseo, uno spazio per eventi privati con giochi da 0 a 12 anni, oppure da Mi Ci Porti in via Vittorio Sassi, un baby parking che affitta la sala in esclusiva." },
@@ -2834,6 +2851,24 @@ export const CITTA_FESTE: CittaFeste[] = [
       { domanda: "Quanto costa la festa?", risposta: "Nessuno dei due pubblica prezzi con l'anno: chiedeteli al momento della prenotazione, con il numero degli invitati." },
       { domanda: "Che cosa è compreso da Cappuccetto Giallo?", risposta: "Secondo il sito, la festa del pomeriggio dura due ore e mezza e comprende inviti digitali, torta decorata, merenda, bevande e un laboratorio di animazione a scelta. Dai 6 anni c'è anche la festa serale, dalle 19 alle 22." },
       { domanda: "Vanno bene anche d'inverno?", risposta: "Sì: lo spazio di Cappuccetto Giallo è al chiuso e la piscina Rivetti ha la vasca coperta." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+    ],
+  },
+  {
+    slug: "gorizia",
+    citta: "Gorizia",
+    aggiornata: "2026-11-29",
+    rispostaBreve: "A Gorizia la festa di compleanno per bambini si può fare in piscina: la piscina comunale di via Capodistria, da ottobre a maggio, la domenica fa feste con giochi, gonfiabili e merenda. Per i più grandi c'è il Kinemax di piazza Vittoria, con un pacchetto compleanno che comprende film, pop-corn e bibita per ogni invitato.",
+    intro: "Gorizia ha due posti con il loro sito ufficiale dove festeggiare il compleanno: la piscina comunale, con una formula completa la domenica, e il cinema del centro, per una festa diversa davanti a un film. Tutti e due sono al chiuso e vanno bene anche d'inverno.",
+    locali: [
+      { nome: "Piscina comunale di Gorizia", zona: "Gorizia, via Capodistria 8", tipo: "piscina con feste di compleanno", descrizione: "Piscina comunale di via Capodistria 8, gestita dall'associazione Gorizia Nuoto, con scuola nuoto, corsi per adulti e fitness in acqua: i corsi della stagione 2026/27 sono ripresi il 17 settembre 2026. Da ottobre a maggio fa feste di compleanno la domenica, dalle 11 alle 18, con giochi e gonfiabili. La formula completa comprende l'ingresso, i giochi e una merenda con pizza, bibita e pop-corn; la torta confezionata si può portare da casa, buffet e bar sono a parte. La festa si paga in segreteria almeno 8 giorni prima, ed è lì che va chiesto il prezzo.", sito: "https://www.gorizianuoto.it/" },
+      { nome: "Kinemax Gorizia", zona: "Gorizia, piazza Vittoria 41", tipo: "cinema con pacchetto compleanno", descrizione: "Cinema multisala nel centro di Gorizia, in piazza Vittoria 41. Per i compleanni ha un pacchetto a partecipante con il biglietto del film, un pop-corn piccolo e una bibita piccola o una bottiglietta d'acqua; per i ragazzi fino a 14 anni, ogni 10 partecipanti un adulto entra gratis. La festa si prenota per telefono negli orari di apertura o con il modulo da chiedere alle casse. A Gorizia non c'è una sala feste: lo spazio per i compleanni del Kinemax (SpazioKinemax) è nella sede di Monfalcone.", sito: "https://www.kinemax.it/" },
+    ],
+    faq: [
+      { domanda: "Dove si fa una festa di compleanno per bambini a Gorizia?", risposta: "Alla piscina comunale di via Capodistria, la domenica da ottobre a maggio, con giochi, gonfiabili e merenda; oppure al Kinemax di piazza Vittoria, con un pacchetto che comprende film, pop-corn e bibita." },
+      { domanda: "Quanto costa la festa?", risposta: "Nessuno dei due pubblica un prezzo con l'anno: chiedetelo alla segreteria della piscina o alle casse del cinema, con il numero degli invitati." },
+      { domanda: "Si può portare la torta?", risposta: "In piscina sì, purché sia confezionata. Al cinema il pacchetto comprende pop-corn e bibita: per la torta chiedete al momento della prenotazione." },
+      { domanda: "Per che età va bene?", risposta: "La festa in piscina va bene per chi si diverte in acqua con i gonfiabili. Il cinema è più adatto ai bambini che riescono a stare seduti per tutto il film: scegliete un film per la loro età." },
       { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
