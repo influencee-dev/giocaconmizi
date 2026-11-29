@@ -24,8 +24,8 @@ Stati: **fatto** · **in corso** · **da fare** · **da decidere** (serve una ri
 | 8 | Storie: «favole della buonanotte» | 12.100 + 720 | fatto il 27/11/2026 |
 | 9 | Stampabili veri (PDF) | disegni da colorare da stampare 40.500, puntini 880 | da fare |
 | 10 | Autorità: bollino per i locali e link dalle scuole | tutte (autorità oggi 1/100) | da fare |
-| 11 | Search Console, Bing e IndexNow | tutte | da fare (serve la chiave) |
-| 12 | Entità per le AI: chi c'è dietro Giocamizi | tutte le risposte AI | da fare |
+| 11 | Search Console, Bing e IndexNow | tutte | in corso: IndexNow fatto il 29/11/2026; Search Console e Bing Webmaster da Giorgia |
+| 12 | Entità per le AI: chi c'è dietro Giocamizi | tutte le risposte AI | fatto il 29/11/2026 |
 | 13 | Misura mensile della visibilità nelle risposte AI | tutte | da fare (primo giro a dicembre) |
 
 ## 1. Titoli per Google dei giochi · fatto il 23/11/2026
@@ -152,3 +152,19 @@ Il primo lunedì del mese: le ricerche principali in forma di domanda a ChatGPT,
 Gemini e Google (AI Overviews), e con Ubersuggest (`brand_prompts`, `brand_citation_gaps`).
 Si annota chi viene citato e quale pagina nostra potrebbe esserlo; il riassunto va in
 2 Aree → Sito e SEO su Drive con la data.
+
+## 11 e 12 · 29/11/2026
+
+Diagnosi: il 29/11 giocamizi.it non risultava in nessun indice (nemmeno cercando il nome),
+con robots, sitemap (848 indirizzi) e verifica di Google a posto. Dominio nuovo (24/10) e zero
+link in entrata: i motori non sono ancora passati.
+
+- **IndexNow** (Bing, e da lì ChatGPT, Copilot, DuckDuckGo; Yandex, Seznam, Naver): chiave in
+  `public/<chiave>.txt`, invio con `npm run seo:indexnow` dopo ogni deploy READY che aggiunge o
+  cambia pagine (`-- --solo /percorso` per una sola). Il primo invio di tutta la sitemap è del 29/11.
+- **Entità**: `jsonLdSito()` è un @graph con WebSite e Organization (`@id` …/#organizzazione):
+  nome e «Gioca con Mizi», logo, fondatrice Giorgia Palazzo (Person `@id` …/chi-siamo#giorgia-palazzo,
+  la stessa che firma le guide), Partidea SRL come `parentOrganization`, Instagram in `sameAs`.
+  Tutti i `publisher` puntano allo stesso `@id`.
+- **Da Giorgia** (non si fa da qui): in Search Console mandare la sitemap e chiedere
+  l'indicizzazione della home; in Bing Webmaster Tools importare il sito da Search Console.
