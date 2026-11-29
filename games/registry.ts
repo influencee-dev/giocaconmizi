@@ -80,7 +80,6 @@ export const games: GameMeta[] = [
 ];
 
 export const byAge = (age: number) => games.filter(g => age >= g.ageMin && age <= g.ageMax);
-export const bySkill = (skill: Skill) => games.filter(g => g.skill === skill);
 
 /** La scheda di un gioco, per slug. Ogni cartella games/{slug}/meta.ts passa di qui. */
 export const metaDi = (slug: string): GameMeta => {

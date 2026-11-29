@@ -1,6 +1,5 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { Freccia } from "@/components/vetrina/freccia";
 
 /**
  * Contenitore centrato. `largo` (vetrina, header, footer) occupa quasi tutta
@@ -21,40 +20,6 @@ export function Contenitore({
     >
       {children}
     </div>
-  );
-}
-
-const varianti = {
-  rosa: "bg-viola text-white hover:bg-notte",
-  azzurro: "bg-notte text-white hover:bg-viola",
-  viola: "bg-viola text-white hover:bg-notte",
-  giallo: "bg-giallo text-notte hover:bg-arancione hover:text-white",
-  chiaro: "bg-white text-notte border-2 border-notte/12 hover:border-viola",
-} as const;
-
-export type VarianteBottone = keyof typeof varianti;
-
-/** Bottone-link. Rispetta il minimo di 64px imposto in globals.css. */
-export function BottoneLink({
-  href,
-  children,
-  variante = "rosa",
-  className = "",
-}: {
-  href: string;
-  children: ReactNode;
-  variante?: VarianteBottone;
-  className?: string;
-}) {
-  return (
-    <Link
-      href={href}
-      data-tap
-      className={`inline-flex items-center justify-center gap-2.5 rounded-2xl px-6 py-4 text-lg font-extrabold transition-colors ${varianti[variante]} ${className}`}
-    >
-      {children}
-      <Freccia />
-    </Link>
   );
 }
 

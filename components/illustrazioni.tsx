@@ -1,5 +1,5 @@
 import { IconaGioco } from "@/components/icone";
-import { COLORI, Disegno, FacciaMizi } from "@/games/_engine/arte";
+import { COLORI, Disegno } from "@/games/_engine/arte";
 import type { Skill } from "@/games/registry";
 
 /**
@@ -29,104 +29,6 @@ export function MiziIntero({
 /* ------------------------------------------------------------------ */
 /* Le tre scenette di "Come funziona"                                  */
 /* ------------------------------------------------------------------ */
-
-/** Passo 1: si sceglie l'età toccando un bottone grande. */
-export function ScenaScegliEta({ className = "h-full w-full" }: { className?: string }) {
-  return (
-    <svg viewBox="0 0 220 130" className={className} aria-hidden>
-      {[
-        { x: 12, n: "3", attivo: false },
-        { x: 82, n: "4", attivo: true },
-        { x: 152, n: "5", attivo: false },
-      ].map(({ x, n, attivo }) => (
-        <g key={n}>
-          <rect
-            x={x}
-            y={attivo ? 18 : 26}
-            width="56"
-            height="56"
-            rx="16"
-            fill={attivo ? "#9B6DD6" : COLORI.bianco}
-            stroke={attivo ? "none" : "#F6E3CF"}
-            strokeWidth="3"
-          />
-          <text
-            x={x + 28}
-            y={attivo ? 58 : 66}
-            textAnchor="middle"
-            fontSize="30"
-            fontWeight="800"
-            fill={attivo ? COLORI.bianco : "#1F2430"}
-            fontFamily="inherit"
-          >
-            {n}
-          </text>
-        </g>
-      ))}
-      {/* la manina che tocca */}
-      <g transform="translate(96 66)">
-        <circle cx="18" cy="34" r="18" fill="#F2B58B" />
-        <rect x="12" y="-2" width="13" height="34" rx="6.5" fill="#F2B58B" />
-      </g>
-    </svg>
-  );
-}
-
-/** Passo 2: Mizi spiega a voce e con il fumetto. */
-export function ScenaMiziSpiega({ className = "h-full w-full" }: { className?: string }) {
-  return (
-    <svg viewBox="0 0 220 130" className={className} aria-hidden>
-      <g transform="translate(4 34) scale(0.9)">
-        <FacciaMizi emozione="felice" className="" />
-      </g>
-      {/* fumetto */}
-      <g>
-        <rect x="98" y="18" width="112" height="62" rx="18" fill={COLORI.bianco} stroke="#F6E3CF" strokeWidth="3" />
-        <path d="M100 62 L84 78 L104 72 Z" fill={COLORI.bianco} stroke="#F6E3CF" strokeWidth="3" strokeLinejoin="round" />
-        <text x="112" y="58" fontSize="20" fontWeight="800" fill="#1F2430" fontFamily="inherit">
-          Tocca il
-        </text>
-        <circle cx="192" cy="50" r="13" fill="#F9C846" />
-        <text x="192" y="57" textAnchor="middle" fontSize="20" fontWeight="800" fill="#1F2430" fontFamily="inherit">3</text>
-      </g>
-      {/* onde della voce */}
-      <path d="M74 22 Q80 28 74 34" stroke="#9B6DD6" strokeWidth="4" fill="none" strokeLinecap="round" />
-      <path d="M82 16 Q92 28 82 40" stroke="#9B6DD6" strokeWidth="4" fill="none" strokeLinecap="round" />
-    </svg>
-  );
-}
-
-/** Passo 3: niente timer, solo stelle e "Ancora". */
-export function ScenaSenzaFretta({ className = "h-full w-full" }: { className?: string }) {
-  return (
-    <svg viewBox="0 0 220 130" className={className} aria-hidden>
-      {/* orologio barrato: qui il tempo non conta */}
-      <g transform="translate(18 20)">
-        <circle cx="30" cy="30" r="26" fill={COLORI.bianco} stroke="#F6E3CF" strokeWidth="3" />
-        <path d="M30 16 L30 30 L42 36" stroke="#4A5164" strokeWidth="4" fill="none" strokeLinecap="round" />
-        <path d="M8 52 L52 8" stroke="#E8474B" strokeWidth="6" strokeLinecap="round" />
-      </g>
-      {/* stelle */}
-      {[
-        { x: 106, y: 30, s: 1 },
-        { x: 142, y: 16, s: 1.3 },
-        { x: 182, y: 32, s: 1 },
-      ].map(({ x, y, s }, i) => (
-        <path
-          key={i}
-          transform={`translate(${x} ${y}) scale(${s})`}
-          d="M0 -14 L4 -4 L15 -4 L6 3 L9 14 L0 7 L-9 14 L-6 3 L-15 -4 L-4 -4 Z"
-          fill="#F9C846"
-        />
-      ))}
-      {/* bottone Ancora */}
-      <rect x="100" y="62" width="104" height="44" rx="22" fill="#F28AB2" />
-      <text x="152" y="91" textAnchor="middle" fontSize="24" fontWeight="800" fill={COLORI.bianco} fontFamily="inherit">
-        Ancora
-      </text>
-    </svg>
-  );
-}
 
 /**
  * La mini-illustrazione di un gioco per competenza. Le scenette disegnate a

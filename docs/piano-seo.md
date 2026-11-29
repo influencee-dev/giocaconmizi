@@ -123,7 +123,7 @@ lettura (calcolati dalle storie, non scritti a mano).
 
 «Disegni da colorare da stampare» (40.500, difficoltà 15) è la ricerca facile più grande:
 i disegni di `colora-con-mizi` in PDF A4 (disegni nostri), una pagina che li raccoglie.
-Poi unisci i puntini e le foglie. `scripts/export-pdf.ts` è ancora da fare (TODO interno):
+Poi unisci i puntini e le foglie. Lo script vecchio `scripts/export-pdf.ts` è stato tolto il 29/11/2026 (non era mai stato finito):
 si parte da lì o dalla stampa della pagina con Playwright, come la letterina.
 
 ## 10. Autorità

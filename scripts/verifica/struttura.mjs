@@ -53,9 +53,9 @@ for (const c of cartelle("lib")) if (!LIB[c]) ko(`cartella «lib/${c}/» non pre
 // 3. components/: una cartella per zona del sito, più tre file condivisi da tutti.
 const COMPONENTI = ["cerca", 
   "app", "biglietti", "directory", "feste", "font-switcher", "form", "game-shell", "genitori", "giochi", "guide", "legal", "mappa",
-  "natale", "progress", "risorse", "seo", "storie", "tutorial", "ui", "vetrina",
+  "natale", "risorse", "seo", "storie", "tutorial", "ui", "vetrina",
 ];
-const COMPONENTI_SCIOLTI = ["decor.tsx", "icone.tsx", "illustrazioni.tsx"];
+const COMPONENTI_SCIOLTI = ["icone.tsx", "illustrazioni.tsx"];
 for (const c of cartelle("components")) if (!COMPONENTI.includes(c)) ko(`cartella «components/${c}/» non prevista: aggiungila alla mappa o usa una zona che esiste già.`);
 for (const f of file("components")) if (!COMPONENTI_SCIOLTI.includes(f)) ko(`«components/${f}» è sciolto: va nella cartella della sua zona (components/<zona>/).`);
 
@@ -64,7 +64,7 @@ const registro = readFileSync("games/registry.ts", "utf8");
 const slugRegistro = new Set([...registro.matchAll(/slug: "([^"]+)"/g)].map((m) => m[1]));
 for (const c of cartelle("games")) {
   if (c.startsWith("_")) {
-    if (!["_engine", "_template"].includes(c)) ko(`cartella «games/${c}/» non prevista: le parti comuni stanno in games/_engine.`);
+    if (!["_engine"].includes(c)) ko(`cartella «games/${c}/» non prevista: le parti comuni stanno in games/_engine.`);
     continue;
   }
   if (!slugRegistro.has(c)) ko(`«games/${c}/» non è nel registro (games/registry.ts): un gioco esiste solo se è registrato.`);
