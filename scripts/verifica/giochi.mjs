@@ -395,6 +395,24 @@ ok("pizza delle frazioni: lo smemorato arriva alla festa, due tocchi insieme non
   const inPizza = await pp.locator("[data-punti-live]").count();
   await pp.goto(`${BASE}/giochi/vesti-mizi/gioca?demo=1`, { waitUntil: "networkidle" });
   ok("punti: niente punti negli altri giochi e nella demo", inPizza === 0 && (await pp.locator("[data-punti-live]").count()) === 0);
+  // I buoni amore: ogni 1000 punti un buono da usare con mamma o papà. A 950
+  // punti una partita fa superare i 1000: la festa mostra il buono n. 1, l'album
+  // lo tiene «da usare» finché il genitore non lo segna come usato.
+  await pp.evaluate(() => localStorage.setItem("giocamizi-punti", JSON.stringify({ versione: 1, bimbi: { ospite: { totale: 950, partite: 9, giochi: {}, buoni: [] } } })));
+  const p3 = await partitaSalto();
+  const buonoVinto = await pp.locator("[data-buono-vinto] [data-buono]").getAttribute("data-buono").catch(() => null);
+  const versoIlProssimo = Number(await pp.locator("[data-esito-punti] [data-verso-buono]").getAttribute("data-verso-buono").catch(() => -1));
+  ok("buoni: superati i 1000 punti la festa dà il buono amore n. 1", buonoVinto === "1" && versoIlProssimo === 1000 - (p3.totale % 1000), `${p3.totale} punti, buono ${buonoVinto}, mancano ${versoIlProssimo}`);
+  await pp.goto(`${BASE}/giochi/album`, { waitUntil: "networkidle" });
+  const daUsare = await pp.locator("[data-buoni-amore] [data-usa-buono]").count();
+  await pp.locator("[data-usa-buono='1']").tap().catch(() => {});
+  await pp.waitForTimeout(300);
+  const usato = await pp.locator("[data-buoni-amore] [data-buono='1'][data-buono-usato='si']").count();
+  const salvato = await pp.evaluate(() => JSON.parse(localStorage.getItem("giocamizi-punti") || "{}").bimbi?.ospite?.buoni?.[0]?.usato);
+  ok("buoni: nell'album il genitore lo segna come usato", daUsare === 1 && usato === 1 && /^\d{4}-\d{2}-\d{2}$/.test(salvato ?? ""), `da usare ${daUsare}, usato ${usato}, ${salvato}`);
+  const p4 = await partitaSalto();
+  ok("buoni: la partita dopo non ridà lo stesso buono", (await pp.locator("[data-buono-vinto]").count()) === 0 && p4.totale < 2000);
+
   // La home: dopo il riquadro viola del gioco di oggi, tutti i giochi che scorrono da soli.
   await pp.goto(`${BASE}/`, { waitUntil: "networkidle" });
   const caro = pp.locator("[data-home-app] [data-giochi-per-tutti]");

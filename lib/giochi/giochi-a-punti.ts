@@ -21,3 +21,34 @@ export function puntiPartita(livelli: number, stelle: number): number {
 export function ordinaPerCarosello<T extends { slug: string }>(giochi: T[]): T[] {
   return [...giochi.filter((g) => conPunti(g.slug)), ...giochi.filter((g) => !conPunti(g.slug))];
 }
+
+/**
+ * I buoni amore (decisione di Giorgia del 29/11/2026): ogni 1000 punti arriva
+ * un buono da usare con mamma o papà. Niente soldi e niente premi comprati,
+ * per ora: «punti pazienza, punti amore». Tempo insieme, da chiedere quando si
+ * vuole. Escono in quest'ordine, poi si ricomincia.
+ */
+export const PUNTI_PER_BUONO = 1000;
+
+export interface TipoBuono {
+  id: string;
+  icona: string;
+  titolo: string;
+  testo: string;
+}
+
+export const BUONI_AMORE: readonly TipoBuono[] = [
+  { id: "coccole", icona: "🤗", titolo: "Buono coccole", testo: "Dieci minuti di coccole sul divano, quando vuoi tu." },
+  { id: "storia", icona: "📖", titolo: "Buono storia", testo: "Una storia in più prima della nanna." },
+  { id: "pazienza", icona: "⏳", titolo: "Buono pazienza", testo: "Un «aspetta un attimo» in meno: quando lo usi, mamma o papà arrivano subito." },
+  { id: "cucina", icona: "🍪", titolo: "Buono cucina", testo: "Si cucina insieme una cosa buona." },
+  { id: "gioco", icona: "🎲", titolo: "Buono gioco", testo: "Mamma o papà giocano con te al gioco che scegli tu." },
+  { id: "abbraccio", icona: "💜", titolo: "Buono abbraccio", testo: "Un abbraccio lungo lungo, senza fretta." },
+  { id: "musica", icona: "🎶", titolo: "Buono ballo", testo: "Si balla insieme la tua canzone preferita." },
+  { id: "scelgo-io", icona: "⭐", titolo: "Buono «scelgo io»", testo: "Scegli tu che cosa si fa insieme sabato pomeriggio." },
+];
+
+export const tipoBuono = (id: string): TipoBuono => BUONI_AMORE.find((b) => b.id === id) ?? BUONI_AMORE[0];
+
+/** Quanti punti mancano al prossimo buono. */
+export const alProssimoBuono = (totale: number) => PUNTI_PER_BUONO - (Math.max(0, totale) % PUNTI_PER_BUONO);

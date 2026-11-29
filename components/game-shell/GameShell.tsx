@@ -7,6 +7,7 @@ import { suona } from "@/lib/giochi/suoni";
 import { GIOCHI_PER_COCCARDA, leggiAlbum, prossimiGiochi } from "@/lib/giochi/album";
 import { conPunti, PUNTI_LIVELLO, usePunti } from "@/lib/giochi/punti";
 import { FigurinaGioco } from "@/components/icone";
+import { CartaBuono, VersoIlBuono } from "@/components/giochi/BuoniAmore";
 import { usePartita, type Partita } from "./partita";
 
 /**
@@ -271,16 +272,31 @@ function Festa({ stelle, onAncora, partita }: { stelle: number; onAncora: () => 
         <p className="text-3xl font-extrabold text-notte">Evviva, ce l&apos;hai fatta!</p>
 
         {partita?.punti && (
-          <div className="flex w-full items-center gap-3 rounded-morbido bg-giallo p-4 text-left" data-esito-punti={partita.punti.guadagnati} data-punti-totale={partita.punti.totale}>
-            <span className="text-4xl font-black tabular-nums text-notte">+{partita.punti.guadagnati}</span>
-            <span className="flex min-w-0 flex-col">
-              <span className="text-lg font-extrabold leading-tight text-notte">
-                {partita.punti.record ? "Punti: la partita migliore!" : "Punti guadagnati"}
+          <div className="flex w-full flex-col gap-3 rounded-morbido bg-giallo p-4 text-left" data-esito-punti={partita.punti.guadagnati} data-punti-totale={partita.punti.totale}>
+            <div className="flex items-center gap-3">
+              <span className="text-4xl font-black tabular-nums text-notte">+{partita.punti.guadagnati}</span>
+              <span className="flex min-w-0 flex-col">
+                <span className="text-lg font-extrabold leading-tight text-notte">
+                  {partita.punti.record ? "Punti: la partita migliore!" : "Punti guadagnati"}
+                </span>
+                <span className="text-sm font-bold text-notte">
+                  {partita.punti.nome ? `${partita.punti.nome} ne ha ${partita.punti.totale}` : `Ne hai ${partita.punti.totale}`}: restano qui e si sommano a ogni partita.
+                </span>
               </span>
-              <span className="text-sm font-bold text-notte">
-                {partita.punti.nome ? `${partita.punti.nome} ne ha ${partita.punti.totale}` : `Ne hai ${partita.punti.totale}`}: restano qui e si sommano a ogni partita.
-              </span>
-            </span>
+            </div>
+            {/* Ogni 1000 punti un buono amore da usare con mamma o papà (components/giochi/BuoniAmore). */}
+            {partita.punti.buoniNuovi.length > 0 && (
+              <div className="flex flex-col gap-2" data-buono-vinto>
+                <span className="text-lg font-extrabold text-notte">🎁 Hai vinto un buono amore! Fallo vedere a mamma o papà.</span>
+                {partita.punti.buoniNuovi.map((b) => (
+                  <CartaBuono key={b.n} buono={b} nuovo />
+                ))}
+                <Link href="/giochi/album#buoni" className="text-sm font-black text-notte underline underline-offset-4">
+                  Tutti i tuoi buoni sono nell&apos;album
+                </Link>
+              </div>
+            )}
+            <VersoIlBuono totale={partita.punti.totale} />
           </div>
         )}
 

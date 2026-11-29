@@ -68,7 +68,7 @@ export const REGISTRO: VoceRegistro[] = [
     nome: "giocamizi-punti",
     tipo: "localStorage",
     scopo:
-      "I punti di Mizi: nei giochi a punti (il salto di Mizi, la missione sul ghiaccio, Vesti Mizi) somma i punti di ogni partita finita, per ogni bimbo del profilo (il nome serve solo a tenerli separati) o, senza profilo, in un unico salvadanaio. Non scadono, non c'è nessuna classifica e non vengono inviati a nessuno.",
+      "I punti di Mizi: nei giochi a punti (il salto di Mizi, la missione sul ghiaccio, Vesti Mizi) somma i punti di ogni partita finita, per ogni bimbo del profilo (il nome serve solo a tenerli separati) o, senza profilo, in un unico salvadanaio, e i «buoni amore» vinti ogni 1000 punti, con la data in cui sono stati usati. Non scadono, non c'è nessuna classifica e non vengono inviati a nessuno.",
     durata: "Finché non cancelli i dati del browser. Con «Cancella i miei dati» nel Profilo i nomi spariscono e i punti restano, senza nome",
     necessario: true,
     chi: "noi",
