@@ -438,6 +438,20 @@ a[role="button"],
   }
 }
 
+/* La pizza delle frazioni: il bordo dell'aiuto sulle fette lampeggia tre volte e poi resta. */
+@keyframes fetta-aiuto {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.25; }
+}
+.fetta-aiuto {
+  animation: fetta-aiuto 0.7s ease-in-out 3;
+}
+@media (prefers-reduced-motion: reduce) {
+  .fetta-aiuto {
+    animation: none;
+  }
+}
+
 .opzione-aiuto {
   /* Tre dondolii e poi ferma, col bordo giallo: un bersaglio che non smette di
      muoversi è più difficile da toccare (e le prove automatiche aspettano che stia fermo). */

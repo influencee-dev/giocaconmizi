@@ -257,7 +257,7 @@ for (let r = 0; r < 8; r++) {
   await banco.waitFor({ timeout: 5000 }).catch(() => null);
   if (!(await banco.count())) break;
   const [n, d] = (await banco.getAttribute("data-frazione")).split("/").map(Number);
-  const tipo = await banco.getAttribute("data-round");
+  const tipo = await banco.getAttribute("data-tipo");
   if (tipo === "leggi") {
     if (!aiutoLeggi) {
       const bottoni = banco.locator("button");
@@ -291,6 +291,56 @@ ok("pizza delle frazioni: risposta sbagliata → aiuto, il round resta", aiutoLe
 ok("pizza delle frazioni: una fetta di troppo → «Sono troppe» → togli", aiutoFai);
 ok("pizza delle frazioni: otto pizze fino alla festa",
   pizzeFatte === 8 && (await page.locator("[data-festa]").isVisible().catch(() => false)), `${pizzeFatte}/8`);
+
+// La pizza sul nucleo (29/11/2026): lo smemorato sbaglia due volte per round,
+// poi segue l'aiuto (in "leggi" dondola la giusta, in "fai" si accendono le
+// fette da toccare); ogni risposta giusta arriva con due tocchi nello stesso
+// istante, e il round deve avanzare di uno solo.
+await page.goto(`${BASE}/giochi/pizza-delle-frazioni/gioca`, { waitUntil: "networkidle" });
+await page.waitForTimeout(800);
+let aiutiPizza = 0;
+let saltiPizza = 0;
+let roundPizza = 0;
+for (let r = 1; r <= 8; r++) {
+  const banco = page.locator("[data-pizza]");
+  const pronto = await page.waitForFunction((k) => { const c = document.querySelector("[data-pizza]"); return c?.getAttribute("data-round") === String(k) && c?.getAttribute("data-partita") === "gioca"; }, r, { timeout: 8000 }).then(() => true, () => false);
+  if (!pronto) { saltiPizza++; break; }
+  const [n, d] = (await banco.getAttribute("data-frazione")).split("/").map(Number);
+  const tipo = await banco.getAttribute("data-tipo");
+  for (let e = 0; e < 2; e++) {
+    if (tipo === "leggi") {
+      const bottoni = banco.locator("button");
+      for (let i = 0; i < (await bottoni.count()); i++) {
+        if ((await bottoni.nth(i).getAttribute("aria-label")) !== aVoce(n, d)) { await bottoni.nth(i).tap(); break; }
+      }
+    } else {
+      await page.getByRole("button", { name: "Fatto" }).tap();
+    }
+    await page.waitForTimeout(250);
+  }
+  if (tipo === "leggi") {
+    const giusta = page.locator("[data-aiuto-opzione='si']");
+    if ((await giusta.count()) === 1 && (await giusta.getAttribute("aria-label")) === aVoce(n, d)) aiutiPizza++;
+    await giusta.evaluate((el) => { el.click(); el.click(); }).catch(() => {});
+  } else {
+    if ((await page.locator("[data-aiuto-fetta='si']").count()) === n) aiutiPizza++;
+    for (let k = 0; k < 10; k++) {
+      const accesa = page.locator("[data-aiuto-fetta='si']").first();
+      if (!(await accesa.count())) break;
+      await accesa.dispatchEvent("click");
+      await page.waitForTimeout(80);
+    }
+    await page.getByRole("button", { name: "Fatto" }).evaluate((el) => { el.click(); el.click(); });
+  }
+  await page.waitForTimeout(500);
+  const dopo = Number((await banco.getAttribute("data-round").catch(() => null)) ?? 0);
+  if (r < 8 && dopo > r + 1) saltiPizza++;
+  roundPizza++;
+}
+await page.waitForTimeout(1600);
+ok("pizza delle frazioni: dopo due errori l'aiuto indica la giusta (dondola, o fette accese)", aiutiPizza === 8, `${aiutiPizza}/8`);
+ok("pizza delle frazioni: lo smemorato arriva alla festa, due tocchi insieme non saltano round",
+  roundPizza === 8 && saltiPizza === 0 && (await page.locator("[data-festa]").isVisible().catch(() => false)), `${roundPizza}/8, salti ${saltiPizza}`);
 
 // Il catalogo dei giochi: il filtro per competenza restringe la griglia
 await page.goto(`${BASE}/giochi`, { waitUntil: "networkidle" });
@@ -1203,7 +1253,7 @@ ok("og:image di una città", await ogServita("/feste/milano"));
   await ctx.addInitScript(() => { try { localStorage.setItem("mizi.form-proposto-2", "1"); } catch {} });
   const pg = await ctx.newPage();
   const fuori = [];
-  for (const slug of ["abbina-i-colori", "trova-la-forma", "le-parti-della-pianta", "l-orologio", "salvadanaio", "puzzle-facile", "labirinto-a-blocchi", "colora-con-mizi"]) {
+  for (const slug of ["abbina-i-colori", "trova-la-forma", "le-parti-della-pianta", "l-orologio", "salvadanaio", "puzzle-facile", "labirinto-a-blocchi", "colora-con-mizi", "pizza-delle-frazioni"]) {
     await pg.goto(`${BASE}/giochi/${slug}/gioca?eta=6`, { waitUntil: "networkidle" });
     await pg.waitForTimeout(900);
     const sotto = await pg.evaluate(() => [...document.querySelectorAll("[data-campo-di-gioco] button")]
