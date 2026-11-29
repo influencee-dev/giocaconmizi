@@ -1,9 +1,10 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { componenti } from "@/games/componenti";
 import { registraPartita } from "@/lib/giochi/partite";
 import { registraNellAlbum, type EsitoAlbum, type GiocoBreve } from "@/lib/giochi/album";
+import { conPunti, puntiPartita, registraPunti, type EsitoPunti } from "@/lib/giochi/punti";
 import { ContestoPartita, type Partita } from "@/components/game-shell/partita";
 import { DopoIlGioco } from "@/components/form/DopoIlGioco";
 
@@ -49,12 +50,20 @@ export function Giocatore({
 
   const [finita, setFinita] = useState(false);
   const [esito, setEsito] = useState<EsitoAlbum | null>(null);
+  const [punti, setPunti] = useState<EsitoPunti | null>(null);
+  // Quanti livelli ha la partita: lo dice il guscio (GameShell), serve per i punti.
+  const livelli = useRef(0);
+  const segnaLivelli = useCallback((quanti: number) => {
+    livelli.current = quanti;
+  }, []);
 
   const alTermine = useCallback(
     (risultato: { score: number; stars: number }) => {
       registraPartita(slug);
       // Le partite dimostrative (?demo=1, per i reel) non riempiono l'album.
       if (!demo) setEsito(registraNellAlbum(slug, risultato.stars));
+      // I giochi a punti: i punti si sommano a quelli del bambino (sul telefono).
+      if (!demo && conPunti(slug)) setPunti(registraPunti(slug, puntiPartita(livelli.current, risultato.stars)));
       setFinita(true);
 
       void fetch("/api/progresso", {
@@ -68,8 +77,14 @@ export function Giocatore({
     [slug, demo],
   );
 
-  const azzera = useCallback(() => setEsito(null), []);
-  const partita = useMemo<Partita>(() => ({ slug, titolo, eta, giochi, esito, azzera }), [slug, titolo, eta, giochi, esito, azzera]);
+  const azzera = useCallback(() => {
+    setEsito(null);
+    setPunti(null);
+  }, []);
+  const partita = useMemo<Partita>(
+    () => ({ slug, titolo, eta, giochi, esito, azzera, demo, punti, segnaLivelli }),
+    [slug, titolo, eta, giochi, esito, azzera, demo, punti, segnaLivelli],
+  );
 
   if (!Gioco) return null;
 

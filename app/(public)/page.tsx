@@ -27,6 +27,8 @@ import {
 } from "@/components/vetrina";
 import { PilaGuide } from "@/components/vetrina/PilaGuide";
 import { HomeApp } from "@/components/app/HomeApp";
+import { CaroselloGiochi } from "@/components/app/CaroselloGiochi";
+import { ordinaPerCarosello } from "@/lib/giochi/giochi-a-punti";
 import { JsonLd, jsonLdElenco, jsonLdFaq } from "@/components/seo/JsonLd";
 import { fotoGuidaPiccola, fotoSito } from "@/lib/foto/foto";
 import { GUIDE, guideInOrdine } from "@/lib/contenuti/guide";
@@ -75,6 +77,14 @@ export default function Home() {
     (g): g is NonNullable<typeof g> => Boolean(g),
   );
   const ultimiArrivati = giochiRecenti(4);
+  // «Giochi per tutti»: tutti i giochi, i più nuovi prima e quelli a punti davanti.
+  const perTutti = ordinaPerCarosello(giochiRecenti(games.length)).map((g) => ({
+    slug: g.slug,
+    titolo: g.title,
+    etaMin: g.ageMin,
+    etaMax: g.ageMax,
+    skill: g.skill,
+  }));
   const storie = tutteLeStorie().length;
   const citta = CITTA_FESTE.length;
   const guide = [...GUIDE].sort((a, b) => b.aggiornata.localeCompare(a.aggiornata));
@@ -126,6 +136,7 @@ export default function Home() {
         giochi={games.filter((g) => g.status === "live").map((g) => ({ slug: g.slug, titolo: g.title, etaMin: g.ageMin, etaMax: g.ageMax, minuti: g.minutes, skill: g.skill }))}
         inVetrina={IN_VETRINA}
         recenti={ultimiArrivati.map((g) => g.slug)}
+        perTutti={perTutti}
         letture={guideInOrdine().slice(0, 4).map((g) => ({
           slug: g.slug,
           titolo: g.titoloBreve,
@@ -169,6 +180,9 @@ export default function Home() {
         {/* AI Act art. 50: la foto generata con l'AI lo dichiara. */}
         {fotoHero && <SegnoAI className="bottom-2 left-3" />}
       </section>
+
+      {/* Dal tablet in su, subito sotto la foto: tutti i giochi che scorrono (29/11/2026). */}
+      <CaroselloGiochi giochi={perTutti} className="mx-auto hidden max-w-6xl px-4 pt-10 sm:px-8 md:block" />
 
       {/* Il Natale, in stagione: dal tablet in su, subito sotto la foto. */}
       <div className="mx-auto hidden max-w-6xl px-4 pt-10 sm:px-8 md:block">

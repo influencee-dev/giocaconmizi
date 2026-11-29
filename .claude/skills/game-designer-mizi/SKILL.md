@@ -71,6 +71,8 @@ Build di produzione (`npm run build`, poi `npx next start -p 3200`): il server d
 Non serve fare niente nel gioco: basta chiamare `onComplete({ score, stars })` una volta sola a fine partita e usare `GameShell`. La festa finale mostra da sola figurina, coccarda del giorno (3 giochi DIVERSI) e «Prossimo gioco» (`lib/giochi/album.ts`, `components/game-shell/GameShell.tsx`).
 Vietato aggiungere: serie da non perdere, punti che scadono, classifiche, premi a tempo, notifiche che fanno sentire in colpa.
 
+**I punti di Mizi (decisione di Giorgia del 29/11/2026).** Nei giochi «per tutti» che piacciono di più (`GIOCHI_A_PUNTI` in `lib/giochi/giochi-a-punti.ts`: il salto di Mizi, la missione sul ghiaccio, Vesti Mizi) ogni partita finita dà 10 punti per livello e 20 per stella. I punti si sommano e un giorno diventeranno buoni (voucher): per ora sul sito NON si promettono buoni, finché Giorgia non decide come. Restano sul telefono, nel profilo del bambino attivo (`lib/giochi/punti.ts`, voce «giocamizi-punti» nel registro privacy); senza profilo vanno all'«ospite», che passa al bambino quando si crea il profilo. Le regole sopra valgono anche qui: i punti non scadono, un errore non toglie punti, nessuna classifica. Questi giochi vanno a tutto schermo al primo tocco dove il browser lo permette (non su iPhone). Per aggiungere un gioco a punti basta lo slug in `GIOCHI_A_PUNTI`: il guscio fa il resto, purché il gioco usi `GameShell` e chiami `onComplete` con le stelle.
+
 ### 6. Verifiche e pubblicazione
 - Estendere `scripts/verifica/giochi.mjs`: partita completa fino a `[data-festa]`, lo smemorato, la demo, le frasi nel copione.
 - `npm run typecheck && npm run lint && npm run build`, poi `npm run verifica` (tutte le batterie), poi push e deploy READY.

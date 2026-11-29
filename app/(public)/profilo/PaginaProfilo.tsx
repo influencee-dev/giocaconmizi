@@ -5,6 +5,7 @@ import { Lock, Plus, Trash2 } from "lucide-react";
 import { useState } from "react";
 import { Contenitore } from "@/components/ui";
 import { ETA, EVENTO_APRI_BENVENUTO, iscriviPosta, salvaProfilo, useProfilo, type Profilo } from "@/lib/famiglia/profilo";
+import { togliNomiDaiPunti } from "@/lib/giochi/punti";
 
 /**
  * La pagina Profilo (Figma «App mobile», 7): nomi, bimbi, posta di Mizi e
@@ -177,7 +178,11 @@ export function PaginaProfilo() {
           <button
             type="button"
             onClick={() => {
-              if (window.confirm("Cancello il profilo da questo telefono?")) salvaProfilo(null);
+              if (window.confirm("Cancello il profilo da questo telefono?")) {
+                // I punti dei giochi restano, ma senza i nomi dei bambini.
+                togliNomiDaiPunti();
+                salvaProfilo(null);
+              }
             }}
             className="mt-3 font-black text-arancione"
             style={{ minHeight: 0 }}
