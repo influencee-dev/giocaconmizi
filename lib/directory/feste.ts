@@ -248,26 +248,12 @@ export const CITTA_FESTE: CittaFeste[] = [
       "Roma è grande e attraversarla di sabato pomeriggio con dodici bambini al seguito non è un'idea: la festa giusta è prima di tutto quella nel quadrante giusto. Ecco le location di cui i genitori romani parlano, ordinate per zona.",
     locali: [
       {
-        nome: "Il Pozzo ai Massimi",
-        zona: "Portuense",
-        tipo: "giardino con playground",
-        descrizione:
-          "Ampio giardino con playground e area feste con gazebo dedicati, vicino alla riserva naturale della Valle dei Casali: la scelta per le feste all'aperto.",
-      },
-      {
         nome: "Criollo, il Bistrot del Gelato",
         zona: "Portuense",
         tipo: "gelateria con sala feste",
         descrizione:
           "Gelateria artigianale in via Giuseppe Bagnera 59, nel quartiere Portuense, guidata dalla gelatiera Simona Papagno. Fa gelato naturale anche senza lattosio e senza glutine, prodotti keto e proposte vegane. Per le feste di compleanno la sala, piccola e raccolta, è riservata solo agli invitati; il sito presenta anche corsi per bambini e progetti per le scuole. È aperta dal martedì alla domenica, chiusa il lunedì: per la festa si chiama il numero indicato sul sito.",
         sito: "https://www.criollogelato.it/",
-      },
-      {
-        nome: "Mondo Caramella",
-        zona: "Magliana",
-        tipo: "ludoteca 0–3 anni",
-        descrizione:
-          "Ludoteca con sala feste e playground pensata per i più piccoli, da 0 a 3 anni: una rarità preziosa per i primi compleanni.",
       },
       {
         nome: "DIDI Bimbi",
@@ -365,19 +351,6 @@ export const CITTA_FESTE: CittaFeste[] = [
         sito: "https://www.wonderparkmugnano.it/",
       },
       {
-        nome: "Università del Divertimento",
-        zona: "Vomero",
-        tipo: "ludoteca",
-        descrizione:
-          "Ludoteca storica del Vomero per feste di compleanno in una delle zone più comode della città.",
-      },
-      {
-        nome: "Spac Eventi",
-        zona: "Bagnoli",
-        tipo: "sala eventi",
-        descrizione: "Sale esclusive con mascotte e animazione.",
-      },
-      {
         nome: "Il Castello Sale Eventi",
         zona: "Casoria",
         tipo: "ludoteca e sala eventi",
@@ -391,12 +364,6 @@ export const CITTA_FESTE: CittaFeste[] = [
         tipo: "sala feste con playground",
         descrizione:
           "Playground recente, giochi di ballo su schermo, animazione e mascotte per i gruppi che non stanno mai fermi.",
-      },
-      {
-        nome: "Butterfly Party",
-        zona: "Calvizzano",
-        tipo: "ludoteca e sala eventi",
-        descrizione: "Ludoteca e sala eventi dell'area nord, per feste e ricorrenze.",
       },
       { nome: "AcquaFlash", zona: "Licola (Giugliano in Campania), sul litorale a nord di Napoli", tipo: "parco acquatico", descrizione: "Parco acquatico a Giugliano in Campania, nella zona di Licola, con piscine per ogni esigenza, dalla piscina idromassaggio a quella con le onde, e scivoli compresi nel biglietto. Lettini e ombrelloni sono inclusi fino a esaurimento; ci sono spogliatoi, docce, un'area food e un parcheggio custodito. In piscina la cuffia è obbligatoria e non si porta cibo da fuori, salvo quello per neonati o per allergie. Apre d'estate tutti i giorni: date, prezzi e promo per famiglie sono sul sito del parco.", sito: "https://acquaflashpark.it", festa: false },
       { nome: "Città della Scienza", zona: "Napoli, Bagnoli (via Coroglio)", tipo: "museo della scienza", descrizione: "Science centre a Bagnoli, in via Coroglio, con il museo interattivo Corporea e il Planetario, che ha spettacoli anche per i più piccoli. Nei weekend organizza laboratori per fasce d'età 3-6, 7-10 e 10-13 anni (nel 2026, per esempio, il weekend sullo spazio dell'11-12 aprile e la caccia alle uova scientifica di Pasquetta) e d'estate campi per bambini di 5-11 anni. Per i compleanni c'è lo «Science Party», per bambini dai 6 ai 12 anni: visita a Corporea, spettacolo al Planetario di circa 20 minuti e animatori. Il prezzo pubblicato non riporta l'anno: va chiesto.", sito: "https://www.cittadellascienza.it/" },
@@ -626,13 +593,6 @@ export const CITTA_FESTE: CittaFeste[] = [
           "Ampio playground, gonfiabili colorati e zone per i giochi di movimento, con personale che organizza le feste di compleanno.",
       },
       {
-        nome: "Giocomondo",
-        zona: "Sampierdarena",
-        tipo: "ludoteca con baby parking",
-        descrizione:
-          "Ludoteca di via Nicol\u00f2 Daste dove la festa si organizza direttamente in struttura, con servizio di baby parking.",
-      },
-      {
         nome: "L'isola che c'\u00e8",
         zona: "Genova",
         tipo: "sala feste",
@@ -838,13 +798,6 @@ export const CITTA_FESTE: CittaFeste[] = [
           "Feste con animazione, pi\u00f9 campi estivi e baby parking durante l'anno.",
       },
       {
-        nome: "Playhouse",
-        zona: "Bari",
-        tipo: "organizzazione feste",
-        descrizione:
-          "Feste a tema con buffet a pacchetti in tre fasce di prezzo per bambino, da confermare col preventivo.",
-      },
-      {
         nome: "Giardino dei Bimbi",
         zona: "via Amendola",
         tipo: "sala feste",
@@ -865,13 +818,6 @@ export const CITTA_FESTE: CittaFeste[] = [
         tipo: "sala feste",
         descrizione:
           "Tra le sale pi\u00f9 spaziose della guida cittadina, con animatore e spesso catering e pulizie inclusi.",
-      },
-      {
-        nome: "Fuori di Festa",
-        zona: "Valenzano",
-        tipo: "sala feste con baby parking",
-        descrizione:
-          "Sala per compleanni e feste a tema alle porte della citt\u00e0, con servizio di baby parking.",
       },
       { nome: "Teatro Casa di Pulcinella", zona: "Bari, Arena della Vittoria", tipo: "teatro di burattini per bambini", descrizione: "Teatro stabile di burattini e marionette fondato nel 1988 dalla compagnia Granteatrino, dentro l'Arena della Vittoria, a Bari. Ha una stagione per famiglie con spettacoli il sabato e la domenica, in genere alle 18, divisi per età dai 3 ai 10 anni: in cartellone per l'autunno 2026 ci sono «Il brutto anatroccolo», «Melina» e spettacoli di Natale fino al 20 dicembre 2026. Nella stagione 2026/27 il biglietto della maggior parte degli spettacoli costa 8 euro. Fa anche spettacoli per le scuole e, su richiesta, uno spettacolo dedicato al festeggiato per i compleanni.", sito: "https://casadipulcinella.it/" },
     ],
@@ -1087,12 +1033,6 @@ export const CITTA_FESTE: CittaFeste[] = [
         sito: "https://www.ilselgaro.com/",
       },
       {
-        nome: "Bimbiland",
-        zona: "Mestre (via Don Luigi Peron)",
-        tipo: "ludoteca",
-        descrizione: "Ludoteca con sala eventi dedicata alle feste di compleanno.",
-      },
-      {
         nome: "Il Giardino delle Ciliegie",
         zona: "Cazzago di Pianiga",
         tipo: "spazio per l'infanzia",
@@ -1245,13 +1185,6 @@ export const CITTA_FESTE: CittaFeste[] = [
         descrizione:
           "Seicento metri quadri a tema medievale con castello gonfiabile e aree divise per fasce d'et\u00e0, dai 3 ai 10 anni.",
       },
-      {
-        nome: "Danilandia",
-        zona: "Curtarolo",
-        tipo: "parco a tema spazio",
-        descrizione:
-          "Parco a tema spaziale con zona baby dedicata ai bimbi da 0 a 3 anni, gonfiabili e pacchetti festa personalizzabili.",
-      },
     ],
     faq: [
       {
@@ -1286,13 +1219,6 @@ export const CITTA_FESTE: CittaFeste[] = [
       "Trieste ha un suo modo di fare le feste: si affitta la sala \u2014 grande, media o parrocchiale \u2014 e ci si costruisce sopra la festa, con l'animazione scelta a parte. Ecco gli spazi di cui parlano le famiglie triestine.",
     locali: [
       {
-        nome: "Ludoteca Piccole Canaglie",
-        zona: "via Capodistria",
-        tipo: "ludoteca",
-        descrizione:
-          "Circa mille metri quadri, tra gli spazi pi\u00f9 grandi della citt\u00e0: feste in sede o a domicilio con gonfiabili e catering, per bambini da 1 a 10 anni.",
-      },
-      {
         nome: "Stock a Party",
         zona: "via Lionello Stock",
         tipo: "sala feste",
@@ -1307,13 +1233,6 @@ export const CITTA_FESTE: CittaFeste[] = [
         descrizione:
           "Sala feste e area esterna di Villa Rinascita, della parrocchia di San Marco Evangelista, in via dei Modiano a Trieste. Si prenota tutti i giorni tranne la domenica, al mattino, al pomeriggio o alla sera, per compleanni di bambini e ricorrenze di famiglia. Fuori c'è un terreno in ghiaia, un'area verde e un campo da calcio; dentro c'è un forno a microonde per scaldare i cibi, i servizi e una rampa d'accesso. Parcheggio ampio. Non si accettano feste per adolescenti e diciottesimi; si prenota solo per email o telefono, seguendo il regolamento.",
         sito: "https://feste.parrocchiasanmarco.trieste.it",
-      },
-      {
-        nome: "Sala Magicoloso",
-        zona: "via Milano",
-        tipo: "sala feste",
-        descrizione:
-          "Circa 200 mq con percorso ludo-didattico per i bambini e zona relax per i genitori.",
       },
       {
         nome: "Sala SpaceLab",
@@ -1387,13 +1306,6 @@ export const CITTA_FESTE: CittaFeste[] = [
           "Parco giochi al coperto a San Zeno Naviglio, alle porte di Brescia, accanto al ristorante Cresta Alta. Dentro ci sono un playground con scivolo, reti e palline, una pista per macchinine e biciclette, un campo di calcetto, una casetta con torre per il gioco libero, un'area per i più piccoli con costruzioni giganti e i biliardini. Per i compleanni ha salette dedicate e feste tutto compreso con catering e torte; su richiesta trucca bimbi, palloncini e baby dance. Per i genitori c'è un angolo bar. Gli orari cambiano con la stagione: sono sul sito.",
         sito: "https://www.magomimu.it/",
       },
-      {
-        nome: "Ludoteca Gatto Matto",
-        zona: "via Manara",
-        tipo: "ludoteca",
-        descrizione:
-          "La ludoteca gestita da ArciRagazzi, tra gli indirizzi storici segnalati dalla guida cittadina per le feste dei bambini.",
-      },
     ],
     faq: [
       {
@@ -1453,12 +1365,6 @@ export const CITTA_FESTE: CittaFeste[] = [
         tipo: "sala feste",
         descrizione:
           "Feste con o senza animazione e con o senza buffet: tutto si concorda al primo appuntamento, e si riceve solo su appuntamento.",
-      },
-      {
-        nome: "Il Paese dei Balocchi",
-        zona: "zona Lama",
-        tipo: "ludoteca",
-        descrizione: "Ludoteca in zona Lama, tra gli indirizzi segnalati dalle guide cittadine.",
       },
       {
         nome: "Mam\u00e0",
