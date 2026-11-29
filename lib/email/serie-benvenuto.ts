@@ -36,19 +36,17 @@ type Numero = 1 | 2 | 3;
 const link = (percorso: string, n: Numero) =>
   `${SITO}${percorso}${percorso.includes("?") ? "&" : "?"}utm_source=brevo&utm_medium=email&utm_campaign=benvenuto-${n}`;
 
-const bottone = (href: string, testo: string, colore: string, scuro = false) =>
-  `<a href="${href}" style="display:block;background:${colore};color:${scuro ? "#1F2430" : "#FFFFFF"};font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;text-decoration:none;padding:14px 18px;border-radius:14px;text-align:center;margin:0 0 10px 0;">${testo}</a>`;
+// Stile «lettera» (Giorgia, 29/11/2026): niente bottoni colorati né riquadri da DEM.
+// Un link è una riga di testo sottolineata, e in fondo c'è la firma di Giocamizi.
+const bottone = (href: string, testo: string) =>
+  `<p style="margin:0 0 10px 0;"><a href="${href}" style="color:#7A4FC0;font-weight:bold;text-decoration:underline;">${testo.replace(/^\p{Extended_Pictographic}\uFE0F?\s*/u, "")}</a></p>`;
 
 const p = (testo: string) => `<p style="margin:0 0 14px 0;">${testo}</p>`;
 
-/** Il riquadro della community su Instagram: vuoto finché l'automazione non è accesa. */
+/** La community su Instagram, detta in due righe: vuota se COMMUNITY_ATTIVA è false. */
 function community(titolo: string, testo: string): string {
   if (!COMMUNITY_ATTIVA) return "";
-  return `<div style="background:#FBEAF2;border-radius:16px;padding:16px 18px;margin:6px 0 18px 0;">
-<p style="margin:0 0 8px 0;font-weight:bold;font-size:17px;">${titolo}</p>
-<p style="margin:0 0 12px 0;">${testo}</p>
-${bottone(LINK_CANALE, "📣 Entra nel canale delle mamme", "#C42A6B")}
-</div>`;
+  return `<p style="margin:0 0 14px 0;"><strong>${titolo}.</strong> ${testo} <a href="${LINK_CANALE}" style="color:#7A4FC0;font-weight:bold;text-decoration:underline;">Entra nel canale delle mamme</a>.</p>`;
 }
 
 export interface EmailSerie {
@@ -61,7 +59,7 @@ export interface EmailSerie {
   html: (saluto: "params" | "contatto") => string;
 }
 
-function involucro(numero: Numero, anteprima: string, saluto: "params" | "contatto", corpo: string): string {
+function involucro(_numero: Numero, anteprima: string, saluto: "params" | "contatto", corpo: string): string {
   const nome =
     saluto === "params"
       ? "{% if params.NOME %} {{ params.NOME }}{% endif %}"
@@ -70,18 +68,22 @@ function involucro(numero: Numero, anteprima: string, saluto: "params" | "contat
     saluto === "contatto"
       ? `Ricevi questa email perché ti sei iscritta alla posta di Giocamizi. <a href="{{ unsubscribe }}" style="color:#4A5164;">Cancella l'iscrizione</a> · <a href="${SITO}/privacy" style="color:#4A5164;">Privacy</a>`
       : `Ricevi questa email perché ti sei iscritta alla posta di Giocamizi. Per non ricevere più le nostre email basta rispondere «cancellami» a questa, oppure toccare «Cancella l'iscrizione» in fondo alle prossime. <a href="${SITO}/privacy" style="color:#4A5164;">Privacy</a>`;
-  return `<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Giocamizi</title></head><body style="margin:0;padding:0;background:#FFF3E6;">
+  return `<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Giocamizi</title></head><body style="margin:0;padding:0;background:#FFFFFF;">
 <div style="display:none;max-height:0;overflow:hidden;">${anteprima}</div>
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#FFF3E6;"><tr><td align="center" style="padding:28px 14px;">
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;background:#FFFFFF;border-radius:22px;">
-<tr><td style="padding:26px 28px 6px 28px;font-family:Arial,Helvetica,sans-serif;"><table role="presentation" cellpadding="0" cellspacing="0"><tr><td style="vertical-align:middle;"><img src="${SITO}/email/mizi.png" width="44" height="54" alt="" style="display:block;border:0;"></td><td style="vertical-align:middle;padding-left:10px;font-size:22px;font-weight:bold;color:#9B6DD6;">Giocamizi</td></tr></table></td></tr>
-${numero === 1 ? `<tr><td style="padding:18px 28px 0 28px;"><img src="${SITO}/email/giorgia-e-domiziana-giocamizi.jpg" width="504" alt="Giorgia Palazzo con la figlia Domiziana, da cui è nato Giocamizi" style="display:block;width:100%;max-width:504px;height:auto;border:0;border-radius:18px;"></td></tr>` : ""}
-<tr><td style="padding:18px 28px 0 28px;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.6;color:#1F2430;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#FFFFFF;"><tr><td align="left" style="padding:24px 18px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;">
+<tr><td style="font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.6;color:#1F2430;">
 <p style="margin:0 0 14px 0;">Ciao${nome},</p>
 ${corpo}
 </td></tr>
-<tr><td style="padding:22px 28px 26px 28px;font-family:Arial,Helvetica,sans-serif;font-size:11px;line-height:1.55;color:#4A5164;">
-<p style="margin:0 0 6px 0;border-top:1px solid #F6E3CF;padding-top:16px;">Giocamizi è un progetto di Giorgia Palazzo, gestito gratuitamente da ${SOCIETA.ragioneSociale}, ${SOCIETA.sede}, P.IVA ${SOCIETA.piva}.</p>
+<tr><td style="padding:22px 0 0 0;font-family:Arial,Helvetica,sans-serif;">
+<table role="presentation" cellpadding="0" cellspacing="0" style="border-top:2px solid #E9DDF7;padding-top:14px;"><tr>
+<td style="vertical-align:top;padding:14px 12px 0 0;"><img src="${SITO}/email/mizi.png" width="36" height="44" alt="Mizi" style="display:block;border:0;"></td>
+<td style="vertical-align:top;padding-top:14px;font-size:14px;line-height:1.5;color:#1F2430;"><strong>Giorgia Palazzo</strong><br>Giocamizi · giochi educativi gratis per bambini<br><a href="${SITO}" style="color:#7A4FC0;">giocamizi.it</a> · <a href="https://www.instagram.com/giocamizi/" style="color:#7A4FC0;">@giocamizi</a></td>
+</tr></table>
+</td></tr>
+<tr><td style="padding:22px 0 0 0;font-family:Arial,Helvetica,sans-serif;font-size:11px;line-height:1.55;color:#6B7183;">
+<p style="margin:0 0 6px 0;">Giocamizi è un progetto di Giorgia Palazzo, gestito gratuitamente da ${SOCIETA.ragioneSociale}, ${SOCIETA.sede}, P.IVA ${SOCIETA.piva}.</p>
 <p style="margin:0;">${piede}</p>
 </td></tr>
 </table></td></tr></table></body></html>`;
@@ -104,8 +106,8 @@ export const SERIE_BENVENUTO: EmailSerie[] = [
           "Ogni giorno una cosa utile: un gioco per la sua età, un posto per il weekend, un'idea per la festa, un consiglio tra mamme. E non solo cose nostre: anche quello che di buono trovo in giro.",
         ),
         p("Se vuoi cominciare subito:"),
-        bottone(link("/giochi", 1), "🎲 Scegli un gioco per la sua età", "#9B6DD6"),
-        `<p style="margin:12px 0 0 0;">A presto,<br><strong>Giorgia</strong></p>`,
+        bottone(link("/giochi", 1), "🎲 Scegli un gioco per la sua età"),
+        p("A presto,<br>Giorgia"),
       ].join("\n")),
   },
   {
@@ -118,13 +120,13 @@ export const SERIE_BENVENUTO: EmailSerie[] = [
         p("ti dico un segreto: i giochi nuovi non li invento io a tavolino. Domi mi racconta cosa le piace e dove fa fatica, e da lì nasce il gioco."),
         p("Nei giochi Mizi spiega a voce cosa fare, così possono giocare anche i bambini che non sanno ancora leggere. Se sbagliano non perdono niente: riprovano, e dopo un paio di tentativi Mizi li aiuta."),
         p("Intanto il sito è cresciuto. Ecco cosa trovi, tutto gratis:"),
-        bottone(link("/giochi", 2), "🎲 Più di 50 giochi, dai 3 ai 12 anni", "#9B6DD6"),
-        bottone(link("/biglietti/crea", 2), "🎂 Inviti di compleanno, senza scaricare app", "#F28AB2"),
-        bottone(link("/feste", 2), "🎈 Dove festeggiare in 78 città", "#F9C846", true),
-        bottone(link("/guide", 2), "📚 Guide per genitori", "#3DB5E6"),
+        bottone(link("/giochi", 2), "🎲 Più di 50 giochi, dai 3 ai 12 anni"),
+        bottone(link("/biglietti/crea", 2), "🎂 Inviti di compleanno, senza scaricare app"),
+        bottone(link("/feste", 2), "🎈 Dove festeggiare in 78 città"),
+        bottone(link("/guide", 2), "📚 Guide per genitori"),
         p("Hai un'idea per un gioco, o c'è qualcosa su cui tuo figlio fa fatica? <strong>Rispondi a questa email</strong>: le idee delle mamme e delle maestre sono la fonte principale dei giochi nuovi."),
         community("Un'idea al giorno, già pronta", "Se non l'hai ancora fatto, entra nel canale delle mamme su Instagram: ogni giorno un'idea già pronta."),
-        `<p style="margin:12px 0 0 0;"><strong>Giorgia</strong></p>`,
+        p("Giorgia"),
       ].join("\n")),
   },
   {
@@ -139,10 +141,10 @@ export const SERIE_BENVENUTO: EmailSerie[] = [
         p("<strong>Il favore è questo: mandalo a un'amica, o nel gruppo WhatsApp della classe.</strong> Ti ho già scritto il messaggio, basta un tocco:"),
         // Una pagina del sito, non wa.me: dalle app di posta (e dal contatore dei
         // clic di Brevo) wa.me apriva WhatsApp senza la chat (27/11/2026).
-        bottone(link("/passaparola", 3), "💬 Mandalo su WhatsApp", "#25D366"),
+        bottone(link("/passaparola", 3), "💬 Mandalo su WhatsApp"),
         community("Invita le amiche anche nel canale", "Così le idee arrivano anche a loro, ogni giorno."),
         p("Grazie davvero. Ogni mamma che arriva da un'amica vale più di qualunque pubblicità."),
-        `<p style="margin:12px 0 0 0;"><strong>Giorgia</strong></p>`,
+        p("Giorgia"),
       ].join("\n")),
   },
 ];

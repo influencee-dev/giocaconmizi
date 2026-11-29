@@ -206,8 +206,8 @@ Scelte confermate da Giorgia con tre risposte a scelta, dopo due letture sbaglia
   mittente, dominio e bottone di prova; un invio fallito lascia
   `[brevo] email «…» non partita` nei log di Vercel.
   Posta di Mizi (iscrizione con doppio opt-in → email di conferma → pagina
-  /iscrizione-confermata → email di benvenuto con la foto di Giorgia e
-  Domiziana, lib/email/brevo-benvenuto.ts) provata dal vivo fino in fondo il
+  /iscrizione-confermata → email di benvenuto, lib/email/brevo-benvenuto.ts,
+  senza foto dal 29/11/2026) provata dal vivo fino in fondo il
   13/11/2026: arrivate tutte e due. Se si blocca, la risposta di /api/brevo
   riporta il messaggio esatto di Brevo (es. «Sender is invalid / inactive»
   = mittente da riverificare). Posta di giocamizi.it su
@@ -387,6 +387,15 @@ guardare gli ultimi commit (`git log --oneline -10`) per non ripetersi.
   visto due mail di prova arrivate a ciao@giocamizi.it.
   Le 81 bozze Zoho del 31/10 hanno il testo vecchio, senza video: non vanno
   spedite; si cancellano solo con il sì di Giorgia.
+- Invio automatico (decisione di Giorgia del 29/11/2026): le mail alle attività
+  NON passano da Brevo (indirizzi presi online, non iscritti: le regole di Brevo
+  lo vietano e l'account «Gioca Mizi» manda anche le email del sito). Le spedisce
+  ogni giorno la routine «Giocamizi · Mail alle attività» da Zoho, con le regole
+  qui sopra: schede nuove e arretrato, massimo 40, poi registro aggiornato e nota
+  in Bacheca. Giorgia non consente niente a mano: legge il riepilogo.
+- Email agli iscritti (29/11/2026): stile «lettera», niente bottoni colorati né
+  riquadri da DEM, firma di Giorgia con Mizi in fondo (lib/email/serie-benvenuto.ts).
+  Mai la foto di Giorgia con Domiziana nelle email (Giorgia, 29/11/2026).
 
 ## Video di Mizi (15/11/2026, docs/video-tutorial.md)
 - Nei video parla SEMPRE Mizi, in prima persona: pinguina-bambina di ~10 anni,
