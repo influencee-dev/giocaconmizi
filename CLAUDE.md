@@ -385,6 +385,10 @@ guardare gli ultimi commit (`git log --oneline -10`) per non ripetersi.
   Data invio. Mai a un'attività segnata «da controllare» (sito fermo da anni,
   forse chiusa, nome che non corrisponde). Prima del primo invio Giorgia ha
   visto due mail di prova arrivate a ciao@giocamizi.it.
+  Dal 29/11/2026 lo fa ogni giorno la routine «Giocamizi · Mail alle attività»
+  (12:58): parte dal registro più recente e ne carica uno nuovo. Chi prepara il
+  registro (il co-work delle 7:00) lo carica PRIMA delle 12:58; chi lavora dopo
+  riparte sempre dal registro più recente, per non cancellare gli «Inviata».
   Le 81 bozze Zoho del 31/10 hanno il testo vecchio, senza video: non vanno
   spedite; si cancellano solo con il sì di Giorgia.
 
