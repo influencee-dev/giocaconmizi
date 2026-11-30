@@ -14,6 +14,7 @@
     "verifica": "node scripts/verifica/tutte.mjs",
     "date-pagine": "node scripts/date-pagine.mjs",
     "seo:copertura": "node scripts/seo-copertura.mjs",
+    "seo:indexnow": "node scripts/indexnow.mjs",
     "immagini": "tsx scripts/immagini.ts",
     "prompt-guide": "tsx scripts/prompt-guide.ts",
     "registro": "python scripts/registro-prodotto.py",

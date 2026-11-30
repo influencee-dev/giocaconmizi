@@ -27,7 +27,7 @@ export const TITOLARE = {
 } as const;
 
 /** Data dell'ultima revisione delle informative (si aggiorna a ogni modifica). */
-export const AGGIORNATA = "28 novembre 2026";
+export const AGGIORNATA = "29 novembre 2026";
 
 export interface VoceRegistro {
   nome: string;
@@ -63,6 +63,16 @@ export const REGISTRO: VoceRegistro[] = [
     necessario: true,
     chi: "noi",
     quando: "Alla fine del primo gioco completato",
+  },
+  {
+    nome: "giocamizi-punti",
+    tipo: "localStorage",
+    scopo:
+      "I punti di Mizi: nei giochi a punti (il salto di Mizi, la missione sul ghiaccio, Vesti Mizi) somma i punti di ogni partita finita, per ogni bimbo del profilo (il nome serve solo a tenerli separati) o, senza profilo, in un unico salvadanaio, e i «buoni amore» vinti ogni 1000 punti, con la data in cui sono stati usati. Non scadono, non c'è nessuna classifica e non vengono inviati a nessuno.",
+    durata: "Finché non cancelli i dati del browser. Con «Cancella i miei dati» nel Profilo i nomi spariscono e i punti restano, senza nome",
+    necessario: true,
+    chi: "noi",
+    quando: "Alla fine della prima partita a un gioco a punti",
   },
   {
     nome: "mizi.form-proposto-2",

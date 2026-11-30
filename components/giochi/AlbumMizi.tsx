@@ -7,6 +7,7 @@ import { FacciaMizi } from "@/games/_engine/arte";
 import { CHIAVE_ALBUM, GIOCHI_PER_COCCARDA, fattiOggi, prossimiGiochi, useAlbum, type GiocoBreve } from "@/lib/giochi/album";
 import { bimboAttivo, useProfilo } from "@/lib/famiglia/profilo";
 import { AREE } from "./CatalogoGiochi";
+import { BuoniAmore } from "./BuoniAmore";
 
 /**
  * L'album di Mizi (/giochi/album): una figurina per ogni gioco finito, divise
@@ -83,6 +84,9 @@ export function AlbumMizi({ giochi }: { giochi: GiocoBreve[] }) {
           </div>
         ))}
       </dl>
+
+      {/* I punti dei giochi a punti e i buoni amore (29/11/2026). */}
+      <BuoniAmore />
 
       <div className="mt-4 flex items-center gap-3 rounded-morbido border-2 border-crema-scuro bg-white p-4" data-oggi={oggi}>
         <span className="flex shrink-0 gap-1.5" aria-hidden>

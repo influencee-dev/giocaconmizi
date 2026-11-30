@@ -8,6 +8,7 @@ import { CITTA_FESTE } from "@/lib/directory/feste";
 import { CITTA_EVENTI, eventiAttivi } from "@/lib/natale/eventi-natale";
 import { CATEGORIE_ATTIVE, LISTING, SCHEDE, percorsoScheda } from "@/lib/directory/directory";
 import { classi, eta, url } from "@/lib/seo/seo";
+import { NUMERI_TABELLINE, percorsoTabellina } from "@/lib/seo/tabelline";
 import { chiaveScheda, pubblicate } from "@/lib/directory/directory-db";
 import { dataDi, dataGioco } from "@/lib/seo/date-pagine";
 import { fotoDellaPagina, fotoGuida } from "@/lib/foto/foto";
@@ -147,6 +148,14 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...classi.map((classe) => ({
       url: url(`/compiti-vacanze/${classe}`),
       lastModified: dataDi("app/(public)/compiti-vacanze/[classe]/page.tsx"),
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+    })),
+
+    // Una pagina per tabellina (docs/piano-seo.md, cantiere 4).
+    ...NUMERI_TABELLINE.map((n) => ({
+      url: url(percorsoTabellina(n)),
+      lastModified: dataDi("app/(public)/tabelline/[tabellina]/page.tsx"),
       changeFrequency: "monthly" as const,
       priority: 0.7,
     })),

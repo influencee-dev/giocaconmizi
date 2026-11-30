@@ -91,6 +91,16 @@
 // Belluno (la piscina non fa feste), Nuoro, Enna (nessun locale col sito),
 // Oristano (Bubble Bobble solo Facebook). Campi Bisenzio e Rieti: ancora un
 // solo locale (a Campi, Spazio Reale ha il sito ma niente feste).
+// Il 30/11/2026, nessuna città nuova su 15 provate: Corigliano-Rossano, Ardea,
+// Paternò, Capannori, Marino (nessun locale col sito suo); Scafati (solo MyPlace,
+// senza date); Misterbianco (Family Party e LMX senza date; Funny Island è già
+// sotto Catania); Casalnuovo di Napoli (Jungle Party fermo al 2024); San Benedetto
+// del Tronto (Kinder Park senza date; Babyboing è a Grottammare); Martina Franca,
+// Seregno (solo social); Settimo Torinese (1000 Salti di via Col del Lys senza
+// date); Corato, Nichelino (nomi di altri comuni). Da riprovare per prima: Lissone
+// (solida Funnyland, via Bottego 80, compleanni 2026: si apre col secondo locale).
+// Scartata come scheda il 30/11: la Galleria Comunale d'Arte di Cagliari (laboratori
+// per famiglie senza data sul sito).
 // Di riserva nelle città aperte (29/11): Museo del Sannio (Benevento) e Museo
 // Lavinium (Pomezia), laboratori 2025 datati solo su cultura.gov.it; Biblioteca
 // dei Ragazzi Canzi (Sesto San Giovanni), il sito del Comune dice di non essere
@@ -248,26 +258,12 @@ export const CITTA_FESTE: CittaFeste[] = [
       "Roma è grande e attraversarla di sabato pomeriggio con dodici bambini al seguito non è un'idea: la festa giusta è prima di tutto quella nel quadrante giusto. Ecco le location di cui i genitori romani parlano, ordinate per zona.",
     locali: [
       {
-        nome: "Il Pozzo ai Massimi",
-        zona: "Portuense",
-        tipo: "giardino con playground",
-        descrizione:
-          "Ampio giardino con playground e area feste con gazebo dedicati, vicino alla riserva naturale della Valle dei Casali: la scelta per le feste all'aperto.",
-      },
-      {
         nome: "Criollo, il Bistrot del Gelato",
         zona: "Portuense",
         tipo: "gelateria con sala feste",
         descrizione:
           "Gelateria artigianale in via Giuseppe Bagnera 59, nel quartiere Portuense, guidata dalla gelatiera Simona Papagno. Fa gelato naturale anche senza lattosio e senza glutine, prodotti keto e proposte vegane. Per le feste di compleanno la sala, piccola e raccolta, è riservata solo agli invitati; il sito presenta anche corsi per bambini e progetti per le scuole. È aperta dal martedì alla domenica, chiusa il lunedì: per la festa si chiama il numero indicato sul sito.",
         sito: "https://www.criollogelato.it/",
-      },
-      {
-        nome: "Mondo Caramella",
-        zona: "Magliana",
-        tipo: "ludoteca 0–3 anni",
-        descrizione:
-          "Ludoteca con sala feste e playground pensata per i più piccoli, da 0 a 3 anni: una rarità preziosa per i primi compleanni.",
       },
       {
         nome: "DIDI Bimbi",
@@ -365,19 +361,6 @@ export const CITTA_FESTE: CittaFeste[] = [
         sito: "https://www.wonderparkmugnano.it/",
       },
       {
-        nome: "Università del Divertimento",
-        zona: "Vomero",
-        tipo: "ludoteca",
-        descrizione:
-          "Ludoteca storica del Vomero per feste di compleanno in una delle zone più comode della città.",
-      },
-      {
-        nome: "Spac Eventi",
-        zona: "Bagnoli",
-        tipo: "sala eventi",
-        descrizione: "Sale esclusive con mascotte e animazione.",
-      },
-      {
         nome: "Il Castello Sale Eventi",
         zona: "Casoria",
         tipo: "ludoteca e sala eventi",
@@ -391,12 +374,6 @@ export const CITTA_FESTE: CittaFeste[] = [
         tipo: "sala feste con playground",
         descrizione:
           "Playground recente, giochi di ballo su schermo, animazione e mascotte per i gruppi che non stanno mai fermi.",
-      },
-      {
-        nome: "Butterfly Party",
-        zona: "Calvizzano",
-        tipo: "ludoteca e sala eventi",
-        descrizione: "Ludoteca e sala eventi dell'area nord, per feste e ricorrenze.",
       },
       { nome: "AcquaFlash", zona: "Licola (Giugliano in Campania), sul litorale a nord di Napoli", tipo: "parco acquatico", descrizione: "Parco acquatico a Giugliano in Campania, nella zona di Licola, con piscine per ogni esigenza, dalla piscina idromassaggio a quella con le onde, e scivoli compresi nel biglietto. Lettini e ombrelloni sono inclusi fino a esaurimento; ci sono spogliatoi, docce, un'area food e un parcheggio custodito. In piscina la cuffia è obbligatoria e non si porta cibo da fuori, salvo quello per neonati o per allergie. Apre d'estate tutti i giorni: date, prezzi e promo per famiglie sono sul sito del parco.", sito: "https://acquaflashpark.it", festa: false },
       { nome: "Città della Scienza", zona: "Napoli, Bagnoli (via Coroglio)", tipo: "museo della scienza", descrizione: "Science centre a Bagnoli, in via Coroglio, con il museo interattivo Corporea e il Planetario, che ha spettacoli anche per i più piccoli. Nei weekend organizza laboratori per fasce d'età 3-6, 7-10 e 10-13 anni (nel 2026, per esempio, il weekend sullo spazio dell'11-12 aprile e la caccia alle uova scientifica di Pasquetta) e d'estate campi per bambini di 5-11 anni. Per i compleanni c'è lo «Science Party», per bambini dai 6 ai 12 anni: visita a Corporea, spettacolo al Planetario di circa 20 minuti e animatori. Il prezzo pubblicato non riporta l'anno: va chiesto.", sito: "https://www.cittadellascienza.it/" },
@@ -626,13 +603,6 @@ export const CITTA_FESTE: CittaFeste[] = [
           "Ampio playground, gonfiabili colorati e zone per i giochi di movimento, con personale che organizza le feste di compleanno.",
       },
       {
-        nome: "Giocomondo",
-        zona: "Sampierdarena",
-        tipo: "ludoteca con baby parking",
-        descrizione:
-          "Ludoteca di via Nicol\u00f2 Daste dove la festa si organizza direttamente in struttura, con servizio di baby parking.",
-      },
-      {
         nome: "L'isola che c'\u00e8",
         zona: "Genova",
         tipo: "sala feste",
@@ -838,13 +808,6 @@ export const CITTA_FESTE: CittaFeste[] = [
           "Feste con animazione, pi\u00f9 campi estivi e baby parking durante l'anno.",
       },
       {
-        nome: "Playhouse",
-        zona: "Bari",
-        tipo: "organizzazione feste",
-        descrizione:
-          "Feste a tema con buffet a pacchetti in tre fasce di prezzo per bambino, da confermare col preventivo.",
-      },
-      {
         nome: "Giardino dei Bimbi",
         zona: "via Amendola",
         tipo: "sala feste",
@@ -865,13 +828,6 @@ export const CITTA_FESTE: CittaFeste[] = [
         tipo: "sala feste",
         descrizione:
           "Tra le sale pi\u00f9 spaziose della guida cittadina, con animatore e spesso catering e pulizie inclusi.",
-      },
-      {
-        nome: "Fuori di Festa",
-        zona: "Valenzano",
-        tipo: "sala feste con baby parking",
-        descrizione:
-          "Sala per compleanni e feste a tema alle porte della citt\u00e0, con servizio di baby parking.",
       },
       { nome: "Teatro Casa di Pulcinella", zona: "Bari, Arena della Vittoria", tipo: "teatro di burattini per bambini", descrizione: "Teatro stabile di burattini e marionette fondato nel 1988 dalla compagnia Granteatrino, dentro l'Arena della Vittoria, a Bari. Ha una stagione per famiglie con spettacoli il sabato e la domenica, in genere alle 18, divisi per età dai 3 ai 10 anni: in cartellone per l'autunno 2026 ci sono «Il brutto anatroccolo», «Melina» e spettacoli di Natale fino al 20 dicembre 2026. Nella stagione 2026/27 il biglietto della maggior parte degli spettacoli costa 8 euro. Fa anche spettacoli per le scuole e, su richiesta, uno spettacolo dedicato al festeggiato per i compleanni.", sito: "https://casadipulcinella.it/" },
     ],
@@ -1087,12 +1043,6 @@ export const CITTA_FESTE: CittaFeste[] = [
         sito: "https://www.ilselgaro.com/",
       },
       {
-        nome: "Bimbiland",
-        zona: "Mestre (via Don Luigi Peron)",
-        tipo: "ludoteca",
-        descrizione: "Ludoteca con sala eventi dedicata alle feste di compleanno.",
-      },
-      {
         nome: "Il Giardino delle Ciliegie",
         zona: "Cazzago di Pianiga",
         tipo: "spazio per l'infanzia",
@@ -1245,13 +1195,6 @@ export const CITTA_FESTE: CittaFeste[] = [
         descrizione:
           "Seicento metri quadri a tema medievale con castello gonfiabile e aree divise per fasce d'et\u00e0, dai 3 ai 10 anni.",
       },
-      {
-        nome: "Danilandia",
-        zona: "Curtarolo",
-        tipo: "parco a tema spazio",
-        descrizione:
-          "Parco a tema spaziale con zona baby dedicata ai bimbi da 0 a 3 anni, gonfiabili e pacchetti festa personalizzabili.",
-      },
     ],
     faq: [
       {
@@ -1286,13 +1229,6 @@ export const CITTA_FESTE: CittaFeste[] = [
       "Trieste ha un suo modo di fare le feste: si affitta la sala \u2014 grande, media o parrocchiale \u2014 e ci si costruisce sopra la festa, con l'animazione scelta a parte. Ecco gli spazi di cui parlano le famiglie triestine.",
     locali: [
       {
-        nome: "Ludoteca Piccole Canaglie",
-        zona: "via Capodistria",
-        tipo: "ludoteca",
-        descrizione:
-          "Circa mille metri quadri, tra gli spazi pi\u00f9 grandi della citt\u00e0: feste in sede o a domicilio con gonfiabili e catering, per bambini da 1 a 10 anni.",
-      },
-      {
         nome: "Stock a Party",
         zona: "via Lionello Stock",
         tipo: "sala feste",
@@ -1307,13 +1243,6 @@ export const CITTA_FESTE: CittaFeste[] = [
         descrizione:
           "Sala feste e area esterna di Villa Rinascita, della parrocchia di San Marco Evangelista, in via dei Modiano a Trieste. Si prenota tutti i giorni tranne la domenica, al mattino, al pomeriggio o alla sera, per compleanni di bambini e ricorrenze di famiglia. Fuori c'è un terreno in ghiaia, un'area verde e un campo da calcio; dentro c'è un forno a microonde per scaldare i cibi, i servizi e una rampa d'accesso. Parcheggio ampio. Non si accettano feste per adolescenti e diciottesimi; si prenota solo per email o telefono, seguendo il regolamento.",
         sito: "https://feste.parrocchiasanmarco.trieste.it",
-      },
-      {
-        nome: "Sala Magicoloso",
-        zona: "via Milano",
-        tipo: "sala feste",
-        descrizione:
-          "Circa 200 mq con percorso ludo-didattico per i bambini e zona relax per i genitori.",
       },
       {
         nome: "Sala SpaceLab",
@@ -1387,13 +1316,6 @@ export const CITTA_FESTE: CittaFeste[] = [
           "Parco giochi al coperto a San Zeno Naviglio, alle porte di Brescia, accanto al ristorante Cresta Alta. Dentro ci sono un playground con scivolo, reti e palline, una pista per macchinine e biciclette, un campo di calcetto, una casetta con torre per il gioco libero, un'area per i più piccoli con costruzioni giganti e i biliardini. Per i compleanni ha salette dedicate e feste tutto compreso con catering e torte; su richiesta trucca bimbi, palloncini e baby dance. Per i genitori c'è un angolo bar. Gli orari cambiano con la stagione: sono sul sito.",
         sito: "https://www.magomimu.it/",
       },
-      {
-        nome: "Ludoteca Gatto Matto",
-        zona: "via Manara",
-        tipo: "ludoteca",
-        descrizione:
-          "La ludoteca gestita da ArciRagazzi, tra gli indirizzi storici segnalati dalla guida cittadina per le feste dei bambini.",
-      },
     ],
     faq: [
       {
@@ -1453,12 +1375,6 @@ export const CITTA_FESTE: CittaFeste[] = [
         tipo: "sala feste",
         descrizione:
           "Feste con o senza animazione e con o senza buffet: tutto si concorda al primo appuntamento, e si riceve solo su appuntamento.",
-      },
-      {
-        nome: "Il Paese dei Balocchi",
-        zona: "zona Lama",
-        tipo: "ludoteca",
-        descrizione: "Ludoteca in zona Lama, tra gli indirizzi segnalati dalle guide cittadine.",
       },
       {
         nome: "Mam\u00e0",
@@ -1895,13 +1811,14 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "cagliari",
     citta: "Cagliari",
-    aggiornata: "2026-10-27",
+    aggiornata: "2026-11-30",
     rispostaBreve: "A Cagliari la festa di compleanno per bambini si fa soprattutto nelle sale feste con playground e gonfiabili, in città e nell'hinterland: a Sestu c'è una sala di circa 200 mq con uno scivolo gonfiabile alto 6 metri, a Monserrato una sala di 160 mq con un giardino di 200 mq. Le sale lavorano spesso a turni pomeridiani: fissate la data con qualche settimana d'anticipo, soprattutto per il weekend.",
     intro: "Cagliari e i comuni vicini hanno diverse sale feste pensate per i più piccoli, con playground, gonfiabili e spazi per il buffet, e alcune hanno anche un giardino per le giornate di sole. Ecco qualche indirizzo da cui partire per organizzare una festa serena, dentro la città o a pochi minuti di strada.",
     locali: [
       { nome: "Edoland", zona: "Cagliari", tipo: "sala feste con playground", descrizione: "Sala feste per bambini a Cagliari con playground gigante, gonfiabile con scivoli, trono per il taglio della torta e spazi per ogni età. Ogni festa dura 4 ore. Un'assistente di sala aiuta con bevande, buffet e ordine degli spazi e dei bagni; il catering si concorda su misura. La sala è climatizzata, con frigo, pulizie finali e smaltimento dei rifiuti compresi, e c'è un ampio parcheggio. Tra gli extra popcorn, zucchero filato e musica.", sito: "https://edoland.it/" },
       { nome: "Il Castello Incantato", zona: "Monserrato", tipo: "sala feste con playground", descrizione: "Sala feste per bambini in via Decio Mure 34 a Monserrato. Il locale di 160 mq ha zona buffet, trono per il festeggiato, playground con vasca di palline e zona discoteca. Fuori c'è un giardino di 200 mq con un grande castello gonfiabile e un tappeto elastico, una zona per i più piccoli e spazi per i genitori. Organizza compleanni e feste a tema con animatori, e l'evento si personalizza dall'animazione al buffet. La disponibilità della sala si chiede su WhatsApp.", sito: "https://ilcastelloincantatocagliari.it/" },
       { nome: "Happy", zona: "Sestu", tipo: "sala feste con playground", descrizione: "Sala feste di circa 200 mq con playground, salterello, piscina di palline e scivolo gonfiabile alto 6 metri. È attrezzata per il catering con due frigoriferi e un forno a microonde.", sito: "https://www.happysalafestesestu.com/" },
+      { nome: "Teatro delle Saline", zona: "Cagliari, piazzetta Billy Sechi", tipo: "teatro per bambini", descrizione: "Teatro in piazzetta Billy Sechi 3-4, a Cagliari, gestito dalla compagnia Akròama, che da anni propone la rassegna domenicale Famiglie a Teatro. Nella primavera 2026 gli spettacoli erano la domenica alle 17, preceduti da un breve momento di racconto, con biglietti da 9,50 € intero e 7,50 € ridotto. Per l'autunno 2026 il sito ha pubblicato il programma da ottobre a dicembre: alle 17 un pre-spettacolo di circa 15 minuti, alle 17.30 lo spettacolo. Il teatro ospita anche le matinée di teatro ragazzi per le scuole.", sito: "https://www.teatrodellesaline.it/", festa: false },
     ],
     faq: [
       { domanda: "Meglio una sala in città o nell'hinterland?", risposta: "Dipende da dove abitano gli invitati: in città c'è per esempio Edoland, mentre a Monserrato e Sestu si trovano spazi ampi con playground e gonfiabili. Guardate soprattutto il parcheggio e i tempi di strada per le famiglie." },
@@ -1968,13 +1885,14 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "ferrara",
     citta: "Ferrara",
-    aggiornata: "2026-10-28",
+    aggiornata: "2026-11-30",
     rispostaBreve: "A Ferrara una festa di compleanno per bambini si organizza soprattutto in ludoteche e sale feste di quartiere, e nei parchi giochi al coperto. Per esempio, la sala del Bosco delle Meraviglie in via dell'Aeroporto ospita circa 60 persone tra adulti e bambini per 4 ore in esclusiva, mentre alla Nuova Darsena ha aperto nel 2026 Youngo, con sale riservate per le feste. Per i fine settimana conviene prenotare con largo anticipo e chiedere sempre cosa è incluso: animazione, gonfiabili e buffet spesso si aggiungono a parte.",
     intro: "Ferrara è una città a misura di bambino, raccolta e pianeggiante, dove spostarsi tra un quartiere e l'altro è semplice anche con tanti piccoli invitati. Per i compleanni si può scegliere tra ludoteche con sala feste, parchi giochi coperti con gonfiabili e il nuovo spazio giochi della Nuova Darsena.",
     locali: [
       { nome: "Il Bosco delle Meraviglie", zona: "Ferrara, via dell'Aeroporto", tipo: "ludoteca e sala feste", descrizione: "Ludoteca con sala compleanni pensata per bambini da 1 a 10 anni, allestita a tema bosco con giochi e tappetone morbido. La sala si affitta in esclusiva per 4 ore e accoglie circa 60 persone tra adulti e bambini, con tavoli buffet e bagno con fasciatoio.", sito: "https://www.boscomeraviglie.it/" },
       { nome: "Youngo Nuova Darsena", zona: "Ferrara, centro commerciale Nuova Darsena (via Darsena)", tipo: "sala feste con playground", descrizione: "Sala giochi dentro il centro commerciale Nuova Darsena, in via Darsena 73 a Ferrara. Ha videogiochi arcade (corse, basket, air hockey, simulatori) e un playground per i più piccoli con scivoli, tunnel, palline e percorsi. Per i compleanni ci sono sale ampie e personalizzabili, con spazio festa riservato, accesso alle attrazioni, servizi inclusi e assistenza dello staff; la brochure delle feste si scarica dal sito. Aperto tutti i giorni dalle 11, sabato e festivi dalle 10, fino alle 21.", sito: "https://youngoshop.it/portfolios/nuova-darsena-ferrara/" },
       { nome: "Baby Park Happy Days", zona: "Ferrara, via del Commercio", tipo: "parco giochi al coperto", descrizione: "Centro ricreativo al coperto in via del Commercio 77 a Ferrara, gestito da un'associazione culturale. Ci sono gonfiabili, saltarelli, un playground e un campetto da calcio. Organizza feste a tema e compleanni, oltre a baby shower e comunioni, con animatori. Tra i servizi extra ci sono truccabimbi, buffet e travestimenti. Il sito indica l'apertura dalle 15:30; la disponibilità della sala si verifica con il modulo del sito o al telefono.", sito: "https://babyparkhappydays.it/" },
+      { nome: "Teatro Comunale di Ferrara", zona: "Ferrara, corso Martiri della Libertà", tipo: "teatro per bambini", descrizione: "Il teatro comunale di Ferrara, in corso Martiri della Libertà, ha una stagione di Teatro Ragazzi con spettacoli per le scuole e una rassegna domenicale per le famiglie. Nella stagione 2026/27 gli spettacoli per famiglie sono la domenica alle 16.30, con biglietto ridotto fino ai 14 anni; alcune recite si tengono nella Sala Estense. Ogni spettacolo indica l'età consigliata: quello di Natale del 13 dicembre 2026, per esempio, è pensato per i 5-10 anni.", sito: "https://www.teatrocomunaleferrara.it/", festa: false },
     ],
     faq: [
       { domanda: "Quali sono i posti più adatti per una festa di compleanno per bambini a Ferrara?", risposta: "Dipende dall'età: per i più piccoli funzionano bene le ludoteche con sala feste, per chi ha voglia di muoversi i parchi giochi al coperto con gonfiabili, e per i più grandi gli spazi con videogiochi e sale riservate come quello alla Nuova Darsena." },
@@ -2136,13 +2054,14 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "arezzo",
     citta: "Arezzo",
-    aggiornata: "2026-11-27",
+    aggiornata: "2026-11-30",
     rispostaBreve: "Ad Arezzo la festa di compleanno per bambini si può fare in uno spazio che affitta le sale e offre l'animazione per le feste private, come Spazio Seme in via del Pantano, il centro artistico accanto alle piscine con due sale che diventano un unico ambiente di circa 220 m², oppure nell'area giochi Moovy Land del centro commerciale Al Magnifico, che ha baby parking e mini club ed è pensata anche per i compleanni. Chiedete prima cosa comprende il prezzo, dall'animazione alla merenda, e prenotate per tempo se puntate al weekend.",
     intro: "Arezzo è una città raccolta, dove il centro storico e i quartieri sono vicini e muoversi con i bambini è facile. Per il compleanno si può scegliere tra un centro artistico con sale ampie e animazione su richiesta e un'area giochi al coperto dentro un centro commerciale, comoda in ogni stagione.",
     locali: [
       { nome: "Spazio Seme", zona: "Arezzo (via del Pantano, accanto alle Piscine Pantano)", tipo: "sala in affitto con animazione", descrizione: "Centro artistico in via del Pantano 36, ad Arezzo, fondato nel 2012. Propone corsi e laboratori per bambini, ragazzi e adulti: teatro, voce e canto, lettura di fiabe, danza, capoeira, yoga e altro. Ha due sale che si uniscono in un unico spazio di 220 metri quadrati, con bar, spazi esterni e spogliatoi attrezzati, e una capienza di 100 posti. Oltre ai corsi offre l'affitto delle sale e l'animazione per feste private: cosa comprende la festa va chiesto direttamente al centro.", sito: "https://www.spazioseme.com/" },
       { nome: "Moovy Land", zona: "Arezzo (centro commerciale Al Magnifico)", tipo: "area giochi al coperto", descrizione: "Il playground per bambini del centro commerciale Al Magnifico, con baby parking e un mini club che propone giochi, attività educative ed eventi. Il centro lo indica come adatto alle feste di compleanno e ai momenti di gioco in sicurezza.", sito: "https://www.almagnifico.it/divertimento/" },
       { nome: "Casa Museo Ivan Bruschi", zona: "Arezzo, corso Italia 14", tipo: "museo con laboratori per bambini", descrizione: "Casa museo dell'antiquariato della Fondazione Ivan Bruschi, in corso Italia nel centro di Arezzo. Da settembre a dicembre 2026 propone i «Pomeriggi per ragazzi»: quattro sabati alle 16.30 con visite a tema, racconti e laboratori creativi tra le sale, dal percorso a indizi «Il mistero della Casa Museo» del 19 settembre al laboratorio del 19 dicembre per costruire un dono ispirato alla collezione. Per il 2026/2027 ha anche percorsi didattici gratuiti per scuole, famiglie e associazioni, dai 4 ai 18 anni. Visite e gruppi si prenotano.", sito: "https://www.fondazioneivanbruschi.it/", festa: false },
+      { nome: "Biblioteca Città di Arezzo – Ragazzi", zona: "Arezzo, via dei Pileati 12 (Palazzo Pretorio)", tipo: "biblioteca con letture per bambini", descrizione: "La sezione ragazzi della Biblioteca Città di Arezzo è al primo piano di Palazzo Pretorio, con ingresso da via dei Pileati 12, ed è aperta agli utenti da 0 a 14 anni. Offre prestito, letture animate e percorsi tematici per le scuole. Nel 2026 la biblioteca ha organizzato incontri di Nati per Leggere per i bambini da 0 a 6 anni nella sede decentrata BiblioCoop, a giugno e l'8 e il 10 settembre alle 17, con prenotazione obbligatoria. Per l'estate 2026 ha pubblicato consigli di lettura divisi per classe, dalla primaria alla secondaria di primo grado.", sito: "http://bibliotecarezzo.it/", festa: false },
     ],
     faq: [
       { domanda: "Dove si festeggia un compleanno al coperto ad Arezzo?", risposta: "Due formule diverse: le sale di Spazio Seme, in via del Pantano, che si affittano per le feste private con l'animazione, oppure l'area giochi Moovy Land dentro il centro commerciale Al Magnifico, con baby parking e mini club." },
@@ -2172,13 +2091,14 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "cesena",
     citta: "Cesena",
-    aggiornata: "2026-11-15",
+    aggiornata: "2026-11-30",
     rispostaBreve: "A Cesena la festa di compleanno per bambini si fa nel verde del Parco Rio Marano, che ha pacchetti compleanno dai 4 anni in su con gonfiabili e reti elastiche senza limiti di tempo e una merenda con la pizza, oppure al coperto in una ludoteca come Libera-mente, a Capannaguzzo, che riserva lo spazio per le feste con area gioco, angolo per torta e buffet e una caffetteria per i genitori. Prenotate per tempo e, se scegliete il parco, chiedete sempre cosa succede in caso di pioggia.",
     intro: "Cesena ha la campagna a pochi minuti dal centro, e per un compleanno è un vantaggio: si può festeggiare all'aperto in un grande parco giochi nel verde oppure in una ludoteca al coperto, comoda in ogni stagione. Due posti diversi, uno per chi vuole correre e saltare, l'altro per chi cerca uno spazio raccolto anche d'inverno.",
     locali: [
       { nome: "Parco Rio Marano", zona: "Cesena (via Vicinale Papa)", tipo: "parco giochi, spazi all'aperto", descrizione: "Parco giochi all'aperto di 3000 mq nel verde, sulle prime colline a pochi chilometri dal centro di Cesena, con bar, ristorante e pizzeria. Ha oltre 20 giochi: il Rio Tree Village tra gli alberi, gonfiabili, reti elastiche, mini kart, minigolf, castelli in legno, un'area recintata per i bimbi fino a 3 anni e tre caprette. I pacchetti compleanno, per bambini dai 4 anni, comprendono gonfiabili e reti senza limiti di tempo e una merenda con pizza, crocchette, panini, frutta e bibite; la torta si ordina al parco o si porta con lo scontrino.", sito: "https://www.riomaranocesena.it/" },
       { nome: "Libera-mente APS", zona: "Cesena (Capannaguzzo, via Capannaguzzo)", tipo: "ludoteca", descrizione: "Ludoteca e spazio ricreativo e sensoriale per bambini, con un'area gioco attrezzata con giochi adatti a tutte le età, una zona costruzioni, laboratori sensoriali e creativi e una caffetteria dove i genitori si siedono mentre i bambini giocano. Lo spazio si può riservare per le feste di compleanno e gli eventi in esclusiva, con l'area gioco, uno spazio per il taglio della torta e il buffet e un aiuto nell'organizzazione. È un'associazione di promozione sociale: al primo ingresso si fa l'iscrizione, che serve anche per l'assicurazione.", sito: "https://www.libera-mente-aps.it/" },
       { nome: "Atlantica", zona: "Cesenatico, sulla riviera (a circa 15 km da Cesena)", tipo: "parco acquatico", descrizione: "Parco acquatico a Cesenatico, aperto d'estate: per il 2026 le guide indicano l'apertura dal 6 giugno al 6 settembre, tutti i giorni dalle 9:30 alle 19. La zona bambini ha due piscine con scivoli e funghi d'acqua, e durante la giornata c'è l'animazione, con spazi per il miniclub.", festa: false },
+      { nome: "Teatro Bonci", zona: "Cesena, piazza Guidazzi 8", tipo: "teatro per bambini", descrizione: "Teatro storico di Cesena in piazza Guidazzi, gestito da Emilia Romagna Teatro, che programma la rassegna domenicale per famiglie «Un, due, tre... Teatro!», con spettacoli alle 16 per tutte le età. Nella stagione 2025/26 le domeniche per famiglie si sono tenute tra gennaio e febbraio 2026, con anche una recita audiodescritta il 22 febbraio. Il catalogo di teatro scuola 2026/27 per infanzia e primaria annuncia le nuove domeniche della rassegna, dal 20 dicembre.", sito: "https://cesena.emiliaromagnateatro.com/", festa: false },
     ],
     faq: [
       { domanda: "Dove si festeggia un compleanno per bambini a Cesena?", risposta: "Due formule diverse: i pacchetti compleanno del Parco Rio Marano, nel verde, con gonfiabili, reti elastiche e merenda, oppure una festa al coperto nella ludoteca Libera-mente, a Capannaguzzo, che riserva lo spazio con area gioco e angolo per torta e buffet." },
@@ -2280,13 +2200,14 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "grosseto",
     citta: "Grosseto",
-    aggiornata: "2026-11-05",
+    aggiornata: "2026-11-30",
     rispostaBreve: "A Grosseto la festa di compleanno per bambini si fa da KIDS in via Irlanda, una sala feste in esclusiva con una sala baby per i bambini da 0 a 6 anni e una sala kids con lo scivolo gonfiabile, oppure al Joy Family Park, un parco giochi al coperto con trampolini e una sala per i compleanni. Con la bella stagione c'è anche l'Agriturismo Le Giare, a Roselle, con parco giochi e castello gonfiabile. Nessuno pubblica i prezzi: chiedete un preventivo e cosa comprende (buffet, allestimento, torta).",
     intro: "A Grosseto le feste dei bambini si fanno in poche sale dedicate e nei parchi giochi al coperto in città, oppure negli agriturismi della campagna intorno. Per scegliere guardate l'età degli invitati e la stagione: al chiuso d'inverno, nel verde quando fa bello.",
     locali: [
       { nome: "KIDS", zona: "Grosseto, via Irlanda", tipo: "sala feste per bambini in esclusiva", descrizione: "Sala feste in via Irlanda, a Grosseto, affittata in esclusiva, con due ambienti climatizzati. La sala Baby, da 0 a 6 anni, ha un'area recintata su tappeto antitrauma con giochi morbidi e dondoli, una piccola arrampicata e un playground con ponte traballante e scivolo nella vasca di palline. La sala Kids, per tutte le età, ha scivolo gonfiabile, biliardino, air hockey e giochi giganti. Tutte e due hanno area buffet con frigo, carretto dei popcorn, angolo per le foto. I pacchetti si scelgono insieme, e gli inviti digitali a tema sono in regalo.", sito: "https://kidsgrosseto.it/" },
       { nome: "Joy Family Park", zona: "Grosseto, via del Terminillo", tipo: "parco giochi al coperto con sala compleanni", descrizione: "Parco giochi al coperto di 600 m² con area esterna, in via del Terminillo a Grosseto. Ci sono playground per i bambini, tappeti elastici, wipeout, giochi di abilità, due piste per auto radiocomandate e sale multigioco; per i genitori c'è un bar con aree relax dentro e fuori. L'ingresso è libero e in cassa si comprano i singoli giochi o pacchetti da un'ora o giornalieri. Ha una sala compleanni per feste su misura: il costo dipende dai servizi scelti. Apre dal martedì alla domenica dalle 16 alle 21; il lunedì solo per feste prenotate.", sito: "https://www.joyfamilypark.it/" },
       { nome: "Agriturismo Le Giare", zona: "Roselle (Grosseto), Strada del Bottegone", tipo: "agriturismo con parco giochi e ristorante", descrizione: "Agriturismo di oltre 12 ettari in Strada del Bottegone, a Roselle, vicino a Grosseto, con ristorante di cucina maremmana fatta in casa e prodotti a km zero. Ci sono piscina, campo da calcio, campo da pallavolo e un ampio parco giochi con castello gonfiabile, saltarello, scivoli per età diverse e altalena. Organizza feste di compleanno per bambini oltre a battesimi, comunioni e altri eventi, con la sala da pranzo allestita per l'occasione. La festa si concorda direttamente con la struttura.", sito: "https://agriturismolegiare.it/" },
+      { nome: "Museo di Storia Naturale della Maremma", zona: "Grosseto, strada Corsini 5", tipo: "museo con laboratori per bambini", descrizione: "Museo di storia naturale in strada Corsini 5, a Grosseto, con laboratori e visite guidate pensati per bambini e famiglie. Il 3 aprile 2026 ha proposto «Il gioco dell'ecologia», un'attività a squadre sulla sostenibilità per adulti e bambini dai 7 ai 12 anni, a 8 € per un adulto e un bambino. Nell'estate 2026 ha organizzato campus per i 6-11 anni, dal 22 al 26 giugno e dal 24 al 28 agosto, a 20 € al giorno o 90 € a settimana. I laboratori si prenotano con la segreteria del museo.", sito: "https://www.museonaturalemaremma.it/", festa: false },
     ],
     faq: [
       { domanda: "Dove si festeggia a Grosseto con bambini molto piccoli?", risposta: "Da KIDS, in via Irlanda, c'è una sala Baby pensata per i bambini da 0 a 6 anni, con un'area recintata a fondo morbido; accanto la sala Kids ha giochi per tutte le età, così fratelli e cugini di età diverse giocano ognuno nel suo spazio." },
@@ -2350,13 +2271,14 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "caserta",
     citta: "Caserta",
-    aggiornata: "2026-11-06",
+    aggiornata: "2026-11-30",
     rispostaBreve: "A Caserta la festa di compleanno per bambini si fa da Sunrise Pizza, in via Roma, che ha un'area kids con scivoli e giochi morbidi e pacchetti con due animatori, menù bimbi e un gadget per ogni bambino; da Meraviland, a Puccianiello, una ludoteca con playground e sala feste; oppure da Pharina, a Capodrise, pizzeria con area bambini dai 3 ai 9 anni, comoda anche per una festa di sera. Chiedete un preventivo scritto con cosa è compreso e se si può portare la torta.",
     intro: "A Caserta e nei comuni attaccati alla città le feste dei bambini si fanno soprattutto nelle ludoteche con playground e nelle pizzerie con un'area kids sorvegliata dallo staff. Si va dalla festa con animatori e menù compreso alla serata in pizzeria con i giochi.",
     locali: [
       { nome: "Sunrise Pizza", zona: "Caserta centro, via Roma", tipo: "pizzeria con area kids e pacchetti feste", descrizione: "Pizzeria in via Roma, nel centro di Caserta, con un'area kids colorata e protetta, con scivoli, percorsi e giochi morbidi, seguita dalle animatrici e consigliata per bambini dai 2 ai 9 anni. Per i compleanni ci sono due pacchetti con due animatrici, il playground, giochi di gruppo, l'apertura dei regali, un menù per i bambini (pizza oppure pasta e cotoletta con patatine), bibita, un dolce e un gadget per ogni bambino; servono almeno 15 bambini. Il locale ha anche una proposta senza glutine. Il preventivo si chiede alla pizzeria.", sito: "https://www.sunrisepizzacaserta.it/area-kids/" },
       { nome: "Meraviland", zona: "Puccianiello (Caserta), via Concezione", tipo: "ludoteca con playground e sala feste", descrizione: "Ludoteca con playground e sala feste dove i compleanni si fanno nell'area playground, con attrezzature e pavimenti protettivi e personale che sorveglia i bambini. Su richiesta si aggiungono animazione, catering e allestimenti a tema. Propone anche laboratori creativi e decorazioni con i palloncini.", sito: "https://meraviland.it/" },
       { nome: "Pharina", zona: "Capodrise, via Retella (al confine con Caserta e Marcianise)", tipo: "pizzeria con area bambini e sale per eventi", descrizione: "Pizzeria, ristorante e burgeria in via Retella 85, a Capodrise, al confine con Caserta, aperta tutte le sere dalle 19 a mezzanotte. Ha un'Area Kids per bambini dai 3 ai 9 anni con gonfiabili, giostre e tablet con app, dove giocano seguiti dalle animatrici mentre i genitori cenano. Per compleanni e cerimonie propone diverse soluzioni con gadget per tutti i bambini, e il preventivo si chiede online. Si mangia nelle sale interne o, nella bella stagione, in giardino.", sito: "https://www.pharinapizzaevents.com/" },
+      { nome: "Reggia di Caserta", zona: "Caserta, piazza Carlo di Borbone", tipo: "museo con laboratori per bambini", descrizione: "La Reggia di Caserta, in piazza Carlo di Borbone, propone con i servizi educativi di Opera Laboratori visite speciali per famiglie e laboratori per bambini. Nell'autunno 2026 il calendario per famiglie comprendeva un laboratorio creativo di maschere il 31 ottobre e uno di pittura sul paesaggio settecentesco, per i 5-10 anni, il 29 novembre. D'estate, anche nel 2026, la Reggia ospita il campus Emozioni Reali per i bambini dai 6 ai 10 anni. Le attività si prenotano via email o per telefono.", sito: "https://reggiadicaserta.cultura.gov.it/", festa: false },
     ],
     faq: [
       { domanda: "Quale locale di Caserta va bene per i bambini piccoli?", risposta: "L'area kids di Sunrise Pizza è pensata per i bambini dai 2 ai 9 anni, quella di Pharina a Capodrise per i 3-9 anni, e il playground di Meraviland a Puccianiello ha pavimenti protettivi e personale che sorveglia." },
@@ -2440,13 +2362,14 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "busto-arsizio",
     citta: "Busto Arsizio",
-    aggiornata: "2026-11-22",
+    aggiornata: "2026-11-30",
     rispostaBreve: "A Busto Arsizio la festa di compleanno per bambini si può fare in fattoria da Erba Fina, in via Favana, tra animali, orto e laboratori, con un giardino e una serra al chiuso. A pochi chilometri, a Gallarate, c'è La Tana di Ninì, una ludoteca con laboratori creativi, uno spazio interno e il giardino. Prenotate con qualche settimana di anticipo, soprattutto per il fine settimana.",
     intro: "Intorno a Busto Arsizio le feste dei bambini si dividono fra la campagna, con gli animali e l'orto, e la ludoteca con i laboratori creativi. Conviene prenotare con anticipo per il fine settimana.",
     locali: [
       { nome: "Erba Fina", zona: "Busto Arsizio, via Favana", tipo: "fattoria didattica con spazi per feste", descrizione: "Fattoria didattica nata nel 2022 in via Favana, a Busto Arsizio, a qualche minuto dal centro: un bosco di robinie circonda i prati e piccoli animali vivono tra l'aia e l'orto. Le feste di compleanno per bambini possono avere laboratori creativi, esperienze con gli animali o nell'orto didattico, giochi sul prato e caccia al tesoro, guidati da operatori di fattoria didattica o da educatori. Per i ragazzi ci sono feste teen, come disco party o caccia al tesoro. D'estate propone le Settimane verdi.", sito: "https://www.erbafina.it", },
       { nome: "La Tana di Ninì", zona: "Gallarate, viale Milano, a pochi chilometri da Busto Arsizio", tipo: "ludoteca con laboratori e giardino per feste", descrizione: "Una ludoteca con laboratori creativi per bambini da 12 mesi a 10 anni, con uno spazio interno e un ampio giardino. Per i compleanni ci sono più formule: solo l'affitto degli spazi, la festa con allestimento a tema e animazione, oppure una festa con un allestimento più ricco. Si possono chiedere anche laboratori privati per il compleanno; gli spazi accolgono circa 25-30 persone." },
       { nome: "Ludoteca Wonderland", zona: "Gallarate, via Piceni, a pochi chilometri da Busto Arsizio", tipo: "ludoteca con sala feste e animazione", sito: "http://www.ludotecawonderland.it/", descrizione: "Ludoteca di Gallarate che il sito chiama «centro di cultura ludica». Per i compleanni propone l'animazione con giochi di gruppo e musicali, un'accoglienza con truccabimbi, magia comica e paracadute, e un buffet di pasticceria artigianale dolce e salata con la torta; allergie e intolleranze si segnalano alla prenotazione. Per gli adulti c'è una sala separata. Le feste non si sovrappongono: ogni festa ha la sala in esclusiva. I prezzi non sono pubblicati: si chiede un preventivo." },
+      { nome: "Biblioteca comunale G. B. Roggia", zona: "Busto Arsizio, via Marliani 7", tipo: "biblioteca con letture per bambini", descrizione: "La biblioteca comunale di Busto Arsizio, in via Paolo Camillo Marliani 7, è ad accesso libero e gratuito. Dal 18 al 22 novembre 2026, per la settimana dei diritti dell'infanzia, il Comune ha proposto letture animate nella Sala BiBA Kids, divise per età dai 4-5 ai 6-10 anni, a ingresso libero fino a esaurimento posti. A maggio 2026 la biblioteca ha seguito anche il festival del libro BA Book, che comprendeva laboratori per bambini.", sito: "https://www.comune.bustoarsizio.va.it/it/vivere/708894", festa: false },
     ],
     faq: [
       { domanda: "C'è un posto al coperto per una festa d'inverno a Busto Arsizio?", risposta: "Sì: da Erba Fina c'è la Serra Urbana, uno spazio al chiuso pensato anche per le feste, e a Gallarate La Tana di Ninì ha uno spazio interno oltre al giardino. Chiedete quale spazio è libero nella vostra data." },
@@ -2563,12 +2486,13 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "vigevano",
     citta: "Vigevano",
-    aggiornata: "2026-11-12",
+    aggiornata: "2026-11-30",
     rispostaBreve: "A Vigevano la festa di compleanno per bambini si fa al Parco Giochi Arlecchino, un parco giochi coperto e riscaldato con gonfiabili, mini go kart e sale a tema, oppure al Leopark, una pizzeria con un parco giochi indoor di 300 metri quadri dove si organizzano compleanni su misura. Sono tutti e due al chiuso: prenotate con qualche settimana di anticipo per il sabato e la domenica.",
     intro: "A Vigevano le feste dei bambini si fanno al coperto: in un parco giochi con gonfiabili o in pizzeria, con l'area giochi a vista. Conviene prenotare con anticipo per il fine settimana.",
     locali: [
       { nome: "Parco Giochi Arlecchino", zona: "Vigevano, via Santa Maria", tipo: "parco giochi al coperto con sale feste", descrizione: "Parco giochi al coperto in via Santa Maria 31 a Vigevano, riscaldato e climatizzato. Ci sono la grande foresta con i percorsi, uno scivolo e un castello gonfiabili, una pista di mini go kart a gettoni, una mini sala giochi, un tappeto interattivo e un'area per i bimbi fino a tre anni. Per i compleanni ha cinque salette a tema (circo, igloo, giungla, sottomarino, castello) e ospita anche battesimi, comunioni e feste di fine anno. C'è un bar interno. Apre dal martedì alla domenica, di pomeriggio.", sito: "https://www.parcogiochiarlecchino.it/", instagram: "https://www.instagram.com/parcogiochiarlecchino_vigevano/" },
       { nome: "Leopark", zona: "Vigevano, viale Leopardi", tipo: "pizzeria con gonfiabili e sala feste", descrizione: "Ristorante, pizzeria e bistrot in viale Leopardi 19 a Vigevano, con un parco giochi sorvegliato di 300 metri quadri, gratuito per chi pranza o cena. Ha sale grandi, zone all'aperto e un menù per bambini, e si può chiedere un tavolo vicino all'area bimbi. Organizza compleanni e feste a tema su misura, con tavoli allestiti e il parco giochi a disposizione dei piccoli. È aperto a pranzo tutti i giorni e a cena venerdì, sabato e domenica; si prenota anche su WhatsApp.", sito: "https://www.leopark.it", },
+      { nome: "Biblioteca dei Ragazzi Gianni Cordone", zona: "Vigevano, via Boldrini 1 (Palazzo Roncalli)", tipo: "biblioteca con letture per bambini", descrizione: "La biblioteca dei ragazzi del Comune di Vigevano, intitolata all'insegnante e scrittore Gianni Cordone, è in via Boldrini 1, a Palazzo Roncalli. L'iscrizione è gratuita e i minorenni si iscrivono con un adulto. Propone le Letture piccolissime del giovedì per i bambini dai 2 ai 4 anni e, nell'estate 2026, il gioco-concorso di lettura Librivoro per i 4-10 anni. Il 14 maggio 2026, per il Maggio dei Libri, ha organizzato la notte dei pupazzi, con i bambini invitati a portare il loro peluche in biblioteca.", sito: "https://www.comune.vigevano.pv.it/cultura/biblioteca-cordone/", festa: false },
     ],
     faq: [
       { domanda: "C'è un posto al coperto per una festa d'inverno a Vigevano?", risposta: "Sì, tutti e due: il Parco Giochi Arlecchino è coperto e riscaldato, e il Leopark ha un parco giochi indoor accanto alla sala." },
