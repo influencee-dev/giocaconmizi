@@ -50,18 +50,130 @@
       "volume": 18100,
       "difficolta": 19,
       "sezione": "matematica",
-      "pagina": null,
-      "stato": "manca",
-      "cosa_fare": "Una pagina per tabellina (dal 2 al 10): gioco già filtrato più tabella e trucchi."
+      "pagina": "/tabelline/tabellina-del-7",
+      "stato": "fatto",
+      "cosa_fare": "Una pagina per tabellina (dal 2 al 10): gioco già filtrato più tabella e trucchi.",
+      "fatto": {
+        "data": "2026-11-30",
+        "come": "Pagina sua (/tabelline/…): tabella, trucchi di quel numero, quante ne restano e il gioco che parte già su quella tabellina (?tabellina=N). Cantiere 4."
+      }
     },
     {
       "ricerca": "tabelline del 3",
       "volume": 9900,
       "difficolta": 30,
       "sezione": "matematica",
-      "pagina": null,
-      "stato": "manca",
-      "cosa_fare": "Come sopra: «La tabellina del 3»."
+      "pagina": "/tabelline/tabellina-del-3",
+      "stato": "fatto",
+      "cosa_fare": "Come sopra: «La tabellina del 3».",
+      "fatto": {
+        "data": "2026-11-30",
+        "come": "Pagina sua (/tabelline/…): tabella, trucchi di quel numero, quante ne restano e il gioco che parte già su quella tabellina (?tabellina=N). Cantiere 4."
+      }
+    },
+    {
+      "ricerca": "tabellina del 7",
+      "volume": 18100,
+      "difficolta": 28,
+      "sezione": "matematica",
+      "pagina": "/tabelline/tabellina-del-7",
+      "stato": "fatto",
+      "misurata": "2026-11-30",
+      "fatto": {
+        "data": "2026-11-30",
+        "come": "Pagina sua (/tabelline/…): tabella, trucchi di quel numero, quante ne restano e il gioco che parte già su quella tabellina (?tabellina=N). Cantiere 4."
+      }
+    },
+    {
+      "ricerca": "tabellina del 6",
+      "volume": 12100,
+      "difficolta": 30,
+      "sezione": "matematica",
+      "pagina": "/tabelline/tabellina-del-6",
+      "stato": "fatto",
+      "misurata": "2026-11-30",
+      "fatto": {
+        "data": "2026-11-30",
+        "come": "Pagina sua (/tabelline/…): tabella, trucchi di quel numero, quante ne restano e il gioco che parte già su quella tabellina (?tabellina=N). Cantiere 4."
+      }
+    },
+    {
+      "ricerca": "tabellina del 9",
+      "volume": 12100,
+      "difficolta": 18,
+      "sezione": "matematica",
+      "pagina": "/tabelline/tabellina-del-9",
+      "stato": "fatto",
+      "misurata": "2026-11-30",
+      "fatto": {
+        "data": "2026-11-30",
+        "come": "Pagina sua (/tabelline/…): tabella, trucchi di quel numero, quante ne restano e il gioco che parte già su quella tabellina (?tabellina=N). Cantiere 4."
+      }
+    },
+    {
+      "ricerca": "tabellina dell'8",
+      "volume": 12100,
+      "difficolta": 23,
+      "sezione": "matematica",
+      "pagina": "/tabelline/tabellina-dell-8",
+      "stato": "fatto",
+      "misurata": "2026-11-30",
+      "fatto": {
+        "data": "2026-11-30",
+        "come": "Pagina sua (/tabelline/…): tabella, trucchi di quel numero, quante ne restano e il gioco che parte già su quella tabellina (?tabellina=N). Cantiere 4."
+      }
+    },
+    {
+      "ricerca": "tabellina del 4",
+      "volume": 9900,
+      "difficolta": 34,
+      "sezione": "matematica",
+      "pagina": "/tabelline/tabellina-del-4",
+      "stato": "fatto",
+      "misurata": "2026-11-30",
+      "fatto": {
+        "data": "2026-11-30",
+        "come": "Pagina sua (/tabelline/…): tabella, trucchi di quel numero, quante ne restano e il gioco che parte già su quella tabellina (?tabellina=N). Cantiere 4."
+      }
+    },
+    {
+      "ricerca": "tabellina del 2",
+      "volume": 6600,
+      "difficolta": 21,
+      "sezione": "matematica",
+      "pagina": "/tabelline/tabellina-del-2",
+      "stato": "fatto",
+      "misurata": "2026-11-30",
+      "fatto": {
+        "data": "2026-11-30",
+        "come": "Pagina sua (/tabelline/…): tabella, trucchi di quel numero, quante ne restano e il gioco che parte già su quella tabellina (?tabellina=N). Cantiere 4."
+      }
+    },
+    {
+      "ricerca": "tabellina del 5",
+      "volume": 2900,
+      "difficolta": 23,
+      "sezione": "matematica",
+      "pagina": "/tabelline/tabellina-del-5",
+      "stato": "fatto",
+      "misurata": "2026-11-30",
+      "fatto": {
+        "data": "2026-11-30",
+        "come": "Pagina sua (/tabelline/…): tabella, trucchi di quel numero, quante ne restano e il gioco che parte già su quella tabellina (?tabellina=N). Cantiere 4."
+      }
+    },
+    {
+      "ricerca": "tabellina del 10",
+      "volume": 880,
+      "difficolta": 24,
+      "sezione": "matematica",
+      "pagina": "/tabelline/tabellina-del-10",
+      "stato": "fatto",
+      "misurata": "2026-11-30",
+      "fatto": {
+        "data": "2026-11-30",
+        "come": "Pagina sua (/tabelline/…): tabella, trucchi di quel numero, quante ne restano e il gioco che parte già su quella tabellina (?tabellina=N). Cantiere 4."
+      }
     },
     {
       "ricerca": "frazioni",

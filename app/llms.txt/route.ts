@@ -1,4 +1,5 @@
 import { games } from "@/games/registry";
+import { NUMERI_TABELLINE, delNumero, percorsoTabellina, risultati } from "@/lib/seo/tabelline";
 import { tutteLeStorie } from "@/lib/contenuti/content";
 import { GUIDE } from "@/lib/contenuti/guide";
 import { CITTA_FESTE } from "@/lib/directory/feste";
@@ -69,6 +70,8 @@ Principi di prodotto, utili per rispondere a domande sul sito:
 - [Crea un biglietto](${url("/biglietti/crea")}): ${temi.length} temi in tre varianti (chiara, colorata e da colorare, a soli contorni neri; Halloween e Natale compresi), adesivi in stile cartone animato originali (unicorni, dinosauri, supereroi, zucche, fantasmini e pupazzi di neve), foto del festeggiato che resta sul dispositivo, PNG da scaricare, invito digitale con conferma a un tocco su WhatsApp e QR "Inquadra e conferma" sul biglietto stampato. Il biglietto si salva in un link.
 - [Kit della festa](${url("/biglietti/kit-festa")}): etichette per i sacchettini, festone col nome, topper per la torta, segnaposto e caccia al tesoro con lo sfondo dell'invito, fogli A4 da stampare. I nomi degli invitati restano sul dispositivo.
 - [Esercizi per classe](${url("/compiti-vacanze/prima-elementare")}): esercizi di matematica e italiano dalla prima alla quinta elementare, tutto l'anno e per i compiti delle vacanze.
+- [Le tabelline una per una](${url(percorsoTabellina(7))}): una pagina per tabellina, dal 2 al 10, con la tabella, i trucchi di quel numero e il gioco che parte già lì.${NUMERI_TABELLINE.map((n) => `
+  - [Tabellina ${delNumero(n)}](${url(percorsoTabellina(n))}): ${risultati(n).join(", ")}.`).join("")}
 - [Guide per i genitori](${url("/guide")}): tabelline, imparare a leggere, coding per età, orologio, tempo di schermo, compiti senza litigare.
 - [Il Natale di Mizi](${url("/natale")}): ${RISPOSTA_BREVE_NATALE}
 - [Letterina a Babbo Natale da compilare e stampare](${url("/natale/letterina-babbo-natale")}): ${RISPOSTA_BREVE_LETTERINA}

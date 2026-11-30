@@ -56,6 +56,32 @@ const { spawnSync } = await import("node:child_process");
 const controllo = spawnSync("node", ["scripts/date-pagine.mjs", "--controlla"], { encoding: "utf8" });
 ok("date-pagine.json allineato ai sorgenti", controllo.status === 0, (controllo.stderr || controllo.stdout).trim());
 
+
+// Cantiere 4 (30/11/2026): una pagina per tabellina, dal 2 al 10. Titolo con la ricerca,
+// la tabella giusta, i trucchi e le FAQ nel JSON-LD. Il gioco che parte già sulla
+// tabellina (?tabellina=7) lo prova la batteria giochi.
+{
+  const giuste = [];
+  for (let n = 2; n <= 10; n++) {
+    const del = n === 8 ? "dell'8" : `del ${n}`;
+    const html = (await testo(`/tabelline/tabellina-${n === 8 ? "dell-8" : `del-${n}`}`)).replace(/&#x27;|&#39;/g, "'");
+    const titolo = (html.match(/<title>([^<]*)<\/title>/) ?? [])[1] ?? "";
+    const celle = [...html.matchAll(/<td[^>]*>(\d+)<\/td>/g)].map((m) => Number(m[1]));
+    if (
+      titolo.toLowerCase().includes(`tabellina ${del}`) &&
+      celle.join(",") === Array.from({ length: 10 }, (_, i) => n * (i + 1)).join(",") &&
+      html.includes("data-trucchi") &&
+      html.includes('"FAQPage"') && html.includes(`Come si impara la tabellina ${del}?`) &&
+      html.includes(`/giochi/tabelline/gioca?tabellina=${n}`)
+    ) giuste.push(n);
+  }
+  ok("tabelline: nove pagine con titolo, tabella giusta, trucchi, FAQ e link al gioco", giuste.length === 9, giuste.join(","));
+  const r = await fetch(`${BASE}/tabelline`, { redirect: "manual" });
+  ok("tabelline: /tabelline porta alla pagina del gioco", [301, 308].includes(r.status) && (r.headers.get("location") ?? "").endsWith("/giochi/tabelline"));
+  const mappa = await testo("/sitemap.xml");
+  ok("tabelline: le nove pagine sono nella sitemap", [2, 3, 4, 5, 6, 7, 8, 9, 10].every((n) => mappa.includes(`/tabelline/tabellina-${n === 8 ? "dell-8" : `del-${n}`}`)));
+}
+
 // 2-quater. Directory: gli indirizzi cambiati di categoria (content/directory-spostamenti.json)
 // reindirizzano in modo permanente a una pagina viva della sitemap, e non
 // sono più in sitemap loro stessi.

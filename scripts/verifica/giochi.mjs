@@ -430,6 +430,12 @@ ok("pizza delle frazioni: lo smemorato arriva alla festa, due tocchi insieme non
   await ctxP.close();
 }
 
+// Tabelline (30/11/2026, cantiere SEO 4): dalla pagina /tabelline/tabellina-del-7 il
+// gioco parte già sulla tabellina del 7, senza la schermata di scelta.
+await page.goto(`${BASE}/giochi/tabelline/gioca?tabellina=7`, { waitUntil: "networkidle" });
+const primaDel7 = await page.locator("[data-domanda]").first().getAttribute("data-domanda", { timeout: 8000 }).catch(() => null);
+ok("tabelline: ?tabellina=7 fa partire il gioco già sulla tabellina del 7", Boolean(primaDel7?.startsWith("7x")) && (await page.locator("[data-scelta-tabellina]").count()) === 0, primaDel7 ?? "");
+
 // Il catalogo dei giochi: il filtro per competenza restringe la griglia
 await page.goto(`${BASE}/giochi`, { waitUntil: "networkidle" });
 await page.waitForTimeout(400);

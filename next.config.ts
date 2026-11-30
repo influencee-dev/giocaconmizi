@@ -70,6 +70,9 @@ const nextConfig: NextConfig = {
         permanent: true,
       })),
       ...directory,
+      // /tabelline da solo non è una pagina: ci sono solo le tabelline una per una
+      // (/tabelline/tabellina-del-7). Tutte insieme stanno nella pagina del gioco.
+      { source: "/tabelline", destination: "/giochi/tabelline", permanent: true },
       // L'indirizzo corto scritto nell'immagine delle storie del test (26/11/2026):
       // si ricorda e si scrive a mano; porta al test con la campagna della storia.
       {
