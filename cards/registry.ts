@@ -29,6 +29,7 @@ const themes: [string, string, Gender, number, number, string[]][] = [
   ["mattoncini", "Mattoncini", "n", 3, 10, ["mattoncini", "costruzioni", "lego"]],
   ["halloween", "Halloween", "n", 3, 12, ["halloween", "zucca", "fantasmi", "pipistrelli", "dolcetto o scherzetto"]],
   ["natale", "Natale", "n", 1, 12, ["natale", "albero", "neve", "renne", "feste di dicembre"]],
+  ["capodanno", "Capodanno", "n", 1, 12, ["capodanno", "anno nuovo", "buon anno", "fuochi d'artificio", "mezzanotte"]],
   ["stelle-luna", "Stelle e luna", "n", 1, 3, ["stelle", "luna", "primo compleanno", "nanna"]],
 ];
 
@@ -54,6 +55,10 @@ export const phrasesPerTema: Record<string, string[]> = {
   natale: [
     "Un compleanno sotto l'albero: {nome} compie {eta} anni, vieni a festeggiare?",
     "Campanelline e cioccolata calda: festeggiamo i {eta} anni di {nome}!",
+  ],
+  capodanno: [
+    "Si saluta l'anno nuovo da {nome}: vieni anche tu?",
+    "Coriandoli, stelle filanti e aranciata: festa di Capodanno da {nome}!",
   ],
   unicorno: [
     "{nome} compie {eta} anni: una festa magica ti aspetta!",
@@ -173,6 +178,24 @@ export const auguriPerTema: Record<string, string[]> = {
     "Per {nome}: grazie di esserci, buone feste!",
     "Buone feste {nome}! Ci vediamo sotto l'albero.",
   ],
+  // Capodanno (1/12/2026): «auguri di buon anno» arriva a 165.000 ricerche a dicembre.
+  capodanno: [
+    "Buon anno {nome}! Che l'anno nuovo sia pieno di giochi e di sorrisi.",
+    "Tanti auguri di buon anno, {nome}!",
+    "{nome}, ti auguro un anno nuovo luminoso come i fuochi d'artificio.",
+    "Per {nome}: grazie per l'anno passato insieme. Buon anno!",
+    "Buon anno {nome}! Ci vediamo dopo le vacanze.",
+  ],
+};
+
+/**
+ * I temi di stagione: con questi sfondi il biglietto di auguri non è di
+ * compleanno. Cambiano il titolo sul biglietto e nel creatore, e i loro auguri
+ * restano fuori dalla pagina delle frasi di compleanno (hanno la loro pagina).
+ */
+export const TEMI_STAGIONALI: Record<string, { titoloAuguri: string; titoloCrea: string }> = {
+  natale: { titoloAuguri: "BUON NATALE", titoloCrea: "Crea il tuo biglietto di Natale" },
+  capodanno: { titoloAuguri: "BUON ANNO", titoloCrea: "Crea il tuo biglietto di buon anno" },
 };
 
 /**
@@ -284,6 +307,10 @@ export const graziePerTema: Record<string, string[]> = {
   natale: [
     "Grazie per il pensiero sotto l'albero! Con affetto, {nome}",
     "Grazie per aver festeggiato con me tra luci e biscotti! {nome}",
+  ],
+  capodanno: [
+    "Grazie per aver salutato l'anno nuovo con me! {nome}",
+    "Che bello cominciare l'anno insieme: grazie! {nome}",
   ],
   "stelle-luna": [
     "Grazie per aver festeggiato con noi {nome}!",

@@ -945,6 +945,20 @@
       "cosa_fare": "Già coperta."
     },
     {
+      "ricerca": "auguri di buon anno",
+      "volume": 18100,
+      "difficolta": 24,
+      "sezione": "natale",
+      "pagina": "/natale/auguri-di-buon-anno",
+      "stato": "fatto",
+      "misurata": "2026-12-01",
+      "nota": "Picco: 165.000 ricerche a dicembre, 60.500 a gennaio.",
+      "fatto": {
+        "data": "2026-12-01",
+        "come": "Pagina sua con frasi brevi per chi le riceve, FAQ e lo sfondo «Capodanno» nel creatore di biglietti."
+      }
+    },
+    {
       "ricerca": "bonus nido 2026",
       "volume": 60500,
       "difficolta": 24,

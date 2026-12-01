@@ -5,7 +5,7 @@ import { FaqVetrina, InBreve } from "@/components/vetrina";
 import { JsonLd, jsonLdBreadcrumb, jsonLdFaq } from "@/components/seo/JsonLd";
 import { auguriPerTema } from "@/cards/registry";
 import { linkAlTool } from "@/lib/biglietti/biglietti";
-import { PERCORSO_BIGLIETTI_NATALE, PERCORSO_LETTERINA, PERCORSO_NATALE } from "@/lib/natale/natale";
+import { PERCORSO_BIGLIETTI_NATALE, PERCORSO_BUON_ANNO, PERCORSO_LETTERINA, PERCORSO_NATALE } from "@/lib/natale/natale";
 
 export const metadata: Metadata = {
   title: "Auguri di Natale: biglietti con frasi pronte da stampare, gratis",
@@ -170,7 +170,11 @@ export default function BigliettiNatalePage() {
         <Link href={PERCORSO_LETTERINA} className="font-bold text-viola underline">
           la letterina a Babbo Natale
         </Link>
-        ? E per uscire:{" "}
+        ? E dopo Natale,{" "}
+        <Link href={PERCORSO_BUON_ANNO} className="font-bold text-viola underline">
+          gli auguri di buon anno
+        </Link>
+        . Per uscire:{" "}
         <Link href="/natale/eventi" className="font-bold text-viola underline">
           gli eventi di Natale per bambini nella tua città
         </Link>

@@ -162,6 +162,30 @@ await page.waitForTimeout(150);
 ok("…e tornando indietro lo sfondo di Natale è quello scelto",
   (await page.getByRole("button", { name: "Natale", exact: true }).getAttribute("aria-pressed")) === "true");
 
+// Capodanno (1/12/2026): lo sfondo di stagione, gemello del Natale. Il creatore
+// dice «di buon anno», il biglietto «BUON ANNO», le frasi pronte sono di buon
+// anno; la pagina /natale/auguri-di-buon-anno ha le frasi brevi, le FAQ e i link
+// al creatore; gli auguri di Capodanno restano fuori dalle frasi di compleanno.
+await page.goto(`${BASE}/biglietti/crea?tipo=auguri&tema=capodanno`, { waitUntil: "networkidle" });
+await page.waitForTimeout(400);
+await page.getByLabel("Nome", { exact: true }).fill("Nonna Rosa").catch(() => {});
+await page.waitForTimeout(300);
+const testoCapodanno = (await page.locator("main").textContent().catch(() => "")) ?? "";
+ok("capodanno: creatore «di buon anno», biglietto «BUON ANNO» e frasi di buon anno",
+  testoCapodanno.includes("Crea il tuo biglietto di buon anno") && testoCapodanno.includes("BUON ANNO") &&
+  (await page.locator("button:has-text('Tanti auguri di buon anno')").count()) > 0, testoCapodanno.slice(0, 120));
+{
+  const html = (await (await fetch(`${BASE}/natale/auguri-di-buon-anno`)).text()).replace(/&#x27;|&#39;/g, "'");
+  const scelte = (html.match(/data-scelta-buon-anno/g) ?? []).length;
+  ok("capodanno: pagina degli auguri di buon anno con frasi, FAQ e quattro biglietti",
+    /<title>Auguri di buon anno/.test(html) && html.includes("data-frasi-brevi") && html.includes('"FAQPage"') &&
+    scelte === 4 && html.includes("tema=capodanno") && !html.includes("{nome}"), `${scelte} biglietti`);
+  const auguri = await (await fetch(`${BASE}/biglietti/frasi-auguri-compleanno-bambini`)).text();
+  ok("capodanno: gli auguri di buon anno non finiscono tra le frasi di compleanno", !auguri.includes("Tanti auguri di buon anno"));
+  const hub = await (await fetch(`${BASE}/natale`)).text();
+  ok("capodanno: la pagina di Natale porta agli auguri di buon anno", hub.includes("/natale/auguri-di-buon-anno"));
+}
+
 // Il resto delle prove sull'invito, con tutto in una pagina
 await page.goto(`${BASE}/biglietti/crea`, { waitUntil: "networkidle" });
 await page.locator("[data-vedi-tutto]").tap();

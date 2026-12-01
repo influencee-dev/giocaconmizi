@@ -57,6 +57,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/natale": ["lib/natale/natale.ts", "lib/natale/eventi-natale.ts"],
     "/natale/letterina-babbo-natale": ["lib/natale/natale.ts", "components/natale/EditorLetterina.tsx"],
     "/natale/biglietti-di-natale": ["cards/registry.ts"],
+    "/natale/auguri-di-buon-anno": ["cards/registry.ts", "app/(public)/natale/auguri-di-buon-anno/page.tsx"],
     "/natale/eventi": ["lib/natale/eventi-natale.ts"],
     "/natale/disegni-da-colorare": ["lib/natale/disegni-natale.ts"],
     "/guide": [ultimaGuida],
@@ -100,6 +101,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/natale",
     "/natale/letterina-babbo-natale",
     "/natale/biglietti-di-natale",
+    "/natale/auguri-di-buon-anno",
     "/natale/eventi",
     "/natale/disegni-da-colorare",
   ];

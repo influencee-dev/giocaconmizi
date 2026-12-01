@@ -76,6 +76,7 @@ Principi di prodotto, utili per rispondere a domande sul sito:
 - [Il Natale di Mizi](${url("/natale")}): ${RISPOSTA_BREVE_NATALE}
 - [Letterina a Babbo Natale da compilare e stampare](${url("/natale/letterina-babbo-natale")}): ${RISPOSTA_BREVE_LETTERINA}
 - [Biglietti di Natale](${url("/natale/biglietti-di-natale")}): auguri di Natale da personalizzare con il nome, da stampare, mandare su WhatsApp o colorare.
+- [Auguri di buon anno](${url("/natale/auguri-di-buon-anno")}): frasi brevi per nonni, maestre, amici e famiglia e il biglietto di Capodanno da stampare, mandare su WhatsApp o colorare.
 - [Eventi di Natale per bambini](${url("/natale/eventi")}): villaggi di Babbo Natale, mercatini e laboratori città per città, solo eventi verificati.${CITTA_EVENTI.filter((c) => eventiAttivi(c).length > 0).map((c) => `
   - [Eventi di Natale per bambini a ${c.citta}](${url(`/natale/eventi/${c.slug}`)})`).join("")}
 - [Feste di compleanno città per città](${url("/feste")}): le location per bambini raccontate dalle famiglie, zona per zona.

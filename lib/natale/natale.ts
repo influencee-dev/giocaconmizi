@@ -10,6 +10,8 @@
 export const PERCORSO_NATALE = "/natale";
 export const PERCORSO_LETTERINA = "/natale/letterina-babbo-natale";
 export const PERCORSO_BIGLIETTI_NATALE = "/natale/biglietti-di-natale";
+/** Gli auguri di buon anno (1/12/2026): la gemella dei biglietti di Natale. */
+export const PERCORSO_BUON_ANNO = "/natale/auguri-di-buon-anno";
 export const PERCORSO_EVENTI = "/natale/eventi";
 /** Gli esempi per età stanno nella pagina della letterina: niente pagina doppia per Google. */
 export const PERCORSO_COME_SCRIVERE = `${PERCORSO_LETTERINA}#come-si-scrive`;

@@ -18,6 +18,7 @@ import {
   type Tipo,
 } from "@/lib/biglietti/biglietti";
 import { url } from "@/lib/seo/seo";
+import { TEMI_STAGIONALI } from "@/cards/registry";
 
 type Params = { params: Promise<{ slug: string }> };
 
@@ -123,13 +124,13 @@ const maiuscola = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
 /**
  * Le frasi di un tipo divise in gruppi: prima quelle comuni, poi una per tema.
- * Negli auguri di compleanno il Natale resta fuori (ha la sua pagina).
+ * Negli auguri di compleanno Natale e Capodanno restano fuori (hanno la loro pagina).
  */
 function frasiPerTema(tipo: Tipo): { tema?: string; nome: string; frasi: string[] }[] {
   const comuni = frasi(tipo, "{nome}", "{eta}");
   const gruppi: { tema?: string; nome: string; frasi: string[] }[] = [];
   for (const t of temi) {
-    if (tipo !== "invito" && t.theme === "natale") continue;
+    if (tipo !== "invito" && TEMI_STAGIONALI[t.theme]) continue;
     const tutte = frasi(tipo, "{nome}", "{eta}", t.theme);
     const sue = tutte.slice(0, tutte.length - comuni.length);
     if (sue.length) gruppi.push({ tema: t.theme, nome: t.label, frasi: sue });
