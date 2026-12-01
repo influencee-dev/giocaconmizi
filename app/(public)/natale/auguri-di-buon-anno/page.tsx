@@ -124,11 +124,13 @@ export default function AuguriBuonAnnoPage() {
         <h2 className="text-2xl font-extrabold text-notte sm:text-3xl">Le frasi pronte nel creatore</h2>
         <p className="mt-2 text-notte-tenue">Compaiono per prime quando scegli lo sfondo di Capodanno; le puoi sempre cambiare.</p>
         <ul className="mt-4 grid gap-2 sm:grid-cols-2">
-          {auguriPerTema.capodanno.map((f) => (
-            <li key={f} className="rounded-xl bg-crema px-4 py-3 text-notte">
-              {f.replace(/\{nome\}/g, "…")}
-            </li>
-          ))}
+          {auguriPerTema.capodanno
+            .map((f) => f.replace(/\{nome\}/g, "…"))
+            .map((f) => (
+              <li key={f} className="rounded-xl bg-crema px-4 py-3 text-notte">
+                {f}
+              </li>
+            ))}
         </ul>
       </section>
 

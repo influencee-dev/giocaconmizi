@@ -176,7 +176,8 @@ ok("capodanno: creatore «di buon anno», biglietto «BUON ANNO» e frasi di buo
   (await page.locator("button:has-text('Tanti auguri di buon anno')").count()) > 0, testoCapodanno.slice(0, 120));
 {
   const html = (await (await fetch(`${BASE}/natale/auguri-di-buon-anno`)).text()).replace(/&#x27;|&#39;/g, "'");
-  const scelte = (html.match(/data-scelta-buon-anno/g) ?? []).length;
+  // Solo l'attributo nell'HTML (data-…="…"): il nome compare anche nei dati di Next.
+  const scelte = (html.match(/data-scelta-buon-anno="/g) ?? []).length;
   ok("capodanno: pagina degli auguri di buon anno con frasi, FAQ e quattro biglietti",
     /<title>Auguri di buon anno/.test(html) && html.includes("data-frasi-brevi") && html.includes('"FAQPage"') &&
     scelte === 4 && html.includes("tema=capodanno") && !html.includes("{nome}"), `${scelte} biglietti`);
@@ -508,7 +509,7 @@ const byteBustaL = bustaPdfL ? readFileSync(await bustaPdfL.path()) : null;
 ok("busta: PDF A4", byteBustaL && byteBustaL.subarray(0, 5).toString() === "%PDF-");
 ok("letterina: il nome del bambino non è mai uscito dalla pagina", richiesteConNome.length === 0, richiesteConNome.join(", "));
 await page.goto(`${BASE}/natale`, { waitUntil: "networkidle" });
-ok("hub del Natale: otto schede (pixel art dal 24/11/2026, Colora il Natale dal 25/11, disegni da colorare dal 26/11), ognuna col suo disegno", (await page.locator("[data-scheda-natale] svg").count()) === 8);
+ok("hub del Natale: nove schede (pixel art dal 24/11/2026, Colora il Natale dal 25/11, disegni da colorare dal 26/11, auguri di buon anno dall'1/12), ognuna col suo disegno", (await page.locator("[data-scheda-natale] svg").count()) === 9);
 // Disegni di Natale da colorare (26/11/2026): dieci anteprime che si caricano,
 // dieci PDF e quello con tutti, che sono PDF veri.
 await page.goto(`${BASE}/natale/disegni-da-colorare`, { waitUntil: "networkidle" });
