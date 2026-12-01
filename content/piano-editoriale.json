@@ -1,7 +1,7 @@
 {
   "$schema": "Piano editoriale Giocamizi: un articolo al giorno. Regole in docs/routine-articoli.md; tipi in lib/piano-editoriale.ts.",
   "modalita": "pubblica-se-supera-i-controlli",
-  "aggiornato": "2026-11-30",
+  "aggiornato": "2026-12-01",
   "argomenti": [
     {
       "id": 1,
@@ -382,7 +382,7 @@
     },
     {
       "id": 27,
-      "slug": "brawl-stars-vs-fortnite-differenze-per-i-genitori",
+      "slug": "brawl-stars-vs-fortnite",
       "titolo": "Brawl Stars vs Fortnite: differenze per i genitori",
       "keyword": "Brawl Stars vs Fortnite",
       "keywordSecondarie": [],
