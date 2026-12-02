@@ -90,41 +90,54 @@ const GUIDE_BREVI: Guida[] = [
     titolo: "Come insegnare le tabelline senza lacrime",
     titoloBreve: "Le tabelline",
     descrizione:
-      "Il metodo passo-passo per imparare le tabelline a 7-9 anni: in che ordine studiarle, i trucchi che riducono lo sforzo del 75% e gli errori da evitare.",
+      "Il metodo passo passo per imparare le tabelline a 7-9 anni: in che ordine studiarle, perché delle 100 caselle ne restano da imparare 21, i trucchi per ogni numero e gli errori da evitare.",
     rispostaBreve:
-      "Le tabelline non si imparano tutte insieme e non si imparano recitandole: si parte da 2, 10 e 5, si usano i trucchi (il 9 con le mani, il 4 come doppio del 2) e ci si esercita 5 minuti al giorno con domande in ordine sparso, non in fila.",
+      "Le tabelline non si imparano tutte insieme e non si imparano recitandole: si parte da 2, 10 e 5, si scopre che 3×7 e 7×3 sono la stessa cosa (delle 100 caselle ne restano 21 davvero nuove) e ci si esercita 5 minuti al giorno con domande in ordine sparso, non in fila.",
     etaMin: 7,
     etaMax: 10,
-    minutiLettura: 6,
-    aggiornata: "2026-09-26",
+    minutiLettura: 7,
+    aggiornata: "2026-12-02",
     sezioni: [
       {
         titolo: "Perché recitarle in fila non funziona",
         paragrafi: [
           "Quasi tutti i bambini sanno dire la tabellina del 3 in fila: tre, sei, nove, dodici... Ma se chiedi \"tre per sette?\" a bruciapelo, ricominciano dall'inizio contando sulle dita. È normale: recitare in fila allena la memoria della filastrocca, non il recupero rapido del singolo fatto. A scuola e nella vita serve il secondo.",
-          "La regola d'oro quindi è: pochi minuti al giorno, domande in ordine sparso, tante volte. Cinque minuti ogni giorno battono un'ora nel weekend, sempre.",
+          "La regola d'oro quindi è: pochi minuti al giorno, domande in ordine sparso, tante volte. Cinque minuti ogni giorno funzionano meglio di un'ora nel weekend: la memoria si fissa ripetendo a distanza, non insistendo.",
+        ],
+      },
+      {
+        titolo: "Quante ne restano davvero: da 100 a 21",
+        paragrafi: [
+          "La tavola pitagorica, da 1×1 a 10×10, ha 100 caselle. Sembrano tante, ma la maggior parte si impara gratis. Le tabelline dell'1 e del 10 non vanno studiate: per 1 il numero resta uguale, per 10 si aggiunge uno zero. Restano 64 caselle.",
+          "Poi si scopre che 3×7 e 7×3 sono la stessa cosa: le 64 caselle diventano 36 fatti diversi. Tolti quelli con il 2 (il doppio) e con il 5 (finisce sempre per 0 o per 5), ne restano 21. Ditelo al bambino: \"te ne mancano 21, non cento\". Cambia tutto anche nella testa.",
         ],
       },
       {
         titolo: "L'ordine giusto (non è quello del libro)",
         paragrafi: [
-          "Partite da 1, 2 e 10: sono quasi gratis. Poi il 5 (finisce sempre per 0 o 5) e l'11 fino a 9. A questo punto arriva il momento magico: spiegate che 3×7 e 7×3 sono la stessa cosa. Metà del lavoro sparisce in un colpo solo.",
-          "Poi il 4 (è il doppio del 2), il 9 (ha il trucco delle mani e le cifre che sommano sempre 9), il 3 e il 6. Alla fine restano davvero difficili solo una manciata di fatti: 6×7, 6×8, 7×8. Ditelo al bambino: \"te ne mancano solo tre, non cento\". Cambia tutto anche nella testa.",
+          "Partite da 1, 2 e 10, che sono quasi gratis, poi il 5. A questo punto spiegate che il prodotto non cambia se si scambiano i numeri: 3×7 = 7×3. Ogni tabellina nuova, da lì in poi, è già fatta per metà.",
+          "Poi il 4 (è il doppio del 2), il 9 (ha il trucco delle mani), il 3 e il 6 (il doppio del 3). Per ultime le più dure: 7 e 8. Ma a quel punto, con quello che si sa già, della tabellina del 7 restano da imparare solo 7×7 e 7×8, e dell'8 soltanto 8×8.",
         ],
       },
       {
         titolo: "I trucchi che funzionano davvero",
         paragrafi: [
-          "Il 9 con le mani: dita aperte davanti a te, per 9×4 abbassa il quarto dito da sinistra. Le dita prima del dito abbassato sono le decine (3), quelle dopo le unità (6): 36. Funziona da 9×1 a 9×10 e ai bambini sembra una magia.",
-          "Il quadrato come ancora: 6×6=36 si impara in fretta perché \"suona bene\". Da lì, 6×7 è \"36 più 6\". Appoggiare i fatti difficili a quelli facili è esattamente come lavora la memoria.",
+          "Il 9 con le mani: dita aperte davanti a te, per 9×4 abbassa il quarto dito da sinistra. Le dita prima del dito abbassato sono le decine (3), quelle dopo le unità (6): 36. Funziona da 9×1 a 9×10, e ai bambini piace perché il risultato lo \"vedono\".",
+          "Appoggiarsi a quello che si sa: il 6 è \"5 volte più una volta\" (6×7 → 35 + 7 = 42), l'8 è \"10 volte meno 2 volte\" (8×7 → 70 − 14 = 56), il 9 è \"10 volte meno una volta\" (9×6 → 60 − 6 = 54). Anche i quadrati aiutano: chi sa 6×6 = 36 trova 6×7 come 36 + 6.",
           "E quando sbaglia, niente drammi: la risposta giusta detta subito, ripetuta dal bambino, e la stessa domanda rifatta dopo un paio di minuti. L'errore corretto subito e rivisto a breve è il modo più rapido di fissare un ricordo.",
         ],
       },
       {
         titolo: "Quanto tempo ci vuole",
         paragrafi: [
-          "Con 5 minuti al giorno, un bambino di seconda o terza arriva a rispondere sotto i 3 secondi su tutte le tabelline in 6-10 settimane. Non è una gara: c'è chi ci mette di più, e va benissimo. L'unico confronto utile è con se stesso la settimana prima.",
-          "Se dopo mesi i numeri restano un muro — inversioni frequenti, fatica sproporzionata, frustrazione grande — parlatene con l'insegnante: a volte dietro c'è una discalculia, e prima la si riconosce meglio è. Non è pigrizia e non è colpa di nessuno.",
+          "Non c'è un tempo uguale per tutti: c'è chi le fissa in qualche settimana e chi in qualche mese, e va benissimo. A scuola si iniziano in seconda e si consolidano in terza: le Indicazioni Nazionali per la scuola primaria chiedono di conoscerle con sicurezza fino a 10 entro la fine della classe terza. L'unico confronto utile è con se stesso la settimana prima.",
+          "Se dopo mesi i numeri restano un muro (inversioni frequenti, fatica sproporzionata, frustrazione grande), parlatene con l'insegnante: a volte dietro c'è una discalculia, e prima la si riconosce meglio è. Non è pigrizia e non è colpa di nessuno.",
+        ],
+      },
+      {
+        titolo: "Una tabellina alla volta",
+        paragrafi: [
+          "Su Giocamizi ogni tabellina, dal 2 al 10, ha la sua pagina: la tabella da leggere, i trucchi di quel numero e quante ne restano davvero da imparare. Da lì il gioco con Mizi parte già sulla tabellina scelta: 10 domande in ordine sparso, risposta tra 4, e dopo un errore Mizi dice il trucco. Senza timer e senza pubblicità.",
         ],
       },
     ],
@@ -132,25 +145,37 @@ const GUIDE_BREVI: Guida[] = [
       {
         domanda: "A che età si imparano le tabelline?",
         risposta:
-          "In Italia si iniziano in seconda elementare (7 anni) e si consolidano in terza. Prima dei 7 anni non ha senso forzarle: meglio contare, raggruppare e giocare con i numeri.",
+          "In Italia si iniziano in seconda elementare (7 anni) e si consolidano in terza: le Indicazioni Nazionali chiedono di conoscerle con sicurezza fino a 10 entro la fine della classe terza. Prima dei 7 anni non ha senso forzarle: meglio contare, raggruppare e giocare con i numeri.",
       },
       {
         domanda: "In che ordine conviene studiarle?",
         risposta:
-          "1, 2 e 10, poi 5 e 11; poi si scopre che 3×7 = 7×3 e il lavoro si dimezza. Seguono 4, 9 (col trucco delle mani), 3, 6 e per ultime le difficili: 6×7, 6×8, 7×8.",
+          "1, 2 e 10, poi il 5; poi si scopre che 3×7 = 7×3 e il lavoro si dimezza. Seguono 4 (doppio del 2), 9 (col trucco delle mani), 3 e 6 (doppio del 3), e per ultime 7 e 8, di cui restano pochi fatti nuovi.",
+      },
+      {
+        domanda: "Quante tabelline bisogna imparare davvero?",
+        risposta:
+          "Delle 100 caselle della tavola pitagorica ne restano 21 davvero nuove. Le tabelline dell'1 e del 10 sono immediate (restano 64 caselle), 3×7 e 7×3 sono lo stesso fatto (restano 36) e quelle con il 2 e il 5 si fanno con il doppio e con lo 0-5 (restano 21).",
       },
       {
         domanda: "Quanto esercizio serve ogni giorno?",
         risposta:
-          "Cinque minuti al giorno con domande in ordine sparso. Le sessioni brevi e frequenti battono le sessioni lunghe: la memoria si fissa ripetendo a distanza, non insistendo.",
+          "Cinque minuti al giorno con domande in ordine sparso. Le sessioni brevi e frequenti funzionano meglio di quelle lunghe: la memoria si fissa ripetendo a distanza, non insistendo.",
       },
       {
         domanda: "Mio figlio le sa in fila ma non a caso: è normale?",
         risposta:
-          "Sì, ed è il segnale che ha memorizzato la filastrocca, non i singoli fatti. Si risolve esercitandosi solo con domande sparse: all'inizio sembrerà tornare indietro, in un paio di settimane il recupero diventa diretto.",
+          "Sì, ed è il segnale che ha memorizzato la filastrocca, non i singoli fatti. Si risolve esercitandosi solo con domande sparse: all'inizio sembrerà tornare indietro, poi il recupero diventa diretto.",
       },
     ],
-    giochi: ["tabelline", "addizioni-entro-20", "conta-fino-a-10"],
+    giochi: ["tabelline", "pizza-delle-frazioni", "piu-e-meno"],
+    strumenti: [
+      { testo: "Tabellina del 7", href: "/tabelline/tabellina-del-7", nota: "La più temuta: la tabella, i trucchi e le quattro che restano da imparare." },
+      { testo: "Tabellina dell'8", href: "/tabelline/tabellina-dell-8", nota: "Il doppio del doppio del doppio, e «10 volte meno 2 volte»." },
+      { testo: "Tabellina del 6", href: "/tabelline/tabellina-del-6", nota: "Il doppio del 3 e il trucco dei numeri pari." },
+      { testo: "Tabellina del 9", href: "/tabelline/tabellina-del-9", nota: "Il trucco delle mani spiegato passo passo." },
+      { testo: "Il gioco delle tabelline", href: "/giochi/tabelline", nota: "Si sceglie la tabellina, oppure tutte insieme: 10 domande in ordine sparso." },
+    ],
     foto: {
       scena:
         "Tavolo della cucina al pomeriggio. Una bambina di circa 8 anni ripete le tabelline battendo il ritmo con le mani, sorridente; la mamma seduta accanto batte le mani con lei. Sul tavolo un quaderno a quadretti senza numeri leggibili e una ciotola di bottoni colorati. Mizi è seduta vicino ai bottoni, con un'ala alzata come se tenesse il tempo.",

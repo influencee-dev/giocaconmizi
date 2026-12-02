@@ -289,6 +289,20 @@ ok(
   ok("guida della festa: niente «bimbo» e il nome giusto del sito", !/\bbimb[oi]\b/i.test(html.split("<main")[1] ?? html) && !html.includes("Gioca con Mizi gli inviti"));
 }
 
+// La guida delle tabelline (rivista il 2/12/2026) porta alle pagine di ogni
+// tabellina e al gioco, e i suoi conti (100 → 64 → 36 → 21) sono veri.
+{
+  const html = await testo("/guide/tabelline-senza-lacrime");
+  const riquadro = html.split("data-strumenti-guida")[1]?.split("</section>")[0] ?? "";
+  const attesi = ["/tabelline/tabellina-del-7", "/tabelline/tabellina-dell-8", "/tabelline/tabellina-del-6", "/tabelline/tabellina-del-9", "/giochi/tabelline"];
+  const mancano = attesi.filter((h) => !riquadro.includes(`href="${h}"`));
+  const r = [...Array(8)].flatMap((_, i) => [...Array(8)].map((__, j) => [i + 2, j + 2]));
+  const diversi = r.filter(([a, b]) => a <= b);
+  const nuovi = diversi.filter(([a, b]) => ![a, b].includes(2) && ![a, b].includes(5));
+  ok("guida delle tabelline: porta alle pagine delle tabelline e al gioco", riquadro.length > 0 && mancano.length === 0, `mancano: ${mancano.join(", ")}`);
+  ok("guida delle tabelline: i conti 64, 36 e 21 sono giusti e scritti", r.length === 64 && diversi.length === 36 && nuovi.length === 21 && /ne restano 21/.test(html) && !/magic/i.test(html.split("<main")[1] ?? ""));
+}
+
 // 3-bis. I dati strutturati di ogni pagina (dal 04/11/2026, scripts/verifica/jsonld.mjs):
 // JSON leggibile, tipi schema.org veri, FAQ complete e VISIBILI nella pagina,
 // una sola FAQPage, briciole dalla Home con indirizzi sul dominio, Article
