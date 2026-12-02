@@ -1,7 +1,7 @@
 {
   "$schema": "Piano editoriale Giocamizi: un articolo al giorno. Regole in docs/routine-articoli.md; tipi in lib/piano-editoriale.ts.",
   "modalita": "pubblica-se-supera-i-controlli",
-  "aggiornato": "2026-12-01",
+  "aggiornato": "2026-12-02",
   "argomenti": [
     {
       "id": 1,
@@ -405,7 +405,7 @@
     },
     {
       "id": 4,
-      "slug": "fortnite-cosa-devono-sapere-i-genitori",
+      "slug": "fortnite-per-bambini",
       "titolo": "Fortnite: cosa devono sapere i genitori",
       "keyword": "Fortnite per bambini",
       "keywordSecondarie": [],
