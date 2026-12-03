@@ -1,7 +1,7 @@
 {
   "$schema": "Piano editoriale Giocamizi: un articolo al giorno. Regole in docs/routine-articoli.md; tipi in lib/piano-editoriale.ts.",
   "modalita": "pubblica-se-supera-i-controlli",
-  "aggiornato": "2026-12-02",
+  "aggiornato": "2026-12-03",
   "argomenti": [
     {
       "id": 1,
@@ -427,7 +427,7 @@
     },
     {
       "id": 66,
-      "slug": "dobble-regole-eta-e-benefici-del-gioco",
+      "slug": "dobble-regole-eta",
       "titolo": "Dobble: regole, età e benefici del gioco",
       "keyword": "Dobble bambini",
       "keywordSecondarie": [],
