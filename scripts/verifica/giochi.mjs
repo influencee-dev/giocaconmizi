@@ -1269,6 +1269,69 @@ ok("og:image di una città", await ogServita("/feste/milano"));
   await ctxM.close();
 }
 
+// Addizioni entro 20 (3/12/2026, skill game-designer-mizi): otto addizioni
+// tutte diverse che salgono a gradini, sempre quattro risposte, l'errore vero
+// di chi dimentica il 10, dopo un errore i pesci o la strada per il 10 (mai il
+// risultato), i pesci da contare per i più piccoli e «Ancora» con addizioni nuove.
+{
+  const ctxA = await b.newContext({ viewport: { width: 320, height: 568 }, isMobile: true, hasTouch: true });
+  await ctxA.addInitScript(() => { window.__voceMizi = []; try { localStorage.setItem("mizi.form-proposto-2", "1"); } catch {} });
+  const pa = await ctxA.newPage();
+  let erroriA = 0;
+  pa.on("pageerror", () => erroriA++);
+  const campoA = pa.locator("[data-scelta-multipla]");
+  const ordine = ["pesci", "entro10", "senza-cambio", "cambio"];
+  /** Una partita intera; `sbadato` = a ogni addizione prima una risposta sbagliata. */
+  const partitaA = async (sbadato) => {
+    await campoA.waitFor({ timeout: 10000 });
+    const totali = Number(await campoA.getAttribute("data-round-totali"));
+    const viste = [];
+    for (let r = 1; r <= totali; r++) {
+      await pa.waitForFunction((n) => { const e = document.querySelector("[data-scelta-multipla]"); return e?.getAttribute("data-round") === String(n) && e.getAttribute("data-partita") === "gioca"; }, r, { timeout: 8000 }).catch(() => {});
+      const [x, y] = ((await pa.locator("[data-domanda]").getAttribute("data-domanda")) ?? "0+0").split("+").map(Number);
+      const gradino = await pa.locator("[data-domanda]").getAttribute("data-gradino");
+      const opzioni = (await pa.locator("[data-opzione]").evaluateAll((e) => e.map((o) => o.textContent.trim()))).map(Number);
+      const pesci = await pa.locator("[data-pesci]").count();
+      let aiuto = null;
+      let sborda = false;
+      if (sbadato) {
+        await pa.locator(`[data-opzione][data-stato=libera]:not([aria-label="Numero ${x + y}"])`).first().tap();
+        await pa.waitForTimeout(250);
+        aiuto = gradino === "pesci" ? "" : ((await pa.locator("[data-aiuto-visivo]").textContent({ timeout: 3000 }).catch(() => null)) ?? null);
+        sborda = await pa.evaluate(() => document.documentElement.scrollWidth > document.documentElement.clientWidth + 1);
+      }
+      viste.push({ x, y, gradino, opzioni, pesci, aiuto, sborda });
+      await pa.locator(`[data-opzione][aria-label="Numero ${x + y}"]`).tap();
+    }
+    const festa = await pa.locator("[data-festa]").waitFor({ timeout: 8000 }).then(() => true, () => false);
+    return { totali, viste, festa };
+  };
+
+  await pa.goto(`${BASE}/giochi/addizioni-entro-20/gioca?eta=8`, { waitUntil: "networkidle" });
+  const otto = await partitaA(true);
+  const chiavi = new Set(otto.viste.map((d) => `${Math.min(d.x, d.y)}+${Math.max(d.x, d.y)}`));
+  ok("addizioni: otto addizioni tutte diverse, a gradini dalla più facile", otto.totali === 8 && chiavi.size === 8 && otto.viste.every((d, i) => i === 0 || ordine.indexOf(d.gradino) >= ordine.indexOf(otto.viste[i - 1].gradino)), otto.viste.map((d) => `${d.x}+${d.y}`).join(" "));
+  ok("addizioni: a 8 anni si passa la decina (8 + 5) e c'è l'errore di chi dimentica il 10", otto.viste.filter((d) => d.gradino === "cambio").length >= 3 && otto.viste.filter((d) => d.gradino === "cambio").every((d) => d.x + d.y > 10 && d.opzioni.includes(d.x + d.y - 10)));
+  ok("addizioni: sempre quattro risposte diverse fra 0 e 20, con quella giusta", otto.viste.every((d) => d.opzioni.length === 4 && new Set(d.opzioni).size === 4 && d.opzioni.includes(d.x + d.y) && d.opzioni.every((n) => n >= 0 && n <= 20)));
+  const conAiuto = otto.viste.filter((d) => d.gradino !== "pesci");
+  ok("addizioni: dopo un errore compare l'aiuto da guardare, senza il risultato", conAiuto.length > 0 && conAiuto.every((d) => d.aiuto !== null && !new RegExp(`\\b${d.x + d.y}\\b`).test(d.aiuto)), conAiuto.map((d) => `${d.x}+${d.y}: ${d.aiuto}`).join(" | "));
+  ok("addizioni: a 320 px l'aiuto non fa sbordare la pagina", otto.viste.every((d) => !d.sborda));
+  const dettoA = (await pa.evaluate(() => window.__voceMizi ?? [])).map((v) => v.testo);
+  ok("addizioni: Mizi legge le addizioni del copione", otto.viste.every((d) => dettoA.includes(`Quanto fa ${d.x} più ${d.y}?`)));
+  ok("addizioni: sbagliando a ogni addizione si arriva alla festa, senza errori JS", otto.festa && erroriA === 0);
+
+  // «Ancora» ripesca: la partita dopo non è la stessa.
+  await pa.locator("[data-festa] [data-ancora]").tap();
+  const dopo = await partitaA(false);
+  ok("addizioni: «Ancora» pesca addizioni nuove", dopo.festa && dopo.viste.map((d) => `${d.x}+${d.y}`).join() !== otto.viste.map((d) => `${d.x}+${d.y}`).join());
+
+  // A 6 anni: i pesci da contare nelle prime tre e niente decina da passare.
+  await pa.goto(`${BASE}/giochi/addizioni-entro-20/gioca?eta=6`, { waitUntil: "networkidle" });
+  const sei = await partitaA(false);
+  ok("addizioni a 6 anni: i pesci da contare nelle prime tre, nessuna decina da passare", sei.viste.slice(0, 3).every((d) => d.gradino === "pesci" && d.pesci === 1) && sei.viste.every((d) => d.gradino !== "cambio"), sei.viste.map((d) => `${d.x}+${d.y}:${d.gradino}`).join(" "));
+  await ctxA.close();
+}
+
 // Gli undici giochi della seconda elementare (22/11/2026): ognuno gioca da solo
 // fino alla festa. Tutto quello che Mizi dice è registrato (non le sillabe e i
 // numeri toccati, che restano alla sintesi), i disegni di public/figure si
