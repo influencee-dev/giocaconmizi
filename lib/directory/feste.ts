@@ -101,6 +101,16 @@
 // (solida Funnyland, via Bottego 80, compleanni 2026: si apre col secondo locale).
 // Scartata come scheda il 30/11: la Galleria Comunale d'Arte di Cagliari (laboratori
 // per famiglie senza data sul sito).
+// Il 4/12/2026, nessuna città nuova: Civitanova Marche, San Donà di Piave e Lissone
+// hanno ancora un solo posto solido (Disco Bowling, Fantasypark e Funnyland, tutti
+// con segnali 2026). Da riprovare: Clion Kids Lab (Porto Potenza Picena) e Candy
+// Park (Porto Sant'Elpidio) senza anno sul sito; La Fattoria di Zia Ale (San Donà)
+// e PlayCity Lissone senza date 2026. Posti nuovi nelle città grandi con poche
+// schede; scartati: sale feste di Brescia, Parma, Prato, Perugia, Reggio Calabria e
+// Cagliari trovate solo su elenchi; Livorno (Goldoni senza rassegna famiglie,
+// Brigata senza anno; di riserva la ludoteca comunale La Ruzzeria); Ragusa
+// (Soffiasogno: anno solo dedotto); Catanzaro, Altamura e Vigevano senza date 2026
+// sui siti propri. Di riserva: Teatro delle Briciole a Parma, Centro Pecci a Prato.
 // Il 3/12/2026, nessuna città nuova. Provate e scartate: Alghero (Poco Loco, Le
 // Ninfe e L'Aquilone hanno un sito ma nessun segnale 2026: da riprovare); Avezzano
 // (Many'S fermo al 2022, Happy Smile solo Facebook); Vasto (Bowling Elefante Rosa
@@ -1308,7 +1318,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "brescia",
     citta: "Brescia",
-    aggiornata: "2026-10-24",
+    aggiornata: "2026-12-04",
     rispostaBreve:
       "A Brescia la festa di compleanno per bambini si fa in ludoteca o in una sala affittata: in centro c'\u00e8 perfino il parco scientifico con la sala da 100 \u20ac per la mezza giornata (animazione esclusa, fino a una trentina di bambini), e per i pi\u00f9 grandi il lasergame da 17 \u20ac a partecipante. In Valtrompia, a Concesio, la ludoteca col ristorante fa stare comodi anche i genitori.",
     intro:
@@ -1346,6 +1356,7 @@ export const CITTA_FESTE: CittaFeste[] = [
           "Parco giochi al coperto a San Zeno Naviglio, alle porte di Brescia, accanto al ristorante Cresta Alta. Dentro ci sono un playground con scivolo, reti e palline, una pista per macchinine e biciclette, un campo di calcetto, una casetta con torre per il gioco libero, un'area per i più piccoli con costruzioni giganti e i biliardini. Per i compleanni ha salette dedicate e feste tutto compreso con catering e torte; su richiesta trucca bimbi, palloncini e baby dance. Per i genitori c'è un angolo bar. Gli orari cambiano con la stagione: sono sul sito.",
         sito: "https://www.magomimu.it/",
       },
+      { nome: "Museo di Santa Giulia – famiglie", zona: "Brescia, centro storico (Museo di Santa Giulia)", tipo: "museo con laboratori per famiglie", descrizione: "La Fondazione Brescia Musei organizza laboratori per bambini e famiglie al Museo di Santa Giulia, nel centro storico di Brescia, e negli altri musei civici della città. Per le feste di Natale 2026 c'è il programma «Il Museo per il tuo Natale»: sabato 12 dicembre 2026 alle 15.30, per esempio, «Aspettando Santa Lucia» propone due laboratori in parallelo, uno per i bambini dai 3 ai 5 anni e uno dai 6 agli 11, a 8 euro per i bambini e 8 euro per gli adulti. Durante le vacanze c'è il Winter Camp «Avventure di Natale» per i 6-11 anni, dalle 8.30 alle 15.30: nel 2026 costa 50 euro per il 23 e 24 dicembre e 85 euro dal 28 al 31 dicembre, con sconti per il secondo figlio. Le attività si prenotano al Centro Unico Prenotazioni della Fondazione.", sito: "https://www.bresciamusei.com/", festa: false },
     ],
     faq: [
       {
@@ -1441,7 +1452,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "prato",
     citta: "Prato",
-    aggiornata: "2026-10-24",
+    aggiornata: "2026-12-04",
     rispostaBreve:
       "A Prato la festa di compleanno per bambini si fa nel grande parco al coperto dell'Omnia Center \u2014 oltre 1000 mq climatizzati e cinque salette, col prezzo della sala che include l'ingresso per 10 bambini \u2014 oppure in una sala in centro: ce n'\u00e8 una da 100 mq da 150 \u20ac per 5 ore e una associativa in autogestione con un contributo. Prenotate il weekend con anticipo.",
     intro:
@@ -1477,6 +1488,7 @@ export const CITTA_FESTE: CittaFeste[] = [
         descrizione:
           "Parco giochi con spazio gioco e ludoteca, cucina, bar e gelateria artigianale.",
       },
+      { nome: "Museo del Tessuto – laboratori", zona: "Prato, via Puccetti 3", tipo: "museo con laboratori per famiglie", descrizione: "Il Museo del Tessuto di Prato, in via Puccetti 3, propone laboratori per bambini con un adulto e campi durante le vacanze, prenotabili sullo shop online del museo. A dicembre 2026, legati alla mostra «Sneaker Revolution», ci sono «Sneaker Birichine», laboratorio di musica e movimento per i 3-6 anni sabato 12 dicembre dalle 16.30 alle 18.30, e «Impronta che lasci!», laboratorio di stampa per i 6-10 anni il 19 dicembre, a 10 euro per un bambino con un adulto. Dal 28 al 30 dicembre 2026 c'è il Campus Kids Art per i 7-10 anni, dalle 8.30 alle 16.30, a 80 euro per i tre giorni, pasti esclusi, con al massimo 20 bambini.", sito: "https://www.museodeltessuto.it/", festa: false },
     ],
     faq: [
       {
@@ -1504,7 +1516,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: 'reggio-calabria',
     citta: 'Reggio Calabria',
-    aggiornata: "2026-10-25",
+    aggiornata: "2026-12-04",
     rispostaBreve:
       'A Reggio Calabria la festa di compleanno per bambini si fa in una sala feste con gonfiabili e playground — ce ne sono in città e verso nord, fino a Catona — oppure in un locale col parco giochi dove i grandi mangiano e i bambini giocano. Molte sale propongono temi a scelta e il catering su richiesta: fatevi elencare per iscritto cosa è compreso.',
     intro:
@@ -1539,6 +1551,7 @@ export const CITTA_FESTE: CittaFeste[] = [
         descrizione:
           'Parco giochi e ludoteca che ospita le feste dei bambini e anche eventi per gli adulti.',
       },
+      { nome: "Planetario Pythagoras", zona: "Reggio Calabria, via Margherita Hack (ex Salita Zerbi)", tipo: "planetario", descrizione: "Planetario di Reggio Calabria in via Margherita Hack (ex Salita Zerbi), nel parco Mirella Carbone. Sotto la cupola propone spettacoli sul cielo, attività per le scuole e incontri di astronomia aperti a tutti. Il sito indica uno spettacolo della domenica pensato soprattutto per i bambini, «Un viaggio tra i miti delle costellazioni», solo su prenotazione; a spettacolo iniziato non si può più entrare. Nell'estate 2026 ha organizzato il programma «Stelle d'Estate 2026», con serate di osservazione del cielo all'aperto. Date e orari degli spettacoli vanno chiesti alla segreteria.", sito: "https://www.planetariumpythagoras.com/", festa: false },
     ],
     faq: [
       {
@@ -1566,7 +1579,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: 'modena',
     citta: 'Modena',
-    aggiornata: "2026-10-25",
+    aggiornata: "2026-12-04",
     rispostaBreve:
       "A Modena la festa di compleanno per bambini si fa nella grande ludoteca al coperto di Modena Est — 1.300 mq di gonfiabili e playground per i bambini fino a 10 anni — oppure in posti diversi dal solito: l'ippodromo ha una sala compleanni con gonfiabili e spazio all'aperto, e a Campogalliano il Museo della Bilancia organizza le feste per i bambini dai 6 ai 10 anni.",
     intro:
@@ -1603,6 +1616,7 @@ export const CITTA_FESTE: CittaFeste[] = [
         descrizione:
           'Ludoteca e baby parking per i bambini dai 3 ai 10 anni, che si può riservare per le feste a tema.',
       },
+      { nome: "Teatro Comunale – Musica su Misura", zona: "Modena, centro (corso Canalgrande 85)", tipo: "teatro per bambini", descrizione: "Il Teatro Comunale Pavarotti-Freni, il teatro dell'opera di Modena in corso Canalgrande, ha una rassegna per ragazzi e famiglie chiamata «Musica su Misura», con musica, teatro, opera e danza. La stagione 2026/2027 va dal 13 dicembre 2026 a maggio 2027 e ogni spettacolo ha un'età consigliata, per esempio dai 3 ai 7 anni per «Il più furbo» e dai 5 anni per «Pierino e il lupo». Si apre domenica 13 dicembre 2026 alle 17.30 con «I salvatori della mezzanotte», opera per bambini dai 7 anni, e si chiude domenica 16 maggio 2027 alle 17.30 con «Jack e il fagiolo magico», per i 7-12 anni; nei giorni dopo ci sono le repliche per le scuole. Per «I salvatori della mezzanotte» il biglietto costa 5 euro per i ragazzi (8 euro con l'itinerario didattico) e 15 euro intero per gli adulti. I biglietti si comprano in biglietteria o online.", sito: "https://www.teatrocomunalemodena.it/", festa: false },
     ],
     faq: [
       {
@@ -1630,7 +1644,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: 'parma',
     citta: 'Parma',
-    aggiornata: "2026-10-25",
+    aggiornata: "2026-12-04",
     rispostaBreve:
       'A Parma la festa di compleanno per bambini si fa nei parchi giochi al coperto — il più grande supera i 1.600 mq, con pacchetti tutto compreso o sale da noleggiare — o nelle ludoteche con playground e laboratori creativi, dove si può personalizzare il pacchetto. Ci sono anche sale più raccolte per le feste a tema: chiedete un preventivo scritto con tutto incluso.',
     intro:
@@ -1666,6 +1680,7 @@ export const CITTA_FESTE: CittaFeste[] = [
           "Gonfiabili, playground e feste di compleanno, con un'area dedicata ai bimbi da 0 a 3 anni.",
         instagram: 'https://www.instagram.com/magicomondoparma/',
       },
+      { nome: "Teatro Regio di Parma – Regio Young", zona: "Parma, centro (strada Garibaldi)", tipo: "teatro per bambini", descrizione: "Il Teatro Regio di Parma, il teatro d'opera della città in strada Garibaldi, ha una stagione per bambini e ragazzi chiamata Regio Young, con spettacoli musicali e d'opera e repliche per le famiglie e per le scuole. Nella stagione 2026/2027 c'è, tra gli altri, «Piccolo Orso e la montagna di ghiaccio», fiaba musicale sullo scioglimento dei ghiacciai per i 6-14 anni, con due repliche per le famiglie sabato 5 dicembre 2026 alle 15 e alle 18; a febbraio 2027 c'è «Opera meno 9», viaggio musicale per famiglie in attesa. Nel listino della stagione il biglietto di «Piccolo Orso» costa 10 euro intero e 8 euro ridotto fino a 15 anni. I biglietti per gli spettacoli famiglie sono in vendita dall'8 settembre 2026 in biglietteria e dal 9 settembre online.", sito: "https://teatroregioparma.it/", festa: false },
     ],
     faq: [
       {
@@ -1712,7 +1727,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "perugia",
     citta: "Perugia",
-    aggiornata: "2026-10-26",
+    aggiornata: "2026-12-04",
     rispostaBreve: "A Perugia la festa di compleanno per bambini si fa nei parchi giochi al coperto e nelle sale feste, come Partyland a Balanzano (330 mq, feste di quattro ore) o la sala a tema sport di FestePerugia (450 mq, dai 3 ai 12 anni); nella bella stagione c'è la Città della Domenica, con pacchetti compleanno all'aperto. Alcune sale lavorano a turni fissi e il weekend si riempie presto: bloccate la data qualche settimana prima e chiedete subito se pulizie, buffet e uso esclusivo sono inclusi.",
     intro: "Perugia è una città a misura di famiglia, con sale feste e parchi giochi al coperto sparsi tra i quartieri e le frazioni lungo la E45. Per i mesi caldi c'è poi la Città della Domenica, uno dei parchi divertimenti per famiglie più antichi d'Italia, aperto negli anni Cinquanta.",
     locali: [
@@ -1744,6 +1759,7 @@ export const CITTA_FESTE: CittaFeste[] = [
         descrizione: "Ludoteca di circa 200 mq per bambini da 0 a 12 anni, con pavimento antitrauma, che organizza compleanni e feste a tema. Le feste si fanno in esclusiva dal venerdì alla domenica, mentre negli altri giorni è aperta al pubblico con ludoteca, baby parking e aiuto compiti.",
         sito: "https://etoilebaby.it/",
       },
+      { nome: "Fontemaggiore – Teatro di Domenica", zona: "Perugia, San Sisto (Teatro Brecht, viale San Sisto 93)", tipo: "teatro per bambini", descrizione: "Fontemaggiore, centro di produzione teatrale di Perugia, cura la rassegna «Teatro di Domenica» per bambini e famiglie al Teatro Brecht, in viale San Sisto 93. Nella stagione 2026/2027 gli spettacoli della domenica iniziano alle 17: a dicembre 2026, per esempio, c'è «A Christmas Carol» (13 dicembre), recitato in inglese ma pensato per un pubblico di tutte le età. Nella stagione 2026/2027 il biglietto unico costa 7,50 euro in biglietteria, più 1 euro di prevendita se si compra online; nei giorni di spettacolo la biglietteria apre alle 16. Fontemaggiore organizza anche spettacoli al mattino per le scuole.", sito: "https://fontemaggiore.it/", festa: false },
     ],
     faq: [
       {
@@ -1842,7 +1858,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "cagliari",
     citta: "Cagliari",
-    aggiornata: "2026-11-30",
+    aggiornata: "2026-12-04",
     rispostaBreve: "A Cagliari la festa di compleanno per bambini si fa soprattutto nelle sale feste con playground e gonfiabili, in città e nell'hinterland: a Sestu c'è una sala di circa 200 mq con uno scivolo gonfiabile alto 6 metri, a Monserrato una sala di 160 mq con un giardino di 200 mq. Le sale lavorano spesso a turni pomeridiani: fissate la data con qualche settimana d'anticipo, soprattutto per il weekend.",
     intro: "Cagliari e i comuni vicini hanno diverse sale feste pensate per i più piccoli, con playground, gonfiabili e spazi per il buffet, e alcune hanno anche un giardino per le giornate di sole. Ecco qualche indirizzo da cui partire per organizzare una festa serena, dentro la città o a pochi minuti di strada.",
     locali: [
@@ -1850,6 +1866,7 @@ export const CITTA_FESTE: CittaFeste[] = [
       { nome: "Il Castello Incantato", zona: "Monserrato", tipo: "sala feste con playground", descrizione: "Sala feste per bambini in via Decio Mure 34 a Monserrato. Il locale di 160 mq ha zona buffet, trono per il festeggiato, playground con vasca di palline e zona discoteca. Fuori c'è un giardino di 200 mq con un grande castello gonfiabile e un tappeto elastico, una zona per i più piccoli e spazi per i genitori. Organizza compleanni e feste a tema con animatori, e l'evento si personalizza dall'animazione al buffet. La disponibilità della sala si chiede su WhatsApp.", sito: "https://ilcastelloincantatocagliari.it/" },
       { nome: "Happy", zona: "Sestu", tipo: "sala feste con playground", descrizione: "Sala feste di circa 200 mq con playground, salterello, piscina di palline e scivolo gonfiabile alto 6 metri. È attrezzata per il catering con due frigoriferi e un forno a microonde.", sito: "https://www.happysalafestesestu.com/" },
       { nome: "Teatro delle Saline", zona: "Cagliari, piazzetta Billy Sechi", tipo: "teatro per bambini", descrizione: "Teatro in piazzetta Billy Sechi 3-4, a Cagliari, gestito dalla compagnia Akròama, che da anni propone la rassegna domenicale Famiglie a Teatro. Nella primavera 2026 gli spettacoli erano la domenica alle 17, preceduti da un breve momento di racconto, con biglietti da 9,50 € intero e 7,50 € ridotto. Per l'autunno 2026 il sito ha pubblicato il programma da ottobre a dicembre: alle 17 un pre-spettacolo di circa 15 minuti, alle 17.30 lo spettacolo. Il teatro ospita anche le matinée di teatro ragazzi per le scuole.", sito: "https://www.teatrodellesaline.it/", festa: false },
+      { nome: "Museo Archeologico Nazionale di Cagliari", zona: "Cagliari, piazza Arsenale 1", tipo: "museo con laboratori per famiglie", descrizione: "Museo archeologico statale in piazza Arsenale 1 a Cagliari, parte dei Musei Nazionali di Cagliari. Nell'offerta educativa 2026 ci sono laboratori pensati per la scuola primaria e per le famiglie: in uno si scopre il mosaico di età romana e ogni partecipante realizza un piccolo mosaico su legno, in un altro si cercano i reperti del museo e si chiude con un cruciverba. Nel 2026 laboratori e visite guidate sono gratuiti su prenotazione, da chiedere per email. Nel museo c'è anche un Baby Pit Stop UNICEF, uno spazio tranquillo per allattare e cambiare i più piccoli.", sito: "https://museinazionalicagliari.cultura.gov.it/", festa: false },
     ],
     faq: [
       { domanda: "Meglio una sala in città o nell'hinterland?", risposta: "Dipende da dove abitano gli invitati: in città c'è per esempio Edoland, mentre a Monserrato e Sestu si trovano spazi ampi con playground e gonfiabili. Guardate soprattutto il parcheggio e i tempi di strada per le famiglie." },
@@ -2569,13 +2586,14 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "fiumicino",
     citta: "Fiumicino",
-    aggiornata: "2026-11-14",
+    aggiornata: "2026-12-04",
     rispostaBreve: "A Fiumicino la festa di compleanno per bambini si fa in campagna, all'agriturismo Casale Traiano lungo via Portuense, oppure al coperto in una pizzeria con area giochi interna come Buffalo Kids 2.0, in via Valderòa. Nella bella stagione c'è anche il Parco Avventura nella pineta di Fregene, con le feste divise per altezza dei bambini.",
     intro: "Nel comune di Fiumicino le feste per bambini si dividono tra la campagna dell'entroterra, le sale al chiuso in città e la pineta di Fregene. Qui trovate un agriturismo con gli animali, una pizzeria con gonfiabile e campetto e un parco avventura all'aperto.",
     locali: [
       { nome: "Casale Traiano", zona: "Fiumicino, lungo via Portuense", tipo: "agriturismo biologico in campagna, con animali e feste di compleanno", descrizione: "Agriturismo in un casale ottocentesco in via Portuense 2380, nella campagna di Fiumicino, con ristorante e pizzeria romana col forno a legna. Usa ingredienti biologici dei suoi orti e di produttori locali. Per i bambini ci sono la fattoria didattica, laboratori, giochi all'aperto e passeggiate con gli animali, oltre alle aree pic-nic. Le feste di compleanno si fanno nei giardini o nelle sale interne, con menu a buffet o serviti per tutte le età; il menu si personalizza. Prezzi e disponibilità si chiedono al casale.", sito: "https://www.casaletraiano.it/", },
       { nome: "Buffalo Kids 2.0", zona: "Fiumicino, via Valderòa", tipo: "pizzeria e braceria con gonfiabile, campetto e playground interni", descrizione: "Ristorante, braceria e pizzeria di cucina romana in via Valderòa 117 a Fiumicino, con un parco giochi interno per i bambini. In menu ci sono soprattutto carni alla brace, come fiorentina, tomahawk, arrosticini e tagliate, oltre alle pizze. Organizza feste di compleanno nei suoi spazi. È aperto dal martedì alla domenica dalle 19:30 alle 23, e da ottobre anche la domenica a pranzo. Per i dettagli della festa, giochi compresi, conviene telefonare.", sito: "https://buffalokids2.it/", },
       { nome: "Parco Avventura Fregene", zona: "Fregene, frazione di Fiumicino, nella pineta di via della Veneziana", tipo: "centro sportivo all'aperto: parco avventura nella pineta con feste di compleanno", descrizione: "Parco avventura nella pineta di Fregene, in via della Veneziana, con percorsi acrobatici divisi per altezza: Baby sotto i 115 cm, Junior da 115 a 139 cm e Adulti. Ci sono anche fattoria didattica, mini golf, go kart a pedali, area pic-nic e un'osteria. Per le feste si compone il pacchetto online: percorsi, una seconda attività come caccia al tesoro o laboratorio di bolle di sapone, buffet e, se si vuole, un istruttore dedicato. Serve un acconto. L'ingresso è libero; da novembre a febbraio apre sabato, domenica e festivi.", sito: "https://www.parcoavventurafregene.it/", },
+      { nome: "Museo delle Navi di Fiumicino", zona: "Fiumicino, via Alessandro Guidoni", tipo: "museo con attività per famiglie", descrizione: "Il Museo delle Navi, in via Alessandro Guidoni a Fiumicino, fa parte del Parco archeologico di Ostia antica e custodisce alcune delle navi romane ritrovate nell'area degli antichi porti: una barca da pesca e quattro piccole navi da carico. Nel museo si può vedere dal vivo il restauro della nave Fiumicino 2, dentro una teca trasparente. Nell'estate 2026, dal 6 giugno al 26 settembre (escluso agosto), il museo ha aperto il sabato sera dalle 19.30 alle 22.30 con la rassegna «Ostiensia»: rievocazioni storiche e attività per adulti e bambini, con biglietto di 6 euro e senza prenotazione. Il programma degli eventi è pubblicato mese per mese sul sito del Parco.", sito: "https://ostiaantica.cultura.gov.it/en/sites/museum-of-the-roman-ships-from-fiumicino/", festa: false },
     ],
     faq: [
       { domanda: "C'è un posto al coperto per una festa d'inverno a Fiumicino?", risposta: "Sì: Buffalo Kids 2.0 ha uno spazio giochi interno con gonfiabile, campetto e playground, riservato alla festa il pomeriggio. Il Parco Avventura di Fregene invece è all'aperto: va bene nella bella stagione." },
