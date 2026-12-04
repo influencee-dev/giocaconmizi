@@ -278,6 +278,25 @@ ok(
     `${coppie.length} coppie; sconosciute: ${[...new Set(sconosciute)].join(", ")}; mancanti: ${mancanti.slice(0, 4).join(" | ")}`);
 }
 
+// 3-sexies. I disegni da colorare da stampare (4/12/2026, cantiere 9): la pagina ha
+// i sei PDF del gioco (veri PDF), il PDF con tutti, il riquadro verso quelli di Natale,
+// è nella sitemap e ci portano il gioco «Colora con Mizi» e la pagina di Natale.
+{
+  const html = await testo("/disegni-da-colorare");
+  const pdf = [...html.matchAll(/href="(\/stampabili\/[a-z-]+\.pdf)"/g)].map((m) => m[1]);
+  const veri = await Promise.all(pdf.map(async (u) => { const r = await fetch(`${BASE}${u}`); const b = Buffer.from(await r.arrayBuffer()); return r.ok && b.subarray(0, 5).toString() === "%PDF-"; }));
+  const anteprime = [...html.matchAll(/src="(\/stampabili\/[a-z-]+\.webp)"/g)].map((m) => m[1]);
+  const viste = await Promise.all(anteprime.map(async (u) => (await fetch(`${BASE}${u}`)).ok));
+  ok("disegni da colorare: titolo, sei PDF veri più quello con tutti, sei anteprime",
+    /<title>Disegni da colorare da stampare/.test(html) && pdf.length === 7 && pdf.includes("/stampabili/tutti.pdf") && veri.every(Boolean) && anteprime.length === 6 && viste.every(Boolean) && html.includes('"FAQPage"'),
+    `${pdf.length} PDF (${veri.filter((v) => !v).length} rotti), ${anteprime.length} anteprime`);
+  const mappa = await (await fetch(`${BASE}/sitemap.xml`)).text();
+  const gioco = await testo("/giochi/colora-con-mizi");
+  const natale = await testo("/natale/disegni-da-colorare");
+  ok("disegni da colorare: nella sitemap, col riquadro di Natale, e ci portano il gioco e la pagina di Natale",
+    mappa.includes("/disegni-da-colorare</loc>") && html.includes('href="/natale/disegni-da-colorare"') && gioco.includes('href="/disegni-da-colorare"') && natale.includes('href="/disegni-da-colorare"'));
+}
+
 // 3-quinquies. Gli strumenti di una guida (dal 24/11/2026): la guida della festa
 // porta all'invito, al kit, ai posti per città e al biglietto di ringraziamento.
 {

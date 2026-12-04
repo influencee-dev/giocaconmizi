@@ -60,6 +60,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/natale/auguri-di-buon-anno": ["cards/registry.ts", "app/(public)/natale/auguri-di-buon-anno/page.tsx"],
     "/natale/eventi": ["lib/natale/eventi-natale.ts"],
     "/natale/disegni-da-colorare": ["lib/natale/disegni-natale.ts"],
+    "/disegni-da-colorare": ["lib/giochi/disegni-da-colorare.ts", "app/(public)/disegni-da-colorare/page.tsx"],
     "/guide": [ultimaGuida],
     "/feste": [ultimaCitta],
     "/metodo": ["content/hubs/metodo.md"],
@@ -104,6 +105,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/natale/auguri-di-buon-anno",
     "/natale/eventi",
     "/natale/disegni-da-colorare",
+    "/disegni-da-colorare",
   ];
 
   const competenze = [

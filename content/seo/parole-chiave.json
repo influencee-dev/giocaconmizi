@@ -532,9 +532,13 @@
       "volume": 40500,
       "difficolta": 15,
       "sezione": "giochi",
-      "pagina": null,
-      "stato": "manca",
-      "cosa_fare": "Mancano disegni stampabili: i disegni del gioco si possono offrire anche in PDF."
+      "pagina": "/disegni-da-colorare",
+      "stato": "fatto",
+      "cosa_fare": "Mancano disegni stampabili: i disegni del gioco si possono offrire anche in PDF.",
+      "fatto": {
+        "data": "2026-12-04",
+        "come": "pagina /disegni-da-colorare con i sei disegni di Colora con Mizi in PDF A4 (scripts/disegni-da-colorare.ts) e i dieci di Natale"
+      }
     },
     {
       "ricerca": "disegni da colorare di natale",

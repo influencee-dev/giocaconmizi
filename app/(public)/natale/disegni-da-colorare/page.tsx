@@ -84,6 +84,13 @@ export default function DisegniNatalePage() {
         >
           Colora dal telefono
         </Link>
+        <Link
+          href="/disegni-da-colorare"
+          className="inline-flex items-center justify-center rounded-2xl border-2 border-notte/15 px-6 py-4 text-lg font-extrabold text-notte"
+          data-altri-disegni
+        >
+          Altri disegni da colorare
+        </Link>
       </div>
 
       <ul className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5" data-disegni-natale>

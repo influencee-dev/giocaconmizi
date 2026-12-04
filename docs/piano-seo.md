@@ -22,7 +22,7 @@ Stati: **fatto** · **in corso** · **da fare** · **da decidere** (serve una ri
 | 6 | «Vicino a me» negli hub della directory | parco avventura vicino a me 5.400, ludoteca 4.400, parco acquatico 3.600… | fatto il 26/11/2026 |
 | 7 | Inviti e biglietti: le parole che mancano | inviti digitali 1.900, frasi per inviti 880, cosa scrivere 390 | fatto il 27/11/2026 |
 | 8 | Storie: «favole della buonanotte» | 12.100 + 720 | fatto il 27/11/2026 |
-| 9 | Stampabili veri (PDF) | disegni da colorare da stampare 40.500, puntini 880 | da fare |
+| 9 | Stampabili veri (PDF) | disegni da colorare da stampare 40.500, puntini 880 | in corso: /disegni-da-colorare il 4/12/2026 (i sei disegni di Colora con Mizi in PDF e i dieci di Natale); restano unisci i puntini e le foglie |
 | 10 | Autorità: bollino per i locali e link dalle scuole | tutte (autorità oggi 1/100) | da fare |
 | 11 | Search Console, Bing e IndexNow | tutte | in corso: IndexNow fatto il 29/11/2026; Search Console e Bing Webmaster da Giorgia |
 | 12 | Entità per le AI: chi c'è dietro Giocamizi | tutte le risposte AI | fatto il 29/11/2026 |
@@ -140,6 +140,11 @@ lettura (calcolati dalle storie, non scritti a mano).
 i disegni di `colora-con-mizi` in PDF A4 (disegni nostri), una pagina che li raccoglie.
 Poi unisci i puntini e le foglie. Lo script vecchio `scripts/export-pdf.ts` è stato tolto il 29/11/2026 (non era mai stato finito):
 si parte da lì o dalla stampa della pagina con Playwright, come la letterina.
+
+Fatto il 4/12/2026: pagina `/disegni-da-colorare` con i sei disegni di `colora-con-mizi` ridisegnati a
+contorni neri (`npx tsx scripts/disegni-da-colorare.ts` → `public/stampabili/`: anteprima WebP, PDF A4 per
+disegno e `tutti.pdf`) e un riquadro verso i dieci disegni di Natale; collegata dal gioco e dalla pagina
+dei disegni di Natale. Restano unisci i puntini e le foglie.
 
 ## 10. Autorità
 
