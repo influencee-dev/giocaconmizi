@@ -44,9 +44,9 @@
 // commerciale); Foligno (solida solo Sala Foligno, via Roma, che affitta le
 // sale; la ludoteca Neverland è a Trevi e ha pagine di due anni fa). A Gallarate
 // «La Baia dei Pirati» ha ancora il sito, ma una scheda la dà chiusa: non inserita.
-// Gallarate NON ha una pagina sua: La Tana di Ninì (viale Milano) è già nella
-// pagina di Busto Arsizio, e la Ludoteca Wonderland (via Piceni) è stata aggiunta
-// lì il 22/11/2026. Per aprire Gallarate serve un altro locale solido, non questi.
+// Gallarate NON ha una pagina sua: la Ludoteca Wonderland (via Piceni) è nella
+// pagina di Busto Arsizio dal 22/11/2026 (La Tana di Ninì, viale Milano, è stata
+// tolta il 5/12/2026: nessuna traccia online, content/directory-tolte.json). Per aprire Gallarate serve un altro locale solido, non questi.
 // Il 23/11/2026: Vittoria e Caltanissetta (nessun locale con un sito suo: solo
 // Facebook, Instagram o schede di elenchi; bowling e fattorie della zona sono a
 // San Cataldo e a Mazzarino); Afragola (col sito c'è solo Afragola Park, statale
@@ -1197,7 +1197,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "padova",
     citta: "Padova",
-    aggiornata: "2026-10-23",
+    aggiornata: "2026-12-05",
     rispostaBreve:
       "A Padova si festeggia in playroom in citt\u00e0 \u2014 con l'area giochi riservata e la sala buffet separata \u2014 ma il grosso delle feste si fa nella cintura: Legnaro, Albignasego, Maser\u00e0, Limena e Curtarolo hanno ludoteche e parchi con gonfiabili, sale fino a 50 invitati e perfino un castello a tema medievale. Molte strutture offrono anche catering e feste a domicilio: fatevi mettere tutto nel preventivo.",
     intro:
@@ -1234,13 +1234,6 @@ export const CITTA_FESTE: CittaFeste[] = [
         descrizione:
           "Ludoteca e parco giochi in via Volta 4 a Maserà di Padova, con gonfiabili e giochi per varie età e uno spazio bimbi 12-36 mesi al mattino. Le feste si fanno ogni pomeriggio dalle 16 alle 19, o il venerdì e sabato sera su prenotazione, in una sala climatizzata e addobbata con un tavolo riservato; d'estate c'è il parco esterno di 600 mq con piscina. Su richiesta ci sono animazione, baby dance, trucca bimbi, magia e palloncini. Il personale sorveglia i bambini e c'è un'area relax. C'è anche il baby sitting S.O.S. Tate.",
         sito: "https://www.allarrembaggio.com/",
-      },
-      {
-        nome: "Castello di Cavilot",
-        zona: "Limena",
-        tipo: "parco a tema medievale",
-        descrizione:
-          "Seicento metri quadri a tema medievale con castello gonfiabile e aree divise per fasce d'et\u00e0, dai 3 ai 10 anni.",
       },
     ],
     faq: [
@@ -1653,7 +1646,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: 'parma',
     citta: 'Parma',
-    aggiornata: "2026-12-04",
+    aggiornata: "2026-12-05",
     rispostaBreve:
       'A Parma la festa di compleanno per bambini si fa nei parchi giochi al coperto — il più grande supera i 1.600 mq, con pacchetti tutto compreso o sale da noleggiare — o nelle ludoteche con playground e laboratori creativi, dove si può personalizzare il pacchetto. Ci sono anche sale più raccolte per le feste a tema: chiedete un preventivo scritto con tutto incluso.',
     intro:
@@ -1673,13 +1666,6 @@ export const CITTA_FESTE: CittaFeste[] = [
         descrizione:
           'Pacchetti festa personalizzabili con playground, laboratori creativi e animazione; nel playground scivoli e una mini città per il gioco di ruolo.',
         sito: 'https://ludotecasofiland.it',
-      },
-      {
-        nome: 'La Bacchetta Magica',
-        zona: 'via Rubini',
-        tipo: 'sala feste e ludoteca',
-        descrizione:
-          'Sala per feste di compleanno e feste a tema, con baby parking e ludoteca.',
       },
       {
         nome: 'Magicomondo',
@@ -2442,18 +2428,17 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "busto-arsizio",
     citta: "Busto Arsizio",
-    aggiornata: "2026-11-30",
-    rispostaBreve: "A Busto Arsizio la festa di compleanno per bambini si può fare in fattoria da Erba Fina, in via Favana, tra animali, orto e laboratori, con un giardino e una serra al chiuso. A pochi chilometri, a Gallarate, c'è La Tana di Ninì, una ludoteca con laboratori creativi, uno spazio interno e il giardino. Prenotate con qualche settimana di anticipo, soprattutto per il fine settimana.",
+    aggiornata: "2026-12-05",
+    rispostaBreve: "A Busto Arsizio la festa di compleanno per bambini si può fare in fattoria da Erba Fina, in via Favana, tra animali, orto e laboratori, con un giardino e una serra al chiuso. A pochi chilometri, a Gallarate, c'è la Ludoteca Wonderland, con l'animazione per i compleanni. Prenotate con qualche settimana di anticipo, soprattutto per il fine settimana.",
     intro: "Intorno a Busto Arsizio le feste dei bambini si dividono fra la campagna, con gli animali e l'orto, e la ludoteca con i laboratori creativi. Conviene prenotare con anticipo per il fine settimana.",
     locali: [
       { nome: "Erba Fina", zona: "Busto Arsizio, via Favana", tipo: "fattoria didattica con spazi per feste", descrizione: "Fattoria didattica nata nel 2022 in via Favana, a Busto Arsizio, a qualche minuto dal centro: un bosco di robinie circonda i prati e piccoli animali vivono tra l'aia e l'orto. Le feste di compleanno per bambini possono avere laboratori creativi, esperienze con gli animali o nell'orto didattico, giochi sul prato e caccia al tesoro, guidati da operatori di fattoria didattica o da educatori. Per i ragazzi ci sono feste teen, come disco party o caccia al tesoro. D'estate propone le Settimane verdi.", sito: "https://www.erbafina.it", },
-      { nome: "La Tana di Ninì", zona: "Gallarate, viale Milano, a pochi chilometri da Busto Arsizio", tipo: "ludoteca con laboratori e giardino per feste", descrizione: "Una ludoteca con laboratori creativi per bambini da 12 mesi a 10 anni, con uno spazio interno e un ampio giardino. Per i compleanni ci sono più formule: solo l'affitto degli spazi, la festa con allestimento a tema e animazione, oppure una festa con un allestimento più ricco. Si possono chiedere anche laboratori privati per il compleanno; gli spazi accolgono circa 25-30 persone." },
       { nome: "Ludoteca Wonderland", zona: "Gallarate, via Piceni, a pochi chilometri da Busto Arsizio", tipo: "ludoteca con sala feste e animazione", sito: "http://www.ludotecawonderland.it/", descrizione: "Ludoteca di Gallarate che il sito chiama «centro di cultura ludica». Per i compleanni propone l'animazione con giochi di gruppo e musicali, un'accoglienza con truccabimbi, magia comica e paracadute, e un buffet di pasticceria artigianale dolce e salata con la torta; allergie e intolleranze si segnalano alla prenotazione. Per gli adulti c'è una sala separata. Le feste non si sovrappongono: ogni festa ha la sala in esclusiva. I prezzi non sono pubblicati: si chiede un preventivo." },
       { nome: "Biblioteca comunale G. B. Roggia", zona: "Busto Arsizio, via Marliani 7", tipo: "biblioteca con letture per bambini", descrizione: "La biblioteca comunale di Busto Arsizio, in via Paolo Camillo Marliani 7, è ad accesso libero e gratuito. Dal 18 al 22 novembre 2026, per la settimana dei diritti dell'infanzia, il Comune ha proposto letture animate nella Sala BiBA Kids, divise per età dai 4-5 ai 6-10 anni, a ingresso libero fino a esaurimento posti. A maggio 2026 la biblioteca ha seguito anche il festival del libro BA Book, che comprendeva laboratori per bambini.", sito: "https://www.comune.bustoarsizio.va.it/it/vivere/708894", festa: false },
     ],
     faq: [
-      { domanda: "C'è un posto al coperto per una festa d'inverno a Busto Arsizio?", risposta: "Sì: da Erba Fina c'è la Serra Urbana, uno spazio al chiuso pensato anche per le feste, e a Gallarate La Tana di Ninì ha uno spazio interno oltre al giardino. Chiedete quale spazio è libero nella vostra data." },
-      { domanda: "Fino a che età si può festeggiare?", risposta: "La Tana di Ninì propone laboratori per bambini da 12 mesi a 10 anni. Erba Fina organizza feste in fattoria anche per i ragazzi più grandi." },
+      { domanda: "C'è un posto al coperto per una festa d'inverno a Busto Arsizio?", risposta: "Sì: da Erba Fina c'è la Serra Urbana, uno spazio al chiuso pensato anche per le feste, e a Gallarate la Ludoteca Wonderland ha la sua sala feste. Chiedete quale spazio è libero nella vostra data." },
+      { domanda: "Fino a che età si può festeggiare?", risposta: "Erba Fina organizza feste in fattoria anche per i ragazzi più grandi. Per la Ludoteca Wonderland chiedete l'età consigliata quando prenotate." },
       { domanda: "Posso portare la torta?", risposta: "Le fonti non lo dicono in modo chiaro per nessuno dei due locali: chiedetelo quando prenotate." },
       { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
