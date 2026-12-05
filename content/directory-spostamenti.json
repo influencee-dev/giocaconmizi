@@ -290,6 +290,16 @@
           "a": "/feste/busto-arsizio"
         }
       ]
+    },
+    {
+      "data": "2026-12-05",
+      "motivo": "scheda tolta su richiesta del titolare (content/directory-tolte.json): va alla pagina della città",
+      "indirizzi": [
+        {
+          "da": "/sale-feste/trieste/stock-a-party",
+          "a": "/feste/trieste"
+        }
+      ]
     }
   ]
 }

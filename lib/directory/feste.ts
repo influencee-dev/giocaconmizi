@@ -1269,14 +1269,6 @@ export const CITTA_FESTE: CittaFeste[] = [
       "Trieste ha un suo modo di fare le feste: si affitta la sala \u2014 grande, media o parrocchiale \u2014 e ci si costruisce sopra la festa, con l'animazione scelta a parte. Ecco gli spazi di cui parlano le famiglie triestine.",
     locali: [
       {
-        nome: "Stock a Party",
-        zona: "via Lionello Stock",
-        tipo: "sala feste",
-        descrizione:
-          "Sala feste in via Lionello Stock, a Trieste, per compleanni dei bambini, feste private e incontri. Tema, decorazioni, menù e attività si scelgono insieme al locale; ci sono feste a tema, allestimenti con palloncini e un menù personalizzato. L'animazione, con giochi, magia, bolle di sapone e trucca bimbi, è affidata a un'agenzia partner, a cui va chiesto il preventivo per quella parte. La sala si prenota con il modulo sul sito o per telefono.",
-        sito: "https://www.stockaparty.it",
-      },
-      {
         nome: "Villa Rinascita (parrocchia San Marco)",
         zona: "via dei Modiano",
         tipo: "sala parrocchiale con esterno",
@@ -1298,7 +1290,7 @@ export const CITTA_FESTE: CittaFeste[] = [
       {
         domanda: "Dove si festeggia un compleanno per bambini a Trieste?",
         risposta:
-          "Quasi sempre in una sala affittata \u2014 via Lionello Stock, via Milano, la sala parrocchiale di via dei Modiano \u2014 oppure nella grande ludoteca di via Capodistria, che fa anche feste a domicilio.",
+          "Quasi sempre in una sala affittata \u2014 via Milano, la sala parrocchiale di via dei Modiano \u2014 oppure nella grande ludoteca di via Capodistria, che fa anche feste a domicilio.",
       },
       {
         domanda: "Qual \u00e8 l'opzione pi\u00f9 economica a Trieste?",
