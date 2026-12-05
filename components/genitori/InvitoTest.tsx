@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 import { FacciaMizi } from "@/games/_engine/arte";
 import { PERCORSO, PERCORSO_PUBBLICO } from "@/lib/famiglia/sotto-pressione";
 

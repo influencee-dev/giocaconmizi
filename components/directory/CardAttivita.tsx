@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 import type { DatiCard } from "@/lib/directory/directory";
 import { esperienza } from "@/lib/directory/esperienze";
 import { Illustrazione } from "./Illustrazione";

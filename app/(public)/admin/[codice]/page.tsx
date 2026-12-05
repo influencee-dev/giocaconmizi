@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 import { SCHEDE, percorsoScheda } from "@/lib/directory/directory";
 import { adminDati } from "@/lib/directory/directory-db";
 import { risorsaDaChiave } from "@/lib/risorse/risorse-educative";

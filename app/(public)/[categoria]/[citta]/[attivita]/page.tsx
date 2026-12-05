@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Condividi } from "@/components/ui/Condividi";
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 import { notFound } from "next/navigation";
 import { SCHEDE, datiCard, haListing, percorsoScheda, scheda, schedeDi } from "@/lib/directory/directory";
 import { chiaveScheda, conModifiche, pubblicate, type DatiModifica } from "@/lib/directory/directory-db";

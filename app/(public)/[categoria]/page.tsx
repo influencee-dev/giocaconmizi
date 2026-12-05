@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { titoloPagina } from "@/lib/seo/seo";
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 import { IconaLucide } from "@/components/directory/IconaLucide";
 import { notFound } from "next/navigation";
 import { CATEGORIE_ATTIVE, REGIONE, categoria, cittaDi, datiCard, haListing, percorsoScheda, schedeDi, vociRicerca } from "@/lib/directory/directory";

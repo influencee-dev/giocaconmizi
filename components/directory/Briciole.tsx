@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 import { PERCORSO_COME_RECLAMARE } from "@/lib/directory/reclamo";
 
 /** Il percorso visibile (Home › Ludoteche › Milano), gemello del JSON-LD. */

@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { parla, zittisci, type Lingua } from "@/lib/giochi/audio";
 import { suona } from "@/lib/giochi/suoni";

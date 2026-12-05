@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 import type { ReactNode } from "react";
 import { Freccia } from "@/components/vetrina/freccia";
 

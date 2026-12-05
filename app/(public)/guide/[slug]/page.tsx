@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Condividi } from "@/components/ui/Condividi";
 import { titoloPagina } from "@/lib/seo/seo";
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 import { fotoGuida } from "@/lib/foto/foto";
 import { SegnoAI } from "@/components/vetrina";
 import { notFound } from "next/navigation";

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { VideoMizi } from "@/components/tutorial/VideoMizi";
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 import { Contenitore, Faq, TitoloSezione } from "@/components/ui";
 import { Briciole, InBreve } from "@/components/directory/Briciole";
 import { JsonLd, jsonLdBreadcrumb, jsonLdFaq } from "@/components/seo/JsonLd";

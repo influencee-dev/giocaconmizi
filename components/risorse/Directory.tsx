@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 import { chiaveRisorsa, type Risorsa } from "@/lib/risorse/risorse-educative";
 import { percorsoCategoriaRisorse, type CategoriaRisorsa } from "@/lib/risorse/risorse-categorie";
 import { PERCORSO_COME_RECLAMARE } from "@/lib/directory/reclamo";

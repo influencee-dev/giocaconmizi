@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 import { Globe, MapPin } from "lucide-react";
 import { Illustrazione } from "@/components/directory/Illustrazione";
 import { LogoRisorsa } from "./CardRisorsa";

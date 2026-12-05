@@ -1,6 +1,6 @@
 import Image from "next/image";
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 import { Contenitore } from "@/components/ui";
 import { MiziIntero } from "@/components/illustrazioni";
 import { JsonLd, jsonLdFaq } from "@/components/seo/JsonLd";

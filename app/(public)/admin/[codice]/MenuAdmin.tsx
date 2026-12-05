@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 
 /** Il menu del pannello di Giorgia: cresce con le fasi di docs/piano-backoffice.md. */
 const VOCI = [

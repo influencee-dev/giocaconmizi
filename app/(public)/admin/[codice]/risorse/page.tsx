@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 import { adminDati, adminLoghi } from "@/lib/directory/directory-db";
 import { adminValido } from "@/lib/directory/admin";
 import { chiaveRisorsa, percorsoRisorsa, risorsaDaChiave } from "@/lib/risorse/risorse-educative";

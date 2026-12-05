@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 import { TITOLARE } from "@/lib/contenuti/legal";
 import { Contenitore } from "@/components/ui";
 

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 import { BookOpen, Gamepad2, LoaderCircle, MapPin, Search, Sparkles } from "lucide-react";
 
 type Risultato = { tipo: "posto" | "guida" | "gioco" | "storia"; titolo: string; url: string; dettaglio: string; perche: string };

@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 import { AVVISO_LINK, SEZIONI, chiaveRisorsa, dominio, iniziali, percorsoRisorsa, type Risorsa, type Sezione } from "@/lib/risorse/risorse-educative";
 
 /** La card di una risorsa nell'hub (e nell'anteprima del link personale). */

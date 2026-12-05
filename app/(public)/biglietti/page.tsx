@@ -1,7 +1,7 @@
 import { TestataPagina } from "@/components/vetrina";
 import { ScenaBiglietti } from "@/components/illustrazioni";
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 import { cardTypes } from "@/cards/registry";
 import { Biglietto } from "@/components/biglietti/Biglietto";
 import { Contenitore, Faq, TitoloSezione } from "@/components/ui";

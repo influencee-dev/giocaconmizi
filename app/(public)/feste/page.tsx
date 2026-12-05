@@ -1,7 +1,7 @@
 import { TestataPagina } from "@/components/vetrina";
 import { ScenaBiglietti } from "@/components/illustrazioni";
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 import { CITTA_FESTE, localiDaFesta } from "@/lib/directory/feste";
 import { CATEGORIE_ATTIVE, vociRicerca } from "@/lib/directory/directory";
 import { RicercaCosaDove } from "@/components/directory/RicercaCosaDove";

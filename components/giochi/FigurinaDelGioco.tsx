@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 import type { Skill } from "@/games/registry";
 import { FigurinaGioco } from "@/components/icone";
 import { useAlbum } from "@/lib/giochi/album";

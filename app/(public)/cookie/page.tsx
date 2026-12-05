@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 import { Contenitore } from "@/components/ui";
 import { FacciaMizi } from "@/games/_engine/arte";
 import { ScegliDiNuovo } from "@/components/legal/ScegliDiNuovo";

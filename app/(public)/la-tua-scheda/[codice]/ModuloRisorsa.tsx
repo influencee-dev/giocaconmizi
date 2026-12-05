@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 import { useActionState, useState, useTransition } from "react";
 import { rispondiRisorsa, type Esito } from "./azioni";
 

@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 import { useEffect, useId, useRef } from "react";
 import { IconaGioco } from "@/components/icone";
 import type { Skill } from "@/games/registry";

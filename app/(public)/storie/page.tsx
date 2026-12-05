@@ -2,7 +2,7 @@ import { TestataPagina } from "@/components/vetrina";
 import { ScenaStorie } from "@/components/illustrazioni";
 import type { Metadata } from "next";
 import { titoloPagina } from "@/lib/seo/seo";
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 import { tutteLeStorie } from "@/lib/contenuti/content";
 import { Contenitore, Griglia, TitoloSezione } from "@/components/ui";
 import { JsonLd, jsonLdBreadcrumb, jsonLdElenco } from "@/components/seo/JsonLd";

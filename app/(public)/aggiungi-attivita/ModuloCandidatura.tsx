@@ -1,7 +1,7 @@
 "use client";
 
 import { KeyRound, Plus, Search, X } from "lucide-react";
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 import { startTransition, useActionState, useEffect, useMemo, useRef, useState } from "react";
 import { proponi, type EsitoCandidatura } from "./azioni";
 

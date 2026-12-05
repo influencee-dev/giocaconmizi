@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 import { Icone, type NomeIcona } from "@/components/icone";
 
 /**

@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 import { MOTIVI } from "@/components/biglietti/motivi";
 import { PERCORSO_LETTERINA, PERCORSO_NATALE, inStagioneNatale } from "@/lib/natale/natale";
 

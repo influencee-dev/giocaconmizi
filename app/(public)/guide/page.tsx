@@ -1,7 +1,7 @@
 import { TestataPagina } from "@/components/vetrina";
 import { ScenaCompiti } from "@/components/illustrazioni";
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 import { InvitoTest } from "@/components/genitori/InvitoTest";
 import { guideInOrdine } from "@/lib/contenuti/guide";
 import { fotoGuidaPiccola } from "@/lib/foto/foto";

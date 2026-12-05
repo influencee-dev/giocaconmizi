@@ -5,7 +5,7 @@ import { Download, Share, SquarePlus, X } from "lucide-react";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { consensoStatistiche } from "@/components/legal/analytics";
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 
 /**
  * La barretta «Scarica Giocamizi sul tuo telefono»: fissa in basso, SOLO sul

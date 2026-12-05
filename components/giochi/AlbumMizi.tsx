@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 import { useMemo } from "react";
 import { FigurinaGioco } from "@/components/icone";
 import { FacciaMizi } from "@/games/_engine/arte";

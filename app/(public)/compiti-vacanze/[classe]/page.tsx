@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 import { notFound } from "next/navigation";
 import { games, type Skill } from "@/games/registry";
 import { CardGioco, Contenitore, Faq, Griglia, TitoloSezione } from "@/components/ui";

@@ -2,7 +2,7 @@ import { RiquadroNatale } from "@/components/natale/RiquadroNatale";
 import { existsSync } from "node:fs";
 import { join } from "node:path";
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 import type { Metadata } from "next";
 import { games } from "@/games/registry";
 import { giochiRecenti } from "@/lib/giochi/novita";

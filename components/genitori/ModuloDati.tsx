@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 import { useState } from "react";
 import { PERCORSO } from "@/lib/famiglia/sotto-pressione";
 

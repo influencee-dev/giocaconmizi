@@ -1,7 +1,7 @@
 "use client";
 
 import { BookOpen, Gift, PartyPopper, Sparkles } from "lucide-react";
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 import { IconaGioco } from "@/components/icone";
 import { CaroselloGiochi, type GiocoCarosello } from "@/components/app/CaroselloGiochi";
 import type { Skill } from "@/games/registry";

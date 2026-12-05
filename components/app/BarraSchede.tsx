@@ -1,7 +1,7 @@
 "use client";
 
 import { BookOpen, Gamepad2, House, PartyPopper, UserRound, type LucideIcon } from "lucide-react";
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 

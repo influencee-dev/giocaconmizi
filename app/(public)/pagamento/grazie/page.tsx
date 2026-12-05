@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 import { CircleCheck, CircleAlert } from "lucide-react";
 import { Contenitore } from "@/components/ui";
 import { confermaDaRitorno, inServerDiProva } from "@/lib/pagamenti/stripe";

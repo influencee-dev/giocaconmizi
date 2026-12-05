@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Condividi } from "@/components/ui/Condividi";
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 import { notFound } from "next/navigation";
 import { games } from "@/games/registry";
 import { testoGioco } from "@/lib/contenuti/content";

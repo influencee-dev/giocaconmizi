@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 import { GIOCHI_PER_COCCARDA, fattiOggi, useAlbum } from "@/lib/giochi/album";
 
 /** La fascia in testa al catalogo dei giochi: l'album di Mizi a colpo d'occhio. */

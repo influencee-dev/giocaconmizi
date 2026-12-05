@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 import { CtaAttivita } from "@/components/directory/Briciole";
 import { notFound } from "next/navigation";
 import { CITTA_FESTE, cittaFeste, localiDaFesta } from "@/lib/directory/feste";

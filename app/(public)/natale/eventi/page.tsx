@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 import { Contenitore } from "@/components/ui";
 import { InBreve } from "@/components/vetrina";
 import { JsonLd, jsonLdBreadcrumb } from "@/components/seo/JsonLd";

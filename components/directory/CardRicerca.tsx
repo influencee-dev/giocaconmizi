@@ -1,6 +1,6 @@
 import { MapPin } from "lucide-react";
 import { IconaLucide } from "./IconaLucide";
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 import type { DatiCard } from "@/lib/directory/directory";
 import { esperienza, type IdEsperienza } from "@/lib/directory/esperienze";
 import { Illustrazione } from "./Illustrazione";

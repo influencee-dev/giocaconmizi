@@ -1,6 +1,6 @@
 import { TestataPagina } from "@/components/vetrina";
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 import { InvitoTest } from "@/components/genitori/InvitoTest";
 import { Contenitore, TitoloSezione } from "@/components/ui";
 import { FacciaMizi } from "@/games/_engine/arte";

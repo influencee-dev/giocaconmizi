@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 import type { ReactNode } from "react";
 import { fotoSito, type CodiceFoto } from "@/lib/foto/foto";
 import { MiziIntero } from "@/components/illustrazioni";

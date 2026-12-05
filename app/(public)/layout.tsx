@@ -1,6 +1,6 @@
 import { inStagioneNatale } from "@/lib/natale/natale";
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/ui/Collegamento";
 import { JsonLd, jsonLdSito } from "@/components/seo/JsonLd";
 import { FasciaNewsletter } from "@/components/form/FasciaNewsletter";
 import { Piede } from "@/components/vetrina/Piede";
