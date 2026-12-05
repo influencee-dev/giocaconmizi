@@ -252,7 +252,8 @@ export const CATEGORIE: Categoria[] = [
     ],
     schema: "NGO",
     icona: "tavolozza",
-    regola: /associazion|laboratori|centro per bambini|\basd\b/i,
+    // Le biblioteche (5/12/2026): letture e laboratori per bambini, non sale feste.
+    regola: /associazion|laboratori|bibliotec|centro per bambini|\basd\b/i,
   },
   {
     slug: "animatori-per-feste",

@@ -297,6 +297,19 @@ ok(
     mappa.includes("/disegni-da-colorare</loc>") && html.includes('href="/natale/disegni-da-colorare"') && gioco.includes('href="/disegni-da-colorare"') && natale.includes('href="/disegni-da-colorare"'));
 }
 
+// Le biblioteche non finiscono tra le sale feste (5/12/2026): non fanno feste, e la
+// categoria di riserva «sale feste» le prendeva tutte. I loro indirizzi vecchi rimandano ai nuovi.
+{
+  const mappa = await (await fetch(`${BASE}/sitemap.xml`)).text();
+  const locs = [...mappa.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+  const biblioSaleFeste = locs.filter((u) => u.includes("/sale-feste/") && u.includes("bibliotec"));
+  const vecchio = await fetch(`${BASE}/sale-feste/udine/biblioteca-joppi-sezione-ragazzi`, { redirect: "manual" });
+  const dove = vecchio.headers.get("location") ?? "";
+  ok("le biblioteche stanno tra associazioni e laboratori, non tra le sale feste",
+    biblioSaleFeste.length === 0 && locs.some((u) => u.endsWith("/associazioni-per-bambini/udine/biblioteca-joppi-sezione-ragazzi")) && [301, 308].includes(vecchio.status) && dove.endsWith("/associazioni-per-bambini/udine/biblioteca-joppi-sezione-ragazzi"),
+    `${biblioSaleFeste.length} biblioteche tra le sale feste; vecchio indirizzo: ${vecchio.status} ${dove}`);
+}
+
 // 3-quinquies. Gli strumenti di una guida (dal 24/11/2026): la guida della festa
 // porta all'invito, al kit, ai posti per città e al biglietto di ringraziamento.
 {
