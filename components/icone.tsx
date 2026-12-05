@@ -112,7 +112,7 @@ export function Icone({ nomi, lato = "h-12 w-12" }: { nomi: NomeIcona[]; lato?: 
         // eslint-disable-next-line @next/next/no-img-element -- file statici locali, niente da ottimizzare
         <img
           key={n}
-          src={`/icone/${n}.${ANCORA_TWEMOJI.has(n) ? "svg" : "png"}`}
+          src={`/icone/${n}.${ANCORA_TWEMOJI.has(n) ? "svg" : "webp"}`}
           alt=""
           className={lato}
           loading="lazy"
@@ -125,7 +125,7 @@ export function Icone({ nomi, lato = "h-12 w-12" }: { nomi: NomeIcona[]; lato?: 
 /** Una sola icona 3D, della misura del testo: per filtri, etichette e caratteristiche. */
 export function Icona({ nome, className = "h-5 w-5" }: { nome: NomeIcona; className?: string }) {
   // eslint-disable-next-line @next/next/no-img-element -- file statici locali
-  return <img src={`/icone/${nome}.${ANCORA_TWEMOJI.has(nome) ? "svg" : "png"}`} alt="" aria-hidden className={`inline-block shrink-0 ${className}`} loading="lazy" />;
+  return <img src={`/icone/${nome}.${ANCORA_TWEMOJI.has(nome) ? "svg" : "webp"}`} alt="" aria-hidden className={`inline-block shrink-0 ${className}`} loading="lazy" />;
 }
 
 /** L'illustrazione di una card gioco: icona del gioco, o della competenza. */

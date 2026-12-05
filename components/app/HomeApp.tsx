@@ -79,8 +79,10 @@ export function HomeApp({
 
   return (
     <section className="px-4 pt-4 md:hidden" aria-label="La tua giornata su Giocamizi" data-home-app>
-      {/* Il saluto: con il profilo per nome, senza un invito a crearlo. */}
-      <div className={`flex items-start justify-between gap-3 transition-opacity ${pronto ? "opacity-100" : "opacity-0"}`}>
+      {/* Il saluto: con il profilo per nome, senza un invito a crearlo. Si vede subito;
+          resta nascosto finché il telefono non l'ha letto solo se un profilo c'è
+          (html[data-profilo], script in app/layout.tsx), per non mostrare «Ciao!» prima del nome. */}
+      <div className={`flex items-start justify-between gap-3 transition-opacity ${pronto ? "opacity-100" : "[html[data-profilo]_&]:opacity-0"}`}>
         <div className="min-w-0">
           <p className="text-[1.9rem] font-black leading-tight text-notte" data-saluto>
             {profilo ? `Ciao ${profilo.mamma}!` : "Ciao! Per chi giochiamo?"}

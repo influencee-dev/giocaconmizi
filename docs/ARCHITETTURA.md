@@ -62,7 +62,7 @@ I file segnati «generato» li scrive uno script: non si modificano a mano.
 
 ## `components/`: una cartella per zona
 
-`app` (l'app installata), `biglietti`, `cerca` (la ricerca con l'AI, dal 27/11/2026), `directory`, `feste`, `form`, `game-shell` (il guscio comune dei giochi, con la festa finale), `genitori` (i percorsi per gli adulti, dal 20/11/2026: non sono guide né giochi), `giochi` (catalogo e album), `guide`, `legal`, `mappa`, `natale`, `risorse`, `seo`, `storie`, `tutorial`, `ui` (bottoni e contenitori di base), `vetrina` (testata, menu, piede), `font-switcher`.
+`app` (l'app installata), `biglietti`, `cerca` (la ricerca con l'AI, dal 27/11/2026), `directory`, `feste`, `form`, `game-shell` (il guscio comune dei giochi, con la festa finale), `genitori` (i percorsi per gli adulti, dal 20/11/2026: non sono guide né giochi), `giochi` (catalogo e album), `guide`, `legal`, `mappa`, `natale`, `risorse`, `seo`, `storie`, `tutorial`, `ui` (bottoni e contenitori di base; `Collegamento.tsx` è il `Link` di tutto il sito al posto di next/link: precarica al tocco, lo controlla la verifica struttura), `vetrina` (testata, menu, piede), `font-switcher`.
 
 Due file restano sciolti perché li usano tutte le zone: `icone.tsx` e `illustrazioni.tsx`.
 

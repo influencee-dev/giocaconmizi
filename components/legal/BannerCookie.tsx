@@ -16,16 +16,21 @@ import { avviaAnalytics, consensoStatistiche, salvaConsenso } from "./analytics"
  * consenso e sono elencati nella cookie policy.
  */
 export function BannerCookie() {
-  const [visibile, setVisibile] = useState(false);
+  // Dal 5/12/2026 il banner arriva già nella pagina del server: prima compariva solo
+  // dopo il JavaScript ed era lui a far sembrare lenta la home (3-4 secondi su telefono).
+  // Chi ha già scelto non lo vede: lo nasconde lo script in testa ad app/layout.tsx
+  // (html[data-consenso], regola in globals.css) prima che la pagina si disegni.
+  const [visibile, setVisibile] = useState(true);
 
   useEffect(() => {
     const scelta = consensoStatistiche();
-    if (scelta === null) setVisibile(true);
-    else if (scelta === "si") avviaAnalytics();
+    if (scelta !== null) setVisibile(false);
+    if (scelta === "si") avviaAnalytics();
   }, []);
 
   const scegli = (valore: "si" | "no") => {
     salvaConsenso(valore);
+    document.documentElement.dataset.consenso = valore;
     if (valore === "si") avviaAnalytics();
     setVisibile(false);
   };
@@ -38,6 +43,7 @@ export function BannerCookie() {
     <div
       role="region"
       aria-label="Consenso su cookie e statistiche"
+      data-banner-cookie
       style={{ bottom: "var(--barra-schede, 0px)" }}
       className="fixed inset-x-0 z-40 border-t-2 border-crema-scuro bg-white px-4 py-2.5 shadow-[0_-4px_20px_rgba(31,36,48,0.08)]"
     >

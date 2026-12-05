@@ -238,7 +238,9 @@ export function TestataPagina({
             tono={tono}
             ripiego={ripiego}
             priority
-            sizes="(min-width: 768px) 40vw, 100vw"
+            // Sul telefono la foto sta dentro i margini della pagina e del riquadro
+            // (~4.5rem in tutto): con «100vw» si scaricava la versione da 1440 px.
+            sizes="(min-width: 768px) 40vw, calc(100vw - 4.5rem)"
             className="aspect-[4/3] w-full rounded-[1.4rem] bg-white"
           />
         )}

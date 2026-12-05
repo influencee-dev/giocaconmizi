@@ -41,6 +41,7 @@ export function azzeraConsenso() {
   } catch {
     // niente da azzerare
   }
+  delete document.documentElement.dataset.consenso;
 }
 
 let avviato = false;

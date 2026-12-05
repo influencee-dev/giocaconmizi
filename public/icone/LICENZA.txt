@@ -1,4 +1,4 @@
-I file .png in questa cartella provengono da Fluent Emoji di Microsoft
+I file .webp in questa cartella (dal 5/12/2026 convertiti dai PNG originali a 192 px, per il peso) provengono da Fluent Emoji di Microsoft
 (https://github.com/microsoft/fluentui-emoji, stile 3D), licenza MIT:
 uso, copia e distribuzione liberi, anche commerciali.
 

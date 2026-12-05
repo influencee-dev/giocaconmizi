@@ -289,6 +289,13 @@ Scelte confermate da Giorgia con tre risposte a scelta, dopo due letture sbaglia
 - Trappola nota: un `<svg>` annidato senza width/height vale "100%" del
   riquadro esterno e sfonda il layout — `Disegno` ha il prop `lato` apposta.
 - Trappola nota: commenti JSX mai prima dell'elemento radice di un return.
+- Velocità (lotto 3 dell'architettura, 5/12/2026): i link si importano da
+  `@/components/ui/Collegamento` (precarica la pagina al tocco, non appena il link
+  entra nello schermo; la barra delle schede precarica sempre). Il banner dei cookie lo
+  disegna il server e lo nasconde lo script in testa ad app/layout.tsx se la scelta c'è
+  già (html[data-consenso]); stesso giro per il saluto della home (html[data-profilo]).
+  /giochi/[slug]/gioca è statica: `?eta=` e `?demo=1` li legge Giocatore.tsx sul telefono.
+  Icone in public/icone in WebP 192 px; `deviceSizes` di next.config = larghezze dei file.
 
 ## Articoli approfonditi e voce di Giorgia (7/11/2026)
 - Voce: `.claude/skills/giorgia-authentic-voice/SKILL.md` (testo originale di

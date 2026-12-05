@@ -482,3 +482,14 @@ a[role="button"],
     animation: none;
   }
 }
+
+/* Banner dei cookie già deciso (script in testa ad app/layout.tsx): non si disegna nemmeno. */
+html[data-consenso] [data-banner-cookie] {
+  display: none;
+}
+
+/* Nella pagina di gioco (Giocatore.tsx) il gioco copre tutto: il piè di pagina sotto
+   non si disegna, così non scarica le sue foto (5/12/2026). */
+body:has([data-schermo-gioco]) footer {
+  display: none;
+}

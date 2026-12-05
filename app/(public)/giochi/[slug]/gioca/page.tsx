@@ -5,7 +5,6 @@ import { giocabile, giochiBrevi } from "@/games/elenco";
 import { Giocatore } from "./Giocatore";
 
 type Params = { params: Promise<{ slug: string }> };
-type Query = { searchParams: Promise<{ eta?: string; demo?: string }> };
 
 export function generateStaticParams() {
   return games.filter((g) => giocabile(g.slug)).map((g) => ({ slug: g.slug }));
@@ -23,29 +22,24 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   };
 }
 
-export default async function GiocaPage({ params, searchParams }: Params & Query) {
+// Statica (5/12/2026): «?eta=» e «?demo=1» li legge Giocatore sul telefono.
+export const dynamicParams = false;
+
+export default async function GiocaPage({ params }: Params) {
   const { slug } = await params;
-  const { eta, demo } = await searchParams;
 
   const gioco = games.find((g) => g.slug === slug);
   if (!gioco || !giocabile(slug)) notFound();
-
-  // L'età scelta dall'hub arriva per query string; altrimenti si parte dal minimo.
-  const etaLetta = Number(eta);
-  const etaGioco =
-    Number.isFinite(etaLetta) && etaLetta >= gioco.ageMin && etaLetta <= gioco.ageMax
-      ? etaLetta
-      : gioco.ageMin;
 
   return (
     <Giocatore
       slug={slug}
       titolo={gioco.title}
-      eta={etaGioco}
+      eta={gioco.ageMin}
       etaMin={gioco.ageMin}
       etaMax={gioco.ageMax}
       difficolta={gioco.difficulty}
-      demo={demo === "1"}
+      demo={false}
       giochi={giochiBrevi()}
     />
   );

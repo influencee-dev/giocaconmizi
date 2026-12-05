@@ -29,7 +29,14 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   // Le foto esistono già in più larghezze (public/immagini): <Image> prende
   // direttamente il file giusto, senza /_next/image (lib/foto/caricatore-immagini.ts).
-  images: { loader: "custom", loaderFile: "./lib/foto/caricatore-immagini.ts" },
+  images: {
+    loader: "custom",
+    loaderFile: "./lib/foto/caricatore-immagini.ts",
+    // Le larghezze dei nostri file (public/immagini/<nome>-<L>.webp): con quelle di serie
+    // (640, 750, 828, 1080…) un telefono che chiedeva 1080 riceveva il file da 1440 (5/12/2026).
+    deviceSizes: [480, 640, 800, 960, 1440, 1920],
+    imageSizes: [96, 160, 256, 384],
+  },
   // Le pagine pubbliche sono statiche/ISR: velocità = SEO + bambini impazienti (piano §4.1).
   experimental: {
     optimizePackageImports: ["@supabase/supabase-js"],
@@ -92,6 +99,12 @@ const nextConfig: NextConfig = {
         source: "/immagini/:path*",
         headers: [{ key: "Cache-Control", value: "public, max-age=86400, stale-while-revalidate=604800" }],
       },
+      // Icone, disegni dei giochi e immagini di Mizi: stessa regola delle foto (5/12/2026,
+      // lotto 3 dell'architettura: prima il telefono le richiedeva a ogni pagina).
+      ...["/icone/:path*", "/figure/:path*", "/mizi/:path*"].map((source) => ({
+        source,
+        headers: [{ key: "Cache-Control", value: "public, max-age=86400, stale-while-revalidate=604800" }],
+      })),
       {
         source: "/voce/:path*",
         headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],

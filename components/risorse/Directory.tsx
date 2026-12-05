@@ -21,7 +21,7 @@ export function NavCategorieRisorse({ categorie, attuale }: { categorie: Categor
             }`}
           >
             {/* eslint-disable-next-line @next/next/no-img-element -- icone statiche locali */}
-            <img src={`/icone/${c.icona}.png`} alt="" className="h-10 w-10" />
+            <img src={`/icone/${c.icona}.webp`} alt="" className="h-10 w-10" />
             <span className="w-28 leading-tight">{c.nome}</span>
           </Link>
         );

@@ -128,6 +128,20 @@ if (existsSync("supabase/migrazioni")) {
   }
 }
 
+// 9. Velocità (lotto 3 dell'architettura, 5/12/2026): i link passano da components/ui/Collegamento.tsx,
+// che precarica la pagina al tocco e non appena il link entra nello schermo.
+for (const c of ["app", "components", "games", "lib"]) {
+  const giro = (dir) => {
+    for (const v of voci(dir)) {
+      const p = `${dir}/${v.name}`;
+      if (v.isDirectory()) giro(p);
+      else if (/\.(ts|tsx)$/.test(v.name) && p !== "components/ui/Collegamento.tsx" && /from "next\/link"/.test(readFileSync(p, "utf8")))
+        ko(`«${p}» importa next/link: si usa Link da @/components/ui/Collegamento (precarica al tocco).`);
+    }
+  };
+  giro(c);
+}
+
 if (problemi.length) {
   console.log(problemi.map((p) => `FUORI POSTO  ${p}`).join("\n"));
   console.log(`struttura: ${problemi.length} PROBLEMI (la mappa è docs/ARCHITETTURA.md)`);

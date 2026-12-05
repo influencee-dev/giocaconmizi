@@ -12,6 +12,9 @@ export async function aggiornaSessione(request: NextRequest) {
   let response = NextResponse.next({ request });
 
   if (!supabaseConfigurato) return response;
+  // Senza un cookie di sessione Supabase («sb-…») non c'è niente da rinnovare: quasi tutte
+  // le visite (i giochi sono senza login) passano oltre senza creare il client (5/12/2026).
+  if (!request.cookies.getAll().some((c) => c.name.startsWith("sb-"))) return response;
 
   const supabase = createServerClient(SUPABASE_URL, SUPABASE_ANON_KEY, {
     cookies: {

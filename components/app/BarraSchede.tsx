@@ -69,6 +69,8 @@ export function BarraSchede() {
               <li key={s.href} className="flex-1">
                 <Link
                   href={s.href}
+                  // Le cinque schede dell'app si preparano sempre: sono il cuore della navigazione.
+                  prefetch
                   aria-current={attiva ? "page" : undefined}
                   className={`flex h-[4.25rem] flex-col items-center justify-center gap-0.5 text-[12px] ${attiva ? "font-black text-viola" : "font-bold text-notte-tenue"}`}
                   style={{ minWidth: 0 }}

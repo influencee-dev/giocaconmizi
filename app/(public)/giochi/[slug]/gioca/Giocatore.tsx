@@ -37,8 +37,11 @@ export function Giocatore({
 }) {
   const Gioco = componenti[slug];
 
-  // Senza connessione la pagina arriva dalla memoria del telefono, salvata con
-  // l'età più piccola (public/sw.js): l'età scelta si rilegge dall'indirizzo.
+  // La pagina è statica, uguale per tutte le età (5/12/2026: prima il server la rifaceva
+  // a ogni visita per leggere «?eta=»), e senza connessione arriva dalla memoria del
+  // telefono (public/sw.js). Il gioco arriva disegnato all'età più piccola; se l'indirizzo
+  // dice un'altra età, la chiave cambia e si rimonta subito, prima che parli (l'istruzione
+  // la legge il guscio solo dopo il suo primo effetto, che si perde con il rimontaggio).
   const [eta, setEta] = useState(etaDelServer);
   const [demo, setDemo] = useState(demoDelServer);
   useEffect(() => {
@@ -90,6 +93,9 @@ export function Giocatore({
 
   return (
     <ContestoPartita.Provider value={partita}>
+      {/* Segno per globals.css: sotto lo schermo di gioco il piè di pagina non si disegna
+          e non scarica le sue foto, che il gioco copre comunque. */}
+      <span data-schermo-gioco hidden />
       <Gioco
         key={`${slug}-${eta}`}
         age={eta}

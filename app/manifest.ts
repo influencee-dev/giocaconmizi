@@ -26,9 +26,9 @@ export default function manifest(): MetadataRoute.Manifest {
       { src: "/app/icona-maskable-512.png", sizes: "512x512", type: "image/png", purpose: "maskable" },
     ],
     shortcuts: [
-      { name: "Giochi", url: "/giochi", icons: [{ src: "/icone/gamepad.png", sizes: "256x256" }] },
-      { name: "Crea un invito", url: "/biglietti/crea", icons: [{ src: "/icone/torta.png", sizes: "256x256" }] },
-      { name: "Feste in città", url: "/feste", icons: [{ src: "/icone/festa.png", sizes: "96x96" }] },
+      { name: "Giochi", url: "/giochi", icons: [{ src: "/icone/gamepad.webp", sizes: "192x192", type: "image/webp" }] },
+      { name: "Crea un invito", url: "/biglietti/crea", icons: [{ src: "/icone/torta.webp", sizes: "192x192", type: "image/webp" }] },
+      { name: "Feste in città", url: "/feste", icons: [{ src: "/icone/festa.webp", sizes: "96x96", type: "image/webp" }] },
     ],
   };
 }
