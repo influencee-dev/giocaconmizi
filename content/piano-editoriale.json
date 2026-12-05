@@ -1,7 +1,7 @@
 {
   "$schema": "Piano editoriale Giocamizi: un articolo al giorno. Regole in docs/routine-articoli.md; tipi in lib/piano-editoriale.ts.",
   "modalita": "pubblica-se-supera-i-controlli",
-  "aggiornato": "2026-12-04",
+  "aggiornato": "2026-12-05",
   "argomenti": [
     {
       "id": 1,
@@ -473,7 +473,7 @@
     },
     {
       "id": 56,
-      "slug": "come-bloccare-gli-acquisti-in-app-nei-giochi",
+      "slug": "bloccare-acquisti-in-app-bambini",
       "titolo": "Come bloccare gli acquisti in-app nei giochi",
       "keyword": "bloccare acquisti in app bambini",
       "keywordSecondarie": [],
