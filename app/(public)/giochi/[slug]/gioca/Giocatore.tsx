@@ -93,9 +93,6 @@ export function Giocatore({
 
   return (
     <ContestoPartita.Provider value={partita}>
-      {/* Segno per globals.css: sotto lo schermo di gioco il piè di pagina non si disegna
-          e non scarica le sue foto, che il gioco copre comunque. */}
-      <span data-schermo-gioco hidden />
       <Gioco
         key={`${slug}-${eta}`}
         age={eta}

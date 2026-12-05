@@ -105,7 +105,10 @@ export function GameShell({
   return (
     // z-50: lo schermo di gioco copre tutto, banner informativo compreso —
     // l'avviso è per i genitori, non deve comparire sopra un gioco.
-    <div ref={radice} className="fixed inset-0 z-50 flex flex-col bg-crema" data-a-punti={aPunti ? "si" : undefined}>
+    // data-schermo-gioco: finché c'è questo schermo il piè di pagina sotto non si disegna
+    // (globals.css), così non scarica foto che nessuno vede. Le schermate prima della
+    // partita che stanno nella pagina normale (la scelta della tabellina) lo tengono.
+    <div ref={radice} className="fixed inset-0 z-50 flex flex-col bg-crema" data-schermo-gioco data-a-punti={aPunti ? "si" : undefined}>
       <header className="flex items-center justify-between gap-3 px-4 py-3 basso:py-1">
         <Link
           href="/giochi"

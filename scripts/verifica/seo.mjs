@@ -174,7 +174,8 @@ ok("sitemap immagini: ogni foto risponde e sta nella sua pagina", immaginiStorte
   ok("foto: ogni immagine scritta nelle pagine risponde", indirizzi.size > 40 && rotte.length === 0, `${indirizzi.size} indirizzi; ${rotte.slice(0, 3).join(" | ")}`);
   const hero = (await testo("/feste")).match(/<img[^>]*festa-di-compleanno-per-bambini-ludoteca[^>]*>/)?.[0] ?? "";
   ok("foto: sul telefono arriva la misura giusta, non sempre la più grande",
-    /ludoteca-480\.webp 256w/.test(hero) && /ludoteca-640\.webp 640w/.test(hero) && /ludoteca-1440\.webp 1200w/.test(hero), hero.slice(0, 200));
+    // Dal 5/12/2026 le larghezze dell'elenco sono quelle dei nostri file (deviceSizes in next.config.ts).
+    /ludoteca-480\.webp 480w/.test(hero) && /ludoteca-960\.webp 960w/.test(hero) && /ludoteca-1440\.webp 1440w/.test(hero), hero.slice(0, 200));
 }
 
 // 3. Ogni pagina della sitemap: 200, un solo canonical, su sé stessa e sul

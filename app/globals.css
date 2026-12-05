@@ -488,8 +488,8 @@ html[data-consenso] [data-banner-cookie] {
   display: none;
 }
 
-/* Nella pagina di gioco (Giocatore.tsx) il gioco copre tutto: il piè di pagina sotto
-   non si disegna, così non scarica le sue foto (5/12/2026). */
+/* Quando lo schermo di gioco a tutto campo è aperto (GameShell, data-schermo-gioco) il
+   piè di pagina sotto non si disegna, così non scarica le sue foto (5/12/2026). */
 body:has([data-schermo-gioco]) footer {
   display: none;
 }
