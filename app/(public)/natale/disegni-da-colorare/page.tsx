@@ -125,7 +125,11 @@ export default function DisegniNatalePage() {
         <h2 className="text-2xl font-extrabold text-notte sm:text-3xl">Idee per usarli</h2>
         <ul className="mt-4 grid gap-3 sm:grid-cols-3">
           <li className="rounded-[1.2rem] bg-crema p-4 text-notte">
-            <strong>Un biglietto per i nonni.</strong> Piegate il foglio colorato a metà e scrivete dentro una frase di auguri: ne trovate di brevi nella{" "}
+            <strong>Un biglietto per i nonni.</strong> Ci sono anche quattro{" "}
+            <Link href="/natale/biglietti-di-natale-da-colorare" className="font-bold text-viola underline">
+              biglietti di Natale da colorare
+            </Link>{" "}
+            già pronti; per scrivere dentro una frase di auguri, ne trovate di brevi nella{" "}
             <Link href={PERCORSO_BIGLIETTI_NATALE} className="font-bold text-viola underline">
               pagina dei biglietti di Natale
             </Link>

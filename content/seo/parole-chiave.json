@@ -541,6 +541,19 @@
       }
     },
     {
+      "ricerca": "biglietti di natale da colorare",
+      "volume": 590,
+      "difficolta": 15,
+      "sezione": "natale",
+      "pagina": "/natale/biglietti-di-natale-da-colorare",
+      "stato": "fatto",
+      "cosa_fare": "Picco a dicembre: 5.400 ricerche (Ubersuggest, 5/12/2026). Quattro biglietti già pronti da colorare in PDF.",
+      "fatto": {
+        "data": "2026-12-05",
+        "come": "pagina /natale/biglietti-di-natale-da-colorare con quattro biglietti veri del creatore a contorni e il PDF A4 (scripts/biglietti-natale-da-colorare.mjs)"
+      }
+    },
+    {
       "ricerca": "disegni da colorare di natale",
       "volume": 27100,
       "difficolta": 16,

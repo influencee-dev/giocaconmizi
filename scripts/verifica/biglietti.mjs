@@ -185,6 +185,16 @@ ok("capodanno: creatore «di buon anno», biglietto «BUON ANNO» e frasi di buo
   ok("capodanno: gli auguri di buon anno non finiscono tra le frasi di compleanno", !auguri.includes("Tanti auguri di buon anno"));
   const hub = await (await fetch(`${BASE}/natale`)).text();
   ok("capodanno: la pagina di Natale porta agli auguri di buon anno", hub.includes("/natale/auguri-di-buon-anno"));
+  // Biglietti di Natale da colorare (5/12/2026): quattro biglietti veri a contorni, il PDF A4 vero,
+  // nella sitemap e collegati dalla pagina dei biglietti di Natale.
+  const colorare = await (await fetch(`${BASE}/natale/biglietti-di-natale-da-colorare`)).text();
+  const pdfBiglietti = await fetch(`${BASE}/stampabili/biglietti-di-natale-da-colorare.pdf`);
+  const testaPdf = Buffer.from(await pdfBiglietti.arrayBuffer()).subarray(0, 5).toString();
+  const bigliettiNatale = await (await fetch(`${BASE}/natale/biglietti-di-natale`)).text();
+  const mappaB = await (await fetch(`${BASE}/sitemap.xml`)).text();
+  ok("biglietti di Natale da colorare: quattro biglietti, PDF A4 vero, nella sitemap e collegati",
+    /<title>Biglietti di Natale da colorare/.test(colorare) && (colorare.match(/data-biglietto-stampa="/g) ?? []).length === 4 && colorare.includes('"FAQPage"') &&
+    pdfBiglietti.ok && testaPdf === "%PDF-" && bigliettiNatale.includes('href="/natale/biglietti-di-natale-da-colorare"') && mappaB.includes("/natale/biglietti-di-natale-da-colorare</loc>"));
 }
 
 // Il resto delle prove sull'invito, con tutto in una pagina

@@ -5,7 +5,7 @@ import { FaqVetrina, InBreve } from "@/components/vetrina";
 import { JsonLd, jsonLdBreadcrumb, jsonLdFaq } from "@/components/seo/JsonLd";
 import { auguriPerTema } from "@/cards/registry";
 import { linkAlTool } from "@/lib/biglietti/biglietti";
-import { PERCORSO_BIGLIETTI_NATALE, PERCORSO_BUON_ANNO, PERCORSO_LETTERINA, PERCORSO_NATALE } from "@/lib/natale/natale";
+import { PERCORSO_BIGLIETTI_NATALE, PERCORSO_BIGLIETTI_NATALE_COLORARE, PERCORSO_BUON_ANNO, PERCORSO_LETTERINA, PERCORSO_NATALE } from "@/lib/natale/natale";
 
 export const metadata: Metadata = {
   title: "Auguri di Natale: biglietti con frasi pronte da stampare, gratis",
@@ -112,7 +112,11 @@ export default function BigliettiNatalePage() {
 
       <h1 className="mt-4 text-3xl font-extrabold text-notte sm:text-4xl">Biglietti di auguri di Natale brevi, con frasi pronte</h1>
       <p className="mt-3 max-w-2xl text-lg text-notte-tenue">
-        Scegli il biglietto, scrivi il nome di chi lo riceve, stampalo o mandalo su WhatsApp. C&apos;è anche la versione da colorare.
+        Scegli il biglietto, scrivi il nome di chi lo riceve, stampalo o mandalo su WhatsApp. C&apos;è anche la versione da colorare, e quattro{" "}
+        <Link href={PERCORSO_BIGLIETTI_NATALE_COLORARE} className="font-bold text-viola underline" data-link-biglietti-colorare>
+          biglietti di Natale da colorare già pronti in PDF
+        </Link>
+        .
       </p>
       <InBreve className="mt-6">{RISPOSTA_BREVE}</InBreve>
 
