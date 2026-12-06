@@ -377,8 +377,8 @@ guardare gli ultimi commit (`git log --oneline -10`) per non ripetersi.
   vecchie non si spediscono. Il testo lo fa lo strumento (`--realta` con il
   JSON tratto dal foglio «archivio-contatti-giocamizi-influencee», una volta
   sola: poi le righe restano nel registro e si portano avanti da sole).
-- Invio (decisione di Giorgia del 23/11/2026, che sostituisce «le mail non si
-  spediscono mai»): le spedisce Claude dal connettore Zoho, da
+- Invio (decisione di Giorgia del 23/11/2026, SUPERATA il 6/12/2026: vedi
+  «BOZZE, MAI INVII» qui sotto): le spediva Claude dal connettore Zoho, da
   giorgia@influencee.it con ciao@giocamizi.it in copia, con il testo del
   registro, al massimo 40 al giorno, solo righe «Pronta da inviare» con email
   presa da fonte ufficiale. Dopo ogni invio, nel registro: Stato «Inviata» e
@@ -391,15 +391,22 @@ guardare gli ultimi commit (`git log --oneline -10`) per non ripetersi.
   riparte sempre dal registro più recente, per non cancellare gli «Inviata».
   Le 81 bozze Zoho del 31/10 hanno il testo vecchio, senza video: non vanno
   spedite; si cancellano solo con il sì di Giorgia.
-- Invio automatico (decisione di Giorgia del 29/11/2026): le mail alle attività
-  NON passano da Brevo (indirizzi presi online, non iscritti: le regole di Brevo
-  lo vietano e l'account «Gioca Mizi» manda anche le email del sito). Le spedisce
-  ogni giorno la routine «Giocamizi · Mail alle attività» da Zoho, con le regole
-  qui sopra: schede nuove e arretrato, massimo 40, poi registro aggiornato e nota
-  in Bacheca. Giorgia non consente niente a mano: legge il riepilogo.
+- Niente Brevo per le mail alle attività (Giorgia, 29/11/2026): indirizzi presi
+  online, non iscritti; le regole di Brevo lo vietano e l'account «Gioca Mizi»
+  manda anche le email del sito.
 - Email agli iscritti (29/11/2026): stile «lettera», niente bottoni colorati né
   riquadri da DEM, firma di Giorgia con Mizi in fondo (lib/email/serie-benvenuto.ts).
   Mai la foto di Giorgia con Domiziana nelle email (Giorgia, 29/11/2026).
+- BOZZE, MAI INVII (decisione di Giorgia del 6/12/2026: «Carica sempre mail in
+  zoho come bozza»; sostituisce l'invio automatico del 23/11 e del 29/11): le
+  mail alle attività si salvano nelle Bozze di Zoho e le fa partire Giorgia a
+  mano. Nessuno le spedisce direttamente, né da Zoho né da altri servizi.
+  La routine delle 12:58 ora si chiama «Giocamizi · Bozze mail alle attività».
+  Nel registro la riga salvata prende Stato «Bozza in Zoho (GG/MM/AAAA)»;
+  «Inviata» solo per le mail che risultano negli Inviati. Il 6/12/2026 il
+  connettore Zoho NON sa salvare bozze (send_mail spedisce soltanto e rifiuta
+  «mode: draft»): finché non c'è uno strumento per le bozze, non si prepara
+  niente e non si usano altre strade.
 
 ## Video di Mizi (15/11/2026, docs/video-tutorial.md)
 - Nei video parla SEMPRE Mizi, in prima persona: pinguina-bambina di ~10 anni,
