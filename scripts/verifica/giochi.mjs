@@ -529,21 +529,34 @@ ok("og:image di una città", await ogServita("/feste/milano"));
   ok("vesti Mizi: fino alla festa, senza errori", (await page.locator("[data-festa]").isVisible().catch(() => false)) && erroriJs === prima);
 }
 
-// Colora il Natale (25/11/2026): stesso gioco, quattro disegni di Natale. Il
-// primo è l'albero: il secchiello riempie il piano di sotto, «Fatto» porta al
-// pupazzo di neve.
+// Colora il Natale: dal 6/12/2026 i disegni veri fatti con ChatGPT. Il primo è
+// l'albero: il secchiello riempie la zona toccata (il pixel diventa verde),
+// «Annulla» la toglie, «Fatto» porta al pupazzo di neve.
 {
   const prima = erroriJs;
   await page.goto(`${BASE}/giochi/colora-il-natale/gioca`, { waitUntil: "networkidle" });
-  await page.waitForTimeout(800);
+  await page.locator('[data-disegno="albero-di-natale"][data-pronto="si"]').waitFor({ timeout: 8000 }).catch(() => null);
   await page.locator('[data-colore="verde"]').tap();
-  await page.locator('[data-parte="piano-basso"]').dispatchEvent("click");
-  const verde = await page.locator('[data-parte="piano-basso"]').getAttribute("fill");
+  const foglio = page.locator("[data-disegno]");
+  const box = await foglio.boundingBox();
+  // Prova qualche punto nella chioma finché uno cade in una zona (non su una linea).
+  let punto = null;
+  for (const [fx, fy] of [[0.5, 0.3], [0.42, 0.45], [0.6, 0.45], [0.35, 0.55], [0.65, 0.55], [0.5, 0.6]]) {
+    const n = Number(await foglio.getAttribute("data-riempiti"));
+    await page.mouse.click(box.x + box.width * fx, box.y + box.height * fy);
+    await page.waitForTimeout(150);
+    if (Number(await foglio.getAttribute("data-riempiti")) > n) { punto = [fx, fy]; break; }
+  }
+  const colorePunto = () => foglio.evaluate((c, [fx, fy]) => Array.from(c.getContext("2d").getImageData(Math.floor(c.width * fx), Math.floor(c.height * fy), 1, 1).data).slice(0, 3).join(","), punto ?? [0.5, 0.3]);
+  const dopo = punto ? await colorePunto() : "";
+  await page.locator("[data-annulla]").tap();
+  await page.waitForTimeout(150);
+  const annullato = punto ? await colorePunto() : "";
   await page.locator("[data-fatto]").tap();
-  await page.waitForTimeout(400);
-  ok("colora il Natale: l'albero si riempie e «Fatto» porta al pupazzo di neve",
-    verde === "#43A047" && (await page.locator('[data-parte="naso"]').count()) === 1 && erroriJs === prima,
-    `fill ${verde}`);
+  await page.locator('[data-disegno="pupazzo-di-neve"]').waitFor({ timeout: 5000 }).catch(() => null);
+  ok("colora il Natale: il disegno vero si riempie, «Annulla» lo toglie, «Fatto» porta al pupazzo di neve",
+    dopo === "67,160,71" && annullato === "255,255,255" && (await page.locator('[data-disegno="pupazzo-di-neve"]').count()) === 1 && erroriJs === prima,
+    `punto ${punto} colore ${dopo} dopo annulla ${annullato}`);
 }
 
 // Colora con Mizi: secchiello, pennello col dito, annulla, salva, sei disegni.
