@@ -310,6 +310,21 @@ ok(
     `${biblioSaleFeste.length} biblioteche tra le sale feste; vecchio indirizzo: ${vecchio.status} ${dove}`);
 }
 
+// La guida sul tempo di schermo (rivista il 6/12/2026): i numeri della SIP confermati il
+// 27/1/2026 e dell'OMS 2019, il nome giusto del sito e il riquadro verso le guide pratiche
+// per impostare i limiti (Tempo di utilizzo, Family Link, Android, tablet che non si spegne).
+{
+  const html = await testo("/guide/tempo-davanti-allo-schermo");
+  const riquadro = html.split("data-strumenti-guida")[1]?.split("</section>")[0] ?? "";
+  const attesi = ["/guide/tempo-di-utilizzo-iphone-ipad", "/guide/google-family-link", "/guide/come-limitare-il-tempo-sul-tablet-android", "/guide/figlio-che-non-vuole-spegnere-il-tablet-cosa"];
+  const mancano = attesi.filter((h) => !riquadro.includes(`href="${h}"`));
+  ok("guida del tempo di schermo: porta alle guide per impostare i limiti", riquadro.length > 0 && mancano.length === 0, `mancano: ${mancano.join(", ")}`);
+  const corpo = html.split("<main")[1] ?? html;
+  // «Gioca con Mizi» resta solo come alternateName nei dati strutturati: nel testo si dice Giocamizi.
+  ok("guida del tempo di schermo: numeri della SIP con la data, smartphone a 13 anni, il nome Giocamizi",
+    corpo.includes("27 gennaio 2026") && /meno di un.ora al giorno tra i 2 e i 5 anni/.test(corpo) && corpo.includes("13 anni") && corpo.includes("Come lo applichiamo noi su Giocamizi"));
+}
+
 // 3-quinquies. Gli strumenti di una guida (dal 24/11/2026): la guida della festa
 // porta all'invito, al kit, ai posti per città e al biglietto di ringraziamento.
 {

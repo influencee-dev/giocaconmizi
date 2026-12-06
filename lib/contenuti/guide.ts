@@ -492,39 +492,47 @@ const GUIDE_BREVI: Guida[] = [
     titolo: "Schermi e bambini: quanto tempo va bene davvero?",
     titoloBreve: "Il tempo di schermo",
     descrizione:
-      "Le indicazioni dei pediatri per età (0-2, 3-5, 6-12), perché contare solo i minuti è fuorviante e le 5 regole che funzionano più del cronometro.",
+      "Quanto tempo di schermo per età secondo i pediatri italiani e l'OMS (0-2, 2-5, dopo i 5 anni), perché contare solo i minuti non basta, le 5 regole che funzionano più del cronometro e come impostare i limiti sul telefono.",
     rispostaBreve:
-      "Le società pediatriche indicano: niente schermi sotto i 2 anni, massimo un'ora al giorno tra i 3 e i 5, regole familiari chiare dai 6 in su. Ma conta più il come del quanto: 30 minuti passivi di video a raffica non equivalgono a 30 minuti in cui il bambino costruisce, gioca o impara — e la presenza dell'adulto cambia tutto.",
+      "La Società Italiana di Pediatria indica: nessun dispositivo sotto i 2 anni, meno di un'ora al giorno tra i 2 e i 5 anni, meno di due ore dopo i 5, sempre con un adulto vicino, e lo smartphone personale non prima dei 13 anni. Ma conta anche il come: mezz'ora di video che partono da soli non vale mezz'ora in cui il bambino costruisce, gioca o impara insieme a qualcuno.",
     etaMin: 3,
     etaMax: 12,
-    minutiLettura: 6,
-    aggiornata: "2026-09-26",
+    minutiLettura: 7,
+    aggiornata: "2026-12-06",
     sezioni: [
       {
         titolo: "I numeri di riferimento (e cosa significano davvero)",
         paragrafi: [
-          "Le indicazioni delle principali società pediatriche (OMS, pediatri americani e italiani) convergono: sotto i 2 anni, niente schermi se non le videochiamate coi nonni; dai 2 ai 5 anni, massimo un'ora al giorno e di qualità, meglio se insieme a un adulto; dai 6 anni in su non c'è più un numero unico ma una regola di equilibrio: lo schermo non deve rubare sonno, movimento, compiti e gioco vero.",
-          "Questi numeri sono bussole, non sentenze. Il giorno di pioggia coi cartoni in più non rovina nessuno; è la routine quotidiana che fa la differenza.",
+          "La Società Italiana di Pediatria (SIP) ha confermato il 27 gennaio 2026 le sue indicazioni: nessun dispositivo digitale sotto i 2 anni, meno di un'ora al giorno tra i 2 e i 5 anni, meno di due ore al giorno dopo i 5 anni, sempre sotto il controllo di un adulto. Aggiunge di evitare gli schermi durante i pasti e prima di dormire, e di rinviare lo smartphone personale almeno fino ai 13 anni.",
+          "L'Organizzazione Mondiale della Sanità, nelle linee guida del 2019 per i bambini sotto i 5 anni, va nella stessa direzione: nessuno schermo sotto l'anno, e dai 2 ai 4 anni non più di un'ora al giorno davanti a uno schermo da seduti, meglio ancora meno.",
+          "Questi numeri sono bussole, non sentenze. Il giorno di pioggia coi cartoni in più non rovina nessuno; è la routine di tutti i giorni che fa la differenza.",
         ],
       },
       {
         titolo: "Non tutti i minuti sono uguali",
         paragrafi: [
-          "C'è schermo passivo — video che scorrono da soli, uno dopo l'altro, senza che il bambino faccia nulla — e schermo attivo: costruire in un gioco, risolvere un labirinto, disegnare, videochiamare la nonna. Il primo è quello su cui si concentrano le preoccupazioni dei ricercatori (soprattutto per l'autoplay, che elimina il momento naturale in cui ci si ferma); il secondo può essere tempo speso bene.",
-          "La domanda giusta quindi non è solo \"quanti minuti?\" ma \"cosa sta facendo, e con chi?\". Dieci minuti di gioco con la mamma accanto che chiede \"come l'hai risolto?\" valgono più di un'ora di video in solitudine — è quello che i ricercatori chiamano co-viewing, e raddoppia il valore di qualunque contenuto.",
+          "C'è lo schermo passivo, i video che scorrono da soli uno dopo l'altro senza che il bambino faccia nulla, e c'è lo schermo attivo: costruire in un gioco, risolvere un labirinto, disegnare, videochiamare la nonna. Le preoccupazioni riguardano soprattutto il primo, e in particolare la riproduzione automatica, che toglie il momento naturale in cui ci si ferma.",
+          "La domanda giusta quindi non è solo «quanti minuti?» ma «cosa sta facendo, e con chi?». Un gioco fatto con la mamma accanto che chiede «come l'hai risolto?» diventa un momento insieme; un'ora di video da solo in cameretta no.",
         ],
       },
       {
         titolo: "Le 5 regole che funzionano più del cronometro",
         paragrafi: [
-          "1) Niente schermi nell'ora prima della nanna: la luce e l'eccitazione disturbano il sonno, e il sonno è la cosa più importante di tutte. 2) Niente schermi a tavola — vale anche per i grandi, ed è la regola più difficile per i grandi. 3) Autoplay spento: la fine di un episodio è il momento naturale per smettere. 4) Lo schermo si usa nelle stanze comuni, non da soli in cameretta. 5) Si concorda prima quando si finisce (\"due partite, poi merenda\"), perché il conflitto nasce quasi sempre dall'interruzione a sorpresa.",
-          "E la regola zero, la più scomoda: i figli fanno quello che vedono. Un genitore che scrolla a cena toglie forza a qualunque limite. Nessuno è perfetto su questo — conta la direzione, non la perfezione.",
+          "1) Niente schermi nell'ora prima della nanna: la luce e l'eccitazione disturbano il sonno, e il sonno viene prima di tutto. 2) Niente schermi a tavola: vale anche per i grandi, ed è la regola più difficile per i grandi. 3) Riproduzione automatica spenta: la fine di un episodio è il momento naturale per smettere. 4) Lo schermo si usa nelle stanze comuni, non da soli in cameretta. 5) Si decide prima quando si finisce («due partite, poi merenda»), perché il conflitto nasce quasi sempre dall'interruzione a sorpresa.",
+          "E la regola zero, la più scomoda: i figli fanno quello che vedono. Un genitore che scorre il telefono a cena toglie forza a qualunque limite. Nessuno è perfetto su questo: conta la direzione, non la perfezione.",
         ],
       },
       {
-        titolo: "Come lo applichiamo noi su Gioca con Mizi",
+        titolo: "I limiti sul telefono e sul tablet",
         paragrafi: [
-          "Questo sito è fatto da una mamma, e queste regole sono dentro il prodotto: niente pubblicità, niente video a raffica, niente timer che mettono ansia e niente meccanismi per trattenere il bambino \"ancora un po'\". Ogni gioco dura pochi minuti, insegna una cosa sola e finisce. Quando il bambino chiude, il sito non lo richiama: la porta del giardino resta aperta, ma non c'è nessuno che tira per la manica.",
+          "Le regole funzionano meglio se il telefono le aiuta. Su iPhone e iPad c'è «Tempo di utilizzo», che fissa un tempo per le app e un orario di riposo; sui telefoni e i tablet Android c'è Family Link di Google, che fa lo stesso da lontano, dal telefono del genitore. In tutte e due si può chiedere il permesso prima di scaricare un'app o fare un acquisto.",
+          "Il limite automatico non sostituisce l'accordo: è più facile spegnere quando il bambino sa già quanto manca. E quando il tablet non si vuole spegnere, aiuta avvisare cinque minuti prima e chiudere con qualcosa da fare insieme subito dopo.",
+        ],
+      },
+      {
+        titolo: "Come lo applichiamo noi su Giocamizi",
+        paragrafi: [
+          "Questo sito è fatto da una mamma, e queste regole sono dentro il prodotto: niente pubblicità, niente video a raffica, niente timer che mettono ansia e niente meccanismi per trattenere il bambino «ancora un po'». Ogni gioco dura pochi minuti, allena una cosa sola e finisce. Quando il bambino chiude, il sito non lo richiama.",
         ],
       },
     ],
@@ -532,25 +540,37 @@ const GUIDE_BREVI: Guida[] = [
       {
         domanda: "Quanto tempo di schermo è consigliato per età?",
         risposta:
-          "Zero sotto i 2 anni (tranne le videochiamate), massimo un'ora al giorno dai 2 ai 5 anni, e dai 6 in su una regola di equilibrio: lo schermo non deve togliere spazio a sonno, movimento, scuola e gioco libero.",
+          "Secondo la Società Italiana di Pediatria (indicazioni confermate il 27 gennaio 2026): nessun dispositivo sotto i 2 anni, meno di un'ora al giorno tra i 2 e i 5 anni, meno di due ore al giorno dopo i 5 anni, sempre con un adulto vicino. L'OMS, per i più piccoli, indica nessuno schermo sotto l'anno e al massimo un'ora al giorno dai 2 ai 4 anni.",
+      },
+      {
+        domanda: "A che età il primo smartphone?",
+        risposta:
+          "La Società Italiana di Pediatria consiglia di rinviare lo smartphone personale almeno fino ai 13 anni e di ritardare il più possibile i social. Prima di allora, se serve un telefono per sentirsi, basta un telefono semplice o il tablet di casa con i limiti impostati.",
       },
       {
         domanda: "I giochi educativi contano come tempo di schermo?",
         risposta:
-          "Sì, contano nel totale, ma sono tempo attivo: il bambino risolve, costruisce e sbaglia invece di guardare passivamente. A parità di minuti, un gioco in cui si pensa vale più di un video che scorre da solo — soprattutto se un adulto è vicino.",
+          "Sì, contano nel totale, ma sono tempo attivo: il bambino risolve, costruisce e sbaglia invece di guardare e basta. A parità di minuti, un gioco in cui si pensa vale più di un video che parte da solo, soprattutto se un adulto è vicino.",
       },
       {
         domanda: "Come faccio a interrompere senza capricci?",
         risposta:
-          "Concordando la fine prima di iniziare (\"due partite, poi si spegne\") e usando fini naturali: la partita completata, la storia finita. Il capriccio nasce quasi sempre dall'interruzione a sorpresa, non dal limite in sé.",
+          "Decidendo la fine prima di iniziare («due partite, poi si spegne») e usando fini naturali: la partita completata, la storia finita. Avvisare cinque minuti prima aiuta. Il capriccio nasce quasi sempre dall'interruzione a sorpresa, non dal limite in sé.",
       },
       {
         domanda: "Ho esagerato con gli schermi finora: è tardi?",
         risposta:
-          "No. Le abitudini dei bambini si riorganizzano in poche settimane quando le regole sono chiare, uguali per tutti i giorni e accompagnate da alternative vere (giocare insieme, uscire, annoiarsi un po': la noia è fertile).",
+          "No. Le abitudini dei bambini si possono cambiare quando le regole sono chiare, uguali tutti i giorni e accompagnate da alternative vere: giocare insieme, uscire, anche annoiarsi un po'. All'inizio ci saranno proteste: tenete il punto con calma.",
       },
     ],
     giochi: ["le-emozioni-di-mizi", "sequenze-logiche", "puzzle-facile"],
+    strumenti: [
+      { testo: "Tempo di utilizzo su iPhone e iPad", href: "/guide/tempo-di-utilizzo-iphone-ipad", nota: "Come fissare i limiti e l'orario di riposo, passo passo." },
+      { testo: "Google Family Link", href: "/guide/google-family-link", nota: "I limiti sui telefoni e i tablet Android, dal telefono del genitore." },
+      { testo: "Il tablet Android del bambino", href: "/guide/come-limitare-il-tempo-sul-tablet-android", nota: "Tempo massimo, orari e app permesse." },
+      { testo: "Quando il tablet non si vuole spegnere", href: "/guide/figlio-che-non-vuole-spegnere-il-tablet-cosa", nota: "Cosa dire e cosa fare, senza urlare." },
+      { testo: "Tablet o Nintendo Switch?", href: "/guide/tablet-o-nintendo-switch-bambini", nota: "Il confronto per scegliere su cosa far giocare i figli." },
+    ],
     foto: {
       scena:
         "Soggiorno al tramonto. Un tablet spento è appoggiato a faccia in giù su una mensola. In primo piano due fratelli di circa 6 e 9 anni costruiscono una torre di cartoni e coperte sul tappeto, ridendo. La mamma sul divano li guarda serena. Mizi è seduta in cima alla torre di cartoni.",
