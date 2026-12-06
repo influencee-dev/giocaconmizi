@@ -377,8 +377,8 @@ guardare gli ultimi commit (`git log --oneline -10`) per non ripetersi.
   vecchie non si spediscono. Il testo lo fa lo strumento (`--realta` con il
   JSON tratto dal foglio «archivio-contatti-giocamizi-influencee», una volta
   sola: poi le righe restano nel registro e si portano avanti da sole).
-- Invio (decisione di Giorgia del 23/11/2026, che sostituisce «le mail non si
-  spediscono mai»): le spedisce Claude dal connettore Zoho, da
+- Invio (decisione di Giorgia del 23/11/2026, SUPERATA il 6/12/2026: vedi
+  «BOZZE, MAI INVII» qui sotto): le spediva Claude dal connettore Zoho, da
   giorgia@influencee.it con ciao@giocamizi.it in copia, con il testo del
   registro, al massimo 40 al giorno, solo righe «Pronta da inviare» con email
   presa da fonte ufficiale. Dopo ogni invio, nel registro: Stato «Inviata» e
@@ -391,6 +391,16 @@ guardare gli ultimi commit (`git log --oneline -10`) per non ripetersi.
   riparte sempre dal registro più recente, per non cancellare gli «Inviata».
   Le 81 bozze Zoho del 31/10 hanno il testo vecchio, senza video: non vanno
   spedite; si cancellano solo con il sì di Giorgia.
+- BOZZE, MAI INVII (decisione di Giorgia del 6/12/2026: «Carica sempre mail in
+  zoho come bozza»; sostituisce l'invio automatico del 23/11 e del 29/11): le
+  mail alle attività si salvano nelle Bozze di Zoho e le fa partire Giorgia a
+  mano. Nessuno le spedisce direttamente, né da Zoho né da altri servizi.
+  La routine delle 12:58 ora si chiama «Giocamizi · Bozze mail alle attività».
+  Nel registro la riga salvata prende Stato «Bozza in Zoho (GG/MM/AAAA)»;
+  «Inviata» solo per le mail che risultano negli Inviati. Il 6/12/2026 il
+  connettore Zoho NON sa salvare bozze (send_mail spedisce soltanto e rifiuta
+  «mode: draft»): finché non c'è uno strumento per le bozze, non si prepara
+  niente e non si usano altre strade.
 
 ## Video di Mizi (15/11/2026, docs/video-tutorial.md)
 - Nei video parla SEMPRE Mizi, in prima persona: pinguina-bambina di ~10 anni,
