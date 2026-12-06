@@ -1,7 +1,7 @@
 {
   "$schema": "Piano editoriale Giocamizi: un articolo al giorno. Regole in docs/routine-articoli.md; tipi in lib/piano-editoriale.ts.",
   "modalita": "pubblica-se-supera-i-controlli",
-  "aggiornato": "2026-11-29",
+  "aggiornato": "2026-12-06",
   "argomenti": [
     {
       "id": 1,
@@ -352,11 +352,11 @@
       "voce": "pratica",
       "priorita": 2,
       "ordine": 16,
-      "stato": "da-fare",
+      "stato": "pubblicato",
       "dataPianificata": "2026-11-22",
-      "fontiVerificateIl": null,
+      "fontiVerificateIl": "2026-11-30",
       "correlati": [],
-      "pubblicataIl": null
+      "pubblicataIl": "2026-11-30"
     },
     {
       "id": 3,
@@ -374,15 +374,15 @@
       "voce": "pratica",
       "priorita": 2,
       "ordine": 17,
-      "stato": "da-fare",
+      "stato": "pubblicato",
       "dataPianificata": "2026-11-23",
-      "fontiVerificateIl": null,
+      "fontiVerificateIl": "2026-12-01",
       "correlati": [],
-      "pubblicataIl": null
+      "pubblicataIl": "2026-12-01"
     },
     {
       "id": 27,
-      "slug": "brawl-stars-vs-fortnite-differenze-per-i-genitori",
+      "slug": "brawl-stars-vs-fortnite",
       "titolo": "Brawl Stars vs Fortnite: differenze per i genitori",
       "keyword": "Brawl Stars vs Fortnite",
       "keywordSecondarie": [],
@@ -397,15 +397,15 @@
       "voce": "pratica",
       "priorita": 2,
       "ordine": 18,
-      "stato": "da-fare",
+      "stato": "pubblicato",
       "dataPianificata": "2026-11-24",
-      "fontiVerificateIl": null,
+      "fontiVerificateIl": "2026-12-02",
       "correlati": [],
-      "pubblicataIl": null
+      "pubblicataIl": "2026-12-02"
     },
     {
       "id": 4,
-      "slug": "fortnite-cosa-devono-sapere-i-genitori",
+      "slug": "fortnite-per-bambini",
       "titolo": "Fortnite: cosa devono sapere i genitori",
       "keyword": "Fortnite per bambini",
       "keywordSecondarie": [],
@@ -419,15 +419,15 @@
       "voce": "pratica",
       "priorita": 2,
       "ordine": 19,
-      "stato": "da-fare",
+      "stato": "pubblicato",
       "dataPianificata": "2026-11-25",
-      "fontiVerificateIl": null,
+      "fontiVerificateIl": "2026-12-03",
       "correlati": [],
-      "pubblicataIl": null
+      "pubblicataIl": "2026-12-03"
     },
     {
       "id": 66,
-      "slug": "dobble-regole-eta-e-benefici-del-gioco",
+      "slug": "dobble-regole-eta",
       "titolo": "Dobble: regole, età e benefici del gioco",
       "keyword": "Dobble bambini",
       "keywordSecondarie": [],
@@ -441,15 +441,15 @@
       "voce": "pratica",
       "priorita": 2,
       "ordine": 20,
-      "stato": "da-fare",
+      "stato": "pubblicato",
       "dataPianificata": "2026-11-26",
-      "fontiVerificateIl": null,
+      "fontiVerificateIl": "2026-12-04",
       "correlati": [],
-      "pubblicataIl": null
+      "pubblicataIl": "2026-12-04"
     },
     {
       "id": 39,
-      "slug": "tablet-vs-nintendo-switch-su-cosa-far-giocare",
+      "slug": "tablet-o-nintendo-switch-bambini",
       "titolo": "Tablet vs Nintendo Switch: su cosa far giocare i figli?",
       "keyword": "tablet o Nintendo Switch bambini",
       "keywordSecondarie": [],
@@ -465,15 +465,15 @@
       "voce": "pratica",
       "priorita": 2,
       "ordine": 21,
-      "stato": "da-fare",
+      "stato": "pubblicato",
       "dataPianificata": "2026-11-27",
-      "fontiVerificateIl": null,
+      "fontiVerificateIl": "2026-12-05",
       "correlati": [],
-      "pubblicataIl": null
+      "pubblicataIl": "2026-12-05"
     },
     {
       "id": 56,
-      "slug": "come-bloccare-gli-acquisti-in-app-nei-giochi",
+      "slug": "bloccare-acquisti-in-app-bambini",
       "titolo": "Come bloccare gli acquisti in-app nei giochi",
       "keyword": "bloccare acquisti in app bambini",
       "keywordSecondarie": [],
@@ -485,15 +485,15 @@
       "voce": "pratica",
       "priorita": 2,
       "ordine": 22,
-      "stato": "da-fare",
+      "stato": "pubblicato",
       "dataPianificata": "2026-11-28",
-      "fontiVerificateIl": null,
+      "fontiVerificateIl": "2026-12-06",
       "correlati": [],
-      "pubblicataIl": null
+      "pubblicataIl": "2026-12-06"
     },
     {
       "id": 63,
-      "slug": "regole-familiari-per-videogiochi-senza-litigare",
+      "slug": "regole-videogiochi-bambini",
       "titolo": "Regole familiari per videogiochi senza litigare",
       "keyword": "regole videogiochi bambini",
       "keywordSecondarie": [],

@@ -62,9 +62,9 @@ I file segnati «generato» li scrive uno script: non si modificano a mano.
 
 ## `components/`: una cartella per zona
 
-`app` (l'app installata), `biglietti`, `cerca` (la ricerca con l'AI, dal 27/11/2026), `directory`, `feste`, `form`, `game-shell` (il guscio comune dei giochi, con la festa finale), `genitori` (i percorsi per gli adulti, dal 20/11/2026: non sono guide né giochi), `giochi` (catalogo e album), `guide`, `legal`, `mappa`, `natale`, `risorse`, `seo`, `storie`, `tutorial`, `ui` (bottoni e contenitori di base), `vetrina` (testata, menu, piede), `font-switcher`, `progress`.
+`app` (l'app installata), `biglietti`, `cerca` (la ricerca con l'AI, dal 27/11/2026), `directory`, `feste`, `form`, `game-shell` (il guscio comune dei giochi, con la festa finale), `genitori` (i percorsi per gli adulti, dal 20/11/2026: non sono guide né giochi), `giochi` (catalogo e album), `guide`, `legal`, `mappa`, `natale`, `risorse`, `seo`, `storie`, `tutorial`, `ui` (bottoni e contenitori di base), `vetrina` (testata, menu, piede), `font-switcher`.
 
-Tre file restano sciolti perché li usano tutte le zone: `icone.tsx`, `illustrazioni.tsx`, `decor.tsx`.
+Due file restano sciolti perché li usano tutte le zone: `icone.tsx` e `illustrazioni.tsx`.
 
 ## Come si decide dove va un file nuovo
 
@@ -88,4 +88,4 @@ Se un file serve a due argomenti, sta in quello che lo possiede (chi lo cambia q
 
 - `cards/` ha un solo file: il registro dei temi dei biglietti. Starebbe meglio in `lib/biglietti/`, ma molti documenti lo citano col percorso di oggi: si sposta quando si rimette mano ai biglietti.
 - `scripts/` ha tredici strumenti sciolti: si possono dividere per argomento (foto, voce, video, articoli) in un secondo passaggio.
-- `components/font-switcher` e `components/progress` hanno un file ciascuno: da unire a `ui` alla prima occasione.
+- `components/font-switcher` ha un file solo: da unire a `ui` alla prima occasione (`components/progress` è stata tolta il 29/11/2026: il suo file non lo usava nessuno).

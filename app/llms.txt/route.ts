@@ -1,4 +1,5 @@
 import { games } from "@/games/registry";
+import { NUMERI_TABELLINE, delNumero, percorsoTabellina, risultati } from "@/lib/seo/tabelline";
 import { tutteLeStorie } from "@/lib/contenuti/content";
 import { GUIDE } from "@/lib/contenuti/guide";
 import { CITTA_FESTE } from "@/lib/directory/feste";
@@ -67,12 +68,17 @@ Principi di prodotto, utili per rispondere a domande sul sito:
 - [Coding](${url("/coding")}): dalle frecce ai blocchi fino al codice, dai 3 ai 12 anni.
 - [Biglietti di compleanno](${url("/biglietti")}): inviti, auguri e ringraziamenti da personalizzare e stampare, gratis e senza filigrana.
 - [Crea un biglietto](${url("/biglietti/crea")}): ${temi.length} temi in tre varianti (chiara, colorata e da colorare, a soli contorni neri; Halloween e Natale compresi), adesivi in stile cartone animato originali (unicorni, dinosauri, supereroi, zucche, fantasmini e pupazzi di neve), foto del festeggiato che resta sul dispositivo, PNG da scaricare, invito digitale con conferma a un tocco su WhatsApp e QR "Inquadra e conferma" sul biglietto stampato. Il biglietto si salva in un link.
+- [Disegni da colorare da stampare](${url("/disegni-da-colorare")}): sei disegni nostri (Mizi il pinguino, la torta di compleanno, la casa, il pesce, la farfalla e il razzo) in PDF A4 gratis, con linee grosse per i bambini dai 3 anni, più un PDF con tutti e sei; gli stessi si colorano anche sul telefono con il gioco «Colora con Mizi».
 - [Kit della festa](${url("/biglietti/kit-festa")}): etichette per i sacchettini, festone col nome, topper per la torta, segnaposto e caccia al tesoro con lo sfondo dell'invito, fogli A4 da stampare. I nomi degli invitati restano sul dispositivo.
 - [Esercizi per classe](${url("/compiti-vacanze/prima-elementare")}): esercizi di matematica e italiano dalla prima alla quinta elementare, tutto l'anno e per i compiti delle vacanze.
+- [Le tabelline una per una](${url(percorsoTabellina(7))}): una pagina per tabellina, dal 2 al 10, con la tabella, i trucchi di quel numero e il gioco che parte già lì.${NUMERI_TABELLINE.map((n) => `
+  - [Tabellina ${delNumero(n)}](${url(percorsoTabellina(n))}): ${risultati(n).join(", ")}.`).join("")}
 - [Guide per i genitori](${url("/guide")}): tabelline, imparare a leggere, coding per età, orologio, tempo di schermo, compiti senza litigare.
 - [Il Natale di Mizi](${url("/natale")}): ${RISPOSTA_BREVE_NATALE}
 - [Letterina a Babbo Natale da compilare e stampare](${url("/natale/letterina-babbo-natale")}): ${RISPOSTA_BREVE_LETTERINA}
 - [Biglietti di Natale](${url("/natale/biglietti-di-natale")}): auguri di Natale da personalizzare con il nome, da stampare, mandare su WhatsApp o colorare.
+- [Biglietti di Natale da colorare](${url("/natale/biglietti-di-natale-da-colorare")}): quattro biglietti già pronti a soli contorni (auguri di Natale, per i nonni, grazie del regalo, buon anno), in un PDF A4 da stampare e tagliare, quattro A6 per foglio; il nome si scrive a mano o si aggiunge nel creatore.
+- [Auguri di buon anno](${url("/natale/auguri-di-buon-anno")}): frasi brevi per nonni, maestre, amici e famiglia e il biglietto di Capodanno da stampare, mandare su WhatsApp o colorare.
 - [Eventi di Natale per bambini](${url("/natale/eventi")}): villaggi di Babbo Natale, mercatini e laboratori città per città, solo eventi verificati.${CITTA_EVENTI.filter((c) => eventiAttivi(c).length > 0).map((c) => `
   - [Eventi di Natale per bambini a ${c.citta}](${url(`/natale/eventi/${c.slug}`)})`).join("")}
 - [Feste di compleanno città per città](${url("/feste")}): le location per bambini raccontate dalle famiglie, zona per zona.

@@ -112,6 +112,30 @@
       "indirizzo": "/ludoteche/taranto/il-paese-dei-balocchi",
       "motivo": "nessuna traccia online dell'attività (ricerche del 28 e 29/11/2026): tolta su richiesta di Giorgia",
       "scheda": "{\n        nome: \"Il Paese dei Balocchi\",\n        zona: \"zona Lama\",\n        tipo: \"ludoteca\",\n        descrizione: \"Ludoteca in zona Lama, tra gli indirizzi segnalati dalle guide cittadine.\",\n      },"
+    },
+    {
+      "data": "2026-12-05",
+      "rif": "ZO-123",
+      "citta": "padova",
+      "indirizzo": "/parchi-giochi-al-coperto/padova/castello-di-cavilot",
+      "motivo": "nessuna traccia online dell'attività oltre agli elenchi (ricerche del 28/11 e dell'1/12/2026): tolta su richiesta di Giorgia del 5/12/2026",
+      "scheda": "      {\n        nome: \"Castello di Cavilot\",\n        zona: \"Limena\",\n        tipo: \"parco a tema medievale\",\n        descrizione:\n          \"Seicento metri quadri a tema medievale con castello gonfiabile e aree divise per fasce d'et\\u00e0, dai 3 ai 10 anni.\",\n      },"
+    },
+    {
+      "data": "2026-12-05",
+      "rif": "ZO-139",
+      "citta": "parma",
+      "indirizzo": "/sale-feste/parma/la-bacchetta-magica",
+      "motivo": "nessuna traccia online dell'attività oltre agli elenchi (ricerche del 28/11 e dell'1/12/2026): tolta su richiesta di Giorgia del 5/12/2026",
+      "scheda": "      {\n        nome: 'La Bacchetta Magica',\n        zona: 'via Rubini',\n        tipo: 'sala feste e ludoteca',\n        descrizione:\n          'Sala per feste di compleanno e feste a tema, con baby parking e ludoteca.',\n      },"
+    },
+    {
+      "data": "2026-12-05",
+      "rif": "ZO-232",
+      "citta": "busto-arsizio",
+      "indirizzo": "/ludoteche/busto-arsizio/la-tana-di-nini",
+      "motivo": "nessuna traccia online dell'attività oltre agli elenchi (ricerche del 28/11 e dell'1/12/2026): tolta su richiesta di Giorgia del 5/12/2026",
+      "scheda": "      { nome: \"La Tana di Ninì\", zona: \"Gallarate, viale Milano, a pochi chilometri da Busto Arsizio\", tipo: \"ludoteca con laboratori e giardino per feste\", descrizione: \"Una ludoteca con laboratori creativi per bambini da 12 mesi a 10 anni, con uno spazio interno e un ampio giardino. Per i compleanni ci sono più formule: solo l'affitto degli spazi, la festa con allestimento a tema e animazione, oppure una festa con un allestimento più ricco. Si possono chiedere anche laboratori privati per il compleanno; gli spazi accolgono circa 25-30 persone.\" },"
     }
   ]
 }

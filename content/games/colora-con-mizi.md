@@ -23,8 +23,12 @@ Sei disegni da colorare sul telefono, sul tablet o al computer: Mizi, una torta 
 - Chiedete "di che colore è il sole?" prima di colorarlo, poi lasciatelo fare come vuole.
 - Giocate a "colora solo di rosso" o "usa tre colori": un piccolo limite rende il gioco una sfida.
 - Salvate i disegni finiti e guardateli insieme alla fine della settimana: si vede quanto è migliorato.
+- Per colorare su carta, gli stessi sei disegni sono in PDF A4 nella pagina [Disegni da colorare da stampare](/disegni-da-colorare).
 
 ## Domande frequenti
+
+**Si possono stampare?**
+Sì: i sei disegni del gioco, a contorni neri su bianco, si scaricano in PDF A4 dalla pagina [Disegni da colorare da stampare](/disegni-da-colorare), uno per uno o tutti insieme.
 
 **Da che età si può usare?**
 Dai 3 anni con il secchiello, che riempie una parte con un tocco; il pennello con il dito va bene dai 4-5 anni, quando la mano è più sicura.

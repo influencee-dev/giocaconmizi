@@ -69,7 +69,8 @@ def ingrandisci(ingresso, uscita, lato):
                 r = modello(torch.from_numpy(im[y0:y1, x0:x1]).permute(2, 0, 1)[None])[0].permute(1, 2, 0).clamp(0, 1).numpy()
                 hh, ww = (min(y + T, h) - y) * S, (min(x + T, w) - x) * S
                 out[y * S:y * S + hh, x * S:x * S + ww] = r[(y - y0) * S:(y - y0) * S + hh, (x - x0) * S:(x - x0) * S + ww]
-    Image.fromarray((out * 255).round().astype(np.uint8)).resize((lato, lato), Image.LANCZOS).save(uscita)
+    misura = lato if isinstance(lato, tuple) else (lato, lato)
+    Image.fromarray((out * 255).round().astype(np.uint8)).resize(misura, Image.LANCZOS).save(uscita)
 
 
 # ---------------------------------------------------------------- scheda e file in ingresso
@@ -100,14 +101,20 @@ def trova_ingressi(cartella):
     immagini = [f for f in sorted(glob.glob(cartella + "/*")) if f.lower().endswith((".png", ".jpg", ".jpeg", ".webp"))]
     def migliore(candidati):
         return max(candidati, key=lambda f: Image.open(f).size[0]) if candidati else None
-    fronte = migliore([f for f in immagini if re.search(r"cover|fronte|copertina", os.path.basename(f), re.I) and "esrgan" not in f.lower()])
+    derivato = lambda f: re.search(r"esrgan|derivato", os.path.basename(f), re.I)
+    fronte = migliore([f for f in immagini if re.search(r"cover|fronte|copertina", os.path.basename(f), re.I)
+                       and not re.search(r"wrap|panoram", os.path.basename(f), re.I) and not derivato(f)])
+    wrap = migliore([f for f in immagini if re.search(r"wrap|panoram", os.path.basename(f), re.I) and not derivato(f)])
     tavole = [migliore([f for f in immagini if re.search(rf"(?<![0-9A-Za-z])S0?{n}(?![0-9])", os.path.basename(f), re.I) and "esrgan" not in f.lower()]) for n in range(1, 13)]
     manca = (["il fronte della copertina (nome con COVER o fronte)"] if not fronte else []) + [f"la tavola S{n:02d}" for n, t in enumerate(tavole, 1) if not t]
     if manca: fermati(f"in {cartella} mancano: " + "; ".join(manca))
+    if wrap:
+        w, h = Image.open(wrap).size
+        if not 1.7 <= w / h <= 2.3: fermati(f"{os.path.basename(wrap)} è {w}×{h}: la copertina panoramica deve essere circa due volte larga quanto alta")
     for f in [fronte] + tavole:
         w, h = Image.open(f).size
         if abs(w - h) > 2: fermati(f"{os.path.basename(f)} non è quadrata ({w}×{h}): non si deforma, va rifatta quadrata")
-    return fronte, tavole
+    return fronte, tavole, wrap
 
 
 # ---------------------------------------------------------------- interno
@@ -230,7 +237,16 @@ def costruisci_interno(s, c, tavole, uscita, logo_grigio):
 
 
 # ---------------------------------------------------------------- copertina
-def costruisci_copertina(s, c, fronte, cartella_out, cod):
+def giunzioni(img):
+    """Cerca stacchi verticali netti (due immagini accostate): restituisce le posizioni in % della larghezza."""
+    import numpy as np
+    a = np.asarray(img.convert("L").resize((img.width // 4, img.height // 4)), dtype=np.float32)
+    salti = np.abs(np.diff(a, axis=1)).mean(axis=0)
+    soglia = np.median(salti) * 6 + 4
+    return [round(100 * (i + 1) / a.shape[1]) for i in np.where(salti > soglia)[0] if 3 < 100 * (i + 1) / a.shape[1] < 97]
+
+
+def costruisci_copertina(s, c, fronte, cartella_out, cod, wrap=None):
     from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance, ImageStat
     f = c["formato"]; TRIM, ABB = f["lato_pollici"], f["abbondanza_pollici"]; DORSO = f["pagine"] * f["spessore_pagina_pollici"]
     px = lambda p: round(p * DPI)
@@ -240,9 +256,22 @@ def costruisci_copertina(s, c, fronte, cartella_out, cod):
     arte = Image.open(fronte).convert("RGB").resize((H, H), Image.LANCZOS)
     logo = Image.open(f"{RADICE}/{c['logo']}").convert("RGBA")
     tela = Image.new("RGB", (W, H), NOTTE)
-    retro = ImageEnhance.Brightness(arte.transpose(Image.FLIP_LEFT_RIGHT).filter(ImageFilter.GaussianBlur(46))).enhance(0.62)
-    retro = Image.blend(retro, Image.new("RGB", retro.size, BLU), 0.38)
-    tela.paste(retro, (W - 2 * H, 0)); tela.paste(arte, (W - H, 0))
+    if wrap:
+        # Un'unica illustrazione continua dalla quarta al fronte (regola del 29/11/2026): si adatta all'altezza
+        # e si allinea a destra, così il fronte resta dov'è. Niente sfocature, niente specchiature.
+        pan = Image.open(wrap).convert("RGB")
+        if pan.width / pan.height >= W / H:
+            pan = pan.resize((round(pan.width * H / pan.height), H), Image.LANCZOS); pan = pan.crop((pan.width - W, 0, pan.width, H))
+        else:
+            pan = pan.resize((W, round(pan.height * W / pan.width)), Image.LANCZOS); y = (pan.height - H) // 2; pan = pan.crop((0, y, W, y + H))
+        tela.paste(pan, (0, 0))
+        g = giunzioni(pan)
+        if g: problemi.append(f"La copertina panoramica ha uno stacco verticale netto (a circa {', '.join(str(x) for x in g[:3])}% della larghezza): deve essere un'unica illustrazione continua.")
+    else:
+        # Senza panoramica approvata la copertina NON si chiude (regola del 29/11/2026): la quarta resta un fondo
+        # pieno solo per l'anteprima, e il report dice FERMO.
+        tela.paste(arte, (W - H, 0))
+        problemi.append("Manca la copertina panoramica approvata (Vnn_COVER_WRAP_ART_APPROVED.png): la quarta deve continuare il disegno del fronte. Il retro di questa anteprima è un fondo provvisorio.")
     chiaro = lambda zona: ImageStat.Stat(tela.crop(zona).convert("L")).mean[0] > 150
 
     def scritta(xy, testo, font, colore, ancora="la", ombra=False, bordo=None, spess=0):
@@ -251,6 +280,15 @@ def costruisci_copertina(s, c, fronte, cartella_out, cod):
             ImageDraw.Draw(st).text((xy[0] + 6, xy[1] + 10), testo, font=font, fill=(10, 14, 50, 150), anchor=ancora)
             st = st.filter(ImageFilter.GaussianBlur(10)); tela.paste(st, (0, 0), st)
         ImageDraw.Draw(tela).text(xy, testo, font=font, fill=colore, anchor=ancora, stroke_width=spess, stroke_fill=bordo)
+
+    def leggibile(xy, testo, font, colore_su_scuro, ancora="la"):
+        """Sul disegno continuo il testo non ha un fondo sfocato dietro: il colore si sceglie riga per riga
+        guardando cosa c'è sotto (chiaro: blu notte con contorno bianco; scuro: colore chiaro con ombra)."""
+        x0, y0, x1, y1 = ImageDraw.Draw(tela).textbbox(xy, testo, font=font, anchor=ancora)
+        if chiaro((max(x0, 0), max(y0, 0), min(x1, W), min(y1, H))):
+            scritta(xy, testo, font, BLU, ancora, bordo=(255, 255, 255), spess=max(3, font.size // 16))
+        else:
+            scritta(xy, testo, font, colore_su_scuro, ancora, ombra=True)
 
     # fronte: logo in alto a destra, titolo in alto a sinistra adattato allo spazio, firma in basso
     lw = 690; lh = round(lw * logo.height / logo.width); lx = XF1 - SIC - lw + 30
@@ -287,7 +325,7 @@ def costruisci_copertina(s, c, fronte, cartella_out, cod):
         while larg > 900 and len(spezza(larg - 40)) == len(base): larg -= 40
         return spezza(larg)
     for par in s["quarta"]:
-        for riga in righe_pari(par): scritta((cx, y), riga, fq, CREMA, "ma", ombra=True); y += 98
+        for riga in righe_pari(par): leggibile((cx, y), riga, fq, CREMA, "ma"); y += 98
         y += 50
     D = 470; cb_w, cb_h = px(2.0), px(1.2); cb_x1, cb_y1 = XR1 - px(0.25), Y1 - px(0.25)
     fy = Y1 - SIC - D + 20
@@ -298,8 +336,8 @@ def costruisci_copertina(s, c, fronte, cartella_out, cod):
     m = Image.new("L", (D * 4, D * 4), 0); ImageDraw.Draw(m).ellipse((0, 0, D * 4 - 1, D * 4 - 1), fill=255); m = m.resize((D, D), Image.LANCZOS)
     fx = XR0 + SIC; ImageDraw.Draw(tela).ellipse((fx - 10, fy - 10, fx + D + 10, fy + D + 10), fill=CREMA); tela.paste(foto, (fx, fy), m)
     tx, ty = fx + D + 60, fy + 20
-    scritta((tx, ty), c["storia_titolo"].upper(), F("londrina-900", 78), GIALLO, ombra=True); ty += 104
-    for r in c["storia"]: scritta((tx, ty), r, F("roboto-500", 47), CREMA, ombra=True); ty += 66
+    leggibile((tx, ty), c["storia_titolo"].upper(), F("londrina-900", 78), GIALLO); ty += 104
+    for r in c["storia"]: leggibile((tx, ty), r, F("roboto-500", 47), CREMA); ty += 66
     base = f"{cartella_out}/{cod}_copertina_wrap"; q = 92
     while True:
         tela.save(base + ".pdf", "PDF", resolution=DPI, quality=q)
@@ -344,11 +382,11 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument("codice"); ap.add_argument("--lavoro"); a = ap.parse_args()
     s, c = leggi_scheda(a.codice); cod = s["codice"]; lavoro = a.lavoro or f"/tmp/libri/{cod.lower()}"
     os.makedirs(lavoro + "/in", exist_ok=True); os.makedirs(lavoro + "/out", exist_ok=True)
-    fronte, tavole = trova_ingressi(lavoro + "/in")
+    fronte, tavole, wrap = trova_ingressi(lavoro + "/in")
     from PIL import Image
     lato_cop = round((c["formato"]["lato_pollici"] + 2 * c["formato"]["abbondanza_pollici"]) * DPI)
     piccole = [t for t in tavole if Image.open(t).size[0] < 2213]; fronte_piccolo = Image.open(fronte).size[0] < lato_cop
-    prepara_strumenti(serve_modello=bool(piccole) or fronte_piccolo)
+    prepara_strumenti(serve_modello=bool(piccole) or fronte_piccolo or bool(wrap and Image.open(wrap).height < lato_cop))
     if fronte_piccolo:
         nuovo = f"{lavoro}/out/{cod}_fronte_DERIVATO_{lato_cop}px_esrgan.png"
         if not os.path.exists(nuovo): ingrandisci(fronte, nuovo, lato_cop)
@@ -366,7 +404,12 @@ def main():
     for i, t in enumerate(tavole):
         g = f"{lavoro}/out/_tav{i + 1:02d}.png"; Image.open(t).convert("L").save(g, optimize=True); tav_grigie.append(g)
     interno = f"{lavoro}/out/{cod}_interno_32p.pdf"; costruisci_interno(s, c, tav_grigie, interno, logo_grigio)
-    copertina, misure = costruisci_copertina(s, c, fronte, lavoro + "/out", cod)
+    if wrap and Image.open(wrap).height < lato_cop:
+        w0, h0 = Image.open(wrap).size; nuovo = f"{lavoro}/out/{cod}_wrap_DERIVATO_esrgan.png"
+        if not os.path.exists(nuovo): ingrandisci(wrap, nuovo, (round(w0 * lato_cop / h0), lato_cop))
+        avvisi.append(f"Copertina panoramica ingrandita da {h0} a {lato_cop} px di altezza con Real-ESRGAN: derivato, da guardare.")
+        wrap = nuovo
+    copertina, misure = costruisci_copertina(s, c, fronte, lavoro + "/out", cod, wrap)
     controlla(s, c, interno, copertina, misure, tavole, Image.open(fronte).size[0])
     subprocess.run(["pdftoppm", "-r", "30", "-png", interno, f"{lavoro}/out/_p"], check=False)
     pagine = sorted(glob.glob(f"{lavoro}/out/_p-*.png"))

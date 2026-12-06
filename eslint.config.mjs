@@ -14,11 +14,8 @@ const eslintConfig = [
       "node_modules/**",
       // Generato da Next a ogni build
       "next-env.d.ts",
-      // Il plugin WordPress Gestiamo Horeca vive nello stesso repo: fuori dal lint JS.
+      // Musiche e grafiche di lavoro: non è codice del sito.
       "assets/**",
-      "modules/**",
-      "includes/**",
-      "docker/**",
     ],
   },
   ...compat.extends("next/core-web-vitals", "next/typescript"),

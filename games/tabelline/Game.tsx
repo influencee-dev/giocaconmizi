@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import { SceltaMultipla, type Round } from "@/games/_engine/SceltaMultipla";
 import { mescola } from "@/games/_engine/casuale";
 import { Contenitore } from "@/components/ui";
@@ -25,6 +25,14 @@ export default function Game(props: GameProps) {
   // Le tabelline finite in questa visita: solo in memoria, niente da salvare.
   const [fatte, setFatte] = useState<Scelta[]>([]);
   const { age, onComplete } = props;
+
+  // ?tabellina=7 (dalle pagine /tabelline/tabellina-del-7, 30/11/2026): si parte già
+  // su quella tabellina, senza la schermata di scelta. «Ancora» riporta alla scelta.
+  useEffect(() => {
+    if (props.demo) return;
+    const n = Number(new URLSearchParams(window.location.search).get("tabellina"));
+    if (TABELLINE.includes(n)) setScelta(n);
+  }, [props.demo]);
 
   const round = useMemo<Round[]>(() => {
     if (scelta === null) return [];

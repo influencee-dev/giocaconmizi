@@ -63,8 +63,9 @@ npm run libro -- v02 --lavoro <cartella>
 ```
 
 - Ingresso: `content/libri/v02.json` (la scheda), `content/libri/_collana.json` (firma, crediti, storia,
-  formato: uguali per tutti i volumi), e in `<lavoro>/in/` un'immagine col nome che contiene `COVER` o
-  `fronte` e dodici immagini coi nomi che contengono `S01` … `S12`.
+  formato: uguali per tutti i volumi), e in `<lavoro>/in/`: il fronte quadrato (nome con `COVER` o
+  `fronte`), la copertina panoramica continua (nome con `WRAP`, circa due volte larga quanto alta) e
+  dodici immagini coi nomi che contengono `S01` … `S12`.
 - Uscita in `<lavoro>/out/`: `Vnn_interno_32p.pdf`, `Vnn_copertina_wrap.pdf`, due anteprime della
   copertina, il provino delle 32 pagine, il fronte derivato se è stato ingrandito, `Vnn_report.txt`.
 - Si ferma da solo, dicendo perché, se: manca la scheda o un suo campo; le scene non sono 12; il titolo a
@@ -102,6 +103,12 @@ copertina a colori lucida. Pagine: 1 frontespizio, 2 dedica e crediti, 3 «Quest
   Prima riga gialla, le altre crema. Niente caratteri «da fumetto».
 - Testi e firme in copertina: Roboto. Interno: Poppins.
 - Firma sul fronte, sempre: «Un libro di Giorgia Palazzo e Domiziana Bonaccorso».
+- Copertina panoramica (regola del 29/11/2026, «02 MASTER» su Drive): quarta, dorso e fronte sono UN'UNICA
+  illustrazione continua, disegnata da ChatGPT (`Vnn_COVER_WRAP_ART_APPROVED.png`). Mai più il retro ricavato
+  sfocando o specchiando il fronte: se la panoramica manca, il comando fa solo un'anteprima e il report dice
+  FERMO. I testi della quarta stanno sul disegno senza veli: il colore si sceglie riga per riga dal fondo
+  (blu notte con contorno bianco sul chiaro, crema con ombra sullo scuro). Stile delle copertine: disegnato
+  come il fronte del Volume 1, non fotorealistico; composizione e colori cambiano da un volume all'altro.
 - Quarta: logo, testo di quarta, in basso a sinistra la foto vera di Giorgia e Domiziana in un tondo con
   «La nostra storia» (frasi di Giorgia dalla pagina Chi siamo, mai inventate), a destra il codice a barre.
 - Logo: l'originale orizzontale con la trasparenza (`scripts/libri/risorse/`). Non si scontorna e non si

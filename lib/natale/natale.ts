@@ -10,6 +10,33 @@
 export const PERCORSO_NATALE = "/natale";
 export const PERCORSO_LETTERINA = "/natale/letterina-babbo-natale";
 export const PERCORSO_BIGLIETTI_NATALE = "/natale/biglietti-di-natale";
+/** Gli auguri di buon anno (1/12/2026): la gemella dei biglietti di Natale. */
+export const PERCORSO_BUON_ANNO = "/natale/auguri-di-buon-anno";
+/**
+ * I biglietti di Natale da colorare (5/12/2026): «biglietti di Natale da colorare»
+ * 5.400 ricerche a dicembre, difficoltà 15 (Ubersuggest, 5/12/2026). Quattro
+ * biglietti già fatti a soli contorni, stampati quattro per foglio A4
+ * (public/stampabili/biglietti-di-natale-da-colorare.pdf, lo crea
+ * `node scripts/biglietti-natale-da-colorare.mjs` con il sito acceso). Il nome si
+ * scrive a mano, oppure si apre il creatore.
+ */
+export const PERCORSO_BIGLIETTI_NATALE_COLORARE = "/natale/biglietti-di-natale-da-colorare";
+export const PDF_BIGLIETTI_NATALE_COLORARE = "/stampabili/biglietti-di-natale-da-colorare.pdf";
+/** Gli adesivi grandi al centro (components/biglietti/stickers.tsx): la cosa da colorare. */
+type AdesivoBiglietto = { id: string; x: number; y: number; s: number };
+export const BIGLIETTI_NATALE_COLORARE: {
+  id: string;
+  tipo: "auguri" | "ringraziamento";
+  tema: "natale" | "capodanno";
+  titolo: string;
+  frase: string;
+  adesivi: AdesivoBiglietto[];
+}[] = [
+  { id: "luci", tipo: "auguri", tema: "natale", titolo: "Auguri di Natale", frase: "Che la tua casa sia piena di luci, biscotti e risate.", adesivi: [{ id: "alberello", x: 50, y: 44, s: 2.6 }] },
+  { id: "cioccolata", tipo: "auguri", tema: "natale", titolo: "Per i nonni", frase: "Ti auguro un Natale caldo come una tazza di cioccolata.", adesivi: [{ id: "pupazzo-di-neve", x: 50, y: 44, s: 2.6 }] },
+  { id: "grazie", tipo: "ringraziamento", tema: "natale", titolo: "Grazie del regalo", frase: "Grazie per il pensiero sotto l'albero!", adesivi: [{ id: "alberello", x: 40, y: 45, s: 2.3 }, { id: "fiocco-di-neve", x: 68, y: 38, s: 1.3 }] },
+  { id: "buon-anno", tipo: "auguri", tema: "capodanno", titolo: "Buon anno", frase: "Tanti auguri di buon anno: che sia pieno di giochi e sorrisi!", adesivi: [{ id: "fiocco-di-neve", x: 50, y: 44, s: 2.4 }] },
+];
 export const PERCORSO_EVENTI = "/natale/eventi";
 /** Gli esempi per età stanno nella pagina della letterina: niente pagina doppia per Google. */
 export const PERCORSO_COME_SCRIVERE = `${PERCORSO_LETTERINA}#come-si-scrive`;
