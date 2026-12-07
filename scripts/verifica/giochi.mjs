@@ -154,25 +154,59 @@ for (let r = 0; r < 6; r++) {
 }
 ok("robot: sei coreografie, gemelli compresi", coreografie === 6, `${coreografie}/6`);
 
-// Unisci i puntini: tutte e 5 le figure, toccando i punti in ordine.
-// Due punti troppo vicini si rubano il tocco a vicenda (bersaglio r=9):
-// se succede, la sequenza si blocca e la partita non arriva alla festa.
-await page.goto(`${BASE}/giochi/unisci-i-puntini/gioca`, { waitUntil: "networkidle" });
-await page.waitForTimeout(800);
-for (let f = 0; f < 5; f++) {
-  const gruppi = page.locator("svg[viewBox='-6 -6 112 112'] g");
-  const quanti = await gruppi.count();
-  for (let i = 0; i < quanti; i++) {
-    await gruppi.nth(i).tap().catch(() => {});
-    await page.waitForTimeout(100);
-  }
-  // 2200ms è l'attesa del motore prima della figura successiva.
-  await page.waitForTimeout(2700);
+// Unisci i puntini (rivisto il 7/12/2026): il tocco va al puntino più vicino,
+// dai 6 anni il prossimo si accende solo dopo due errori, 4 figure a 5 anni e
+// 5 dopo. Si tocca sulle coordinate vere, come un dito.
+async function centroPuntino(n) {
+  return page.evaluate((n) => {
+    const c = document.querySelector(`[data-puntino="${n}"] circle`);
+    if (!c) return null;
+    const r = c.getBoundingClientRect();
+    return { x: r.left + r.width / 2, y: r.top + r.height / 2 };
+  }, n);
 }
-ok(
-  "puntini: cinque figure completate fino alla festa",
-  await page.locator("[data-festa]").isVisible().catch(() => false),
-);
+const statoPuntini = () =>
+  page.evaluate(() => {
+    const el = document.querySelector("[data-figura]");
+    return el ? { fatti: +el.dataset.fatti, punti: +el.dataset.punti, figure: +el.dataset.figure, aiuto: el.dataset.aiutoAttivo } : null;
+  });
+await page.goto(`${BASE}/giochi/unisci-i-puntini/gioca?eta=7`, { waitUntil: "networkidle" });
+await page.waitForTimeout(800);
+{
+  const prima = await statoPuntini();
+  ok("puntini: a 7 anni cinque figure e il prossimo puntino spento all'inizio", prima?.figure === 5 && prima?.aiuto === "0", JSON.stringify(prima));
+  // Due tocchi sbagliati (sul 3 invece che sull'1): il prossimo si accende.
+  for (let k = 0; k < 2; k++) {
+    const p3 = await centroPuntino(3);
+    await page.touchscreen.tap(p3.x, p3.y);
+    await page.waitForTimeout(150);
+  }
+  const dopo = await statoPuntini();
+  ok("puntini: dopo due errori il prossimo puntino si accende", dopo?.aiuto === "1" && dopo?.fatti === 0, JSON.stringify(dopo));
+  // Un tocco fuori centro, spostato di un terzo verso il puntino 2: conta l'1.
+  const a = await centroPuntino(1);
+  const b2 = await centroPuntino(2);
+  await page.touchscreen.tap(a.x + (b2.x - a.x) / 3, a.y + (b2.y - a.y) / 3);
+  await page.waitForTimeout(150);
+  ok("puntini: un tocco impreciso va al puntino più vicino", (await statoPuntini())?.fatti === 1);
+  // Si finisce la partita toccando ogni volta il prossimo puntino.
+  for (let giri = 0; giri < 80; giri++) {
+    if (await page.locator("[data-festa]").isVisible().catch(() => false)) break;
+    const s = await statoPuntini();
+    if (s && s.fatti < s.punti) {
+      const p = await centroPuntino(s.fatti + 1);
+      if (p) await page.touchscreen.tap(p.x, p.y);
+      await page.waitForTimeout(120);
+    } else await page.waitForTimeout(400);
+  }
+  ok("puntini: cinque figure completate fino alla festa", await page.locator("[data-festa]").isVisible().catch(() => false));
+}
+await page.goto(`${BASE}/giochi/unisci-i-puntini/gioca?eta=5`, { waitUntil: "networkidle" });
+await page.waitForTimeout(800);
+{
+  const s = await statoPuntini();
+  ok("puntini: a 5 anni quattro figure e il prossimo puntino sempre acceso", s?.figure === 4 && s?.aiuto === "1", JSON.stringify(s));
+}
 
 // Cosa manca?: partita completa. Il mancante non è scritto da nessuna parte:
 // si deduce confrontando il vassoio prima e dopo "Ho guardato!", che è

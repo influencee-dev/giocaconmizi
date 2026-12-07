@@ -316,7 +316,19 @@ a[role="button"],
   100% { transform: rotateY(180deg) scale(1); }
 }
 
+/* Unisci i puntini: dopo due errori il prossimo puntino si accende e pulsa (7/12/2026). */
+.puntino-aiuto {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: puntino-pulsa 0.9s ease-in-out infinite;
+}
+@keyframes puntino-pulsa {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.35); }
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .puntino-aiuto,
   .stella-festa,
   .figurina-nuova,
   .carta-memory[data-stato="trovata"] > .facce,
