@@ -567,6 +567,25 @@ guardare gli ultimi commit (`git log --oneline -10`) per non ripetersi.
   (Editor `parte="kit"`, arriva col biglietto in ?b=, senza foto né nomi
   degli invitati). Le prove sull'invito toccano prima [data-vedi-tutto].
 
+## Portale feste ed esperienze (7/12/2026, Drive 1 Progetti)
+- Decisione di Giorgia: la directory diventa un portale stile matrimonio.com
+  in sei rami (feste di compleanno, occasioni, eventi ed esperienze, cosa fare
+  con i bambini, fornitori, idee e strumenti). Il lavoro parte SEMPRE da
+  Drive, 1 Progetti / «Portale feste ed esperienze (alberatura, SEO, UX)»
+  (id 1XElQ_Y0fDKh9HY7ggbVbEMVncztAjpZm), dal suo «00 LEGGIMI»: piano,
+  ricerche Ubersuggest, alberature dei concorrenti, eventi di Natale.
+- Le 383 schede e le pagine di oggi non cambiano indirizzo; si aggiungono hub
+  per regione e per occasione solo sopra soglia (niente pagine sottili).
+- Ogni posto prende le «occasioni» che ospita (compleanno, battesimo,
+  comunione, cresima, cerimonie, serate, laboratori), ognuna con la pagina del
+  sito che lo dice.
+- I siti si leggono con il crawler (scripts/crawler/crawler.ts), non con
+  l'intelligenza artificiale (Giorgia: «in futuro non usiamo token ma
+  parsing»). Gira su GitHub Actions (.github/workflows/crawler.yml) il lunedì
+  notte e quando cambia content/crawler/; i risultati stanno nel ramo
+  «dati-crawler» (`git fetch origin dati-crawler`). Niente email né telefoni
+  nei risultati: il repo è pubblico.
+
 ## Instagram (8/11/2026, docs/instagram.md)
 - Post del giorno da `lib/social/post.ts` (carosello da articolo, foto di una
   guida, gioco): solo testi già sul sito. Slide disegnate da
