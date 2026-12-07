@@ -52,11 +52,16 @@ const nextConfig: NextConfig = {
     "/admin/[codice]/social": ["./public/immagini/guida-*.webp"],
   },
   async redirects() {
-    // L'indirizzo canonico è uno solo: gli alias vecchi del progetto Vercel
-    // reindirizzano lì in modo permanente (SEO + niente doppioni).
-    // Quando il dominio giocaconmizi.com sarà attivo, aggiungere qui anche
-    // "giocaconmizi.vercel.app" e cambiare destinazione.
-    const vecchiHost = ["giocaconmizi-influencees-projects.vercel.app"];
+    // L'indirizzo canonico è uno solo, giocamizi.it: gli alias vecchi del progetto
+    // Vercel ci reindirizzano in modo permanente (SEO + niente doppioni). Fino al
+    // 7/12/2026 giocaconmizi.vercel.app mostrava tutto il sito con «index»: un
+    // doppione intero per Google. Le anteprime dei deploy (giocaconmizi-<id>-…)
+    // non sono in elenco: Vercel le chiude già ai motori di ricerca.
+    const vecchiHost = [
+      "giocaconmizi.vercel.app",
+      "giocaconmizi-influencees-projects.vercel.app",
+      "giocaconmizi-git-main-influencees-projects.vercel.app",
+    ];
     // Schede e listing della directory passati a un'altra categoria
     // (content/directory-spostamenti.json): l'indirizzo vecchio resta valido.
     const directory = spostamenti.spostamenti.flatMap((g) =>
@@ -66,7 +71,7 @@ const nextConfig: NextConfig = {
       ...vecchiHost.map((host) => ({
         source: "/:path*",
         has: [{ type: "host" as const, value: host }],
-        destination: "https://giocaconmizi.vercel.app/:path*",
+        destination: "https://giocamizi.it/:path*",
         permanent: true,
       })),
       ...directory,
