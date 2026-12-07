@@ -377,8 +377,8 @@ guardare gli ultimi commit (`git log --oneline -10`) per non ripetersi.
   vecchie non si spediscono. Il testo lo fa lo strumento (`--realta` con il
   JSON tratto dal foglio «archivio-contatti-giocamizi-influencee», una volta
   sola: poi le righe restano nel registro e si portano avanti da sole).
-- Invio (decisione di Giorgia del 23/11/2026, SUPERATA il 6/12/2026: vedi
-  «BOZZE, MAI INVII» qui sotto): le spediva Claude dal connettore Zoho, da
+- Invio (decisione di Giorgia del 23/11/2026, confermata il 7/12/2026): le
+  spedisce Claude dal connettore Zoho, da
   giorgia@influencee.it con ciao@giocamizi.it in copia, con il testo del
   registro, al massimo 40 al giorno, solo righe «Pronta da inviare» con email
   presa da fonte ufficiale. Dopo ogni invio, nel registro: Stato «Inviata» e
@@ -397,16 +397,13 @@ guardare gli ultimi commit (`git log --oneline -10`) per non ripetersi.
 - Email agli iscritti (29/11/2026): stile «lettera», niente bottoni colorati né
   riquadri da DEM, firma di Giorgia con Mizi in fondo (lib/email/serie-benvenuto.ts).
   Mai la foto di Giorgia con Domiziana nelle email (Giorgia, 29/11/2026).
-- BOZZE, MAI INVII (decisione di Giorgia del 6/12/2026: «Carica sempre mail in
-  zoho come bozza»; sostituisce l'invio automatico del 23/11 e del 29/11): le
-  mail alle attività si salvano nelle Bozze di Zoho e le fa partire Giorgia a
-  mano. Nessuno le spedisce direttamente, né da Zoho né da altri servizi.
-  La routine delle 12:58 ora si chiama «Giocamizi · Bozze mail alle attività».
-  Nel registro la riga salvata prende Stato «Bozza in Zoho (GG/MM/AAAA)»;
-  «Inviata» solo per le mail che risultano negli Inviati. Il 6/12/2026 il
-  connettore Zoho NON sa salvare bozze (send_mail spedisce soltanto e rifiuta
-  «mode: draft»): finché non c'è uno strumento per le bozze, non si prepara
-  niente e non si usano altre strade.
+- Il 6/12/2026 Giorgia aveva chiesto le bozze in Zoho invece degli invii; il
+  7/12/2026 ha deciso «Si manda direttamente senza bozze»: vale di nuovo
+  l'invio diretto del 23/11 qui sopra, fatto dalla routine «Giocamizi · Mail
+  alle attività» (12:58). Prima di spedire si controlla con curl che il link
+  della scheda e le due pagine «come reclamare» rispondano 200 (il 7/12 un
+  locale ha scritto che il link ricevuto non funzionava). Mai spedire le bozze
+  vecchie del 31/10. La routine senza il connettore Zoho non spedisce niente.
 
 ## Video di Mizi (15/11/2026, docs/video-tutorial.md)
 - Nei video parla SEMPRE Mizi, in prima persona: pinguina-bambina di ~10 anni,
