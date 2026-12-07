@@ -6,12 +6,12 @@ ageMin: 3
 ageMax: 8
 skill: colori
 subskill: "nomi dei colori e coordinazione occhio-mano"
-description: "Disegni di Natale da colorare online, gratis, per bambini da 3 a 8 anni: albero, pupazzo di neve, Mizi col cappello e pacchi regalo. Si colora col dito e si salva in PNG."
+description: "Disegni di Natale da colorare online, gratis, per bambini da 3 a 8 anni: albero, pupazzo di neve, renna, Babbo Natale, slitta e angioletto. Si colora col dito e si salva in PNG."
 ---
 
 # Colora il Natale
 
-Quattro disegni di Natale da colorare online, dal telefono o dal tablet: l'albero con la stella e le palline, il pupazzo di neve, Mizi con il cappello di Natale e i pacchi regalo. Con il secchiello si tocca una parte e si riempie; con il pennello si colora col dito, in tre grandezze. Ogni colore scelto si sente a voce, così si imparano i nomi.
+Sei disegni di Natale da colorare online, dal telefono o dal tablet: l'albero con le palline e i regali, il pupazzo di neve, la renna, Babbo Natale col sacco, la slitta e l'angioletto. Sono gli stessi disegni che si stampano dalla pagina dei disegni di Natale da colorare. Con il secchiello si tocca una zona del disegno e si riempie; con il pennello si colora col dito, in tre grandezze. Ogni colore scelto si sente a voce, così si imparano i nomi.
 
 ## Cosa impara
 - I nomi dei colori, sentiti a voce ogni volta che ne sceglie uno

@@ -162,6 +162,41 @@ await page.waitForTimeout(150);
 ok("…e tornando indietro lo sfondo di Natale è quello scelto",
   (await page.getByRole("button", { name: "Natale", exact: true }).getAttribute("aria-pressed")) === "true");
 
+// Capodanno (1/12/2026): lo sfondo di stagione, gemello del Natale. Il creatore
+// dice «di buon anno», il biglietto «BUON ANNO», le frasi pronte sono di buon
+// anno; la pagina /natale/auguri-di-buon-anno ha le frasi brevi, le FAQ e i link
+// al creatore; gli auguri di Capodanno restano fuori dalle frasi di compleanno.
+await page.goto(`${BASE}/biglietti/crea?tipo=auguri&tema=capodanno`, { waitUntil: "networkidle" });
+await page.waitForTimeout(400);
+await page.getByLabel("Nome", { exact: true }).fill("Nonna Rosa").catch(() => {});
+await page.waitForTimeout(300);
+const testoCapodanno = (await page.locator("main").textContent().catch(() => "")) ?? "";
+ok("capodanno: creatore «di buon anno», biglietto «BUON ANNO» e frasi di buon anno",
+  testoCapodanno.includes("Crea il tuo biglietto di buon anno") && testoCapodanno.includes("BUON ANNO") &&
+  (await page.locator("button:has-text('Tanti auguri di buon anno')").count()) > 0, testoCapodanno.slice(0, 120));
+{
+  const html = (await (await fetch(`${BASE}/natale/auguri-di-buon-anno`)).text()).replace(/&#x27;|&#39;/g, "'");
+  // Solo l'attributo nell'HTML (data-…="…"): il nome compare anche nei dati di Next.
+  const scelte = (html.match(/data-scelta-buon-anno="/g) ?? []).length;
+  ok("capodanno: pagina degli auguri di buon anno con frasi, FAQ e quattro biglietti",
+    /<title>Auguri di buon anno/.test(html) && html.includes("data-frasi-brevi") && html.includes('"FAQPage"') &&
+    scelte === 4 && html.includes("tema=capodanno") && !html.includes("{nome}"), `${scelte} biglietti`);
+  const auguri = await (await fetch(`${BASE}/biglietti/frasi-auguri-compleanno-bambini`)).text();
+  ok("capodanno: gli auguri di buon anno non finiscono tra le frasi di compleanno", !auguri.includes("Tanti auguri di buon anno"));
+  const hub = await (await fetch(`${BASE}/natale`)).text();
+  ok("capodanno: la pagina di Natale porta agli auguri di buon anno", hub.includes("/natale/auguri-di-buon-anno"));
+  // Biglietti di Natale da colorare (5/12/2026): quattro biglietti veri a contorni, il PDF A4 vero,
+  // nella sitemap e collegati dalla pagina dei biglietti di Natale.
+  const colorare = await (await fetch(`${BASE}/natale/biglietti-di-natale-da-colorare`)).text();
+  const pdfBiglietti = await fetch(`${BASE}/stampabili/biglietti-di-natale-da-colorare.pdf`);
+  const testaPdf = Buffer.from(await pdfBiglietti.arrayBuffer()).subarray(0, 5).toString();
+  const bigliettiNatale = await (await fetch(`${BASE}/natale/biglietti-di-natale`)).text();
+  const mappaB = await (await fetch(`${BASE}/sitemap.xml`)).text();
+  ok("biglietti di Natale da colorare: quattro biglietti, PDF A4 vero, nella sitemap e collegati",
+    /<title>Biglietti di Natale da colorare/.test(colorare) && (colorare.match(/data-biglietto-stampa="/g) ?? []).length === 4 && colorare.includes('"FAQPage"') &&
+    pdfBiglietti.ok && testaPdf === "%PDF-" && bigliettiNatale.includes('href="/natale/biglietti-di-natale-da-colorare"') && mappaB.includes("/natale/biglietti-di-natale-da-colorare</loc>"));
+}
+
 // Il resto delle prove sull'invito, con tutto in una pagina
 await page.goto(`${BASE}/biglietti/crea`, { waitUntil: "networkidle" });
 await page.locator("[data-vedi-tutto]").tap();
@@ -484,7 +519,7 @@ const byteBustaL = bustaPdfL ? readFileSync(await bustaPdfL.path()) : null;
 ok("busta: PDF A4", byteBustaL && byteBustaL.subarray(0, 5).toString() === "%PDF-");
 ok("letterina: il nome del bambino non è mai uscito dalla pagina", richiesteConNome.length === 0, richiesteConNome.join(", "));
 await page.goto(`${BASE}/natale`, { waitUntil: "networkidle" });
-ok("hub del Natale: otto schede (pixel art dal 24/11/2026, Colora il Natale dal 25/11, disegni da colorare dal 26/11), ognuna col suo disegno", (await page.locator("[data-scheda-natale] svg").count()) === 8);
+ok("hub del Natale: nove schede (pixel art dal 24/11/2026, Colora il Natale dal 25/11, disegni da colorare dal 26/11, auguri di buon anno dall'1/12), ognuna col suo disegno", (await page.locator("[data-scheda-natale] svg").count()) === 9);
 // Disegni di Natale da colorare (26/11/2026): dieci anteprime che si caricano,
 // dieci PDF e quello con tutti, che sono PDF veri.
 await page.goto(`${BASE}/natale/disegni-da-colorare`, { waitUntil: "networkidle" });

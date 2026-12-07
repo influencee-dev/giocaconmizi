@@ -44,9 +44,9 @@
 // commerciale); Foligno (solida solo Sala Foligno, via Roma, che affitta le
 // sale; la ludoteca Neverland è a Trevi e ha pagine di due anni fa). A Gallarate
 // «La Baia dei Pirati» ha ancora il sito, ma una scheda la dà chiusa: non inserita.
-// Gallarate NON ha una pagina sua: La Tana di Ninì (viale Milano) è già nella
-// pagina di Busto Arsizio, e la Ludoteca Wonderland (via Piceni) è stata aggiunta
-// lì il 22/11/2026. Per aprire Gallarate serve un altro locale solido, non questi.
+// Gallarate NON ha una pagina sua: la Ludoteca Wonderland (via Piceni) è nella
+// pagina di Busto Arsizio dal 22/11/2026 (La Tana di Ninì, viale Milano, è stata
+// tolta il 5/12/2026: nessuna traccia online, content/directory-tolte.json). Per aprire Gallarate serve un altro locale solido, non questi.
 // Il 23/11/2026: Vittoria e Caltanissetta (nessun locale con un sito suo: solo
 // Facebook, Instagram o schede di elenchi; bowling e fattorie della zona sono a
 // San Cataldo e a Mazzarino); Afragola (col sito c'è solo Afragola Park, statale
@@ -85,6 +85,92 @@
 // locale in città); Imperia (parco a Pontedassio); Cascina (già sotto Pisa).
 // Rieti: ancora un solo locale. Da provare: Vibo Valentia, Nuoro, Gorizia,
 // Belluno, Sondrio.
+// Il 29/11/2026: Gorizia aperta (piscina comunale e Kinemax; Kids WOW, via De
+// Morelli, fa feste ma il sito non ha date 2025/2026). Scartate: Vibo Valentia
+// (La Bacchetta Magica senza date), Sondrio (Family Hub di Forme senza date),
+// Belluno (la piscina non fa feste), Nuoro, Enna (nessun locale col sito),
+// Oristano (Bubble Bobble solo Facebook). Campi Bisenzio e Rieti: ancora un
+// solo locale (a Campi, Spazio Reale ha il sito ma niente feste).
+// Il 30/11/2026, nessuna città nuova su 15 provate: Corigliano-Rossano, Ardea,
+// Paternò, Capannori, Marino (nessun locale col sito suo); Scafati (solo MyPlace,
+// senza date); Misterbianco (Family Party e LMX senza date; Funny Island è già
+// sotto Catania); Casalnuovo di Napoli (Jungle Party fermo al 2024); San Benedetto
+// del Tronto (Kinder Park senza date; Babyboing è a Grottammare); Martina Franca,
+// Seregno (solo social); Settimo Torinese (1000 Salti di via Col del Lys senza
+// date); Corato, Nichelino (nomi di altri comuni). Da riprovare per prima: Lissone
+// (solida Funnyland, via Bottego 80, compleanni 2026: si apre col secondo locale).
+// Scartata come scheda il 30/11: la Galleria Comunale d'Arte di Cagliari (laboratori
+// per famiglie senza data sul sito).
+// Il 7/12/2026 aperte Lissone (Funnyland, MAC), Campi Bisenzio (Hidron, Teatrodante)
+// ed Ercolano (Fabbrica del Divertimento, Parco Archeologico). Space Jump (via Cimabue
+// 41) è a Lissone ma sta nella pagina di Monza: non duplicato. Cernusco sul Naviglio
+// ancora con un solo posto (il Cineteatro Agorà solo su portali). Scartati: Kids
+// Festival di Lecce (edizione 2026/27 non pubblicata), Museo del Violino e Ala Ponzone
+// a Cremona (anno non scritto), Teatro Rendano e Acquario a Cosenza, Campi Flegrei a
+// Pozzuoli (famiglie ferme al 2022); a Salerno Teatro delle Arti solo su portali; a
+// Sesto San Giovanni, Aprilia, Pomezia e Casoria niente di solido (di riserva le
+// biblioteche Manzù di Aprilia e Tognazzi di Pomezia).
+// Il 6/12/2026 aperta Villafranca di Verona (32.785 abitanti; Il Dinosauro e Aquamore).
+// Scartate: Cernusco sul Naviglio (solido solo Enjoy Sport, via Buonarroti 44, con
+// segnale febbraio 2026: si apre col secondo locale; Barcobaleno con campus fermo al
+// 2025 e indirizzo incerto); Corsico (solida solo la piscina In Sport di Trezzano;
+// Play Party a Buccinasco senza segnali 2026); Canicattì e Adrano (nessun locale col
+// sito suo); Pagani (Pegasolandia ancora senza segnali 2026). Scartati come schede:
+// Pinacoteca Podesti ad Ancona (solo un evento di settembre 2026 in una notizia del
+// Comune), Planet Bowl e Teatro Verdi a Pisa (nessun anno sul sito; date del Verdi solo
+// in un elenco), Piccola Compagnia Impertinente a Foggia (stagione 2025/26), Teatro
+// Cristallo a Bolzano, Tempio Voltiano a Como (anno non scritto accanto alla data).
+// Il 5/12/2026, nessuna città nuova. Riccione (34.401 abitanti) non aperta: Oltremare
+// va nella pagina di Rimini, come Aquafan; Fiabilandia (Rivazzurra) ha la pagina
+// feste vecchia di oltre due anni. Scartate: Formigine, Francavilla Fontana e
+// Lanciano (nessun locale col sito suo); Pagani (Pegasolandia senza segnali 2026,
+// da riprovare); Conegliano (di riserva Gaia Park a San Vendemiano). Città aperte
+// senza posti nuovi: Reggio Emilia (Esploworld senza date 2026), Arezzo (Peter Pan
+// senza anno; di riserva il MUMEC), Grosseto (Le Clarisse senza anno), Busto
+// Arsizio (Museo del Tessile chiuso per lavori, Teatro Sociale senza famiglie).
+// Il 4/12/2026, nessuna città nuova: Civitanova Marche, San Donà di Piave e Lissone
+// hanno ancora un solo posto solido (Disco Bowling, Fantasypark e Funnyland, tutti
+// con segnali 2026). Da riprovare: Clion Kids Lab (Porto Potenza Picena) e Candy
+// Park (Porto Sant'Elpidio) senza anno sul sito; La Fattoria di Zia Ale (San Donà)
+// e PlayCity Lissone senza date 2026. Posti nuovi nelle città grandi con poche
+// schede; scartati: sale feste di Brescia, Parma, Prato, Perugia, Reggio Calabria e
+// Cagliari trovate solo su elenchi; Livorno (Goldoni senza rassegna famiglie,
+// Brigata senza anno; di riserva la ludoteca comunale La Ruzzeria); Ragusa
+// (Soffiasogno: anno solo dedotto); Catanzaro, Altamura e Vigevano senza date 2026
+// sui siti propri. Di riserva: Teatro delle Briciole a Parma, Centro Pecci a Prato.
+// Il 3/12/2026, nessuna città nuova. Provate e scartate: Alghero (Poco Loco, Le
+// Ninfe e L'Aquilone hanno un sito ma nessun segnale 2026: da riprovare); Avezzano
+// (Many'S fermo al 2022, Happy Smile solo Facebook); Vasto (Bowling Elefante Rosa
+// senza sito); Albano Laziale (di riserva la ludoteca comunale «Occhi dei Ragazzi»
+// a Pavona, solo pagina del Comune); Gravina in Puglia, Nocera Inferiore, Quarto
+// e Carini (nessun locale col sito suo). Città aperte senza posti nuovi: Aprilia,
+// Pomezia (Museo Lavinium fermo al 2024), Casoria, Pordenone (Teatro Pileo solo su
+// portali), Asti, Pozzuoli. Di riserva: Rocca di Ravaldino a Forlì (date 2026
+// diverse tra due pagine del Comune), Polo del Colle del Duomo a Viterbo.
+// Il 2/12/2026, nessuna città nuova: posti aggiunti nelle città con meno schede.
+// Scartati: Salerno (Teatro delle Arti solo su portali, Ghirelli fermo al 2023/24,
+// Giardino della Minerva senza date 2026); Benevento (MU.di.BU. senza sito suo,
+// Solot solo adulti); Lecce (Museo dei Bambini: nessun segnale 2026 sul posto;
+// Kids Festival di Principio Attivo da riprovare a metà dicembre; OgniBene solo
+// sul portale regionale); Biella (Odeon e Museo del Territorio senza date per
+// famiglie; Cittadellarte di riserva: domeniche per i 5-11 anni solo 2025);
+// Sesto San Giovanni (Biblioteca Canzi: sito dichiarato non aggiornato); Lucca
+// (Agorà: solo offerta scuole 2026/27); Cosenza (Villa Rendano e Planetario senza
+// segnali 2026 sul sito); Cremona (Ponchielli: Oltreibanchi solo scuole); Novara
+// (Coccia senza calendario famiglie con date).
+// L'1/12/2026, nessuna città nuova: Lissone (ancora solo Funnyland). Comuni tra
+// 35.000 e 45.000 abitanti: Civitanova Marche (solido Disco Bowling, via Pellico;
+// La Balena Dispettosa senza date) e San Donà di Piave (solido Fantasypark, via
+// Armellina; Circus Sala Feste senza date) si aprono col secondo locale; Rozzano,
+// Cesano Maderno, Grugliasco, Monterotondo (un locale col sito ma senza date);
+// Terracina, Alcamo, Desio, Schio, Pioltello, Casalecchio di Reno (nessun locale
+// col sito suo in città). Non ancora provate: Nocera Inferiore, Gravina in Puglia,
+// Alghero, Avezzano, Vasto, Quarto, Carini, Albano Laziale. Scartata come scheda:
+// Biblioteca Barrili di Savona (premio al progetto, nessun calendario datato).
+// Di riserva nelle città aperte (29/11): Museo del Sannio (Benevento) e Museo
+// Lavinium (Pomezia), laboratori 2025 datati solo su cultura.gov.it; Biblioteca
+// dei Ragazzi Canzi (Sesto San Giovanni), il sito del Comune dice di non essere
+// più aggiornato; Teatro delle Arti (Salerno), stagione solo su siti di eventi.
 // COME SI VERIFICA: i siti dei locali NON si aprono dalle sessioni (la rete
 // ammette solo un elenco di siti). Si leggono con la ricerca web limitata al
 // dominio ufficiale del locale (allowed_domains): è il metodo usato dall'inizio.
@@ -238,26 +324,12 @@ export const CITTA_FESTE: CittaFeste[] = [
       "Roma è grande e attraversarla di sabato pomeriggio con dodici bambini al seguito non è un'idea: la festa giusta è prima di tutto quella nel quadrante giusto. Ecco le location di cui i genitori romani parlano, ordinate per zona.",
     locali: [
       {
-        nome: "Il Pozzo ai Massimi",
-        zona: "Portuense",
-        tipo: "giardino con playground",
-        descrizione:
-          "Ampio giardino con playground e area feste con gazebo dedicati, vicino alla riserva naturale della Valle dei Casali: la scelta per le feste all'aperto.",
-      },
-      {
         nome: "Criollo, il Bistrot del Gelato",
         zona: "Portuense",
         tipo: "gelateria con sala feste",
         descrizione:
           "Gelateria artigianale in via Giuseppe Bagnera 59, nel quartiere Portuense, guidata dalla gelatiera Simona Papagno. Fa gelato naturale anche senza lattosio e senza glutine, prodotti keto e proposte vegane. Per le feste di compleanno la sala, piccola e raccolta, è riservata solo agli invitati; il sito presenta anche corsi per bambini e progetti per le scuole. È aperta dal martedì alla domenica, chiusa il lunedì: per la festa si chiama il numero indicato sul sito.",
         sito: "https://www.criollogelato.it/",
-      },
-      {
-        nome: "Mondo Caramella",
-        zona: "Magliana",
-        tipo: "ludoteca 0–3 anni",
-        descrizione:
-          "Ludoteca con sala feste e playground pensata per i più piccoli, da 0 a 3 anni: una rarità preziosa per i primi compleanni.",
       },
       {
         nome: "DIDI Bimbi",
@@ -355,19 +427,6 @@ export const CITTA_FESTE: CittaFeste[] = [
         sito: "https://www.wonderparkmugnano.it/",
       },
       {
-        nome: "Università del Divertimento",
-        zona: "Vomero",
-        tipo: "ludoteca",
-        descrizione:
-          "Ludoteca storica del Vomero per feste di compleanno in una delle zone più comode della città.",
-      },
-      {
-        nome: "Spac Eventi",
-        zona: "Bagnoli",
-        tipo: "sala eventi",
-        descrizione: "Sale esclusive con mascotte e animazione.",
-      },
-      {
         nome: "Il Castello Sale Eventi",
         zona: "Casoria",
         tipo: "ludoteca e sala eventi",
@@ -381,12 +440,6 @@ export const CITTA_FESTE: CittaFeste[] = [
         tipo: "sala feste con playground",
         descrizione:
           "Playground recente, giochi di ballo su schermo, animazione e mascotte per i gruppi che non stanno mai fermi.",
-      },
-      {
-        nome: "Butterfly Party",
-        zona: "Calvizzano",
-        tipo: "ludoteca e sala eventi",
-        descrizione: "Ludoteca e sala eventi dell'area nord, per feste e ricorrenze.",
       },
       { nome: "AcquaFlash", zona: "Licola (Giugliano in Campania), sul litorale a nord di Napoli", tipo: "parco acquatico", descrizione: "Parco acquatico a Giugliano in Campania, nella zona di Licola, con piscine per ogni esigenza, dalla piscina idromassaggio a quella con le onde, e scivoli compresi nel biglietto. Lettini e ombrelloni sono inclusi fino a esaurimento; ci sono spogliatoi, docce, un'area food e un parcheggio custodito. In piscina la cuffia è obbligatoria e non si porta cibo da fuori, salvo quello per neonati o per allergie. Apre d'estate tutti i giorni: date, prezzi e promo per famiglie sono sul sito del parco.", sito: "https://acquaflashpark.it", festa: false },
       { nome: "Città della Scienza", zona: "Napoli, Bagnoli (via Coroglio)", tipo: "museo della scienza", descrizione: "Science centre a Bagnoli, in via Coroglio, con il museo interattivo Corporea e il Planetario, che ha spettacoli anche per i più piccoli. Nei weekend organizza laboratori per fasce d'età 3-6, 7-10 e 10-13 anni (nel 2026, per esempio, il weekend sullo spazio dell'11-12 aprile e la caccia alle uova scientifica di Pasquetta) e d'estate campi per bambini di 5-11 anni. Per i compleanni c'è lo «Science Party», per bambini dai 6 ai 12 anni: visita a Corporea, spettacolo al Planetario di circa 20 minuti e animatori. Il prezzo pubblicato non riporta l'anno: va chiesto.", sito: "https://www.cittadellascienza.it/" },
@@ -616,13 +669,6 @@ export const CITTA_FESTE: CittaFeste[] = [
           "Ampio playground, gonfiabili colorati e zone per i giochi di movimento, con personale che organizza le feste di compleanno.",
       },
       {
-        nome: "Giocomondo",
-        zona: "Sampierdarena",
-        tipo: "ludoteca con baby parking",
-        descrizione:
-          "Ludoteca di via Nicol\u00f2 Daste dove la festa si organizza direttamente in struttura, con servizio di baby parking.",
-      },
-      {
         nome: "L'isola che c'\u00e8",
         zona: "Genova",
         tipo: "sala feste",
@@ -828,13 +874,6 @@ export const CITTA_FESTE: CittaFeste[] = [
           "Feste con animazione, pi\u00f9 campi estivi e baby parking durante l'anno.",
       },
       {
-        nome: "Playhouse",
-        zona: "Bari",
-        tipo: "organizzazione feste",
-        descrizione:
-          "Feste a tema con buffet a pacchetti in tre fasce di prezzo per bambino, da confermare col preventivo.",
-      },
-      {
         nome: "Giardino dei Bimbi",
         zona: "via Amendola",
         tipo: "sala feste",
@@ -855,13 +894,6 @@ export const CITTA_FESTE: CittaFeste[] = [
         tipo: "sala feste",
         descrizione:
           "Tra le sale pi\u00f9 spaziose della guida cittadina, con animatore e spesso catering e pulizie inclusi.",
-      },
-      {
-        nome: "Fuori di Festa",
-        zona: "Valenzano",
-        tipo: "sala feste con baby parking",
-        descrizione:
-          "Sala per compleanni e feste a tema alle porte della citt\u00e0, con servizio di baby parking.",
       },
       { nome: "Teatro Casa di Pulcinella", zona: "Bari, Arena della Vittoria", tipo: "teatro di burattini per bambini", descrizione: "Teatro stabile di burattini e marionette fondato nel 1988 dalla compagnia Granteatrino, dentro l'Arena della Vittoria, a Bari. Ha una stagione per famiglie con spettacoli il sabato e la domenica, in genere alle 18, divisi per età dai 3 ai 10 anni: in cartellone per l'autunno 2026 ci sono «Il brutto anatroccolo», «Melina» e spettacoli di Natale fino al 20 dicembre 2026. Nella stagione 2026/27 il biglietto della maggior parte degli spettacoli costa 8 euro. Fa anche spettacoli per le scuole e, su richiesta, uno spettacolo dedicato al festeggiato per i compleanni.", sito: "https://casadipulcinella.it/" },
     ],
@@ -1077,12 +1109,6 @@ export const CITTA_FESTE: CittaFeste[] = [
         sito: "https://www.ilselgaro.com/",
       },
       {
-        nome: "Bimbiland",
-        zona: "Mestre (via Don Luigi Peron)",
-        tipo: "ludoteca",
-        descrizione: "Ludoteca con sala eventi dedicata alle feste di compleanno.",
-      },
-      {
         nome: "Il Giardino delle Ciliegie",
         zona: "Cazzago di Pianiga",
         tipo: "spazio per l'infanzia",
@@ -1190,7 +1216,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "padova",
     citta: "Padova",
-    aggiornata: "2026-10-23",
+    aggiornata: "2026-12-06",
     rispostaBreve:
       "A Padova si festeggia in playroom in citt\u00e0 \u2014 con l'area giochi riservata e la sala buffet separata \u2014 ma il grosso delle feste si fa nella cintura: Legnaro, Albignasego, Maser\u00e0, Limena e Curtarolo hanno ludoteche e parchi con gonfiabili, sale fino a 50 invitati e perfino un castello a tema medievale. Molte strutture offrono anche catering e feste a domicilio: fatevi mettere tutto nel preventivo.",
     intro:
@@ -1228,20 +1254,7 @@ export const CITTA_FESTE: CittaFeste[] = [
           "Ludoteca e parco giochi in via Volta 4 a Maserà di Padova, con gonfiabili e giochi per varie età e uno spazio bimbi 12-36 mesi al mattino. Le feste si fanno ogni pomeriggio dalle 16 alle 19, o il venerdì e sabato sera su prenotazione, in una sala climatizzata e addobbata con un tavolo riservato; d'estate c'è il parco esterno di 600 mq con piscina. Su richiesta ci sono animazione, baby dance, trucca bimbi, magia e palloncini. Il personale sorveglia i bambini e c'è un'area relax. C'è anche il baby sitting S.O.S. Tate.",
         sito: "https://www.allarrembaggio.com/",
       },
-      {
-        nome: "Castello di Cavilot",
-        zona: "Limena",
-        tipo: "parco a tema medievale",
-        descrizione:
-          "Seicento metri quadri a tema medievale con castello gonfiabile e aree divise per fasce d'et\u00e0, dai 3 ai 10 anni.",
-      },
-      {
-        nome: "Danilandia",
-        zona: "Curtarolo",
-        tipo: "parco a tema spazio",
-        descrizione:
-          "Parco a tema spaziale con zona baby dedicata ai bimbi da 0 a 3 anni, gonfiabili e pacchetti festa personalizzabili.",
-      },
+      { nome: "Teatro ai Colli", zona: "Padova, via Monte Lozzo 16", tipo: "teatro per bambini", descrizione: "Teatro in via Monte Lozzo, a Padova, che accanto alla stagione di prosa ha una rassegna per bambini e famiglie, «Famiglie a Teatro». La stagione 2026/2027 ha 15 spettacoli la domenica alle 16.30, dal 29 novembre 2026 al 4 aprile 2027, con compagnie di teatro ragazzi di tutta Italia. Nella stagione 2026/2027 il biglietto costa 8 euro e l'abbonamento ai 15 spettacoli 100 euro. I biglietti si comprano online sul sito del teatro o in biglietteria; per le scuole c'è anche una programmazione al mattino.", sito: "https://www.teatroaicolli.it/", festa: false },
     ],
     faq: [
       {
@@ -1269,19 +1282,12 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "trieste",
     citta: "Trieste",
-    aggiornata: "2026-10-23",
+    aggiornata: "2026-12-05",
     rispostaBreve:
       "A Trieste per la festa di compleanno si affitta la sala: la citt\u00e0 funziona pi\u00f9 a sale per feste \u2014 da 50 a 200 mq, spesso con animazione da aggiungere \u2014 che a ludoteche col pacchetto tutto compreso. Le eccezioni ci sono: una ludoteca da circa mille metri quadri in via Capodistria e la sala della parrocchia con l'area esterna, che resta l'opzione pi\u00f9 economica. Prenotate presto: le sale buone nel weekend vanno via settimane prima.",
     intro:
       "Trieste ha un suo modo di fare le feste: si affitta la sala \u2014 grande, media o parrocchiale \u2014 e ci si costruisce sopra la festa, con l'animazione scelta a parte. Ecco gli spazi di cui parlano le famiglie triestine.",
     locali: [
-      {
-        nome: "Ludoteca Piccole Canaglie",
-        zona: "via Capodistria",
-        tipo: "ludoteca",
-        descrizione:
-          "Circa mille metri quadri, tra gli spazi pi\u00f9 grandi della citt\u00e0: feste in sede o a domicilio con gonfiabili e catering, per bambini da 1 a 10 anni.",
-      },
       {
         nome: "Stock a Party",
         zona: "via Lionello Stock",
@@ -1299,19 +1305,14 @@ export const CITTA_FESTE: CittaFeste[] = [
         sito: "https://feste.parrocchiasanmarco.trieste.it",
       },
       {
-        nome: "Sala Magicoloso",
-        zona: "via Milano",
-        tipo: "sala feste",
-        descrizione:
-          "Circa 200 mq con percorso ludo-didattico per i bambini e zona relax per i genitori.",
-      },
-      {
         nome: "Sala SpaceLab",
         zona: "Trieste",
         tipo: "sala feste",
         descrizione:
           "Open space con giochi e pavimento interattivo, climatizzato; su richiesta arriva gi\u00e0 allestito.",
       },
+      { nome: "Hangar Teatri", zona: "Trieste, via Luigi Pecenco 10", tipo: "teatro per bambini", descrizione: "Teatro di via Pecenco, a Trieste, con spettacoli per bambini e famiglie la domenica mattina, divisi per età: percorsi per i più piccoli dai 2 ai 6 anni e spettacoli consigliati dai 6 anni in su. Per l'appuntamento dedicato alla fascia 2-6 anni di domenica 6 dicembre 2026 il biglietto costa 6 euro. Organizza anche corsi di teatro per bambini e ragazzi per l'anno 2026/2027 e, nell'estate 2026, il festival TACT ha avuto una domenica dedicata alle famiglie.", sito: "https://www.hangarteatri.com/", festa: false },
+      { nome: "Immaginario Scientifico (TS)", zona: "Trieste, Porto Vecchio (Magazzino 26)", tipo: "museo della scienza con feste di compleanno", descrizione: "Museo della scienza dell'Immaginario Scientifico al Magazzino 26 del Porto Vecchio di Trieste, con exhibit che si possono toccare e provare. Organizza compleanni per bambini dai 7 agli 11 anni, solo su prenotazione: prima un'attività dedicata al festeggiato e agli invitati, poi tempo libero per esplorare il museo e sperimentare con gli exhibit. Dal 1° maggio 2026 il museo è aperto dal martedì alla domenica dalle 10 alle 18, chiuso il lunedì. Nell'estate 2026 ha proposto le «Piccole serate al museo» per bambini dagli 8 ai 12 anni senza genitori, il 7 agosto e il 4 settembre, a 22 euro a bambino.", sito: "https://www.immaginarioscientifico.it/sedi/trieste" },
     ],
     faq: [
       {
@@ -1339,7 +1340,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "brescia",
     citta: "Brescia",
-    aggiornata: "2026-10-24",
+    aggiornata: "2026-12-04",
     rispostaBreve:
       "A Brescia la festa di compleanno per bambini si fa in ludoteca o in una sala affittata: in centro c'\u00e8 perfino il parco scientifico con la sala da 100 \u20ac per la mezza giornata (animazione esclusa, fino a una trentina di bambini), e per i pi\u00f9 grandi il lasergame da 17 \u20ac a partecipante. In Valtrompia, a Concesio, la ludoteca col ristorante fa stare comodi anche i genitori.",
     intro:
@@ -1377,13 +1378,7 @@ export const CITTA_FESTE: CittaFeste[] = [
           "Parco giochi al coperto a San Zeno Naviglio, alle porte di Brescia, accanto al ristorante Cresta Alta. Dentro ci sono un playground con scivolo, reti e palline, una pista per macchinine e biciclette, un campo di calcetto, una casetta con torre per il gioco libero, un'area per i più piccoli con costruzioni giganti e i biliardini. Per i compleanni ha salette dedicate e feste tutto compreso con catering e torte; su richiesta trucca bimbi, palloncini e baby dance. Per i genitori c'è un angolo bar. Gli orari cambiano con la stagione: sono sul sito.",
         sito: "https://www.magomimu.it/",
       },
-      {
-        nome: "Ludoteca Gatto Matto",
-        zona: "via Manara",
-        tipo: "ludoteca",
-        descrizione:
-          "La ludoteca gestita da ArciRagazzi, tra gli indirizzi storici segnalati dalla guida cittadina per le feste dei bambini.",
-      },
+      { nome: "Museo di Santa Giulia – famiglie", zona: "Brescia, centro storico (Museo di Santa Giulia)", tipo: "museo con laboratori per famiglie", descrizione: "La Fondazione Brescia Musei organizza laboratori per bambini e famiglie al Museo di Santa Giulia, nel centro storico di Brescia, e negli altri musei civici della città. Per le feste di Natale 2026 c'è il programma «Il Museo per il tuo Natale»: sabato 12 dicembre 2026 alle 15.30, per esempio, «Aspettando Santa Lucia» propone due laboratori in parallelo, uno per i bambini dai 3 ai 5 anni e uno dai 6 agli 11, a 8 euro per i bambini e 8 euro per gli adulti. Durante le vacanze c'è il Winter Camp «Avventure di Natale» per i 6-11 anni, dalle 8.30 alle 15.30: nel 2026 costa 50 euro per il 23 e 24 dicembre e 85 euro dal 28 al 31 dicembre, con sconti per il secondo figlio. Le attività si prenotano al Centro Unico Prenotazioni della Fondazione.", sito: "https://www.bresciamusei.com/", festa: false },
     ],
     faq: [
       {
@@ -1445,12 +1440,6 @@ export const CITTA_FESTE: CittaFeste[] = [
           "Feste con o senza animazione e con o senza buffet: tutto si concorda al primo appuntamento, e si riceve solo su appuntamento.",
       },
       {
-        nome: "Il Paese dei Balocchi",
-        zona: "zona Lama",
-        tipo: "ludoteca",
-        descrizione: "Ludoteca in zona Lama, tra gli indirizzi segnalati dalle guide cittadine.",
-      },
-      {
         nome: "Mam\u00e0",
         zona: "Leporano",
         tipo: "spazio per l'infanzia",
@@ -1485,7 +1474,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "prato",
     citta: "Prato",
-    aggiornata: "2026-10-24",
+    aggiornata: "2026-12-04",
     rispostaBreve:
       "A Prato la festa di compleanno per bambini si fa nel grande parco al coperto dell'Omnia Center \u2014 oltre 1000 mq climatizzati e cinque salette, col prezzo della sala che include l'ingresso per 10 bambini \u2014 oppure in una sala in centro: ce n'\u00e8 una da 100 mq da 150 \u20ac per 5 ore e una associativa in autogestione con un contributo. Prenotate il weekend con anticipo.",
     intro:
@@ -1521,6 +1510,7 @@ export const CITTA_FESTE: CittaFeste[] = [
         descrizione:
           "Parco giochi con spazio gioco e ludoteca, cucina, bar e gelateria artigianale.",
       },
+      { nome: "Museo del Tessuto – laboratori", zona: "Prato, via Puccetti 3", tipo: "museo con laboratori per famiglie", descrizione: "Il Museo del Tessuto di Prato, in via Puccetti 3, propone laboratori per bambini con un adulto e campi durante le vacanze, prenotabili sullo shop online del museo. A dicembre 2026, legati alla mostra «Sneaker Revolution», ci sono «Sneaker Birichine», laboratorio di musica e movimento per i 3-6 anni sabato 12 dicembre dalle 16.30 alle 18.30, e «Impronta che lasci!», laboratorio di stampa per i 6-10 anni il 19 dicembre, a 10 euro per un bambino con un adulto. Dal 28 al 30 dicembre 2026 c'è il Campus Kids Art per i 7-10 anni, dalle 8.30 alle 16.30, a 80 euro per i tre giorni, pasti esclusi, con al massimo 20 bambini.", sito: "https://www.museodeltessuto.it/", festa: false },
     ],
     faq: [
       {
@@ -1548,7 +1538,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: 'reggio-calabria',
     citta: 'Reggio Calabria',
-    aggiornata: "2026-10-25",
+    aggiornata: "2026-12-04",
     rispostaBreve:
       'A Reggio Calabria la festa di compleanno per bambini si fa in una sala feste con gonfiabili e playground — ce ne sono in città e verso nord, fino a Catona — oppure in un locale col parco giochi dove i grandi mangiano e i bambini giocano. Molte sale propongono temi a scelta e il catering su richiesta: fatevi elencare per iscritto cosa è compreso.',
     intro:
@@ -1583,6 +1573,7 @@ export const CITTA_FESTE: CittaFeste[] = [
         descrizione:
           'Parco giochi e ludoteca che ospita le feste dei bambini e anche eventi per gli adulti.',
       },
+      { nome: "Planetario Pythagoras", zona: "Reggio Calabria, via Margherita Hack (ex Salita Zerbi)", tipo: "planetario scientifico con spettacoli per bambini", descrizione: "Planetario di Reggio Calabria in via Margherita Hack (ex Salita Zerbi), nel parco Mirella Carbone. Sotto la cupola propone spettacoli sul cielo, attività per le scuole e incontri di astronomia aperti a tutti. Il sito indica uno spettacolo della domenica pensato soprattutto per i bambini, «Un viaggio tra i miti delle costellazioni», solo su prenotazione; a spettacolo iniziato non si può più entrare. Nell'estate 2026 ha organizzato il programma «Stelle d'Estate 2026», con serate di osservazione del cielo all'aperto. Date e orari degli spettacoli vanno chiesti alla segreteria.", sito: "https://www.planetariumpythagoras.com/", festa: false },
     ],
     faq: [
       {
@@ -1610,7 +1601,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: 'modena',
     citta: 'Modena',
-    aggiornata: "2026-10-25",
+    aggiornata: "2026-12-04",
     rispostaBreve:
       "A Modena la festa di compleanno per bambini si fa nella grande ludoteca al coperto di Modena Est — 1.300 mq di gonfiabili e playground per i bambini fino a 10 anni — oppure in posti diversi dal solito: l'ippodromo ha una sala compleanni con gonfiabili e spazio all'aperto, e a Campogalliano il Museo della Bilancia organizza le feste per i bambini dai 6 ai 10 anni.",
     intro:
@@ -1647,6 +1638,7 @@ export const CITTA_FESTE: CittaFeste[] = [
         descrizione:
           'Ludoteca e baby parking per i bambini dai 3 ai 10 anni, che si può riservare per le feste a tema.',
       },
+      { nome: "Teatro Pavarotti-Freni", zona: "Modena, centro (corso Canalgrande 85)", tipo: "teatro per bambini", descrizione: "Il Teatro Comunale Pavarotti-Freni, il teatro dell'opera di Modena in corso Canalgrande, ha una rassegna per ragazzi e famiglie chiamata «Musica su Misura», con musica, teatro, opera e danza. La stagione 2026/2027 va dal 13 dicembre 2026 a maggio 2027 e ogni spettacolo ha un'età consigliata, per esempio dai 3 ai 7 anni per «Il più furbo» e dai 5 anni per «Pierino e il lupo». Si apre domenica 13 dicembre 2026 alle 17.30 con «I salvatori della mezzanotte», opera per bambini dai 7 anni, e si chiude domenica 16 maggio 2027 alle 17.30 con «Jack e il fagiolo magico», per i 7-12 anni; nei giorni dopo ci sono le repliche per le scuole. Per «I salvatori della mezzanotte» il biglietto costa 5 euro per i ragazzi (8 euro con l'itinerario didattico) e 15 euro intero per gli adulti. I biglietti si comprano in biglietteria o online.", sito: "https://www.teatrocomunalemodena.it/", festa: false },
     ],
     faq: [
       {
@@ -1674,7 +1666,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: 'parma',
     citta: 'Parma',
-    aggiornata: "2026-10-25",
+    aggiornata: "2026-12-05",
     rispostaBreve:
       'A Parma la festa di compleanno per bambini si fa nei parchi giochi al coperto — il più grande supera i 1.600 mq, con pacchetti tutto compreso o sale da noleggiare — o nelle ludoteche con playground e laboratori creativi, dove si può personalizzare il pacchetto. Ci sono anche sale più raccolte per le feste a tema: chiedete un preventivo scritto con tutto incluso.',
     intro:
@@ -1696,13 +1688,6 @@ export const CITTA_FESTE: CittaFeste[] = [
         sito: 'https://ludotecasofiland.it',
       },
       {
-        nome: 'La Bacchetta Magica',
-        zona: 'via Rubini',
-        tipo: 'sala feste e ludoteca',
-        descrizione:
-          'Sala per feste di compleanno e feste a tema, con baby parking e ludoteca.',
-      },
-      {
         nome: 'Magicomondo',
         zona: 'Parma',
         tipo: 'parco giochi con gonfiabili',
@@ -1710,6 +1695,7 @@ export const CITTA_FESTE: CittaFeste[] = [
           "Gonfiabili, playground e feste di compleanno, con un'area dedicata ai bimbi da 0 a 3 anni.",
         instagram: 'https://www.instagram.com/magicomondoparma/',
       },
+      { nome: "Teatro Regio – Regio Young", zona: "Parma, centro (strada Garibaldi)", tipo: "teatro per bambini", descrizione: "Il Teatro Regio di Parma, il teatro d'opera della città in strada Garibaldi, ha una stagione per bambini e ragazzi chiamata Regio Young, con spettacoli musicali e d'opera e repliche per le famiglie e per le scuole. Nella stagione 2026/2027 c'è, tra gli altri, «Piccolo Orso e la montagna di ghiaccio», fiaba musicale sullo scioglimento dei ghiacciai per i 6-14 anni, con due repliche per le famiglie sabato 5 dicembre 2026 alle 15 e alle 18; a febbraio 2027 c'è «Opera meno 9», viaggio musicale per famiglie in attesa. Nel listino della stagione il biglietto di «Piccolo Orso» costa 10 euro intero e 8 euro ridotto fino a 15 anni. I biglietti per gli spettacoli famiglie sono in vendita dall'8 settembre 2026 in biglietteria e dal 9 settembre online.", sito: "https://teatroregioparma.it/", festa: false },
     ],
     faq: [
       {
@@ -1737,13 +1723,14 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "reggio-emilia",
     citta: "Reggio Emilia",
-    aggiornata: "2026-10-26",
+    aggiornata: "2026-12-01",
     rispostaBreve: "A Reggio Emilia una festa di compleanno per bambini si fa al Bowling 2000 di Cella, che organizza feste con bowling e laser game per bambini e ragazzi dai 4 ai 18 anni, oppure in fattoria: con gli asini dell'Asineria al Mauriziano o tra gli animali di Fattoria Alex a Quattro Castella. Se scegliete una festa all'aperto, chiedete sempre qual è il piano B in caso di pioggia: all'Asineria, per esempio, con il maltempo l'attività con gli asini viene annullata.",
     intro: "Reggio Emilia è una città a misura di bambino, con una lunga tradizione educativa e una campagna che comincia a pochi minuti dal centro. Per il compleanno si può scegliere tra una sfida al laser game o un pomeriggio in fattoria con gli animali.",
     locali: [
       { nome: "Bowling 2000 – Laser Game Revolution", zona: "Cella (Reggio Emilia)", tipo: "lasergame", descrizione: "Bowling a Cella, in via Vistola 13 a Reggio Emilia, con sala giochi, bar e pizzeria con due sale per feste. Organizza compleanni per bambini e ragazzi dai 4 ai 18 anni, con pacchetti da un'ora e mezza a tre ore che uniscono bowling, videogiochi o laser game e pizza. Per i più piccoli ci sono spondine e bocce leggere. Il laser game è un labirinto di 200 metri quadrati, dai 9-10 anni e almeno 120 cm di altezza. La torta si può portare con lo scontrino, altri cibi no. Aperto venerdì sera, sabato e domenica pomeriggio.", sito: "https://www.bowling2000.it/" },
       { nome: "Asineria Asini di Reggio Emilia", zona: "Mauriziano (Reggio Emilia)", tipo: "fattoria didattica, spazi all'aperto", descrizione: "Nella fattoria «L'asino dell'Ariosto» e nel vicino Palazzo Vecchio del Mauriziano ci sono aree verdi recintate e sale a uso esclusivo per i compleanni; su richiesta si aggiungono circa due ore di animazione con gli asini, nella stagione del «Compleanno con raglio» (in primavera-estate e da settembre a fine ottobre). Servono scarpe chiuse e, se piove, l'attività con gli asini viene annullata.", sito: "https://www.asinidireggioemilia.it/" },
       { nome: "Fattoria Alex", zona: "Quattro Castella", tipo: "fattoria didattica, spazi all'aperto", descrizione: "Fattoria sulle colline reggiane che organizza compleanni all'aperto con animazione, contatto con gli animali e laboratori a scelta, come le erbe aromatiche o la caccia al tesoro. Per i mesi freddi c'è un salone riscaldato da circa 35 persone.", sito: "https://fattoriaalex.it/" },
+      { nome: "I Teatri di Reggio Emilia – Famiglie", zona: "Reggio Emilia, Teatro Ariosto e Teatro Cavallerizza (viale Allegri)", tipo: "teatro per bambini", descrizione: "La Fondazione I Teatri di Reggio Emilia ha una Stagione Famiglie con spettacoli la domenica al Teatro Cavallerizza e al Teatro Ariosto, ciascuno con l'età consigliata (per esempio 3-8 o 6-10 anni). Per la stagione 2026/2027 l'abbonamento a cinque spettacoli costa 35 euro per gli adulti e 30 euro sotto i 12 anni; abbonamenti e biglietti si comprano su Vivaticket e in biglietteria. Accanto alla stagione c'è la rassegna «1,2,3 stella» per bambini e ragazzi dai 2 ai 14 anni, e al Teatro Municipale Valli ci sono visite guidate dietro le quinte per bambini dagli 8 anni.", sito: "https://www.iteatri.re.it/", festa: false },
     ],
     faq: [
       { domanda: "Dove festeggiare a Reggio Emilia con bambini piccoli?", risposta: "Per i più piccoli la fattoria è la scelta più tranquilla: l'Asineria al Mauriziano e Fattoria Alex a Quattro Castella propongono compleanni con il contatto diretto con gli animali, in spazi verdi e con una sala per quando fa freddo o piove." },
@@ -1755,7 +1742,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "perugia",
     citta: "Perugia",
-    aggiornata: "2026-10-26",
+    aggiornata: "2026-12-04",
     rispostaBreve: "A Perugia la festa di compleanno per bambini si fa nei parchi giochi al coperto e nelle sale feste, come Partyland a Balanzano (330 mq, feste di quattro ore) o la sala a tema sport di FestePerugia (450 mq, dai 3 ai 12 anni); nella bella stagione c'è la Città della Domenica, con pacchetti compleanno all'aperto. Alcune sale lavorano a turni fissi e il weekend si riempie presto: bloccate la data qualche settimana prima e chiedete subito se pulizie, buffet e uso esclusivo sono inclusi.",
     intro: "Perugia è una città a misura di famiglia, con sale feste e parchi giochi al coperto sparsi tra i quartieri e le frazioni lungo la E45. Per i mesi caldi c'è poi la Città della Domenica, uno dei parchi divertimenti per famiglie più antichi d'Italia, aperto negli anni Cinquanta.",
     locali: [
@@ -1787,6 +1774,7 @@ export const CITTA_FESTE: CittaFeste[] = [
         descrizione: "Ludoteca di circa 200 mq per bambini da 0 a 12 anni, con pavimento antitrauma, che organizza compleanni e feste a tema. Le feste si fanno in esclusiva dal venerdì alla domenica, mentre negli altri giorni è aperta al pubblico con ludoteca, baby parking e aiuto compiti.",
         sito: "https://etoilebaby.it/",
       },
+      { nome: "Fontemaggiore – Teatro Brecht", zona: "Perugia, San Sisto (Teatro Brecht, viale San Sisto 93)", tipo: "teatro per bambini", descrizione: "Fontemaggiore, centro di produzione teatrale di Perugia, cura la rassegna «Teatro di Domenica» per bambini e famiglie al Teatro Brecht, in viale San Sisto 93. Nella stagione 2026/2027 gli spettacoli della domenica iniziano alle 17: a dicembre 2026, per esempio, c'è «A Christmas Carol» (13 dicembre), recitato in inglese ma pensato per un pubblico di tutte le età. Nella stagione 2026/2027 il biglietto unico costa 7,50 euro in biglietteria, più 1 euro di prevendita se si compra online; nei giorni di spettacolo la biglietteria apre alle 16. Fontemaggiore organizza anche spettacoli al mattino per le scuole.", sito: "https://fontemaggiore.it/", festa: false },
     ],
     faq: [
       {
@@ -1885,13 +1873,15 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "cagliari",
     citta: "Cagliari",
-    aggiornata: "2026-10-27",
+    aggiornata: "2026-12-04",
     rispostaBreve: "A Cagliari la festa di compleanno per bambini si fa soprattutto nelle sale feste con playground e gonfiabili, in città e nell'hinterland: a Sestu c'è una sala di circa 200 mq con uno scivolo gonfiabile alto 6 metri, a Monserrato una sala di 160 mq con un giardino di 200 mq. Le sale lavorano spesso a turni pomeridiani: fissate la data con qualche settimana d'anticipo, soprattutto per il weekend.",
     intro: "Cagliari e i comuni vicini hanno diverse sale feste pensate per i più piccoli, con playground, gonfiabili e spazi per il buffet, e alcune hanno anche un giardino per le giornate di sole. Ecco qualche indirizzo da cui partire per organizzare una festa serena, dentro la città o a pochi minuti di strada.",
     locali: [
       { nome: "Edoland", zona: "Cagliari", tipo: "sala feste con playground", descrizione: "Sala feste per bambini a Cagliari con playground gigante, gonfiabile con scivoli, trono per il taglio della torta e spazi per ogni età. Ogni festa dura 4 ore. Un'assistente di sala aiuta con bevande, buffet e ordine degli spazi e dei bagni; il catering si concorda su misura. La sala è climatizzata, con frigo, pulizie finali e smaltimento dei rifiuti compresi, e c'è un ampio parcheggio. Tra gli extra popcorn, zucchero filato e musica.", sito: "https://edoland.it/" },
       { nome: "Il Castello Incantato", zona: "Monserrato", tipo: "sala feste con playground", descrizione: "Sala feste per bambini in via Decio Mure 34 a Monserrato. Il locale di 160 mq ha zona buffet, trono per il festeggiato, playground con vasca di palline e zona discoteca. Fuori c'è un giardino di 200 mq con un grande castello gonfiabile e un tappeto elastico, una zona per i più piccoli e spazi per i genitori. Organizza compleanni e feste a tema con animatori, e l'evento si personalizza dall'animazione al buffet. La disponibilità della sala si chiede su WhatsApp.", sito: "https://ilcastelloincantatocagliari.it/" },
       { nome: "Happy", zona: "Sestu", tipo: "sala feste con playground", descrizione: "Sala feste di circa 200 mq con playground, salterello, piscina di palline e scivolo gonfiabile alto 6 metri. È attrezzata per il catering con due frigoriferi e un forno a microonde.", sito: "https://www.happysalafestesestu.com/" },
+      { nome: "Teatro delle Saline", zona: "Cagliari, piazzetta Billy Sechi", tipo: "teatro per bambini", descrizione: "Teatro in piazzetta Billy Sechi 3-4, a Cagliari, gestito dalla compagnia Akròama, che da anni propone la rassegna domenicale Famiglie a Teatro. Nella primavera 2026 gli spettacoli erano la domenica alle 17, preceduti da un breve momento di racconto, con biglietti da 9,50 € intero e 7,50 € ridotto. Per l'autunno 2026 il sito ha pubblicato il programma da ottobre a dicembre: alle 17 un pre-spettacolo di circa 15 minuti, alle 17.30 lo spettacolo. Il teatro ospita anche le matinée di teatro ragazzi per le scuole.", sito: "https://www.teatrodellesaline.it/", festa: false },
+      { nome: "Museo Archeologico Nazionale di Cagliari", zona: "Cagliari, piazza Arsenale 1", tipo: "museo con laboratori per famiglie", descrizione: "Museo archeologico statale in piazza Arsenale 1 a Cagliari, parte dei Musei Nazionali di Cagliari. Nell'offerta educativa 2026 ci sono laboratori pensati per la scuola primaria e per le famiglie: in uno si scopre il mosaico di età romana e ogni partecipante realizza un piccolo mosaico su legno, in un altro si cercano i reperti del museo e si chiude con un cruciverba. Nel 2026 laboratori e visite guidate sono gratuiti su prenotazione, da chiedere per email. Nel museo c'è anche un Baby Pit Stop UNICEF, uno spazio tranquillo per allattare e cambiare i più piccoli.", sito: "https://museinazionalicagliari.cultura.gov.it/", festa: false },
     ],
     faq: [
       { domanda: "Meglio una sala in città o nell'hinterland?", risposta: "Dipende da dove abitano gli invitati: in città c'è per esempio Edoland, mentre a Monserrato e Sestu si trovano spazi ampi con playground e gonfiabili. Guardate soprattutto il parcheggio e i tempi di strada per le famiglie." },
@@ -1903,13 +1893,14 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "foggia",
     citta: "Foggia",
-    aggiornata: "2026-10-27",
+    aggiornata: "2026-12-02",
     rispostaBreve: "A Foggia la festa di compleanno per bambini si fa soprattutto nelle ludoteche con sala feste di città, oppure in spazi con giardino come l'Officina del Gioco, che ha 1000 mq all'aperto con gonfiabili e aree salto. Ogni ludoteca ha le sue regole (in una l'area giochi è fino ai 9 anni): chiedete subito quanti bambini comprende la formula e prenotate con largo anticipo.",
     intro: "Foggia ha una rete vivace di ludoteche di quartiere che d'inverno diventano il punto di riferimento per i compleanni dei più piccoli. Con la bella stagione, invece, si cercano spazi con giardino dove i bambini possano correre e saltare all'aperto.",
     locali: [
       { nome: "Ludoteca I Sogni di Luca", zona: "Foggia, via Paolo Telesforo", tipo: "ludoteca e sala feste", descrizione: "Ludoteca in via Paolo Telesforo 76, a Foggia, con giochi moderni e tradizionali, laboratori artistici e percorsi di avventura. Organizza feste di compleanno il pomeriggio, la sera e la domenica mattina: i pacchetti della sala comprendono 15 bambini, buffet merenda per 40 persone tra grandi e piccoli e la torta. Su richiesta ci sono allestimento personalizzato sul tema scelto, animazione, trucca bimbi, scatola regalo per i bambini e angolo dolci. Si prenota dal sito, per telefono, su WhatsApp o sui social.", sito: "https://ludotecaisognidiluca.it/" },
       { nome: "La Città dei Giochi", zona: "Foggia, viale Manfredi", tipo: "ludoteca e sala feste", descrizione: "Si presenta come sala feste dedicata ai bambini e alle loro famiglie, con compleanni, spazi per il gioco libero e laboratori creativi. Le formule più complete includono la sala per due ore, animazione e buffet.", sito: "https://lacittadeigiochi.it/" },
       { nome: "L'Officina del Gioco (As.So.Ri.)", zona: "Foggia, via Benedetto Biagi", tipo: "ludoteca e sala feste", descrizione: "Ludoteca con un giardino di 1000 mq all'aperto con giochi, aree salto e gonfiabili, dove si organizzano feste personalizzate con allestimento e catering. Per i più grandi c'è un formato a parte con arena laser, sfide di ballo e calcetto al coperto.", sito: "https://asdassoriets.it/officina-del-gioco/" },
+      { nome: "Biblioteca dei Ragazzi – la Magna Capitana", zona: "Foggia, biblioteca regionale la Magna Capitana (viale Michelangelo 1)", tipo: "biblioteca per bambini e ragazzi", descrizione: "La Biblioteca dei Ragazzi è la sezione per bambini e ragazzi della biblioteca regionale la Magna Capitana di Foggia, che ha riaperto la sede di viale Michelangelo il 1° settembre 2026. I bambini e i genitori scelgono i libri dagli scaffali insieme a un bibliotecario, e la prenotazione è obbligatoria. Durante l'anno ci sono letture e laboratori gratuiti con prenotazione: nell'estate 2026, per esempio, la rassegna «Aperto per ferie» dal 20 giugno al 18 luglio, e alla riapertura di settembre 2026 le storie del «Carretto delle storie» e le letture in più lingue del progetto MammaLingua. La biblioteca organizza anche il Buck Festival di letteratura per ragazzi, la cui 16ª edizione era in preparazione nel giugno 2026.", sito: "https://lamagnacapitana.regione.puglia.it/SebinaOpac/.do?sysb=ragazzi", festa: false },
     ],
     faq: [
       { domanda: "Dove fare una festa di compleanno per bambini a Foggia?", risposta: "Le scelte più comuni sono le ludoteche con sala feste in città, ad esempio in via Paolo Telesforo e in viale Manfredi. Se la festa è nella bella stagione, l'Officina del Gioco in via Benedetto Biagi ha un ampio giardino con gonfiabili." },
@@ -1921,7 +1912,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "rimini",
     citta: "Rimini",
-    aggiornata: "2026-11-15",
+    aggiornata: "2026-12-05",
     rispostaBreve: "A Rimini la festa di compleanno per bambini si fa soprattutto nelle ludoteche con sala feste e nei parchi giochi al coperto tra Marina Centro e Viserba, mentre nei dintorni ci sono un bowling con play park a Cerasolo di Coriano e un parco giochi all'aperto a Igea Marina. Molte formule durano circa tre ore: Tiny Rimini propone pacchetti fino a 20 bambini, Chibia ha uno spazio coperto di circa 1000 mq con un'area baby per i bimbi da 0 a 3 anni. Prenota con qualche settimana di anticipo, soprattutto per il weekend, e chiedi subito cosa è compreso tra buffet, torta e animazione.",
     intro: "Rimini non è solo spiaggia d'estate: tutto l'anno ci sono spazi pensati per far festa con i bambini, dalle ludoteche vicino al mare ai grandi parchi gonfiabili al coperto. E se cerchi qualcosa di diverso, a pochi chilometri trovi anche bowling e parchi giochi all'aperto nei comuni vicini.",
     locali: [
@@ -1930,6 +1921,7 @@ export const CITTA_FESTE: CittaFeste[] = [
       { nome: "Bowling Seventies", zona: "Cerasolo (Coriano)", tipo: "sala feste con playground", descrizione: "Centro divertimenti a Cerasolo (Coriano), vicino a Rimini, aperto dal 1970: 9 piste da bowling, biliardo, sala giochi, cocktail bar e cucina. Per i bambini c'è il Play Park, area morbida con scivoli, gonfiabili e labirinti, e lo short bowling con piste corte e palle leggere dai 4 anni. I pacchetti compleanno sono divisi per età (0-6, 7-10 e 11-17 anni) e comprendono decorazioni, buffet, animatori, il nome del festeggiato sullo schermo della pista e la torta della pasticceria interna. Il truccabimbi è a richiesta.", sito: "https://bowling-seventies.com/" },
       { nome: "Parcogiochi Paperopolis", zona: "Igea Marina (Bellaria Igea Marina)", tipo: "parco divertimenti", descrizione: "Parco giochi all'aperto nato negli anni Settanta in viale Ennio a Igea Marina, vicino al mare, con parcheggio nelle vicinanze. Ci sono reti e tappeti elastici, gonfiabili, autoscontri, due circuiti go-kart, bumper boats, trenino, minigolf, sala giochi e giro in pony. Le feste di compleanno durano tre ore, al pomeriggio sotto il pergolato o sul prato, oppure di sera da concordare; si può scegliere la festa fai da te o quella allestita dal parco, con molti extra. Da metà marzo apre su prenotazione per le feste, d'estate anche la sera.", sito: "https://paperopolis.it/" },
       { nome: "Aquafan", zona: "Riccione, a pochi chilometri da Rimini", tipo: "parco acquatico", descrizione: "Grande parco acquatico di Riccione, aperto d'estate dalle 10 alle 18.30. Per i più piccoli, fino a 1,40 m di altezza, ci sono la piscina dell'Elefante, con l'acqua alta al massimo 50 cm e tre mini scivoli adatti anche a 3–4 anni, e l'Antarctic Baby Beach con due mini scivoli; c'è anche un'area pic-nic. Nel 2026 i bambini fino a 100 cm entravano gratis e i biglietti online costavano meno che alle casse. Ombrelloni e lettini si noleggiano, anche online. Giorni di apertura e orari sono nel calendario del parco.", sito: "https://www.aquafan.it/", festa: false },
+      { nome: "Oltremare", zona: "Riccione, viale Ascoli Piceno 6", tipo: "parco tematico con animali e feste di compleanno", descrizione: "Parco tematico di Riccione dedicato alla natura e agli animali, riaperto nel 2026 come «Oltremare 2.0» giovedì 2 aprile. Il cuore della visita sono gli incontri dal vivo con i delfini (Dolphins World), i rapaci (Raptors World) e i pappagalli (Parrots World); le dimostrazioni con i delfini sono comprese nel biglietto, mentre la foto con i delfini si paga a parte. Nel 2026 il parco è aperto tutti i giorni dal 2 aprile al 13 settembre, poi la domenica di ottobre, il 31 ottobre e l'1 novembre e dal 5 all'8 dicembre; l'orario ordinario è dalle 10 alle 17.30. Il sabato e la domenica organizza compleanni per bambini dai 4 agli 11 anni, con almeno 15 bambini e una sala riservata dalle 15 alle 18. Calendario, orari e prezzi vanno controllati sul sito prima di andare.", sito: "https://www.oltremare.org/" },
     ],
     faq: [
       { domanda: "Qual è il posto giusto in base all'età?", risposta: "Per i più piccoli funzionano bene i parchi giochi al coperto con un'area baby dedicata, come quello di Viserba con lo spazio per i bimbi da 0 a 3 anni. Dai 4–5 anni in su piacciono gonfiabili e short bowling, mentre per i ragazzi più grandi alcuni locali propongono pacchetti teen con bowling o biliardo." },
@@ -1958,13 +1950,15 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "ferrara",
     citta: "Ferrara",
-    aggiornata: "2026-10-28",
+    aggiornata: "2026-12-05",
     rispostaBreve: "A Ferrara una festa di compleanno per bambini si organizza soprattutto in ludoteche e sale feste di quartiere, e nei parchi giochi al coperto. Per esempio, la sala del Bosco delle Meraviglie in via dell'Aeroporto ospita circa 60 persone tra adulti e bambini per 4 ore in esclusiva, mentre alla Nuova Darsena ha aperto nel 2026 Youngo, con sale riservate per le feste. Per i fine settimana conviene prenotare con largo anticipo e chiedere sempre cosa è incluso: animazione, gonfiabili e buffet spesso si aggiungono a parte.",
     intro: "Ferrara è una città a misura di bambino, raccolta e pianeggiante, dove spostarsi tra un quartiere e l'altro è semplice anche con tanti piccoli invitati. Per i compleanni si può scegliere tra ludoteche con sala feste, parchi giochi coperti con gonfiabili e il nuovo spazio giochi della Nuova Darsena.",
     locali: [
       { nome: "Il Bosco delle Meraviglie", zona: "Ferrara, via dell'Aeroporto", tipo: "ludoteca e sala feste", descrizione: "Ludoteca con sala compleanni pensata per bambini da 1 a 10 anni, allestita a tema bosco con giochi e tappetone morbido. La sala si affitta in esclusiva per 4 ore e accoglie circa 60 persone tra adulti e bambini, con tavoli buffet e bagno con fasciatoio.", sito: "https://www.boscomeraviglie.it/" },
       { nome: "Youngo Nuova Darsena", zona: "Ferrara, centro commerciale Nuova Darsena (via Darsena)", tipo: "sala feste con playground", descrizione: "Sala giochi dentro il centro commerciale Nuova Darsena, in via Darsena 73 a Ferrara. Ha videogiochi arcade (corse, basket, air hockey, simulatori) e un playground per i più piccoli con scivoli, tunnel, palline e percorsi. Per i compleanni ci sono sale ampie e personalizzabili, con spazio festa riservato, accesso alle attrazioni, servizi inclusi e assistenza dello staff; la brochure delle feste si scarica dal sito. Aperto tutti i giorni dalle 11, sabato e festivi dalle 10, fino alle 21.", sito: "https://youngoshop.it/portfolios/nuova-darsena-ferrara/" },
       { nome: "Baby Park Happy Days", zona: "Ferrara, via del Commercio", tipo: "parco giochi al coperto", descrizione: "Centro ricreativo al coperto in via del Commercio 77 a Ferrara, gestito da un'associazione culturale. Ci sono gonfiabili, saltarelli, un playground e un campetto da calcio. Organizza feste a tema e compleanni, oltre a baby shower e comunioni, con animatori. Tra i servizi extra ci sono truccabimbi, buffet e travestimenti. Il sito indica l'apertura dalle 15:30; la disponibilità della sala si verifica con il modulo del sito o al telefono.", sito: "https://babyparkhappydays.it/" },
+      { nome: "Teatro Comunale di Ferrara", zona: "Ferrara, corso Martiri della Libertà", tipo: "teatro per bambini", descrizione: "Il teatro comunale di Ferrara, in corso Martiri della Libertà, ha una stagione di Teatro Ragazzi con spettacoli per le scuole e una rassegna domenicale per le famiglie. Nella stagione 2026/27 gli spettacoli per famiglie sono la domenica alle 16.30, con biglietto ridotto fino ai 14 anni; alcune recite si tengono nella Sala Estense. Ogni spettacolo indica l'età consigliata: quello di Natale del 13 dicembre 2026, per esempio, è pensato per i 5-10 anni.", sito: "https://www.teatrocomunaleferrara.it/", festa: false },
+      { nome: "Palazzo dei Diamanti", zona: "Ferrara, centro (Palazzo dei Diamanti)", tipo: "museo con laboratori per bambini", descrizione: "Palazzo dei Diamanti è la sede delle grandi mostre d'arte di Ferrara. Per la mostra «Da Monet a Van Gogh a Kandinsky», aperta dal 19 settembre 2026 al 10 gennaio 2027, c'è un programma per scuole e famiglie: «Dentro lo sguardo» è una visita animata con laboratorio per famiglie con bambini dai 6 agli 11 anni, nelle sale e sulla passerella sul giardino, con kit su luce, movimento, colore e forma. Per i ragazzi dai 12 ai 15 anni c'è un percorso a parte, che per la mostra 2026/2027 costa 7 euro con ingresso gratuito, mentre gli adulti accompagnatori pagano il biglietto ridotto di 14 euro. Durante la mostra 2026/2027 il palazzo è aperto tutti i giorni dalle 9.30 alle 19.30; conviene comprare il biglietto online.", sito: "https://www.palazzodiamanti.it/", festa: false },
     ],
     faq: [
       { domanda: "Quali sono i posti più adatti per una festa di compleanno per bambini a Ferrara?", risposta: "Dipende dall'età: per i più piccoli funzionano bene le ludoteche con sala feste, per chi ha voglia di muoversi i parchi giochi al coperto con gonfiabili, e per i più grandi gli spazi con videogiochi e sale riservate come quello alla Nuova Darsena." },
@@ -2036,13 +2030,15 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "trento",
     citta: "Trento",
-    aggiornata: "2026-10-30",
+    aggiornata: "2026-12-05",
     rispostaBreve: "A Trento la festa di compleanno per bambini si fa soprattutto in uno spazio giochi al coperto come Oki Doki a Trento Sud, che ha una sala apposta per le feste, oppure al museo: il MUSE propone cacce al tesoro e misteri scientifici, e il Mart di Rovereto organizza compleanni creativi il sabato per bambini dai 4 ai 12 anni, fino a 25 invitati. Prenotate per tempo: il MUSE chiede almeno tre settimane di anticipo, e anche per gli altri posti il weekend si riempie presto.",
     intro: "Trento è una città a misura di famiglia, dove la scienza e l'arte sono di casa e si trasformano volentieri in una festa. Tra uno spazio giochi in città e due grandi musei, uno a Trento e uno a Rovereto, c'è la formula giusta sia per i più piccoli sia per chi ama esplorare.",
     locali: [
       { nome: "Oki Doki Family Club", zona: "Trento Sud (via Gramsci)", tipo: "parco giochi al coperto", descrizione: "Area divertimento di circa 300 mq per bambini da 1 a 10 anni, con gonfiabili e una sala compleanni: la festa base dura circa tre ore e accoglie in media 30 persone. Organizza anche feste a domicilio, con animazione, giochi di gruppo e trucca bimbi.", sito: "https://www.okidokitrento.it" },
       { nome: "MUSE – Museo delle Scienze", zona: "Trento (quartiere Le Albere)", tipo: "museo", descrizione: "Museo delle Scienze di Trento, alle Albere. Con «Un compleanno bestiale» si festeggia tra animali, dinosauri, stelle e pianeti, con cacce al tesoro, percorsi a tappe ed enigmi divisi per età: per 0-5 anni c'è un'attività nel Maxi Ooh!, poi proposte per 6-8, 6-10 e il compleanno da detective per 8-10 anni. I compleanni si fanno dal martedì al sabato al pomeriggio, fino a 25 persone, con una sala per il taglio della torta. Si prenota per telefono almeno tre settimane prima; d'estate e durante le feste è sospeso.", sito: "https://www.muse.it/" },
       { nome: "Mart – Museo di arte moderna e contemporanea", zona: "Rovereto", tipo: "museo", descrizione: "Museo di arte moderna e contemporanea in corso Bettini 43 a Rovereto, con attività per famiglie: laboratori creativi, vacanze al museo e percorsi di visita per i più piccoli. Il «compleanno ad arte» si prenota il sabato per un massimo di 25 bambini dai 4 ai 12 anni: due o tre ore di attività ludiche e creative con gli operatori dell'Area educazione. Merenda e addobbi sono a carico delle famiglie. Il museo è chiuso il lunedì.", sito: "https://www.mart.tn.it/" },
+      { nome: "Scappo a teatro – Centro Santa Chiara", zona: "Trento, centro (Teatro Sociale e Auditorium Santa Chiara)", tipo: "teatro per bambini", descrizione: "«Scappo a teatro» è la rassegna per famiglie del Centro Servizi Culturali Santa Chiara, arrivata nella stagione 2026/2027 alla 31ª edizione con 16 appuntamenti. Gli spettacoli sono il sabato e la domenica pomeriggio, tra Trento (Teatro Sociale e Auditorium Santa Chiara) e Rovereto. Nella stagione 2026/2027 il biglietto intero costa 6 euro e il ridotto 4 euro, per i bambini dai 3 ai 13 anni e per chi ha la Euregio Family Card; sotto i 3 anni si entra gratis. C'è anche un filone per le scuole.", sito: "https://www.centrosantachiara.it/", festa: false },
+      { nome: "Castello del Buonconsiglio", zona: "Trento, via Bernardo Clesio 5", tipo: "museo con laboratori per bambini", descrizione: "Il Castello del Buonconsiglio, in via Clesio a Trento, è il grande castello-museo della città. Per le famiglie propone «esplorAZIONIalCASTELLO», visite guidate pensate per grandi e piccini, con un linguaggio semplice e momenti coinvolgenti, in calendario anche il 29 novembre e il 6 dicembre 2026. Nell'Avvento 2026 c'è stato un laboratorio per famiglie per costruire il proprio calendario dell'Avvento, domenica 29 novembre alle 15. Per le visite per famiglie del 2026 il sito indica 8 euro a nucleo familiare, gratis con la Membership Card OLTRE; la prenotazione è consigliata, online o per telefono.", sito: "https://www.buonconsiglio.it/", festa: false },
     ],
     faq: [
       { domanda: "Quali sono i posti più adatti ai bambini piccoli?", risposta: "Per i più piccoli funzionano bene gli spazi pensati per la loro età: Oki Doki accoglie bambini da 1 a 10 anni, e al MUSE c'è una formula di compleanno nel Maxi Ooh!, lo spazio sensoriale dedicato alla fascia 0–5 anni." },
@@ -2054,13 +2050,15 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "vicenza",
     citta: "Vicenza",
-    aggiornata: "2026-11-26",
+    aggiornata: "2026-12-06",
     rispostaBreve: "A Vicenza la festa di compleanno per bambini si fa soprattutto in un parco giochi al coperto: Wonderwood Dino Camp, dentro il Centro Commerciale Palladio, ha due salette riservabili ed è pensato per bambini fino a 9-10 anni, mentre Jungle Jump, vicino all'uscita Vicenza Est, organizza feste con buffet e allestimento da scegliere passo dopo passo. Per il weekend conviene prenotare con anticipo e chiedere prima le regole su torta e cibo portati da casa.",
     intro: "Vicenza ha diversi spazi al coperto dove i bambini possono correre e arrampicarsi anche quando il tempo non aiuta. Per la festa di compleanno ci sono due parchi giochi con sale dedicate, comodi da raggiungere dalla città.",
     locali: [
       { nome: "Wonderwood Dino Camp Vicenza", zona: "Vicenza (Centro Commerciale Palladio)", tipo: "parco giochi al coperto", descrizione: "Parco giochi al coperto a tema dinosauri al primo piano del Centro Commerciale Palladio, a pochi minuti dall'uscita A4 Vicenza Est, aperto tutti i giorni con poche eccezioni. Ci sono quattro livelli di scivoli, reti, tunnel e passaggi segreti, una vasca di palline, spazi per i bimbi da 0 a 3 anni, percorsi dai 3 anni e un bar bistrot per i grandi. Per il compleanno ci sono due salette riservate: i pacchetti con merenda comprendono ingresso al parco, spazio riservato, menù e bevande, fino a 40 invitati. Calze antiscivolo anche per gli adulti.", sito: "https://wonderwood.it/vicenza/" },
       { nome: "Jungle Jump Vicenza", zona: "Vicenza Est (via Zamenhof)", tipo: "parco giochi al coperto", descrizione: "Play park al coperto in via Zamenhof 703, a due minuti dall'uscita Vicenza Est, aperto dal martedì alla domenica con ampio parcheggio. Ci sono diverse aree gioco con salti, scivoli e tunnel. Le feste di compleanno si compongono passo dopo passo con il preventivatore online, scegliendo cibo, bevande e allestimento, con il servizio di catering del parco. D'estate organizza centri estivi per bambini dai 3 ai 10 anni. Fa anche cene di classe ed eventi privati, e affitta la sala.", sito: "https://junglejumpvicenza.com/" },
       { nome: "Teatro Astra – Famiglie a Teatro", zona: "Vicenza, contrà Barche 55", tipo: "teatro per bambini", descrizione: "Teatro in contrà Barche, a Vicenza, sede dal 1986 del Centro di produzione teatrale La Piccionaia. Con la rassegna «Famiglie a Teatro» la domenica pomeriggio diventa il momento del teatro dedicato ai bambini e ai genitori. La stagione 2026.27 ha una sezione dedicata alle famiglie, con le prime date da fine novembre 2026. Chi ha l'abbonamento alla stagione ha riduzioni anche sui biglietti di «Famiglie a Teatro».", sito: "http://www.teatroastra.it/", festa: false },
+      { nome: "Palladio Museum – laboratori per famiglie", zona: "Vicenza, contra' Porti 11 (Palazzo Barbarano, centro storico)", tipo: "museo con laboratori per bambini", descrizione: "Il Palladio Museum, a Palazzo Barbarano nel centro di Vicenza, è il museo dedicato all'architetto Andrea Palladio e ha un programma per bambini e famiglie, «Palladio Museum Kids». I laboratori «Un architetto in famiglia» durano 90 minuti, si fanno dentro il museo e ognuno ha la sua età consigliata: nel 2026 ci sono stati, per esempio, «Alla finestra» per i bambini dai 3 ai 5 anni (8 febbraio) e un laboratorio per nonni e nipoti dai 5 agli 11 anni (19 aprile). Nell'anno 2025/2026 un laboratorio costava 6 euro, ingresso al museo compreso, oppure 2 euro con la tessera Palladio Museum Kids, che costa 15 euro l'anno. La prenotazione è obbligatoria. Nelle vacanze il museo organizza anche minicamp per i bambini della scuola primaria e un summer camp.", sito: "https://www.palladiomuseum.org/", festa: false },
+      { nome: "Gallerie d'Italia – Vicenza", zona: "Vicenza, Palazzo Leoni Montanari (contrà Santa Corona 25)", tipo: "museo con laboratori per bambini", descrizione: "Le Gallerie d'Italia di Vicenza sono il museo di Intesa Sanpaolo a Palazzo Leoni Montanari, in centro. Nel 2026 il museo ha proposto i «Family Lab», visite con laboratorio per famiglie con bambini dai 5 ai 12 anni: «Fotografi del pianeta» tra gennaio e aprile, «L'alfabeto dei numeri» tra giugno e agosto e «Miti a palazzo» tra agosto e settembre, dedicato ai personaggi del mito dipinti nelle sale del palazzo. Nel 2026 i Family Lab erano gratuiti e senza prenotazione. Le date dei prossimi si trovano nella pagina delle iniziative del sito.", sito: "https://gallerieditalia.com/it/vicenza/", festa: false },
     ],
     faq: [
       { domanda: "Dove si festeggia un compleanno al coperto a Vicenza?", risposta: "Nei parchi giochi al coperto: Wonderwood Dino Camp, nel Centro Commerciale Palladio, ha due salette per le feste; Jungle Jump, vicino all'uscita Vicenza Est, organizza feste con buffet e allestimento personalizzabili." },
@@ -2072,12 +2070,15 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "bolzano",
     citta: "Bolzano",
-    aggiornata: "2026-11-01",
+    aggiornata: "2026-12-06",
     rispostaBreve: "A Bolzano la festa di compleanno per bambini si fa soprattutto al Kuni Kids Park, il parco giochi al coperto di 500 m² dentro il centro commerciale Twenty, pensato per bambini dai 3 agli 11 anni, con feste senza animazione oppure a tema con lo staff; a pochi minuti, a Pineta di Laives, la Ludoteca Il Bruco mette a disposizione la sua sala nel weekend con pacchetti personalizzabili per bambini da 0 a 12 anni. Prenotate per tempo e, per il Kuni, mettete nello zaino i calzini antiscivolo.",
     intro: "Bolzano è una città bilingue e a misura di famiglia, dove d'inverno fa freddo presto e la festa si sposta volentieri al chiuso. Per il compleanno ci sono un grande parco giochi al coperto in città e una ludoteca appena fuori, a Pineta di Laives, adatta anche ai più piccoli.",
     locali: [
       { nome: "Kuni Kids Park", zona: "Bolzano (centro commerciale Twenty, via Galilei)", tipo: "parco giochi al coperto", descrizione: "Parco giochi al coperto dentro il centro commerciale Twenty di Bolzano, gestito dalla cooperativa sociale Ki.Ba. Project, per bambini dai 3 agli 11 anni. Per il compleanno si può avere la sola sala, con gli amici e due adulti, oppure una festa con animazione seguita dal personale, per gruppi fino a 12 o fino a 18 bambini. I temi cambiano con l'età: principesse e cavalieri, magia, animali, circo, sirene e pirati, dinosauri, spazio, musica e sport. Il catering non è incluso. Si prenota almeno 7 giorni prima, chiamando il parco per la data.", sito: "https://www.kibaproject.it/" },
       { nome: "Ludoteca Il Bruco", zona: "Pineta di Laives", tipo: "ludoteca", descrizione: "Ludoteca a Pineta di Laives, nella zona produttiva Vurza, per bambini da 0 a 12 anni. Ha un'Area Soft per i più piccoli, un playground e una vasca di palline. Dal lunedì al venerdì fa baby sitting dalle 7 alle 18; d'estate c'è l'«Estate al Bruco». Nel weekend la sala si riserva per i compleanni: il pacchetto base comprende 3 ore negli spazi, l'allestimento con le decorazioni portate dalla famiglia, un piccolo buffet e le pulizie finali. Truccabimbi, mago e mascotte sono extra. Conviene prenotare un mese prima.", sito: "https://www.ludotecailbruco.it/" },
+      { nome: "Museo di Scienze Naturali Alto Adige", zona: "Bolzano, via Bottai 1 (centro storico)", tipo: "museo con laboratori per bambini", descrizione: "Museo di scienze naturali della Provincia, in via Bottai 1 nel centro di Bolzano, aperto dal martedì alla domenica dalle 10 alle 18, festivi compresi tranne 1 gennaio, 1 maggio e 25 dicembre. Ha una sezione di appuntamenti per bambini e famiglie, con laboratori, conferenze e una settimana di attività in autunno (nel 2025 la «Settimana autunnale»), in italiano e in tedesco. Per i laboratori la prenotazione è obbligatoria: il calendario aggiornato è sul sito.", sito: "https://www.natura.museum/it/", festa: false },
+      { nome: "Fondazione Haydn – Family 2026/27", zona: "Bolzano, Teatro Comunale (piazza Verdi 40), Eurac (viale Druso 1) e Museion (piazza Piero Siena 1)", tipo: "concerti e teatro musicale per bambini", descrizione: "La Fondazione Haydn, l'orchestra di Bolzano e Trento, ha un programma «Family» per bambini da 0 a 10 anni e le loro famiglie, con concerti, opere e teatro musicale. A Bolzano gli spettacoli si tengono al Teatro Comunale, all'Eurac e al Museion, ciascuno con la sua fascia d'età: per esempio «Onde», sabato 12 dicembre 2026 all'Eurac, è pensato per i bambini da 0 a 4 anni, e il programma va avanti fino a giugno 2027. Nella stagione 2026/27 il biglietto costa 8 euro per gli adulti e 5 euro per i bambini, e c'è un biglietto famiglia da 20 euro per 4 ingressi con almeno 2 bambini. I biglietti si comprano su haydn.it e alla biglietteria del Teatro Comunale di Bolzano.", sito: "https://www.haydn.it/", festa: false },
+      { nome: "Museo Archeologico Alto Adige", zona: "Bolzano, via Museo 43 (centro)", tipo: "museo con laboratori per bambini", descrizione: "Il Museo Archeologico dell'Alto Adige è il museo di Ötzi, l'uomo venuto dal ghiaccio, in via Museo a Bolzano. Nell'estate 2026, dal 1° luglio al 31 agosto, ha aperto la Family Zone, una sala con educatori dove i bambini possono disegnare, sfogliare libri di archeologia e toccare materiali della preistoria, compresa nel biglietto. Alla Lunga notte dei musei del 16 ottobre 2026 ha proposto un laboratorio per bambini su come si disegna un reperto. Nei fine settimana c'è la visita guidata per famiglie «Ötzi e il suo mondo», per genitori con bambini dai 6 agli 11 anni, e c'è un'audioguida per bambini dai 6 ai 10 anni.", sito: "https://www.iceman.it/", festa: false },
     ],
     faq: [
       { domanda: "Dove si festeggia un compleanno al coperto a Bolzano?", risposta: "In città c'è il Kuni Kids Park, il parco giochi al coperto del centro commerciale Twenty, per bambini dai 3 agli 11 anni. Appena fuori, a Pineta di Laives, la Ludoteca Il Bruco riserva la sua sala alle feste nel fine settimana." },
@@ -2089,13 +2090,15 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "piacenza",
     citta: "Piacenza",
-    aggiornata: "2026-11-27",
+    aggiornata: "2026-12-05",
     rispostaBreve: "A Piacenza la festa di compleanno per bambini si fa al coperto in uno spazio gioco come L'isola che ora c'è, in via Beati, pensato per bambini da 1 a 9 anni con aree separate per età e salette per le feste, oppure in fattoria: a Bosco Gerolo, in Val Trebbia, il compleanno comprende merenda e uso del parco, con la visita agli animali o una caccia al tesoro a richiesta. Prima di andare chiamate per conferma, perché lo spazio gioco può essere riservato a una festa privata o aver raggiunto il limite di ingressi; in campagna, invece, chiedete sempre il piano B per la pioggia.",
     intro: "Piacenza ha il vantaggio di avere la campagna e le colline a pochi minuti dalla città. Per il compleanno si può scegliere tra uno spazio gioco al coperto in città, comodo in ogni stagione, e una fattoria in Val Trebbia per chi vuole festeggiare tra animali e prati.",
     locali: [
       { nome: "L'isola che ora c'è", zona: "Piacenza (via Beati)", tipo: "ludoteca e spazio gioco al coperto", descrizione: "Spazio gioco climatizzato a Piacenza, in via Beati 82, per bambini da 1 a 9 anni: un'area per i piccoli fino a 4 anni, aree per i 5-9 anni e un bar per i genitori. I compleanni si fanno da 1 a 8 anni, nelle salette, e la sera si può prenotare tutta la struttura per feste private o pizzate di classe. Su prenotazione ci sono il truccabimbi e il menù per celiaci. Le calzine antiscivolo sono obbligatorie e i passeggini non entrano. Prima di andare conviene mandare un WhatsApp: il locale può essere riservato alle feste.", sito: "https://www.lisolacheorace.it/" },
       { nome: "Bosco Gerolo Valtrebbia", zona: "Rivergaro (Val Trebbia)", tipo: "agriturismo e fattoria didattica", descrizione: "Agriturismo con fattoria didattica, animali, parco giochi e una sala giochi interna. Per il compleanno in fattoria propone un pacchetto merenda con uno spazio dedicato e l'uso del parco; su richiesta si aggiungono la visita alla fattoria dando da mangiare agli animali, una caccia al tesoro o un laboratorio di cucina o sull'orto.", sito: "https://www.boscogerolovaltrebbia.it/" },
       { nome: "Il Germoglio – Fattoria didattica", zona: "Piacenza, via Bubba 25", tipo: "fattoria didattica", descrizione: "Fattoria didattica della cooperativa sociale Il Germoglio, in via Bubba 25 a Piacenza, dove i gruppi di bambini visitano gli animali e le serre. Accanto ci sono il ristorante «Il Germoglio in Tavola» e una grande area esterna con campo da gioco e tavoli. La pagina «Feste private» propone il compleanno all'aria aperta, in un'area sicura, con un riparo in caso di maltempo; l'ex chiesa di San Giuseppe, ristrutturata nel 2020, ospita feste fino a ottanta persone.", sito: "https://www.ilgermogliopiacenza.it/" },
+      { nome: "Teatro Gioco Vita – Teatro per famiglie", zona: "Piacenza, Teatro Filodrammatici (via Santa Franca 33)", tipo: "teatro per bambini", descrizione: "Teatro Gioco Vita, compagnia di teatro di figura e d'ombre di Piacenza, cura la rassegna «A teatro con mamma e papà», giunta nella stagione 2026/2027 alla 32ª edizione. Gli spettacoli sono la domenica pomeriggio da novembre alla primavera, al Teatro Filodrammatici, allo Spazio Rotative e allo Spazio Luzzati. Nella stagione 2026/2027 il biglietto costa 10 euro per gli adulti e 8 euro per i bambini, con riduzioni per fratelli e nonni e carnet; sotto i 3 anni si entra gratis senza posto. I biglietti si comprano in biglietteria o online.", sito: "https://www.teatrogiocovita.it/", festa: false },
+      { nome: "Musei di Palazzo Farnese", zona: "Piacenza, piazza Cittadella 29 (Palazzo Farnese)", tipo: "museo con laboratori per bambini", descrizione: "I Musei civici di Palazzo Farnese, in piazza Cittadella a Piacenza, riuniscono pinacoteca, museo archeologico e altre sezioni, tra cui il Piccolo Museo di Storia Naturale. Nel 2026 hanno proposto laboratori per bambini e famiglie: sabato 26 settembre 2026 un laboratorio sui mosaici della sezione romana, con un mosaico da fare con vere tessere di marmo, e domenica 11 ottobre 2026, per la Giornata nazionale delle famiglie al museo, un laboratorio con un archeologo per modellare un elefantino di argilla ispirato agli elefanti di Annibale. Il laboratorio dell'11 ottobre 2026 era gratuito, con biglietto d'ingresso a 2 euro e prenotazione obbligatoria. Per il Natale 2026 il museo annuncia un calendario con visite guidate, mostre e laboratori creativi.", sito: "https://www.palazzofarnese.piacenza.it/", festa: false },
     ],
     faq: [
       { domanda: "Dove si festeggia un compleanno al coperto a Piacenza?", risposta: "In uno spazio gioco come L'isola che ora c'è, in via Beati: ha aree separate per i più piccoli e per i bambini dai 5 ai 9 anni e salette per le feste. Telefonate prima di andare, perché lo spazio può essere riservato a una festa privata o aver raggiunto il limite di ingressi del giorno." },
@@ -2107,13 +2110,15 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "novara",
     citta: "Novara",
-    aggiornata: "2026-11-15",
+    aggiornata: "2026-12-06",
     rispostaBreve: "A Novara la festa di compleanno per bambini si fa nelle sale di un parco come il Parco della Mora, che affitta due sale con tavoli, frigorifero e bagno con fasciatoio affacciate su un parco giochi recintato, oppure al centro per famiglie Agorà, in via Cameri, che ha un'area feste accanto alla ludoteca e si prenota online. Per il weekend muovetevi con anticipo e chiedete sempre cosa è incluso nel prezzo: alla Mora le sale sono attrezzate con tavoli e frigorifero per merenda e torta, e il bar è proprio di fronte.",
     intro: "Novara è una città pianeggiante e comoda da girare, con spazi verdi e centri per le famiglie a pochi minuti da casa. Per il compleanno si può scegliere tra una sala affacciata su un parco giochi all'aperto e una ludoteca al coperto con area feste.",
     locali: [
       { nome: "Parco della Mora", zona: "Novara", tipo: "sala feste", descrizione: "Centro sportivo nel quartiere di Pernate, a Novara, dentro un parco recintato di circa 24.000 m² con giochi per bambini, nuovi da gennaio 2026: altalene, scivoli, castello, tazza girevole e tirolese. Per i compleanni affitta due sale colorate e riscaldate, con frigorifero, tavoli e sedie e un bagno con fasciatoio, a uso privato per il pomeriggio. Una ha una pergola coperta, l'altra un dehor che si affaccia sui giochi. Davanti alle sale c'è il bar, accanto al parco un ampio parcheggio; chi affitta la sala ha uno sconto sul campo da calcetto.", sito: "https://www.parcodellamora.it/" },
       { nome: "Agorà", zona: "Novara (via Cameri)", tipo: "ludoteca", descrizione: "Centro ricreativo per famiglie a Novara con ludoteca, playground, laboratori gratuiti organizzati periodicamente, scuola di musica, scuola di lingue, campus e un ristorante-bar accanto all'area gioco. Le feste di compleanno si fanno nell'area feste adiacente alla ludoteca, con uno spazio riservato: si può portare l'allestimento da casa oppure far apparecchiare il tavolo dallo staff con due colori a scelta. Il centro ha spazi interni ed esterni. Preventivo e richiesta di prenotazione si fanno online.", sito: "https://www.agoranovara.com/" },
       { nome: "Ondaland", zona: "Vicolungo, vicino a Novara", tipo: "parco acquatico", descrizione: "Parco acquatico a Vicolungo, in provincia di Novara, su un'area verde di 220.000 metri quadri. Ci sono discese a corpo libero e su gommoni, show, foam party e musical per i più piccoli, e dieci punti ristoro tra bar, ristoranti e chioschi. L'area Kids ha scivoli a velocità ridotta per bambini fino a 120 cm, zone di gioco a tema, barchette e un parco giochi all'asciutto. Apre d'estate e ora è chiuso fino alla prossima stagione: date e biglietti si controllano sul sito.", sito: "https://www.ondaland.it", festa: false },
+      { nome: "Biblioteca civica Carlo Negroni – Sezione 0-18", zona: "Novara, corso Felice Cavallotti 4/6 (Palazzo Vochieri)", tipo: "biblioteca con sezione ragazzi", descrizione: "La biblioteca civica di Novara, in corso Felice Cavallotti 4/6, ha una sezione per bambini e ragazzi da 0 a 18 anni al piano terra di Palazzo Vochieri, accanto all'ingresso, con romanzi, libri di divulgazione, audiolibri, silent book e prestito digitale. La biblioteca coordina in città il progetto Nati per Leggere, con letture ad alta voce per i bambini da 0 a 6 anni. Nel 2026, con il progetto «Cultura per Crescere», ha organizzato letture e laboratori per i bambini dai 2 ai 6 anni, la rassegna Storie Piccine (21-28 marzo 2026) e la Festa delle famiglie (23 maggio 2026). Dal 7 settembre 2026 al 12 giugno 2027 la biblioteca è aperta il lunedì dalle 14.30 alle 19, da martedì a venerdì dalle 9.30 alle 19 e il sabato dalle 8.30 alle 12.30.", sito: "https://biblioteca.comune.novara.it/", festa: false },
+      { nome: "Museo Faraggiana Ferrandi", zona: "Novara, via Gaudenzio Ferrari 13 (centro)", tipo: "museo di storia naturale", descrizione: "Il Museo di Storia Naturale Faraggiana Ferrandi è il museo di scienze naturali del Comune di Novara, in via Gaudenzio Ferrari, con sale di animali tra cui quella della fauna africana. Nel 2026 ha ospitato visite guidate in inglese per famiglie con bambini da 1 a 8 anni, il 14 febbraio e il 24 aprile 2026. Il museo è anche tra i luoghi del programma «Novara, Città del Natale», dal 28 novembre 2026 al 6 gennaio 2027. Visite e laboratori per le scuole si prenotano con il museo.", sito: "https://www.comune.novara.it/vivere-comune/luoghi/museo-storia-naturale-faraggiana-ferrandi", festa: false },
     ],
     faq: [
       { domanda: "Dove si festeggia un compleanno per bambini a Novara?", risposta: "Due formule diverse: le sale del Parco della Mora, affacciate su un parco giochi recintato, oppure l'area feste accanto alla ludoteca del centro Agorà, in via Cameri, che si prenota online." },
@@ -2125,13 +2130,14 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "arezzo",
     citta: "Arezzo",
-    aggiornata: "2026-11-27",
+    aggiornata: "2026-11-30",
     rispostaBreve: "Ad Arezzo la festa di compleanno per bambini si può fare in uno spazio che affitta le sale e offre l'animazione per le feste private, come Spazio Seme in via del Pantano, il centro artistico accanto alle piscine con due sale che diventano un unico ambiente di circa 220 m², oppure nell'area giochi Moovy Land del centro commerciale Al Magnifico, che ha baby parking e mini club ed è pensata anche per i compleanni. Chiedete prima cosa comprende il prezzo, dall'animazione alla merenda, e prenotate per tempo se puntate al weekend.",
     intro: "Arezzo è una città raccolta, dove il centro storico e i quartieri sono vicini e muoversi con i bambini è facile. Per il compleanno si può scegliere tra un centro artistico con sale ampie e animazione su richiesta e un'area giochi al coperto dentro un centro commerciale, comoda in ogni stagione.",
     locali: [
       { nome: "Spazio Seme", zona: "Arezzo (via del Pantano, accanto alle Piscine Pantano)", tipo: "sala in affitto con animazione", descrizione: "Centro artistico in via del Pantano 36, ad Arezzo, fondato nel 2012. Propone corsi e laboratori per bambini, ragazzi e adulti: teatro, voce e canto, lettura di fiabe, danza, capoeira, yoga e altro. Ha due sale che si uniscono in un unico spazio di 220 metri quadrati, con bar, spazi esterni e spogliatoi attrezzati, e una capienza di 100 posti. Oltre ai corsi offre l'affitto delle sale e l'animazione per feste private: cosa comprende la festa va chiesto direttamente al centro.", sito: "https://www.spazioseme.com/" },
       { nome: "Moovy Land", zona: "Arezzo (centro commerciale Al Magnifico)", tipo: "area giochi al coperto", descrizione: "Il playground per bambini del centro commerciale Al Magnifico, con baby parking e un mini club che propone giochi, attività educative ed eventi. Il centro lo indica come adatto alle feste di compleanno e ai momenti di gioco in sicurezza.", sito: "https://www.almagnifico.it/divertimento/" },
       { nome: "Casa Museo Ivan Bruschi", zona: "Arezzo, corso Italia 14", tipo: "museo con laboratori per bambini", descrizione: "Casa museo dell'antiquariato della Fondazione Ivan Bruschi, in corso Italia nel centro di Arezzo. Da settembre a dicembre 2026 propone i «Pomeriggi per ragazzi»: quattro sabati alle 16.30 con visite a tema, racconti e laboratori creativi tra le sale, dal percorso a indizi «Il mistero della Casa Museo» del 19 settembre al laboratorio del 19 dicembre per costruire un dono ispirato alla collezione. Per il 2026/2027 ha anche percorsi didattici gratuiti per scuole, famiglie e associazioni, dai 4 ai 18 anni. Visite e gruppi si prenotano.", sito: "https://www.fondazioneivanbruschi.it/", festa: false },
+      { nome: "Biblioteca Città di Arezzo – Ragazzi", zona: "Arezzo, via dei Pileati 12 (Palazzo Pretorio)", tipo: "biblioteca con letture per bambini", descrizione: "La sezione ragazzi della Biblioteca Città di Arezzo è al primo piano di Palazzo Pretorio, con ingresso da via dei Pileati 12, ed è aperta agli utenti da 0 a 14 anni. Offre prestito, letture animate e percorsi tematici per le scuole. Nel 2026 la biblioteca ha organizzato incontri di Nati per Leggere per i bambini da 0 a 6 anni nella sede decentrata BiblioCoop, a giugno e l'8 e il 10 settembre alle 17, con prenotazione obbligatoria. Per l'estate 2026 ha pubblicato consigli di lettura divisi per classe, dalla primaria alla secondaria di primo grado.", sito: "http://bibliotecarezzo.it/", festa: false },
     ],
     faq: [
       { domanda: "Dove si festeggia un compleanno al coperto ad Arezzo?", risposta: "Due formule diverse: le sale di Spazio Seme, in via del Pantano, che si affittano per le feste private con l'animazione, oppure l'area giochi Moovy Land dentro il centro commerciale Al Magnifico, con baby parking e mini club." },
@@ -2143,13 +2149,15 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "udine",
     citta: "Udine",
-    aggiornata: "2026-11-26",
+    aggiornata: "2026-12-05",
     rispostaBreve: "A Udine la festa di compleanno per bambini si fa in un parco giochi al coperto come il Bianconiglio Playland di via Tricesimo, con gonfiabili, area baby e pacchetti festa tutto compreso fino a tre ore (o la formula «fai da te» in una saletta accanto ai giochi), oppure in uno spazio più raccolto come la Fata dei Lillà, a Cussignacco, dove educatrici e psicomotriciste preparano feste su misura con giochi di movimento e musica, o si affitta solo la sala per bambini fino a 7 anni. Prenotate con anticipo e chiedete quali formule valgono nel weekend.",
     intro: "Udine è una città a misura di famiglia, con spazi per i bambini sparsi tra i quartieri. Per il compleanno si può scegliere tra un grande parco giochi al coperto, comodo con tanti invitati e in ogni stagione, e uno spazio più piccolo dedicato al movimento, pensato soprattutto per i più piccoli.",
     locali: [
       { nome: "Bianconiglio Playland & Cafè", zona: "Udine (via Tricesimo)", tipo: "parco giochi al coperto", descrizione: "Parco giochi al coperto in via Tricesimo, a Udine, con 650 mq di gioco per bambini dai 12 mesi ai 10 anni: gonfiabili giganti, un playground di quattro piani, scivoli e un'area baby riservata ai piccoli fino a 36 mesi. C'è un bar per i genitori. Per il compleanno propone tre pacchetti tutto compreso oppure la formula «fai da te», con animazione e truccabimbi a richiesta. Organizza anche feste di classe e laboratori creativi. In luglio e agosto apre solo su prenotazione.", sito: "https://www.bianconiglio-playland.it/" },
       { nome: "Fata dei Lillà", zona: "Udine (Cussignacco)", tipo: "sala feste con animazione", descrizione: "Associazione di psicomotricità in via Decani di Cussignacco, a Udine, con percorsi di movimento, musica e gioco per bambini da 0 a 10 anni. Le feste sono costruite su misura da educatrici, psicomotriciste e insegnanti di movimento, con giochi musicali, cooperativi e piccoli laboratori, senza mascotte né animatori in costume: un educatore fino a 10 bambini, due fino a 24. Dai 5 anni la festa si può fare senza genitori. Si può anche affittare solo la sala, per bambini fino a 7 anni, con tavoli, frigo e musica: torta e merenda le porta la famiglia.", sito: "https://www.fatadeililla.it/" },
       { nome: "CSS – Contatto TIG in famiglia", zona: "Udine, Teatro Palamostre e Teatro S. Giorgio", tipo: "teatro per bambini", descrizione: "Rassegna domenicale di teatro per bambini e famiglie del CSS Teatro stabile di innovazione del Friuli Venezia Giulia, dentro il progetto «Udine città teatro per le bambine e i bambini». Gli spettacoli si tengono al Teatro Palamostre e al Teatro S. Giorgio; nella stagione 2026/27 ci sono, tra gli altri, «SDENG!» il 22 novembre 2026, «Dorita CosaSenti» il 29 novembre (dai 3 anni), «Pippi Calzelunghe» l'8 dicembre e «Nelle tasche di Mìmi» il 21 marzo 2027, pensato anche per i più piccoli. Nella stagione 2026/27 il biglietto costa 8 euro (6 euro per «Nelle tasche di Mìmi»). Prima di alcuni spettacoli al Palamostre c'è un laboratorio gratuito a cura di Damatrà, un'ora prima dell'inizio.", sito: "https://www.cssudine.it/", festa: false },
+      { nome: "Biblioteca Joppi – Sezione Ragazzi", zona: "Udine, Riva Bartolini 3", tipo: "biblioteca con letture per bambini", descrizione: "Sezione per bambini e ragazzi della Biblioteca Civica «Vincenzo Joppi», in Riva Bartolini a Udine. Ogni settimana c'è «L'ora delle storie», con letture per la fascia 0-3 anni insieme ai volontari di Nati per Leggere e per quella 4-6 anni. Nella primavera 2026 ha ospitato letture e filastrocche in friulano per i più piccoli, e a giugno 2026 un laboratorio per bambini dai 5 ai 9 anni dentro il festival «La Notte dei Lettori».", sito: "https://www.comune.udine.it/", festa: false },
+      { nome: "Ludoteca comunale di Udine", zona: "Udine, via del Sale 21", tipo: "ludoteca", descrizione: "La Ludoteca del Comune di Udine, in via del Sale 21, è uno spazio di gioco gratuito aperto a tutte le età. Al piano terra c'è un'area morbida con giochi per i bambini da 0 a 36 mesi, e c'è uno spazio per le famiglie con bambini da 0 a 6 anni, con fasciatoio e un angolo per l'allattamento. Nel 2026 propone «Il giovedì dei piccoli», incontri per bambini dai 12 ai 36 mesi. Dal 14 settembre 2026 al 12 giugno 2027 è aperta martedì, mercoledì e venerdì dalle 16 alle 19, giovedì dalle 9.30 alle 12.30 e dalle 16 alle 19, sabato dalle 16 alle 19 e dalle 20.30 alle 23.30. La ludoteca non custodisce i bambini: un adulto deve restare con loro.", sito: "https://www.comune.udine.it/Vivere-il-comune/Luoghi/Ludoteca", festa: false },
     ],
     faq: [
       { domanda: "Dove si festeggia un compleanno al coperto a Udine?", risposta: "Al Bianconiglio Playland di via Tricesimo, un parco giochi al coperto con gonfiabili, area baby e pacchetti festa, oppure alla Fata dei Lillà, a Cussignacco, che organizza feste con giochi di movimento e musica e affitta la sala a chi vuole organizzare da sé." },
@@ -2161,13 +2169,15 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "cesena",
     citta: "Cesena",
-    aggiornata: "2026-11-15",
+    aggiornata: "2026-12-05",
     rispostaBreve: "A Cesena la festa di compleanno per bambini si fa nel verde del Parco Rio Marano, che ha pacchetti compleanno dai 4 anni in su con gonfiabili e reti elastiche senza limiti di tempo e una merenda con la pizza, oppure al coperto in una ludoteca come Libera-mente, a Capannaguzzo, che riserva lo spazio per le feste con area gioco, angolo per torta e buffet e una caffetteria per i genitori. Prenotate per tempo e, se scegliete il parco, chiedete sempre cosa succede in caso di pioggia.",
     intro: "Cesena ha la campagna a pochi minuti dal centro, e per un compleanno è un vantaggio: si può festeggiare all'aperto in un grande parco giochi nel verde oppure in una ludoteca al coperto, comoda in ogni stagione. Due posti diversi, uno per chi vuole correre e saltare, l'altro per chi cerca uno spazio raccolto anche d'inverno.",
     locali: [
       { nome: "Parco Rio Marano", zona: "Cesena (via Vicinale Papa)", tipo: "parco giochi, spazi all'aperto", descrizione: "Parco giochi all'aperto di 3000 mq nel verde, sulle prime colline a pochi chilometri dal centro di Cesena, con bar, ristorante e pizzeria. Ha oltre 20 giochi: il Rio Tree Village tra gli alberi, gonfiabili, reti elastiche, mini kart, minigolf, castelli in legno, un'area recintata per i bimbi fino a 3 anni e tre caprette. I pacchetti compleanno, per bambini dai 4 anni, comprendono gonfiabili e reti senza limiti di tempo e una merenda con pizza, crocchette, panini, frutta e bibite; la torta si ordina al parco o si porta con lo scontrino.", sito: "https://www.riomaranocesena.it/" },
       { nome: "Libera-mente APS", zona: "Cesena (Capannaguzzo, via Capannaguzzo)", tipo: "ludoteca", descrizione: "Ludoteca e spazio ricreativo e sensoriale per bambini, con un'area gioco attrezzata con giochi adatti a tutte le età, una zona costruzioni, laboratori sensoriali e creativi e una caffetteria dove i genitori si siedono mentre i bambini giocano. Lo spazio si può riservare per le feste di compleanno e gli eventi in esclusiva, con l'area gioco, uno spazio per il taglio della torta e il buffet e un aiuto nell'organizzazione. È un'associazione di promozione sociale: al primo ingresso si fa l'iscrizione, che serve anche per l'assicurazione.", sito: "https://www.libera-mente-aps.it/" },
       { nome: "Atlantica", zona: "Cesenatico, sulla riviera (a circa 15 km da Cesena)", tipo: "parco acquatico", descrizione: "Parco acquatico a Cesenatico, aperto d'estate: per il 2026 le guide indicano l'apertura dal 6 giugno al 6 settembre, tutti i giorni dalle 9:30 alle 19. La zona bambini ha due piscine con scivoli e funghi d'acqua, e durante la giornata c'è l'animazione, con spazi per il miniclub.", festa: false },
+      { nome: "Teatro Bonci", zona: "Cesena, piazza Guidazzi 8", tipo: "teatro per bambini", descrizione: "Teatro storico di Cesena in piazza Guidazzi, gestito da Emilia Romagna Teatro, che programma la rassegna domenicale per famiglie «Un, due, tre... Teatro!», con spettacoli alle 16 per tutte le età. Nella stagione 2025/26 le domeniche per famiglie si sono tenute tra gennaio e febbraio 2026, con anche una recita audiodescritta il 22 febbraio. Il catalogo di teatro scuola 2026/27 per infanzia e primaria annuncia le nuove domeniche della rassegna, dal 20 dicembre.", sito: "https://cesena.emiliaromagnateatro.com/", festa: false },
+      { nome: "Malatestiana Ragazzi", zona: "Cesena, piazza Bufalini 1 (centro storico)", tipo: "biblioteca con letture per bambini", descrizione: "Malatestiana Ragazzi è la sezione per bambini e ragazzi della Biblioteca Malatestiana, nel centro storico di Cesena. Organizza letture per bambini dai 3 anni e laboratori, e per le scuole ha percorsi di didattica gratuiti. Nel calendario della biblioteca dal 26 novembre al 31 dicembre 2026 c'era, venerdì 27 novembre, la lettura «Povero lupo» per bambini dai 3 anni. Per prendere libri in prestito serve la tessera gratuita della Rete Bibliotecaria di Romagna e San Marino.", sito: "https://sititematici.comune.cesena.fc.it/malatestiana/ragazzi", festa: false },
     ],
     faq: [
       { domanda: "Dove si festeggia un compleanno per bambini a Cesena?", risposta: "Due formule diverse: i pacchetti compleanno del Parco Rio Marano, nel verde, con gonfiabili, reti elastiche e merenda, oppure una festa al coperto nella ludoteca Libera-mente, a Capannaguzzo, che riserva lo spazio con area gioco e angolo per torta e buffet." },
@@ -2197,13 +2207,15 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "treviso",
     citta: "Treviso",
-    aggiornata: "2026-11-27",
+    aggiornata: "2026-12-05",
     rispostaBreve: "A Treviso la festa di compleanno per bambini si fa soprattutto appena fuori città: al Super Park di Dosson di Casier, un parco giochi al coperto con area bimbi, trampolini e kart, dove avete uno spazio riservato con tavoli e l'accesso a tutte le attrazioni, oppure alla Fattoria di Geronimo di Merlengo, una fattoria didattica dove la festa si fa all'aperto con la visita agli animali e giochi adatti all'età. Al parco la torta va nel frigo apposta e pizza o buffet si aggiungono a parte; alla fattoria le feste si fanno nel weekend e si fermano d'estate.",
     intro: "Attorno a Treviso le feste dei bambini si dividono tra due mondi: il parco giochi al coperto, che funziona con ogni tempo e piace a chi vuole correre e saltare, e la fattoria, per chi preferisce animali, prato e aria aperta. Tutti e due sono a pochi minuti di macchina dalla città.",
     locali: [
       { nome: "Super Park", zona: "Dosson di Casier, alle porte di Treviso", tipo: "parco giochi al coperto con trampolini e kart", descrizione: "Parco giochi al coperto a Dosson di Casier, alle porte di Treviso, aperto il venerdì, il sabato e la domenica. Ha un'area bimbi da 1 a 6 anni di oltre 200 mq con un angolo relax per i genitori e, per i più grandi, trampolini, percorso ninja dai 9 anni, arena Nerf, kart dai 5 ai 16 anni, snow tubing e pattinaggio; d'estate c'è un'area acquatica all'aperto. Per il compleanno c'è uno spazio riservato con tre tavoli, l'accesso a tutte le attrazioni e un frigorifero per la torta; pizza e buffet si aggiungono a richiesta, addobbi esclusi.", sito: "https://superpark.fun/" },
       { nome: "La Fattoria di Geronimo", zona: "Merlengo di Ponzano Veneto, a pochi chilometri da Treviso", tipo: "fattoria didattica, spazi all'aperto", descrizione: "Fattoria didattica riconosciuta dalla Regione Veneto a Merlengo di Ponzano Veneto, con prato, bosco, cavalli, pony, daini, oche e rapaci. È aperta al pubblico solo durante gli eventi che organizza. La festa si fa all'aperto, con spazi coperti se serve, e comprende la visita guidata della fattoria, giochi creativi e animazione adatta all'età; lo staff aiuta a sorvegliare i bambini. Si fa sabato e domenica, con orari diversi secondo la stagione, ed è sospesa da giugno ad agosto per i centri estivi; alla conferma si versa una caparra.", sito: "https://www.ilrifugiodigeronimo.it/" },
       { nome: "Parco degli Alberi Parlanti", zona: "Treviso, viale Felissent", tipo: "parco a tema con percorsi per bambini", descrizione: "Parco gestito dallo studio di animazione Gli Alcuni in viale Felissent, a Treviso, con percorsi a tema per età diverse: «Grandi Dinosauri e DinoCuccioli» per i bambini dai 3 ai 6 anni, «Dinosauri e animali estinti» dai 7 agli 11, poi «Dal precinema ai cartoon» e «Sognando la Luna». Le visite per le famiglie si fanno il sabato, la domenica e nei festivi, prenotando entro il giorno prima. I minori stanno sempre con un adulto e con il maltempo l'attività può essere annullata. Per le feste di compleanno il sito rimanda alla mail del parco: formule e prezzi si chiedono lì.", sito: "https://live.alcuni.it/home-parco/" },
+      { nome: "BRaT – Biblioteca dei Ragazzi Demattè", zona: "Treviso", tipo: "biblioteca con letture per bambini", descrizione: "La Biblioteca dei Ragazzi «E. Demattè» del Comune di Treviso è per lettori da 0 a 14 anni, con circa 30.000 documenti a scaffale aperto. Al piano terra ci sono i libri fino ai 10 anni e un'area gioco per la fascia 0-3, al primo piano la sezione 10-14 anni. Organizza letture animate, laboratori e visite per famiglie e classi: per il Natale 2025 ha proposto letture gratuite su prenotazione per i piccoli da 0 a 36 mesi e letture natalizie per bambini dai 4 ai 10 anni. È stata la prima biblioteca del Veneto a ricevere da UNICEF il titolo di «Biblioteca Amica delle bambine, dei bambini e degli adolescenti».", sito: "https://www.comune.treviso.it/", festa: false },
+      { nome: "Teatro Del Monaco – Famiglie", zona: "Treviso, centro (corso del Popolo 31)", tipo: "teatro per bambini", descrizione: "Il Teatro comunale Mario Del Monaco, nel centro di Treviso, è gestito dal Teatro Stabile del Veneto. Nella stagione 2026/2027 la stagione lirica e concertistica ha anche un programma «Famiglie a teatro». Martedì 8 dicembre 2026 alle 17:30 va in scena «Il baule di Mozart», uno spettacolo musicale con attori, musicisti, acrobati e proiezioni, per i 270 anni dalla nascita di Mozart. Il 30 ottobre 2026 c'è stato «Pimpa. Il musical a pois», con tariffa unica di 10 euro. La biglietteria è in teatro, in corso del Popolo 31.", sito: "https://www.teatrostabileveneto.it/", festa: false },
     ],
     faq: [
       { domanda: "Dove si festeggia un compleanno per bambini a Treviso?", risposta: "Appena fuori città: al Super Park di Dosson di Casier, un parco giochi al coperto con trampolini e kart, o alla Fattoria di Geronimo di Merlengo, per una festa all'aperto con gli animali." },
@@ -2215,13 +2227,14 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "como",
     citta: "Como",
-    aggiornata: "2026-11-28",
+    aggiornata: "2026-12-02",
     rispostaBreve: "A Como la festa di compleanno per bambini più semplice da organizzare è al Kids Park, un parco giochi al coperto di circa 1.000 m² dentro il centro Driver, con playground su due piani e un'area per i bimbi da 1 a 3 anni: la sala è riservata per 3 ore e la tavola viene apparecchiata, ma dall'esterno si può portare solo la torta. Tra Como e Varese, a Binago, c'è anche Il Villaggio di Piedone, con un pacchetto che comprende sala privata decorata, merenda, torta e accesso ai giochi.",
     intro: "A Como i compleanni dei bambini si fanno soprattutto nei parchi giochi al coperto, che con il clima del lago sono una sicurezza in ogni stagione. In città c'è un grande parco con sale per le feste; poco fuori, verso Varese, un altro parco propone pacchetti con merenda e torta già compresi.",
     locali: [
       { nome: "Kids Park Como", zona: "Como, dentro il centro Driver (via Pasquale Paoli)", tipo: "parco giochi al coperto", descrizione: "Parco giochi al coperto di circa 1.000 mq dentro il centro Driver, a Como, per bambini fino a 12 anni. Ci sono grandi playground a percorsi, una discesa con i gommoni, moto e macchinine elettriche in pista, un'area per i calci di rigore e uno spazio per i bimbi da 1 a 3 anni. Per il compleanno la sala è riservata per 3 ore con la tavola apparecchiata; cibo e bevande si ordinano al parco, da fuori si porta solo la torta. Calze antiscivolo obbligatorie e almeno un adulto accompagnatore.", sito: "https://www.kidsparkcomo.it/" },
       { nome: "Il Villaggio di Piedone", zona: "Binago, tra Como e Varese", tipo: "parco giochi al coperto con gonfiabili", descrizione: "Parco giochi al coperto in via Luigi Boffi, a Binago, tra Como e Varese, per bambini da 0 a 14 anni, aperto dal venerdì alla domenica. C'è un playground alto 7 metri con percorsi, ponti tibetani, scivoli e cannoni ad aria, due gonfiabili, una pista per tricicli e un'area per i bimbi fino a 3 anni. La festa più scelta comprende sala privata addobbata, torta di compleanno, merenda e tutti i giochi; si fanno anche feste a tema e giropizza il sabato sera. Calze antiscivolo obbligatorie per i bambini. Ci sono bar, ristorante e parcheggio gratuito.", sito: "https://ilvillaggiodipiedone.com/" },
       { nome: "Teatro Sociale di Como", zona: "Como, centro storico", tipo: "teatro per bambini", descrizione: "Teatro storico nel centro di Como, sede di AsLiCo, che ogni anno ha una Stagione Famiglie con spettacoli la domenica pomeriggio. Nella stagione 2026/27 ci sono Winnie the Pooh dai 3 anni, Pinocchio dai 5 anni per i 200 anni dalla nascita di Collodi, Electric Dream su Alessandro Volta dagli 8 anni e due recite per famiglie del progetto Opera domani. Per Pinocchio, nel 2026, i biglietti partono da 8 €. Ci sono anche il concerto partecipativo «Coccole» per i bambini da 0 a 3 anni e una visita al teatro per i 6-10 anni.", sito: "https://teatrosocialecomo.it/", festa: false },
+      { nome: "Museo didattico della Seta", zona: "Como, via Castelnuovo 9", tipo: "museo con laboratori per bambini", descrizione: "Museo dedicato alla seta e alla sua lavorazione, in via Castelnuovo 9 a Como. Durante l'anno organizza laboratori per bambini, su prenotazione e solo se si raggiunge un numero minimo di iscritti: nel 2026 ci sono stati un laboratorio di serigrafia dagli 8 anni (26 aprile, 10 euro), «Ali di Seta» (16-17 maggio) e «Bandane creative» (22 agosto). Il museo è chiuso il lunedì; il martedì apre dalle 14 alle 18, da mercoledì a domenica dalle 10 alle 13 e dalle 14 alle 18. Le date dei prossimi laboratori si controllano nella pagina eventi del sito.", sito: "https://www.museosetacomo.com/", festa: false },
     ],
     faq: [
       { domanda: "Dove si festeggia un compleanno per bambini a Como?", risposta: "In città al Kids Park Como, dentro il centro Driver, con sala riservata per 3 ore; poco fuori, a Binago, al Villaggio di Piedone, con un pacchetto che comprende sala, merenda e torta." },
@@ -2233,12 +2246,15 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "varese",
     citta: "Varese",
-    aggiornata: "2026-11-04",
+    aggiornata: "2026-12-06",
     rispostaBreve: "A Varese la festa di compleanno per bambini si fa soprattutto a Gazzada Schianno, appena fuori città: al Gatto e la Volpe, un parco giochi al coperto di circa 600 m² con gonfiabili, playground e un'area per i bimbi fino a 3 anni, dove la festa ha un'area riservata e un menu a scelta da almeno 10 bambini, oppure allo SmashX3 Club Bellavista, un centro sportivo con gonfiabili, piscina interna riscaldata e animatore. Prenotate per tempo e chiedete cosa è compreso nel menu.",
     intro: "Intorno a Varese le feste dei bambini si concentrano a Gazzada Schianno, a pochi minuti dall'uscita Varese Sud. Si può scegliere tra un parco giochi al coperto, pensato apposta per le feste, e un centro sportivo dove il compleanno si fa tra gonfiabili, piscina e campi da calcetto, con qualsiasi tempo.",
     locali: [
       { nome: "Il Gatto e la Volpe", zona: "Gazzada Schianno, alle porte di Varese", tipo: "parco giochi al coperto", descrizione: "Parco giochi al coperto di 600 m² in via Gallarate a Gazzada Schianno, alle porte di Varese. Ha un'area recintata con giochi morbidi per i bimbi da 0 a 3 anni e una zona per i 3–11 anni con gonfiabili, scivoli, percorsi a ostacoli, tappeto elastico, vasca con le palline e un percorso di equilibrio; per gli adulti c'è un bar. Per la festa c'è un'area riservata con l'uso di tutti i giochi e diversi menu, quasi tutti da minimo 10 bambini, dal solo affitto della sala ai menu completi. Apre dal mercoledì alla domenica, dalle 15 alle 19.", sito: "https://www.ilgattoelavolpesrl.com/" },
       { nome: "SmashX3 Club Bellavista", zona: "Gazzada Schianno (località Campagnola), vicino all'uscita Varese Sud", tipo: "centro sportivo con gonfiabili e piscina", descrizione: "Centro sportivo che organizza compleanni per bambini con gonfiabili a tema, giochi in acqua nella piscina interna riscaldata (d'estate anche in quella esterna), campi da calcetto e un animatore con giochi adatti all'età. Si festeggia con qualsiasi tempo; catering o grigliata, torta, bevande, palloncini e foto si aggiungono a richiesta.", sito: "https://smashx3.com/compleanni-bambini/" },
+      { nome: "Cinema Teatro Nuovo", zona: "Varese, viale dei Mille 39", tipo: "cinema teatro con rassegna per famiglie", descrizione: "Sala storica di Varese, inaugurata nel 1959 e gestita da Filmstudio 90 dal 2006, in viale dei Mille 39. La domenica pomeriggio ospita Cinemakids, la rassegna di film per famiglie: l'edizione 2026 va dal 4 ottobre al 13 dicembre, con inizio alle 15 e biglietto unico di 5 euro nel 2026. Nella stagione 2025 la sala ha ospitato anche spettacoli teatrali per famiglie, la domenica alle 15. Il programma di ogni domenica è sul sito di Filmstudio 90.", sito: "https://www.filmstudio90.it/cinema-teatro-nuovo/", festa: false },
+      { nome: "Biblioteca dei Ragazzi «Gianni Rodari»", zona: "Varese, via Sacco 9 (piano terra, con vista sui Giardini)", tipo: "biblioteca con letture per bambini", descrizione: "La Biblioteca dei Ragazzi «Gianni Rodari» è la sezione per bambini e ragazzi della biblioteca comunale di Varese, in via Sacco 9, al piano terra con vista sui Giardini. Ha oltre 18.000 tra libri, riviste e DVD per la fascia da 0 a 14 anni e, oltre al prestito, organizza letture, animazione e laboratori. La consultazione è libera; per il prestito ci si iscrive con la tessera sanitaria, e la stessa iscrizione vale anche per la Biblioteca Civica e per la biblioteca di San Fermo. Per le scuole, dal nido alle medie, ci sono letture animate e laboratori didattici. Gli appuntamenti per le famiglie sono annunciati sul sito, come le letture animate con laboratorio per Halloween nell'ottobre 2026.", sito: "https://bibliotecavarese.it/biblioteca-dei-ragazzi-gianni-rodari/", festa: false },
+      { nome: "Spazio Yak", zona: "Varese, quartiere Bustecche (piazza Fulvio De Salvo 6)", tipo: "teatro per bambini", descrizione: "Spazio Yak è un teatro in piazza Fulvio De Salvo 6, a Varese, gestito dall'Associazione Culturale Karakorum. Nella stagione 2026/2027 ha spettacoli per bambini e famiglie la domenica alle 17, ognuno con l'età consigliata: «Galassia Annika» (25 ottobre 2026, dai 6 anni), «Tuono, il mio vicino gigante» (22 novembre 2026, dai 6 anni) e «Gretel», tra circo, danza e oggetti (21 febbraio 2027, dai 5 anni). A ottobre 2026 il biglietto unico costava 8 euro. I biglietti si comprano dalla scheda di ogni spettacolo sul sito.", sito: "https://www.spazioyak.it/", festa: false },
     ],
     faq: [
       { domanda: "Dove si festeggia un compleanno per bambini a Varese?", risposta: "Appena fuori città, a Gazzada Schianno: al Gatto e la Volpe, un parco giochi al coperto con area riservata per la festa, oppure allo SmashX3 Club Bellavista, con gonfiabili, piscina interna e animatore." },
@@ -2250,13 +2266,14 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "lucca",
     citta: "Lucca",
-    aggiornata: "2026-11-28",
+    aggiornata: "2026-12-07",
     rispostaBreve: "A Lucca la festa di compleanno per bambini si fa spesso in pizzeria o al ristorante con l'area giochi: da Mara Meo, a Lammari, c'è un locale feste con stanza riservata e buffet nel pomeriggio, con le pulizie comprese, mentre al Ristorante La Corte di Santa Maria a Colle si festeggia in un gazebo affacciato sull'area giochi, con buffet di pizza. Chiedete sempre cosa comprende il pacchetto e le regole sulla torta.",
     intro: "A Lucca e dintorni il compleanno dei bambini si fa soprattutto dove si mangia bene e si gioca intorno: pizzerie e ristoranti con una stanza o un gazebo per la festa, spazi all'aperto e un buffet pensato per i bambini. Sono a pochi minuti dal centro, verso Capannori e verso le colline.",
     locali: [
       { nome: "Mara Meo", zona: "Lammari (Capannori), alle porte di Lucca", tipo: "pizzeria con sala feste", descrizione: "Pizzeria a Lammari, nel comune di Capannori, alle porte di Lucca, con altri due locali a Lucca e a Coreglia. Organizza feste di compleanno pomeridiane per bambini con stanza riservata, buffet, torta e pulizie comprese: tre pacchetti fino a 15 bambini, con un supplemento per ogni bambino in più; il più grande include il campino per calcio, pallavolo o giochi. L'animazione con giochi di squadra, baby dance e laboratori si aggiunge a parte. I prodotti sono certificati AIC e AILI. Alla prenotazione si chiede un acconto.", sito: "https://www.marameo-lucca.it/" },
       { nome: "Ristorante La Corte", zona: "Santa Maria a Colle, Lucca", tipo: "ristorante, spazi all'aperto con giochi", descrizione: "Ristorante di cucina toscana a Santa Maria a Colle, vicino a Lucca, in un ampio parco verde. Le feste di compleanno dei bambini si fanno nel gazebo che si affaccia sull'area giochi: parco giochi per i più piccoli, campo da calcio e scivolo gonfiabile per i più grandi. Le feste si fanno nei giorni feriali o in date da concordare. Per i ragazzi dai 12 ai 17 anni c'è la pizzata serale con giro pizza e bibite, e il ristorante può occuparsi della torta. Il listino dei pacchetti si chiede al ristorante.", sito: "https://www.ristorantelacortedadino.com/" },
       { nome: "Teatro del Giglio Giacomo Puccini", zona: "Lucca, piazza del Giglio", tipo: "teatro per bambini", descrizione: "Teatro di tradizione nel centro storico di Lucca, con una stagione per ragazzi e famiglie accanto al cartellone «Teatro e Scuola». Nella stagione 2025/26 ha messo in scena spettacoli pomeridiani come «Pimpa - Il musical a pois» e «Piccolo Orso e la Montagna di ghiaccio»; il programma mescola prosa, teatro musicale e circo. Gli spettacoli per le classi hanno repliche al mattino e si prenotano con il modulo online. Il teatro ha anche un coro di voci bianche, con audizioni a settembre.", sito: "https://www.teatrodelgigliogiacomopuccini.it/it/", festa: false },
+      { nome: "Orto Botanico di Lucca", zona: "Lucca, via del Giardino Botanico 14", tipo: "orto botanico con laboratori per bambini", descrizione: "L'Orto botanico comunale di Lucca è dentro le mura, in via del Giardino Botanico 14; la biglietteria è sulla rampa del Baluardo San Regolo. Durante l'anno propone laboratori e campus per bambini: nel 2026 ci sono stati il campus di Pasqua per i 6-11 anni, il laboratorio gratuito «Amici in giardino» del 18 aprile e il Campus Settembrini del 10 settembre 2026, dalle 9 alle 13 circa, per un massimo di 15 bambini, a 10 euro. Gli orari cambiano con la stagione e sono pubblicati sul sito.", sito: "https://ortobotanicodilucca.it/", festa: false },
     ],
     faq: [
       { domanda: "Dove si festeggia un compleanno per bambini a Lucca?", risposta: "In pizzeria o al ristorante con l'area giochi: da Mara Meo a Lammari, con stanza riservata e buffet, o al Ristorante La Corte di Santa Maria a Colle, con il gazebo sull'area giochi all'aperto." },
@@ -2268,13 +2285,14 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "grosseto",
     citta: "Grosseto",
-    aggiornata: "2026-11-05",
+    aggiornata: "2026-11-30",
     rispostaBreve: "A Grosseto la festa di compleanno per bambini si fa da KIDS in via Irlanda, una sala feste in esclusiva con una sala baby per i bambini da 0 a 6 anni e una sala kids con lo scivolo gonfiabile, oppure al Joy Family Park, un parco giochi al coperto con trampolini e una sala per i compleanni. Con la bella stagione c'è anche l'Agriturismo Le Giare, a Roselle, con parco giochi e castello gonfiabile. Nessuno pubblica i prezzi: chiedete un preventivo e cosa comprende (buffet, allestimento, torta).",
     intro: "A Grosseto le feste dei bambini si fanno in poche sale dedicate e nei parchi giochi al coperto in città, oppure negli agriturismi della campagna intorno. Per scegliere guardate l'età degli invitati e la stagione: al chiuso d'inverno, nel verde quando fa bello.",
     locali: [
       { nome: "KIDS", zona: "Grosseto, via Irlanda", tipo: "sala feste per bambini in esclusiva", descrizione: "Sala feste in via Irlanda, a Grosseto, affittata in esclusiva, con due ambienti climatizzati. La sala Baby, da 0 a 6 anni, ha un'area recintata su tappeto antitrauma con giochi morbidi e dondoli, una piccola arrampicata e un playground con ponte traballante e scivolo nella vasca di palline. La sala Kids, per tutte le età, ha scivolo gonfiabile, biliardino, air hockey e giochi giganti. Tutte e due hanno area buffet con frigo, carretto dei popcorn, angolo per le foto. I pacchetti si scelgono insieme, e gli inviti digitali a tema sono in regalo.", sito: "https://kidsgrosseto.it/" },
       { nome: "Joy Family Park", zona: "Grosseto, via del Terminillo", tipo: "parco giochi al coperto con sala compleanni", descrizione: "Parco giochi al coperto di 600 m² con area esterna, in via del Terminillo a Grosseto. Ci sono playground per i bambini, tappeti elastici, wipeout, giochi di abilità, due piste per auto radiocomandate e sale multigioco; per i genitori c'è un bar con aree relax dentro e fuori. L'ingresso è libero e in cassa si comprano i singoli giochi o pacchetti da un'ora o giornalieri. Ha una sala compleanni per feste su misura: il costo dipende dai servizi scelti. Apre dal martedì alla domenica dalle 16 alle 21; il lunedì solo per feste prenotate.", sito: "https://www.joyfamilypark.it/" },
       { nome: "Agriturismo Le Giare", zona: "Roselle (Grosseto), Strada del Bottegone", tipo: "agriturismo con parco giochi e ristorante", descrizione: "Agriturismo di oltre 12 ettari in Strada del Bottegone, a Roselle, vicino a Grosseto, con ristorante di cucina maremmana fatta in casa e prodotti a km zero. Ci sono piscina, campo da calcio, campo da pallavolo e un ampio parco giochi con castello gonfiabile, saltarello, scivoli per età diverse e altalena. Organizza feste di compleanno per bambini oltre a battesimi, comunioni e altri eventi, con la sala da pranzo allestita per l'occasione. La festa si concorda direttamente con la struttura.", sito: "https://agriturismolegiare.it/" },
+      { nome: "Museo di Storia Naturale della Maremma", zona: "Grosseto, strada Corsini 5", tipo: "museo con laboratori per bambini", descrizione: "Museo di storia naturale in strada Corsini 5, a Grosseto, con laboratori e visite guidate pensati per bambini e famiglie. Il 3 aprile 2026 ha proposto «Il gioco dell'ecologia», un'attività a squadre sulla sostenibilità per adulti e bambini dai 7 ai 12 anni, a 8 € per un adulto e un bambino. Nell'estate 2026 ha organizzato campus per i 6-11 anni, dal 22 al 26 giugno e dal 24 al 28 agosto, a 20 € al giorno o 90 € a settimana. I laboratori si prenotano con la segreteria del museo.", sito: "https://www.museonaturalemaremma.it/", festa: false },
     ],
     faq: [
       { domanda: "Dove si festeggia a Grosseto con bambini molto piccoli?", risposta: "Da KIDS, in via Irlanda, c'è una sala Baby pensata per i bambini da 0 a 6 anni, con un'area recintata a fondo morbido; accanto la sala Kids ha giochi per tutte le età, così fratelli e cugini di età diverse giocano ognuno nel suo spazio." },
@@ -2286,12 +2304,14 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "siracusa",
     citta: "Siracusa",
-    aggiornata: "2026-11-05",
+    aggiornata: "2026-12-07",
     rispostaBreve: "A Siracusa la festa di compleanno per bambini si fa soprattutto da Mama Party, in via Elorina: una sala feste climatizzata con playground, area soft e area baby, animatori e allestimenti a tema, dal solo affitto della sala alla festa chiavi in mano. Poco a nord, a Città Giardino, il Bowling Manhattan propone un pacchetto compleanno con cibo, una partita a bowling e un birillo ricordo. Chiedete subito cosa comprende il pacchetto e come funziona la torta.",
     intro: "A Siracusa le sale dedicate alle feste dei bambini sono poche, quindi conviene prenotare con anticipo, soprattutto per il fine settimana. Le scelte più comode sono una sala attrezzata in città o il bowling appena fuori, per i bambini un po' più grandi.",
     locali: [
       { nome: "Mama Party", zona: "Siracusa, via Elorina (zona sud)", tipo: "sala feste con playground e area baby", descrizione: "Sala feste in via Elorina 55, a Siracusa, nell'area commerciale della zona Bingo. Per i bambini c'è un'area giochi con un grande playground e un'area baby. La sala ospita compleanni, primi compleanni e feste a tema, con allestimenti curati su misura, animazione per bambini e adulti e catering a scelta, dall'aperitivo alla cena. Il locale è climatizzato e ha un ampio parcheggio riservato. Per vedere gli spazi si prende appuntamento per telefono o WhatsApp.", sito: "https://www.mamapartysiracusa.it/" },
       { nome: "Bowling Manhattan", zona: "Città Giardino (Melilli), viale Edoardo Garrone, a nord di Siracusa", tipo: "bowling con pacchetto compleanno", descrizione: "Centro bowling a Città Giardino, nel comune di Melilli, a nord di Siracusa, con 20 piste e sponde per far giocare da soli anche i più piccoli. Ci sono una sala giochi con cabinati, simulatori e flipper, tavoli da biliardo e una cucina aperta la sera con pizze e burger. Organizza feste per bambini con buffet, musica e partita a bowling, e al festeggiato regala un birillo personalizzato. È aperto tutti i giorni, dal pomeriggio nei feriali e dalla mattina nel weekend: orari e pacchetti si chiedono al telefono.", sito: "https://bowlingmanhattan.com", instagram: "https://www.instagram.com/bowlingmanhattan/" },
+      { nome: "Teatro dei Pupi di Siracusa", zona: "Siracusa, Ortigia (Teatro Alfeo, via della Giudecca 22)", tipo: "teatro dei pupi per bambini e famiglie", descrizione: "Teatro dell'opera dei pupi della compagnia Vaccaro-Mauceri, nel Teatro Alfeo di via della Giudecca, in Ortigia, con accanto il Museo dei Pupi. Gli spettacoli raccontano le storie dei paladini, come Orlando e Rinaldo, e durano circa 50 minuti. Nel calendario 2026 le recite sono quasi a giorni alterni, di solito nel pomeriggio, e dal 26 al 31 dicembre 2026 c'è uno spettacolo ogni giorno alle 17. Per i bambini ci sono anche laboratori, per esempio «Il drago mangia colori» per i 3-5 anni, in cui si costruisce un portapenne a forma di drago con materiali di riciclo. I biglietti si comprano online su Liveticket.", sito: "https://www.teatrodeipupisiracusa.it/", festa: false },
+      { nome: "Museo del Papiro", zona: "Siracusa, Ortigia (via Nizza 14)", tipo: "museo con laboratori per bambini", descrizione: "Il Museo del Papiro «Corrado Basile» è in via Nizza 14, in Ortigia, nell'ex convento di Sant'Agostino, e racconta la storia del papiro e della carta di papiro. Con le «Domeniche al Museo» propone alle famiglie una visita guidata con un laboratorio per bambini dai 6 ai 14 anni, su prenotazione: i bambini fabbricano la carta di papiro e portano a casa un piccolo foglio. C'è anche il laboratorio «Piccolo restauratore di papiri», per i 5-14 anni. Il 23 maggio 2026 il museo ha inaugurato la mostra fotografica «Fiume Ciane e papiri».", sito: "https://museodelpapiro.it/", festa: false },
     ],
     faq: [
       { domanda: "Dove si fa una festa al coperto a Siracusa?", risposta: "Da Mama Party, in via Elorina, che ha una sala climatizzata con playground, area soft e area baby e gli animatori; oppure al Bowling Manhattan di Città Giardino, al chiuso e aperto tutti i giorni dal pomeriggio." },
@@ -2303,12 +2323,13 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "cremona",
     citta: "Cremona",
-    aggiornata: "2026-11-06",
+    aggiornata: "2026-12-02",
     rispostaBreve: "A Cremona la festa di compleanno per bambini si fa da Tourlé, in via Gaspare Pedone: una pizzeria con area bimbi (scivoli, percorsi e vasche di palline) che apre il pomeriggio su prenotazione per i compleanni, con tavoli allestiti e giropizza per gli invitati. Chi preferisce la campagna trova a Ossalengo di Castelverde, a pochi minuti dalla città, la Fattoria Ca' Bianca, che su richiesta organizza gli AGRIcompleanni tra animali, giochi e merenda. Prenotate con anticipo e chiedete subito come funziona la torta.",
     intro: "A Cremona le feste dei bambini si dividono fra il pomeriggio in pizzeria con l'area giochi e la festa in fattoria didattica, nella campagna appena fuori città. La prima è al coperto e senza pensieri, la seconda all'aria aperta e a contatto con gli animali.",
     locali: [
       { nome: "Tourlé", zona: "Cremona, via Gaspare Pedone", tipo: "pizzeria con area bimbi e feste di compleanno", descrizione: "Pizzeria che apre tutti i pomeriggi, su prenotazione, per le feste di compleanno dei bambini. L'area bimbi ha scivoli, percorsi e vasche di palline ed è visibile dai tavoli, così i genitori tengono d'occhio i piccoli. La festa prevede tavoli allestiti, gioco libero nell'area bimbi e giropizza per gli invitati, con un giropizza dedicato ai bambini fino a 10 anni. La torta si può portare dalla propria pasticceria pagando il servizio piattini, oppure si sceglie quella proposta dal locale.", sito: "https://www.tourle.it/cremona" },
       { nome: "Fattoria Ca' Bianca", zona: "Ossalengo di Castelverde, a pochi minuti da Cremona", tipo: "fattoria didattica con compleanni in fattoria", descrizione: "Fattoria didattica di famiglia, attiva dal 1968, a Ossalengo di Castelverde, a pochi minuti da Cremona. Con gli AGRIcompleanni la fattoria resta riservata alla festa, con buffet preparato in cascina, animali e spazio per giocare; si festeggia tutto l'anno, d'inverno nel porticato riscaldato o nel salone interno per circa 35 persone. Si possono aggiungere un laboratorio di un'ora dai 3 anni, la torta contadina, palloncini e truccabimbi. Il prezzo vale per un minimo di 25 persone: la proposta si chiede su WhatsApp.", sito: "https://cabianca.eu/" },
+      { nome: "Museo di Storia Naturale e Piccola Biblioteca", zona: "Cremona, via Ugolani Dati 4", tipo: "museo con letture e laboratori per bambini", descrizione: "Museo civico di storia naturale in via Ugolani Dati 4, a Cremona; secondo il sito l'ingresso è gratuito. Dentro c'è la Piccola Biblioteca, una biblioteca per bambini e ragazzi da 0 a 13 anni con molti libri su natura, ambiente e animali, che si possono anche prendere in prestito. Per i più piccoli ci sono letture gratuite con prenotazione obbligatoria: nel 2026 «La Piccola per i piccolissimi» è il sabato mattina (10 ottobre e 12 dicembre), alle 9.45 per i bambini da 25 mesi a 4 anni e alle 10.45 per quelli da 0 a 24 mesi. Il museo propone anche visite con laboratorio per le famiglie e percorsi per le scuole. Con l'orario invernale è chiuso la domenica e il lunedì.", sito: "https://musei.comune.cremona.it/it/musei/museo-di-storia-naturale", festa: false },
     ],
     faq: [
       { domanda: "C'è un posto al coperto a Cremona per la festa di compleanno?", risposta: "Sì: Tourlé, in via Gaspare Pedone, apre il pomeriggio su prenotazione per i compleanni dei bambini, con l'area bimbi al coperto (scivoli, percorsi e vasche di palline) visibile dai tavoli." },
@@ -2338,13 +2359,15 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "caserta",
     citta: "Caserta",
-    aggiornata: "2026-11-06",
+    aggiornata: "2026-12-05",
     rispostaBreve: "A Caserta la festa di compleanno per bambini si fa da Sunrise Pizza, in via Roma, che ha un'area kids con scivoli e giochi morbidi e pacchetti con due animatori, menù bimbi e un gadget per ogni bambino; da Meraviland, a Puccianiello, una ludoteca con playground e sala feste; oppure da Pharina, a Capodrise, pizzeria con area bambini dai 3 ai 9 anni, comoda anche per una festa di sera. Chiedete un preventivo scritto con cosa è compreso e se si può portare la torta.",
     intro: "A Caserta e nei comuni attaccati alla città le feste dei bambini si fanno soprattutto nelle ludoteche con playground e nelle pizzerie con un'area kids sorvegliata dallo staff. Si va dalla festa con animatori e menù compreso alla serata in pizzeria con i giochi.",
     locali: [
       { nome: "Sunrise Pizza", zona: "Caserta centro, via Roma", tipo: "pizzeria con area kids e pacchetti feste", descrizione: "Pizzeria in via Roma, nel centro di Caserta, con un'area kids colorata e protetta, con scivoli, percorsi e giochi morbidi, seguita dalle animatrici e consigliata per bambini dai 2 ai 9 anni. Per i compleanni ci sono due pacchetti con due animatrici, il playground, giochi di gruppo, l'apertura dei regali, un menù per i bambini (pizza oppure pasta e cotoletta con patatine), bibita, un dolce e un gadget per ogni bambino; servono almeno 15 bambini. Il locale ha anche una proposta senza glutine. Il preventivo si chiede alla pizzeria.", sito: "https://www.sunrisepizzacaserta.it/area-kids/" },
       { nome: "Meraviland", zona: "Puccianiello (Caserta), via Concezione", tipo: "ludoteca con playground e sala feste", descrizione: "Ludoteca con playground e sala feste dove i compleanni si fanno nell'area playground, con attrezzature e pavimenti protettivi e personale che sorveglia i bambini. Su richiesta si aggiungono animazione, catering e allestimenti a tema. Propone anche laboratori creativi e decorazioni con i palloncini.", sito: "https://meraviland.it/" },
       { nome: "Pharina", zona: "Capodrise, via Retella (al confine con Caserta e Marcianise)", tipo: "pizzeria con area bambini e sale per eventi", descrizione: "Pizzeria, ristorante e burgeria in via Retella 85, a Capodrise, al confine con Caserta, aperta tutte le sere dalle 19 a mezzanotte. Ha un'Area Kids per bambini dai 3 ai 9 anni con gonfiabili, giostre e tablet con app, dove giocano seguiti dalle animatrici mentre i genitori cenano. Per compleanni e cerimonie propone diverse soluzioni con gadget per tutti i bambini, e il preventivo si chiede online. Si mangia nelle sale interne o, nella bella stagione, in giardino.", sito: "https://www.pharinapizzaevents.com/" },
+      { nome: "Reggia di Caserta", zona: "Caserta, piazza Carlo di Borbone", tipo: "museo con laboratori per bambini", descrizione: "La Reggia di Caserta, in piazza Carlo di Borbone, propone con i servizi educativi di Opera Laboratori visite speciali per famiglie e laboratori per bambini. Nell'autunno 2026 il calendario per famiglie comprendeva un laboratorio creativo di maschere il 31 ottobre e uno di pittura sul paesaggio settecentesco, per i 5-10 anni, il 29 novembre. D'estate, anche nel 2026, la Reggia ospita il campus Emozioni Reali per i bambini dai 6 ai 10 anni. Le attività si prenotano via email o per telefono.", sito: "https://reggiadicaserta.cultura.gov.it/", festa: false },
+      { nome: "Planetario di Caserta", zona: "Caserta, Centurano (piazza Ungaretti 1)", tipo: "planetario scientifico con spettacoli per bambini", descrizione: "Il Planetario di Caserta, nella zona di Centurano, presenta dal vivo spettacoli di astronomia sotto una cupola digitale, preparati dal suo staff. Nell'autunno 2026 il calendario per il pubblico aveva spettacoli pensati per i bambini, come «Pollicino tra le stelle» (7-13 anni) domenica 15 novembre 2026 alle 19:30 e «Il re Sole e la sua corte» (5-12 anni) domenica 29 novembre 2026 alle 19:30. Con i prezzi in vigore dal 1° gennaio 2025 il biglietto intero costa 7,5 euro e il ridotto 5,5 euro (per i minori di 25 anni e per le famiglie di tre o più persone); sotto i 4 anni si entra gratis. La prenotazione è obbligatoria, si paga in anticipo con bonifico e il biglietto comprende la visita libera al percorso museale. Per un compleanno si può prenotare uno spettacolo privato sotto la cupola: si chiede la registrazione all'area riservata del sito e poi si sceglie data e orario nel calendario.", sito: "https://www.planetariodicaserta.it/" },
     ],
     faq: [
       { domanda: "Quale locale di Caserta va bene per i bambini piccoli?", risposta: "L'area kids di Sunrise Pizza è pensata per i bambini dai 2 ai 9 anni, quella di Pharina a Capodrise per i 3-9 anni, e il playground di Meraviland a Puccianiello ha pavimenti protettivi e personale che sorveglia." },
@@ -2374,13 +2397,14 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "viterbo",
     citta: "Viterbo",
-    aggiornata: "2026-11-07",
+    aggiornata: "2026-12-03",
     rispostaBreve: "A Viterbo la festa di compleanno per bambini si fa al Parco Giochi Pratogiardino, nella villa comunale, con gonfiabili, pacchetti personalizzati, un regalo per il festeggiato e buffet o sala al bar del parco; nella sala con gonfiabili della piscina MGM, in Strada Castiglione; oppure, per i bambini dagli 8 ai 12 anni, con il compleanno dopo la scuola del Toto's, in sala riservata con gli animatori. Pratogiardino è all'aperto e ha orari stagionali: d'inverno puntate sulle sale al chiuso.",
     intro: "A Viterbo le feste dei bambini si dividono fra il parco giochi storico della villa comunale, la sala con gonfiabili di un centro sportivo e i locali che organizzano compleanni in sala riservata. Conviene prenotare con anticipo per il fine settimana.",
     locali: [
       { nome: "Parco Giochi Pratogiardino", zona: "Viterbo, villa comunale di Prato Giardino, vicino al centro", tipo: "parco giochi con gonfiabili all'aperto", descrizione: "Parco giochi attivo dal 1993 dentro la villa comunale di Prato Giardino, a Viterbo, una villa storica nel verde. Ci sono un'ampia area gonfiabili, tappeti elastici, minikart, giostre, giochi automatici e un trenino che fa il giro della villa. Per i compleanni ci sono sconti e pacchetti su misura, il festeggiato riceve un regalo dallo staff e buffet e sala si prenotano al bar del parco. Lo staff noleggia anche gonfiabili a domicilio, con animazione e truccabimbi. Gli orari cambiano tra estate e inverno.", sito: "https://parcogiochiviterbo.it/" },
       { nome: "MGM Pool", zona: "Viterbo, Strada Castiglione", tipo: "centro piscina con sala feste e gonfiabili", descrizione: "Centro sportivo con piscina in strada Castiglione 51/A a Viterbo, con vasca di 20×10 metri, corsi di nuoto per bambini dai pochi mesi e acquafitness. Nel centro c'è una sala per feste con gonfiabili, dove si organizzano compleanni e feste a tema: lo staff aiuta a organizzarli. Ci sono anche un bar e una caffetteria. Pacchetti e disponibilità si chiedono direttamente al centro.", sito: "https://www.piscinamgm.it/" },
       { nome: "Toto's", zona: "Viterbo, via Genova, vicino al centro", tipo: "ristorante con sala per compleanni", descrizione: "Pub ristorante in stile scozzese in via Genova 32/E, a Viterbo, aperto dal 1989, a pranzo e a cena tutto l'anno, con hamburgeria, pizzeria e cucina senza glutine. Per i ragazzi dagli 8 ai 12 anni propone il compleanno post-scuola: un'intera sala riservata al festeggiato e agli amici, con l'animazione del locale, mentre i genitori restano tranquilli. Menù e torta si scelgono insieme allo staff. Organizza anche altre feste di compleanno ed eventi privati.", sito: "https://www.totospub.it/" },
+      { nome: "Teatro dell'Unione – Teatro Ragazzi", zona: "Viterbo, centro (piazza Verdi 10)", tipo: "teatro per bambini", descrizione: "Il Teatro dell'Unione è il teatro di piazza Verdi 10, nel centro di Viterbo, con stagioni di prosa e di opera. Ha anche una stagione Teatro Ragazzi per le famiglie: nel 2026/2027 gli spettacoli sono nel fine settimana alle 18, fino a marzo 2027, e per ognuno è indicata l'età consigliata, dai 3 o dai 5 anni. In cartellone ci sono, per esempio, «Toc Toc» della compagnia La Luna nel Letto (dai 3 anni), «Legami» e l'operina «La favola del flauto magico» (dai 5 anni). Per le scuole c'è una stagione di matinée 2026/2027. I biglietti si comprano al botteghino del teatro.", sito: "https://www.teatrounioneviterbo.it/", festa: false },
     ],
     faq: [
       { domanda: "C'è un posto al coperto per una festa d'inverno a Viterbo?", risposta: "Sì: la sala con gonfiabili della piscina MGM, in Strada Castiglione, e la sala riservata del Toto's sono al chiuso. Il Parco Giochi Pratogiardino è all'aperto e segue orari stagionali." },
@@ -2392,13 +2416,14 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "trapani",
     citta: "Trapani",
-    aggiornata: "2026-11-08",
+    aggiornata: "2026-12-03",
     rispostaBreve: "A Trapani la festa di compleanno per bambini si fa alla Giungla Incantata Park, un parco giochi al coperto con sala feste; al Parco Avventura Erice, nella pineta di Martogna, con percorsi sugli alberi e un'area feste nel bosco; oppure alla Tenuta Pizzolungo, ai piedi di Erice, con il compleanno in fattoria fra gli animali. Il Parco Avventura e la fattoria sono all'aperto: d'inverno puntate sulla sala al chiuso.",
     intro: "A Trapani le feste dei bambini si dividono fra il parco giochi al coperto in città e due proposte all'aperto appena fuori, verso Erice: il bosco di Martogna e la campagna vicino al mare di Pizzolungo. Orari e pacchetti cambiano: conviene chiedere conferma e prenotare con anticipo per il fine settimana.",
     locali: [
       { nome: "La Giungla Incantata Park", zona: "Trapani, in città", tipo: "parco giochi al coperto con sala feste", descrizione: "Un parco giochi al coperto a tema giungla, con una grande struttura imbottita, un tappeto elastico, una piscina di palline e uno spazio per i bambini da 1 a 3 anni. Per le feste c'è una sala dedicata e si festeggia un solo compleanno alla volta. Si può affittare solo la sala oppure scegliere un pacchetto con catering, e il personale sorveglia i bambini. Orari e indirizzo esatto si confermano quando prenotate.", instagram: "https://www.instagram.com/lagiunglaincantatapark/" },
       { nome: "Parco Avventura Erice", zona: "Erice, pineta di Martogna, a pochi minuti da Trapani", tipo: "parco avventura all'aperto", descrizione: "Parco avventura nella pineta di Martogna, a Erice, a pochi minuti da Trapani. Ha cinque percorsi sugli alberi: il Mini Junior, a meno di un metro da terra e percorribile anche senza imbragatura, è pensato per la scuola dell'infanzia e i primi anni della primaria. Ci sono anche tiro con l'arco, area giochi, area pic-nic e animali della fattoria. Per i compleanni c'è un pergolato coperto di circa 50 metri quadri a uso esclusivo, con frigo e percorsi a prezzo scontato. Nel 2026 apre sabato e domenica, su prenotazione.", sito: "https://www.parcoavventuraerice.it", },
       { nome: "Tenuta Pizzolungo", zona: "Erice, località Pizzolungo, ai piedi del monte e vicino al mare", tipo: "agriturismo e fattoria didattica", descrizione: "Agriturismo in contrada San Cusumano, a Pizzolungo di Erice, ai piedi del monte e a pochi metri dal mare. Propone il compleanno in fattoria nel giardino, tra gli alberi, dove i bambini possono vedere e avvicinare gli animali da cortile. Si può organizzare un giro sugli asinelli, e la direzione cura animazione e sorveglianza dei festeggiati. Per i più piccoli c'è anche il cammino dell'asino, un percorso tra mare e campagna. Per gli eventi ci sono gazebo in giardino e una cantina al coperto.", sito: "https://www.pizzolungo.com", },
+      { nome: "Biblioteca Fardelliana", zona: "Trapani, centro storico (largo San Giacomo 18)", tipo: "biblioteca con sezione ragazzi", descrizione: "La Biblioteca Fardelliana è in largo San Giacomo 18, nel centro storico di Trapani, e ha un settore Bambini e Ragazzi con libri dalla prima infanzia all'adolescenza. Aderisce a Nati per Leggere con il progetto del Comune di Trapani e organizza letture ad alta voce per bambini dai 3 ai 6 anni con le loro famiglie, nella rassegna «In Fardelliana con BibliOrso»: per esempio «Storie StraVaganti», sabato 10 gennaio 2026 alle 10.30. A novembre 2026 ha celebrato la Settimana nazionale Nati per Leggere con «Leggimi perché… così stiamo insieme». Le date dei prossimi incontri si trovano sul sito della biblioteca.", sito: "https://lnx.bibliotecafardelliana.it/", festa: false },
     ],
     faq: [
       { domanda: "C'è un posto al coperto per una festa d'inverno a Trapani?", risposta: "Sì: la Giungla Incantata Park è un parco giochi al chiuso, con sala feste. Il Parco Avventura Erice e la Tenuta Pizzolungo sono all'aperto e vanno meglio con la bella stagione." },
@@ -2410,13 +2435,15 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "savona",
     citta: "Savona",
-    aggiornata: "2026-11-27",
+    aggiornata: "2026-12-06",
     rispostaBreve: "A Savona la festa di compleanno per bambini si fa al Bowling Savona, con piste dotate di sponde per i bambini, videogiochi e un'area riservata alle feste; oppure nella sala feste di Capriole sulle Nuvole, vicino al centro storico e alla Darsena, da affittare da sola o con animazione e allestimento a tema. Sono due posti al chiuso, quindi vanno bene anche d'inverno.",
     intro: "A Savona le feste dei bambini si dividono fra il bowling, per una festa di movimento, e la sala feste con le animatrici, per chi preferisce giochi, palloncini e un tema scelto insieme. Tutti e due sono al chiuso. Conviene prenotare con anticipo per il fine settimana.",
     locali: [
       { nome: "Bowling Savona", zona: "Savona, via Trilussa", tipo: "bowling con area feste", descrizione: "Centro bowling in via Trilussa 13 rosso a Savona, a 200 metri dalla stazione. Ha 10 piste con le sponde per i bambini, videogiochi e giochi a punti, 7 biliardi e un servizio bar sempre aperto, con spuntini e panini. Organizza feste di compleanno con la formula B-Party, in un'area riservata e con l'aiuto dello staff. Apre dal lunedì al venerdì dalle 16, nei festivi e prefestivi dalle 14. Prezzi e pacchetti non sono indicati online: chiedeteli quando prenotate.", sito: "https://www.bowlingsavona.it/", instagram: "https://www.instagram.com/bowlingsavona/" },
       { nome: "Capriole sulle Nuvole", zona: "Savona, via Santa Lucia, vicino al centro storico e alla Darsena", tipo: "sala feste con animazione", descrizione: "Agenzia di animazione per bambini con una sala feste in via Santa Lucia 13R, nel centro di Savona, a due passi dalla Darsena. La sala è disponibile tutti i giorni, dal lunedì alla domenica, e ha un'area per il buffet degli adulti. La festa comprende sala e animazione: si scelgono il numero di animatrici, il tema e le attività, come giochi di movimento, trucca bimbi, palloncini e laboratori. L'allestimento si cura da sé o lo prepara l'agenzia, che fa anche feste a tema e noleggia gonfiabili.", sito: "https://capriolesullenuvole.it/", instagram: "https://www.instagram.com/capriole_sulle_nuvole/" },
       { nome: "Teatro dei Cattivi Maestri", zona: "Savona, Darsena (Officine Solimano, via dei Carpentieri 1)", tipo: "teatro per bambini", descrizione: "Piccolo teatro della compagnia Cattivi Maestri, dentro le Officine Solimano nella Darsena di Savona. La stagione per l'infanzia 2026/27 ha spettacoli la domenica alle 17 da novembre 2026 (8, 15 e 29 novembre, poi dal 17 gennaio 2027). La compagnia produce anche spettacoli suoi per bambini, come «La bella addormentata la racconto io!», con i pupazzi a dito. La sala è piccola: conviene prenotare per messaggio o per email.", sito: "https://www.cattivimaestri.it/", festa: false },
+      { nome: "Museo della Ceramica di Savona", zona: "Savona, centro (via Aonzo 9)", tipo: "museo con laboratori per bambini", descrizione: "Museo dedicato alla ceramica in via Aonzo 9, a Savona, gestito dalla Fondazione Museo della Ceramica. Nell'anno 2025/2026 ha laboratori fissi il venerdì pomeriggio, dalle 16.15 alle 18, divisi per età (3-6 anni e 7-12 anni), con prenotazione per ogni incontro; per i 3-6 anni sono gratuiti con ISEE fino a 10.000 euro. Il sabato pomeriggio organizza laboratori legati alle mostre per i 7-12 anni, come «Déco-razione» (17 gennaio 2026) e «Fantastici animali» (21 febbraio 2026), da 16 euro con riduzioni per chi ha la Card Megamuseo. A dicembre 2026 il sito indica l'ingresso gratuito fino a 18 anni e la chiusura il mercoledì.", sito: "https://www.museodellaceramica.savona.it/", festa: false },
+      { nome: "Museo Archeologico di Savona", zona: "Savona, Fortezza del Priamàr (corso Mazzini 1)", tipo: "museo con laboratori per bambini", descrizione: "Il Civico Museo Archeologico e della Città di Savona è dentro la Fortezza del Priamàr, nel Palazzo della Loggia. Nel 2026 ha organizzato laboratori per ragazzi il sabato pomeriggio, dalle 15.30 alle 16.30, a 8 euro a partecipante: per esempio «Facciamo la carta» (27 giugno, 8 agosto e 12 settembre 2026) e «I gioielli dei Liguri» (7 novembre 2026), in cui si costruiscono fibule, bracciali e collane come quelli degli antichi Liguri. Sabato 22 agosto 2026 c'è stata una caccia al tesoro nella fortezza per i 6-12 anni. Si prenota per email o per telefono.", sito: "https://www.museoarcheosavona.it/", festa: false },
     ],
     faq: [
       { domanda: "C'è un posto al coperto per una festa d'inverno a Savona?", risposta: "Sì, tutti e due: il Bowling Savona ha un'area riservata alle feste accanto alle piste, e la sala di Capriole sulle Nuvole è un locale chiuso in via Santa Lucia, vicino alla Darsena." },
@@ -2428,17 +2455,17 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "busto-arsizio",
     citta: "Busto Arsizio",
-    aggiornata: "2026-11-22",
-    rispostaBreve: "A Busto Arsizio la festa di compleanno per bambini si può fare in fattoria da Erba Fina, in via Favana, tra animali, orto e laboratori, con un giardino e una serra al chiuso. A pochi chilometri, a Gallarate, c'è La Tana di Ninì, una ludoteca con laboratori creativi, uno spazio interno e il giardino. Prenotate con qualche settimana di anticipo, soprattutto per il fine settimana.",
+    aggiornata: "2026-12-05",
+    rispostaBreve: "A Busto Arsizio la festa di compleanno per bambini si può fare in fattoria da Erba Fina, in via Favana, tra animali, orto e laboratori, con un giardino e una serra al chiuso. A pochi chilometri, a Gallarate, c'è la Ludoteca Wonderland, con l'animazione per i compleanni. Prenotate con qualche settimana di anticipo, soprattutto per il fine settimana.",
     intro: "Intorno a Busto Arsizio le feste dei bambini si dividono fra la campagna, con gli animali e l'orto, e la ludoteca con i laboratori creativi. Conviene prenotare con anticipo per il fine settimana.",
     locali: [
       { nome: "Erba Fina", zona: "Busto Arsizio, via Favana", tipo: "fattoria didattica con spazi per feste", descrizione: "Fattoria didattica nata nel 2022 in via Favana, a Busto Arsizio, a qualche minuto dal centro: un bosco di robinie circonda i prati e piccoli animali vivono tra l'aia e l'orto. Le feste di compleanno per bambini possono avere laboratori creativi, esperienze con gli animali o nell'orto didattico, giochi sul prato e caccia al tesoro, guidati da operatori di fattoria didattica o da educatori. Per i ragazzi ci sono feste teen, come disco party o caccia al tesoro. D'estate propone le Settimane verdi.", sito: "https://www.erbafina.it", },
-      { nome: "La Tana di Ninì", zona: "Gallarate, viale Milano, a pochi chilometri da Busto Arsizio", tipo: "ludoteca con laboratori e giardino per feste", descrizione: "Una ludoteca con laboratori creativi per bambini da 12 mesi a 10 anni, con uno spazio interno e un ampio giardino. Per i compleanni ci sono più formule: solo l'affitto degli spazi, la festa con allestimento a tema e animazione, oppure una festa con un allestimento più ricco. Si possono chiedere anche laboratori privati per il compleanno; gli spazi accolgono circa 25-30 persone." },
       { nome: "Ludoteca Wonderland", zona: "Gallarate, via Piceni, a pochi chilometri da Busto Arsizio", tipo: "ludoteca con sala feste e animazione", sito: "http://www.ludotecawonderland.it/", descrizione: "Ludoteca di Gallarate che il sito chiama «centro di cultura ludica». Per i compleanni propone l'animazione con giochi di gruppo e musicali, un'accoglienza con truccabimbi, magia comica e paracadute, e un buffet di pasticceria artigianale dolce e salata con la torta; allergie e intolleranze si segnalano alla prenotazione. Per gli adulti c'è una sala separata. Le feste non si sovrappongono: ogni festa ha la sala in esclusiva. I prezzi non sono pubblicati: si chiede un preventivo." },
+      { nome: "Biblioteca comunale G. B. Roggia", zona: "Busto Arsizio, via Marliani 7", tipo: "biblioteca con letture per bambini", descrizione: "La biblioteca comunale di Busto Arsizio, in via Paolo Camillo Marliani 7, è ad accesso libero e gratuito. Dal 18 al 22 novembre 2026, per la settimana dei diritti dell'infanzia, il Comune ha proposto letture animate nella Sala BiBA Kids, divise per età dai 4-5 ai 6-10 anni, a ingresso libero fino a esaurimento posti. A maggio 2026 la biblioteca ha seguito anche il festival del libro BA Book, che comprendeva laboratori per bambini.", sito: "https://www.comune.bustoarsizio.va.it/it/vivere/708894", festa: false },
     ],
     faq: [
-      { domanda: "C'è un posto al coperto per una festa d'inverno a Busto Arsizio?", risposta: "Sì: da Erba Fina c'è la Serra Urbana, uno spazio al chiuso pensato anche per le feste, e a Gallarate La Tana di Ninì ha uno spazio interno oltre al giardino. Chiedete quale spazio è libero nella vostra data." },
-      { domanda: "Fino a che età si può festeggiare?", risposta: "La Tana di Ninì propone laboratori per bambini da 12 mesi a 10 anni. Erba Fina organizza feste in fattoria anche per i ragazzi più grandi." },
+      { domanda: "C'è un posto al coperto per una festa d'inverno a Busto Arsizio?", risposta: "Sì: da Erba Fina c'è la Serra Urbana, uno spazio al chiuso pensato anche per le feste, e a Gallarate la Ludoteca Wonderland ha la sua sala feste. Chiedete quale spazio è libero nella vostra data." },
+      { domanda: "Fino a che età si può festeggiare?", risposta: "Erba Fina organizza feste in fattoria anche per i ragazzi più grandi. Per la Ludoteca Wonderland chiedete l'età consigliata quando prenotate." },
       { domanda: "Posso portare la torta?", risposta: "Le fonti non lo dicono in modo chiaro per nessuno dei due locali: chiedetelo quando prenotate." },
       { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
@@ -2446,12 +2473,14 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "carpi",
     citta: "Carpi",
-    aggiornata: "2026-11-09",
+    aggiornata: "2026-12-03",
     rispostaBreve: "A Carpi la festa di compleanno per bambini si fa al coperto al BabyCSI di via Lombardia, con castello gioco, tappeti elastici, gonfiabili, saletta riservata e buffet con torta; chi ama l'acqua può scegliere la festa in piscina con Coopernuoto alla piscina Campedelli, la domenica mattina da settembre a maggio. Prenotate con qualche settimana di anticipo e chiedete cosa comprende il pacchetto.",
     intro: "A Carpi ci sono un centro giochi al coperto con le salette per le feste e una piscina comunale che organizza compleanni anche d'inverno. Conviene prenotare con anticipo per il fine settimana.",
     locali: [
       { nome: "BabyCSI", zona: "Carpi, via Lombardia", tipo: "parco giochi al coperto con sale feste", descrizione: "Centro ludico motorio di Csi Carpi Sport in via Lombardia, a Carpi, per bambini fino a 11 anni. In 850 metri quadri ci sono un castello gioco su tre piani, tre tappeti elastici, due gonfiabili, un campo da calcio e un'area soft fino a 6 anni con percorso di psicomotricità e scivolo nella piscina di palline. Le feste si prenotano dal martedì alla domenica pomeriggio con almeno 10 bambini paganti, in salette riservate: i pacchetti comprendono allestimento, buffet e torta personalizzata, con invito digitale e un gadget per ogni bambino.", sito: "https://www.babycsi.it/wp/", },
       { nome: "Coopernuoto, piscina Campedelli", zona: "Carpi, piazzale delle Piscine", tipo: "piscina con corsi di nuoto e feste di compleanno", descrizione: "Piscina di Carpi in piazzale delle Piscine, gestita da Coopernuoto, con vasche coperte (anche una vasca bambini a 31 gradi) e d'estate un impianto all'aperto con vasca ludica e scivolo. Le feste di compleanno si fanno da settembre a maggio la domenica mattina in vasca coperta, nella vasca baby o in quella dei corsi, con scivoli e ciambelloni. Nella stagione 2026/27 costa 6 euro a bambino da 4 a 13 anni e 8 euro da 14 a 17; il festeggiato entra gratis. Il buffet si concorda con il bar della piscina.", sito: "https://www.coopernuoto.it/carpi/", },
+      { nome: "Musei di Palazzo dei Pio", zona: "Carpi, centro storico (piazza dei Martiri)", tipo: "museo con laboratori per bambini", descrizione: "I musei civici di Carpi, nel Palazzo dei Pio in centro storico, aperti venerdì, sabato, domenica e festivi dalle 10 alle 18. Per le famiglie con bambini dai 5 agli 11 anni propongono «Un amuleto contro il Caos», una visita sui miti egizi seguita da un laboratorio creativo, a 3 euro a bambino nella stagione 2026/27 e su prenotazione. La prima domenica del mese l'ingresso è gratuito e per i cittadini UE sotto i 18 anni è sempre gratuito. Tra le attività per bambini c'è anche una parete ludica digitale.", sito: "https://www.palazzodeipio.it/", festa: false },
+      { nome: "Teatro Comunale di Carpi – Famiglie", zona: "Carpi, centro storico (piazza dei Martiri 72)", tipo: "teatro per bambini", descrizione: "Il Teatro Comunale di Carpi, in piazza dei Martiri, ha nella sua stagione la rassegna «Famiglie a teatro», con spettacoli pensati per bambini e genitori. Per la stagione 2026/2027 il sito del teatro elenca cinque titoli: «Un babbo a Natale», «La nuova fantasia», «Soqquadro», «Becco di rame» e «In viaggio con il Piccolo Principe». Il primo è martedì 8 dicembre 2026 alle 17. I biglietti si comprano al botteghino del teatro, alla biglietteria InCarpi in piazza Martiri 64 oppure online.", sito: "https://teatrocomunale.carpidiem.it/", festa: false },
     ],
     faq: [
       { domanda: "C'è un posto al coperto per una festa d'inverno a Carpi?", risposta: "Sì: il BabyCSI è un centro giochi al coperto con gonfiabili e salette per le feste, e Coopernuoto organizza feste in piscina coperta la domenica mattina, da settembre a maggio." },
@@ -2463,13 +2492,14 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "imola",
     citta: "Imola",
-    aggiornata: "2026-11-28",
+    aggiornata: "2026-12-03",
     rispostaBreve: "A Imola la festa di compleanno per bambini si fa da Coccolandia, un parco giochi al coperto con gonfiabile, tappeti elastici e salette per le feste, oppure al museo con «Buon compleanno al Museo» dei Musei civici, per bambini dai 6 ai 12 anni. Per il museo bisogna prenotare almeno 15 giorni prima: conviene muoversi presto.",
     intro: "A Imola ci sono due proposte al coperto adatte a ogni stagione: il parco giochi per i più piccoli e il laboratorio al museo per chi va già a scuola. Conviene prenotare con anticipo per il fine settimana.",
     locali: [
       { nome: "Coccolandia Imola", zona: "Imola, via Calamelli", tipo: "parco giochi al coperto con salette per le feste", descrizione: "Associazione con un parco giochi al chiuso in via Calamelli, a Imola. Per i bambini da 1 a 12 anni ci sono un gonfiabile grande, un playground, quattro tappeti elastici e un campetto multigioco; per quelli da 1 a 3 anni un'area baby con gonfiabile e playground. È aperto tutti i giorni dalle 15.30 alle 19. Per i compleanni ci sono salette con accesso all'area giochi: il personale allestisce la sala con il tema e i colori scelti, fornisce le stoviglie e la pulizia finale è compresa.", sito: "https://www.coccolandiaimola.it", instagram: "https://www.instagram.com/coccolandiaimola/" },
       { nome: "Imola Musei, Buon compleanno al Museo", zona: "Imola, centro storico", tipo: "museo con laboratorio per feste di compleanno", descrizione: "Festa di compleanno nei musei civici di Imola, al Museo San Domenico (via Sacchi 4) o a Palazzo Tozzoni (via Garibaldi 18), per bambini dai 6 ai 12 anni. Si sceglie tra diverse proposte e un operatore didattico guida i giochi; si possono invitare fino a 24 amici. Si festeggia il venerdì, il sabato o la domenica pomeriggio e la festa dura due ore. Nelle proposte 2026 il costo è di 110 euro fino a 17 partecipanti e di 150 euro da 18 a 25. Si prenota almeno 15 giorni prima, per email o per telefono.", sito: "https://imolamusei.it/", },
       { nome: "Teatro dell'Osservanza – Favole", zona: "Imola, via Venturini", tipo: "teatro per bambini", descrizione: "Al Teatro dell'Osservanza, in via Venturini a Imola, il Teatro Stignani organizza con Accademia Perduta/Romagna Teatri la rassegna «Favole all'Osservanza». La stagione 2026/27 va dal 22 novembre 2026 al 21 marzo 2027, con 8 spettacoli per tutte le età, di domenica. Nella stagione 2025/26 il biglietto era unico, a 5 €, per tutte le età e tutti i settori. I biglietti si comprano online su Vivaticket o alla biglietteria dell'Osservanza nei giorni di spettacolo.", sito: "https://www.teatrostignani.it/", festa: false },
+      { nome: "Casa Piani – Biblioteca ragazzi", zona: "Imola, via Emilia 88", tipo: "biblioteca con letture per bambini", descrizione: "Casa Piani è la sezione ragazzi della Biblioteca comunale di Imola, in via Emilia 88, con libri per bambini e ragazzi e uno spazio giochi. Nell'orario invernale indicato sul sito nel 2026 lo spazio giochi è aperto il martedì e il giovedì dalle 16.30 alle 18.30 e il sabato dalle 10 alle 13. Con Nati per leggere organizza letture gratuite per i più piccoli, su prenotazione: nel 2026 «Fin da piccoli» per i bambini da 0 a 9 mesi con i genitori e «A bassa voce» per quelli da 10 mesi a 2 anni. Per l'estate 2026 ha pubblicato un programma di attività della sezione ragazzi, e propone anche percorsi per le scuole.", sito: "https://bim.comune.imola.bo.it/entra/sedi-e-orari/casa-piani", festa: false },
     ],
     faq: [
       { domanda: "C'è un posto al coperto per una festa d'inverno a Imola?", risposta: "Sì, tutti e due: Coccolandia è un parco giochi al chiuso con gonfiabile, tappeti elastici e salette per le feste, e anche la festa dei Musei civici si fa al coperto, nelle sale del museo." },
@@ -2481,12 +2511,14 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "pordenone",
     citta: "Pordenone",
-    aggiornata: "2026-11-10",
+    aggiornata: "2026-12-07",
     rispostaBreve: "A Pordenone la festa di compleanno per bambini si fa al New Joy Village, in zona via Nuova di Corva, con ludoteche riservate al solo gruppo della festa e un coordinatore di sala; a pochi minuti, a Fontanafredda, c'è Fable Table, una pizzeria con un'area giochi di oltre 100 metri quadri. Per il sabato e la domenica conviene prenotare con largo anticipo.",
     intro: "Intorno a Pordenone ci sono locali al coperto pensati per le feste dei più piccoli, utili soprattutto nei mesi freddi. Conviene prenotare con anticipo per il fine settimana.",
     locali: [
       { nome: "New Joy Village", zona: "Pordenone, zona via Nuova di Corva", tipo: "ludoteca con sale feste riservate", descrizione: "Centro con ludoteche per le feste in via Di Vittorio 1/E a Pordenone, per bambini fino a 11 anni. La festa è in esclusiva, con una coordinatrice di sala dedicata. Nelle sale ci sono in tutto 9 gonfiabili, 3 playground con scivoli e vasca di palline, tappeti elastici, air hockey, calcetti e un percorso laser; la ludoteca verde, di 350 mq, ha anche pareti di arrampicata e una zona baby. Ci sono formule con pizza o hamburger, e pulizie e inviti sono inclusi. Si riceve solo su appuntamento, tutti i giorni fino alle 22:30.", sito: "https://newjoyvillage.it/", },
       { nome: "Fable Table", zona: "Fontanafredda, viale Venezia, a pochi minuti da Pordenone", tipo: "pizzeria con area bimbi e feste di compleanno", descrizione: "Pizzeria per famiglie in viale Venezia 85 a Fontanafredda, a pochi minuti da Pordenone, con pizze, piatti, dolci fatti in casa e, nel fine settimana, colazioni e brunch. L'area giochi interna supera i 100 metri quadri, con gonfiabili, playground e mattoncini giganti; d'estate c'è anche un'area giochi esterna con tavoli e sedie. Per i compleanni ci sono proposte già pronte o su misura, con pulizie incluse; la torta si porta da casa o si ordina al locale. C'è un ampio parcheggio. Area giochi e feste sono su prenotazione.", sito: "https://fabletable.it/", },
+      { nome: "Immaginario Scientifico Pordenone", zona: "Pordenone, quartiere Torre (via Vittorio Veneto 31)", tipo: "museo della scienza con laboratori per bambini", descrizione: "Museo della scienza interattivo nel quartiere di Torre, in via Vittorio Veneto 31, aperto al pubblico la domenica dalle 10 alle 18 e nei feriali su prenotazione per scuole e gruppi. La domenica propone attività e laboratori per famiglie, di solito compresi nel biglietto e senza prenotazione, come quelli del 10 e del 24 maggio 2026. D'estate organizza lo Science Camp per bambini dai 6 ai 10 anni, che nel 2026 si è svolto tra fine giugno e inizio luglio. Il programma di ogni domenica è sul sito.", sito: "https://www.immaginarioscientifico.it/", festa: false },
+      { nome: "Biblioteca civica di Pordenone", zona: "Pordenone, piazza XX Settembre (Sezione Ragazzi)", tipo: "biblioteca con letture per bambini", descrizione: "La Sezione Ragazzi della Biblioteca civica di Pordenone è al piano terra dell'ex convento dei Domenicani, in piazza XX Settembre, per bambini e ragazzi da 0 a 14 anni. Propone letture ad alta voce gratuite: «Piccole parole di carta senza barriere», per i 3-6 anni, il venerdì alle 17, per un massimo di 10 bambini con un adulto; nel programma di Natale 2026 del Comune sono in calendario dal 4 al 18 dicembre 2026. Nel 2026 ci sono state anche le letture «Matilda: mi racconti una storia?» per i bambini da 0 a 6 anni con i genitori.", sito: "https://biblioteca.comune.pordenone.it/", festa: false },
     ],
     faq: [
       { domanda: "C'è un posto al coperto per una festa d'inverno a Pordenone?", risposta: "Sì: il New Joy Village ha ludoteche al coperto riservate al gruppo della festa, e Fable Table a Fontanafredda ha un'area giochi interna di oltre 100 metri quadri con gonfiabili." },
@@ -2549,12 +2581,13 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "vigevano",
     citta: "Vigevano",
-    aggiornata: "2026-11-12",
+    aggiornata: "2026-11-30",
     rispostaBreve: "A Vigevano la festa di compleanno per bambini si fa al Parco Giochi Arlecchino, un parco giochi coperto e riscaldato con gonfiabili, mini go kart e sale a tema, oppure al Leopark, una pizzeria con un parco giochi indoor di 300 metri quadri dove si organizzano compleanni su misura. Sono tutti e due al chiuso: prenotate con qualche settimana di anticipo per il sabato e la domenica.",
     intro: "A Vigevano le feste dei bambini si fanno al coperto: in un parco giochi con gonfiabili o in pizzeria, con l'area giochi a vista. Conviene prenotare con anticipo per il fine settimana.",
     locali: [
       { nome: "Parco Giochi Arlecchino", zona: "Vigevano, via Santa Maria", tipo: "parco giochi al coperto con sale feste", descrizione: "Parco giochi al coperto in via Santa Maria 31 a Vigevano, riscaldato e climatizzato. Ci sono la grande foresta con i percorsi, uno scivolo e un castello gonfiabili, una pista di mini go kart a gettoni, una mini sala giochi, un tappeto interattivo e un'area per i bimbi fino a tre anni. Per i compleanni ha cinque salette a tema (circo, igloo, giungla, sottomarino, castello) e ospita anche battesimi, comunioni e feste di fine anno. C'è un bar interno. Apre dal martedì alla domenica, di pomeriggio.", sito: "https://www.parcogiochiarlecchino.it/", instagram: "https://www.instagram.com/parcogiochiarlecchino_vigevano/" },
       { nome: "Leopark", zona: "Vigevano, viale Leopardi", tipo: "pizzeria con gonfiabili e sala feste", descrizione: "Ristorante, pizzeria e bistrot in viale Leopardi 19 a Vigevano, con un parco giochi sorvegliato di 300 metri quadri, gratuito per chi pranza o cena. Ha sale grandi, zone all'aperto e un menù per bambini, e si può chiedere un tavolo vicino all'area bimbi. Organizza compleanni e feste a tema su misura, con tavoli allestiti e il parco giochi a disposizione dei piccoli. È aperto a pranzo tutti i giorni e a cena venerdì, sabato e domenica; si prenota anche su WhatsApp.", sito: "https://www.leopark.it", },
+      { nome: "Biblioteca dei Ragazzi Gianni Cordone", zona: "Vigevano, via Boldrini 1 (Palazzo Roncalli)", tipo: "biblioteca con letture per bambini", descrizione: "La biblioteca dei ragazzi del Comune di Vigevano, intitolata all'insegnante e scrittore Gianni Cordone, è in via Boldrini 1, a Palazzo Roncalli. L'iscrizione è gratuita e i minorenni si iscrivono con un adulto. Propone le Letture piccolissime del giovedì per i bambini dai 2 ai 4 anni e, nell'estate 2026, il gioco-concorso di lettura Librivoro per i 4-10 anni. Il 14 maggio 2026, per il Maggio dei Libri, ha organizzato la notte dei pupazzi, con i bambini invitati a portare il loro peluche in biblioteca.", sito: "https://www.comune.vigevano.pv.it/cultura/biblioteca-cordone/", festa: false },
     ],
     faq: [
       { domanda: "C'è un posto al coperto per una festa d'inverno a Vigevano?", risposta: "Sì, tutti e due: il Parco Giochi Arlecchino è coperto e riscaldato, e il Leopark ha un parco giochi indoor accanto alla sala." },
@@ -2566,12 +2599,13 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "benevento",
     citta: "Benevento",
-    aggiornata: "2026-11-13",
+    aggiornata: "2026-12-07",
     rispostaBreve: "A Benevento la festa di compleanno per bambini si fa al coperto alla Ludoteca Un Due Tre Stella, in via Colonnette, pensata per i bambini fino a circa 7 anni; chi preferisce animali e laboratori può scegliere la Fattoria La Cinta, una fattoria didattica alle porte della città. In tutti e due i casi conviene prenotare con qualche settimana di anticipo e chiedere subito cosa è incluso.",
     intro: "A Benevento le feste per bambini si fanno in ludoteca, ma alle porte della città c'è anche una fattoria didattica che accoglie famiglie e gruppi. Conviene prenotare con anticipo per il fine settimana.",
     locali: [
       { nome: "Ludoteca Un Due Tre Stella", zona: "Benevento, via Colonnette, in centro", tipo: "ludoteca con feste di compleanno", descrizione: "Una ludoteca nel centro di Benevento, aperta nel 2024 e pensata per bambini fino a circa 7 anni. Organizza feste di compleanno, che si prenotano su WhatsApp, e durante l'anno propone laboratori creativi, baby dance e yoga per bambini." },
       { nome: "Fattoria La Cinta", zona: "Benevento, in campagna alle porte della città", tipo: "fattoria didattica con spazio per feste", descrizione: "Fattoria didattica e casa di campagna in contrada San Vitale, sulla collina alle porte di Benevento: cinque ettari con orto, vigna, oliveto e bosco. Ci sono asini, pecore, una capra, un cavallo e due maiali, un molino in pietra, i laboratori del formaggio e un'aula didattica che accoglie fino a 50 persone. Le visite didattiche sono pensate per l'età dei bambini e durano una giornata, con al massimo 50 bambini. Il sito non parla di feste di compleanno: chiedetelo direttamente alla fattoria.", sito: "https://fattorialacinta.it/", festa: false },
+      { nome: "Teatro Comunale di Benevento", zona: "Benevento, Teatro Comunale Vittorio Emmanuele", tipo: "teatro con spettacoli per famiglie", descrizione: "Il Teatro Comunale «Vittorio Emmanuele» è il teatro cittadino di Benevento, affidato alla Fondazione Benevento Città Spettacolo. Dentro «InCanto di Natale», la rassegna natalizia del Comune (dal 14 novembre 2026 al 10 gennaio 2027), ospita «Il Natale dei Piccoli»: quattro spettacoli per bambini e famiglie alle 17, sabato 5, lunedì 7, martedì 8 e venerdì 11 dicembre 2026, tra cui «Lo Schiaccianoci» e «Fiabe sotto l'albero». Gli spettacoli sono a ingresso gratuito, con prenotazione. Per il resto della stagione conviene guardare il sito della Fondazione.", sito: "https://www.cittaspettacolo.it/teatro-comunale-vittorio-emmanuele/", festa: false },
     ],
     faq: [
       { domanda: "C'è un posto al coperto per una festa d'inverno a Benevento?", risposta: "Sì: la Ludoteca Un Due Tre Stella è uno spazio al chiuso pensato per i più piccoli. Alla Fattoria La Cinta molte attività si fanno all'aperto: d'inverno chiedete quali si possono fare al coperto." },
@@ -2583,13 +2617,14 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "fiumicino",
     citta: "Fiumicino",
-    aggiornata: "2026-11-14",
+    aggiornata: "2026-12-04",
     rispostaBreve: "A Fiumicino la festa di compleanno per bambini si fa in campagna, all'agriturismo Casale Traiano lungo via Portuense, oppure al coperto in una pizzeria con area giochi interna come Buffalo Kids 2.0, in via Valderòa. Nella bella stagione c'è anche il Parco Avventura nella pineta di Fregene, con le feste divise per altezza dei bambini.",
     intro: "Nel comune di Fiumicino le feste per bambini si dividono tra la campagna dell'entroterra, le sale al chiuso in città e la pineta di Fregene. Qui trovate un agriturismo con gli animali, una pizzeria con gonfiabile e campetto e un parco avventura all'aperto.",
     locali: [
       { nome: "Casale Traiano", zona: "Fiumicino, lungo via Portuense", tipo: "agriturismo biologico in campagna, con animali e feste di compleanno", descrizione: "Agriturismo in un casale ottocentesco in via Portuense 2380, nella campagna di Fiumicino, con ristorante e pizzeria romana col forno a legna. Usa ingredienti biologici dei suoi orti e di produttori locali. Per i bambini ci sono la fattoria didattica, laboratori, giochi all'aperto e passeggiate con gli animali, oltre alle aree pic-nic. Le feste di compleanno si fanno nei giardini o nelle sale interne, con menu a buffet o serviti per tutte le età; il menu si personalizza. Prezzi e disponibilità si chiedono al casale.", sito: "https://www.casaletraiano.it/", },
       { nome: "Buffalo Kids 2.0", zona: "Fiumicino, via Valderòa", tipo: "pizzeria e braceria con gonfiabile, campetto e playground interni", descrizione: "Ristorante, braceria e pizzeria di cucina romana in via Valderòa 117 a Fiumicino, con un parco giochi interno per i bambini. In menu ci sono soprattutto carni alla brace, come fiorentina, tomahawk, arrosticini e tagliate, oltre alle pizze. Organizza feste di compleanno nei suoi spazi. È aperto dal martedì alla domenica dalle 19:30 alle 23, e da ottobre anche la domenica a pranzo. Per i dettagli della festa, giochi compresi, conviene telefonare.", sito: "https://buffalokids2.it/", },
       { nome: "Parco Avventura Fregene", zona: "Fregene, frazione di Fiumicino, nella pineta di via della Veneziana", tipo: "centro sportivo all'aperto: parco avventura nella pineta con feste di compleanno", descrizione: "Parco avventura nella pineta di Fregene, in via della Veneziana, con percorsi acrobatici divisi per altezza: Baby sotto i 115 cm, Junior da 115 a 139 cm e Adulti. Ci sono anche fattoria didattica, mini golf, go kart a pedali, area pic-nic e un'osteria. Per le feste si compone il pacchetto online: percorsi, una seconda attività come caccia al tesoro o laboratorio di bolle di sapone, buffet e, se si vuole, un istruttore dedicato. Serve un acconto. L'ingresso è libero; da novembre a febbraio apre sabato, domenica e festivi.", sito: "https://www.parcoavventurafregene.it/", },
+      { nome: "Museo delle Navi di Fiumicino", zona: "Fiumicino, via Alessandro Guidoni", tipo: "museo con attività per famiglie", descrizione: "Il Museo delle Navi, in via Alessandro Guidoni a Fiumicino, fa parte del Parco archeologico di Ostia antica e custodisce alcune delle navi romane ritrovate nell'area degli antichi porti: una barca da pesca e quattro piccole navi da carico. Nel museo si può vedere dal vivo il restauro della nave Fiumicino 2, dentro una teca trasparente. Nell'estate 2026, dal 6 giugno al 26 settembre (escluso agosto), il museo ha aperto il sabato sera dalle 19.30 alle 22.30 con la rassegna «Ostiensia»: rievocazioni storiche e attività per adulti e bambini, con biglietto di 6 euro e senza prenotazione. Il programma degli eventi è pubblicato mese per mese sul sito del Parco.", sito: "https://ostiaantica.cultura.gov.it/en/sites/museum-of-the-roman-ships-from-fiumicino/", festa: false },
     ],
     faq: [
       { domanda: "C'è un posto al coperto per una festa d'inverno a Fiumicino?", risposta: "Sì: Buffalo Kids 2.0 ha uno spazio giochi interno con gonfiabile, campetto e playground, riservato alla festa il pomeriggio. Il Parco Avventura di Fregene invece è all'aperto: va bene nella bella stagione." },
@@ -2601,13 +2636,14 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "forli",
     citta: "Forlì",
-    aggiornata: "2026-11-28",
+    aggiornata: "2026-12-07",
     rispostaBreve: "A Forlì la festa di compleanno per bambini si fa al coperto da Happyland, il parco giochi dietro il Palafiera di via Punta di Ferro, con gonfiabili e attrazioni per bambini da 0 a 10 anni. Nella bella stagione c'è anche Gommolandia, la città gonfiabile all'aperto nel Parco Urbano Franco Agosto, con sconti per le feste di compleanno.",
     intro: "A Forlì le feste per bambini si dividono tra il grande parco giochi al coperto vicino alla Fiera, buono tutto l'anno, e i gonfiabili all'aperto del Parco Urbano, per la primavera e l'estate. Qui trovate tutti e due, con quello che dicono le fonti.",
     locali: [
       { nome: "Happyland", zona: "Forlì, via Punta di Ferro, dietro il Palafiera", tipo: "parco giochi al coperto con gonfiabili e area per i più piccoli", sito: "https://www.happylandforli.it/", descrizione: "Parco giochi al coperto in via Punta di Ferro, dietro il Palafiera di Forlì, aperto nel 2008: circa 1.500 m² di giochi per bambini da 0 a 10 anni, in un open space dove i genitori li vedono giocare. C'è un'area per i bimbi fino a 3 anni con piscina di palline, un gonfiabile e pavimento imbottito, oltre a un'area ristoro e un ampio parcheggio gratuito. Apre da settembre a giugno, escluso lunedì e martedì, dalle 15.30 alle 19.20. Per il compleanno c'è una saletta riservata con tavolo, 20 posti e inviti; minimo 10 bambini." },
       { nome: "Gommolandia", zona: "Forlì, Parco Urbano Franco Agosto, viale dell'Appennino", tipo: "parco giochi gonfiabile all'aperto nel parco urbano", descrizione: "Una città gonfiabile all'aperto dentro il Parco Urbano Franco Agosto, la più conosciuta di Forlì. È aperta tutti i giorni nella bella stagione, tempo permettendo, con l'orario estivo fino a sera, e fa sconti speciali per le feste di compleanno e per le scolaresche. Essendo all'aperto, va bene da primavera a fine estate." },
       { nome: "Teatro Il Piccolo", zona: "Forlì, via Cerchia", tipo: "teatro per bambini", descrizione: "Teatro di via Cerchia, a Forlì, gestito dal Comune insieme ad Accademia Perduta/Romagna Teatri, compagnia che dal 1987 lavora soprattutto sul teatro per ragazzi e famiglie. La domenica pomeriggio ospita la rassegna «Favole», pensata per andare a teatro con i figli; nei giorni feriali c'è il cartellone Teatro Scuola per le classi. Ogni spettacolo indica l'età consigliata. Il programma 2026/27 è sul sito di Accademia Perduta.", sito: "https://accademiaperduta.it/", festa: false },
+      { nome: "Biblioteca Saffi – Ragazzi", zona: "Forlì, Palazzo Romagnoli (via Cesare Albicini 12)", tipo: "biblioteca con letture per bambini", descrizione: "La Biblioteca comunale Aurelio Saffi ha spostato la Sezione Ragazzi a Palazzo Romagnoli, in via Cesare Albicini 12, durante i lavori a Palazzo Merenda. Nella Sala Ragazzi c'è «Io vado alla Saffi... per ascoltare una storia»: letture ad alta voce gratuite per bambini dai 3 ai 6 anni, a cura dei volontari Nati per Leggere, il terzo giovedì del mese alle 17. Nel 2026 il ciclo di primavera è andato da marzo a giugno, con l'ultimo incontro il 18 giugno 2026. Le date dei prossimi cicli sono sul sito del Comune.", sito: "https://comune.forli.fc.it/it/vivere/biblioteca-comunale-aurelio-saffi", festa: false },
     ],
     faq: [
       { domanda: "Dove si fa una festa di compleanno d'inverno a Forlì?", risposta: "Al coperto da Happyland, il parco giochi dietro il Palafiera di via Punta di Ferro, con gonfiabili e attrazioni per bambini fino a 10 anni. Gommolandia invece è all'aperto: va bene nella bella stagione." },
@@ -2638,13 +2674,15 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "la-spezia",
     citta: "La Spezia",
-    aggiornata: "2026-11-27",
+    aggiornata: "2026-12-06",
     rispostaBreve: "Alla Spezia la festa di compleanno per bambini si fa al coperto: al Padre Dionisio Sporting Club, sui colli, con un'area giochi riscaldata con gonfiabili, playground e parete di arrampicata, oppure da Patapan, a Bragarina, un parco giochi al coperto con tre sale per le feste. Tutti e due vanno bene in ogni stagione: chiedete per tempo date libere e cosa comprende il prezzo.",
     intro: "Alla Spezia gli spazi privati per le feste dei bambini sono pochi ma al coperto, quindi buoni anche d'inverno. Qui trovate un parco giochi dentro un centro sportivo sui colli, con ristorante e parcheggio, e un parco giochi al chiuso nel quartiere di Bragarina.",
     locali: [
       { nome: "Padre Dionisio Sporting Club", zona: "La Spezia, via dei Colli", tipo: "parco giochi al coperto con gonfiabili e feste di compleanno", sito: "https://www.padredionisiosportingclub.it/", descrizione: "Centro sportivo in via dei Colli 132, sulle colline della Spezia con vista sul golfo. Oltre a due campi da padel e un campo da calcio a 5, ha un parco giochi coperto e riscaldato con gonfiabili, playground, parete di arrampicata, area kids, palco per la baby dance e biliardini, più un'area giochi esterna. Ci sono bar, ristorante pizzeria e parcheggio, ed è aperto tutto l'anno. Per i compleanni c'è un menù base con focacce, pizza, bevande e apparecchiatura a buffet: il prezzo si controlla col centro." },
       { nome: "Patapan", zona: "La Spezia, Bragarina (via Sardegna)", tipo: "parco giochi al coperto con sale feste", sito: "https://www.patapanlaspezia.it/", descrizione: "Parco giochi al coperto nel quartiere di Bragarina, aperto nel 2016. Il sito parla di un playground di 200 mq su due livelli, con percorsi di gioco e sensoriali, e di tre sale per le feste di compleanno, riscaldate e climatizzate. Su richiesta ci sono giornate a tema con truccabimbi, baby dance e animazione. I bambini devono essere accompagnati da un adulto; orari e disponibilità si chiedono direttamente al parco." },
       { nome: "CAMeC – laboratori per bambini", zona: "La Spezia, piazza Cesare Battisti 1", tipo: "museo con laboratori per bambini", descrizione: "Museo civico d'arte moderna e contemporanea in piazza Cesare Battisti, nel centro della Spezia. Partecipa a «Divertiamoci imparando», il calendario di laboratori per bambini e famiglie dei Musei civici e delle biblioteche della città, con il programma 2026 pubblicato sul sito. I laboratori si prenotano alla reception del museo. Propone anche un laboratorio per le feste di compleanno, ispirato all'arte contemporanea: modalità e costi si chiedono al museo.", sito: "https://camec.museilaspezia.it/" },
+      { nome: "Biblioteca civica Beghi", zona: "La Spezia, via del Canaletto 100", tipo: "biblioteca con letture per bambini", descrizione: "Biblioteca civica «Pietro Mario Beghi» del Comune della Spezia, in via del Canaletto, con una sezione Nati per Leggere. Dentro la rassegna comunale «Divertiamoci imparando nei Musei e nelle Biblioteche» propone letture per bambini: da febbraio a maggio 2026 c'erano gli appuntamenti «Volalibro» del sabato mattina, e nella stagione precedente laboratori per le fasce 0-3 e 4-6 anni. Nell'estate 2026 ha organizzato anche laboratori sul metodo di studio per ragazzi con DSA e BES.", sito: "https://www.comune.laspezia.it/vivere-il-comune/luoghi/biblioteca-pietro-mario-beghi", festa: false },
+      { nome: "Teatro Civico – Teatro Ragazzi", zona: "La Spezia, piazza Mentana (botteghino in corso Cavour 20)", tipo: "teatro per bambini", descrizione: "Il Teatro Civico della Spezia, in piazza Mentana, ha ogni anno una stagione di Teatro Ragazzi per famiglie e scuole. La stagione 2027 ha cinque spettacoli da gennaio ad aprile 2027, con repliche la domenica pomeriggio per le famiglie e al mattino per le scuole. Tra le date: domenica 10 gennaio 2027 alle 16.30 «Un milione di strade», consigliato dai 6 anni, e domenica 21 febbraio 2027 alle 16.30 il musical «Il Gruffalò», dai 3 anni. I biglietti si comprano al botteghino di corso Cavour 20 o online sul sito del teatro.", sito: "https://teatrocivico.it/", festa: false },
     ],
     faq: [
       { domanda: "Dove si fa una festa di compleanno per bambini alla Spezia?", risposta: "Al coperto, in uno dei due parchi giochi che organizzano compleanni: il Padre Dionisio Sporting Club in via dei Colli, con gonfiabili e parete di arrampicata, oppure Patapan a Bragarina, con tre sale per le feste." },
@@ -2676,13 +2714,14 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "pisa",
     citta: "Pisa",
-    aggiornata: "2026-11-26",
+    aggiornata: "2026-12-01",
     rispostaBreve: "A Pisa la festa di compleanno per bambini si fa al Piccolo Mondo, a Madonna dell'Acqua, un parco divertimenti per bambini con un salone e salette a tema per i compleanni, oppure all'Isola delle Meraviglie, a Navacchio, un parco giochi al chiuso di 800 mq con sale per le feste. Il Piccolo Mondo cambia orari con la stagione: chiedete sempre le date libere e cosa comprende il prezzo.",
     intro: "Intorno a Pisa i posti privati per festeggiare con tanti bambini sono due, molto diversi: un parco divertimenti alle porte della città, che d'estate ha anche le piscine, e un parco giochi al chiuso a Navacchio, nel comune di Cascina, a pochi chilometri.",
     locali: [
       { nome: "Piccolo Mondo", zona: "Pisa, Madonna dell'Acqua", tipo: "parco divertimenti per bambini con piscine d'estate e sale per i compleanni", sito: "https://www.piccolomondo.it/", descrizione: "Parco divertimenti e parco acquatico per bambini in via Traversa Che Guevara, a Madonna dell'Acqua, alle porte di Pisa; ci si arriva anche col bus 1+ dalla stazione. Ci sono gonfiabili, percorsi playground e attrazioni all'aperto, aree picnic, bar e pizzeria con menù bambino e un parcheggio gratuito. Per i compleanni c'è un ampio salone con animazione e salette a tema, con pacchetti con o senza rinfresco e torta e le mascotte su richiesta. Nel periodo natalizio ospita il villaggio di Natale nei weekend." },
       { nome: "L'Isola delle Meraviglie", zona: "Navacchio (Cascina)", tipo: "parco giochi al coperto con sale feste", sito: "https://www.isoladellemeraviglie.it/", descrizione: "Parco giochi al chiuso di 800 mq a Navacchio, nel comune di Cascina, per bambini fino a 12 anni. Il sito descrive un'area per i più piccoli con altalene, scivoli e casetta, un playground a forma di galeone e, per i più grandi, biliardino e air hockey. Organizza feste di compleanno e feste di classe e affitta le sale. Gli orari che si trovano in rete non coincidono tra loro: prima di andare conviene telefonare, e il prezzo della festa si chiede al parco." },
       { nome: "Ludoteca Scientifica", zona: "Pisa, via dei Macelli 2B (Largo Padre Renzo Spadoni)", tipo: "museo della scienza", descrizione: "Spazio di scienza da toccare all'interno del Museo degli Strumenti di Fisica dell'Università di Pisa, in via dei Macelli. Si visita solo su prenotazione, dal lunedì al venerdì dalle 9 alle 17, e i laboratori partono con almeno 8 partecipanti. Nel 2026 ha proposto attività per famiglie come i laboratori di primavera (6 euro nel 2026), «Il museo sotto le stelle» del 16 maggio per bambini dagli 8 anni e «Scienza da paura!» il 30 ottobre per bambini dai 6 ai 13 anni. D'estate, con «R-Estate 2026», ha accolto centri estivi con bambini dai 3 ai 12 anni dal 15 giugno all'11 settembre.", sito: "https://lus.sma.unipi.it/", festa: false },
+      { nome: "Palazzo Blu", zona: "Pisa, centro", tipo: "museo con laboratori per bambini", descrizione: "Palazzo Blu è lo spazio di arte e cultura di Pisa che ospita mostre e collezioni. Organizza laboratori didattici per bambini il secondo e il quarto fine settimana del mese, più appuntamenti speciali legati a eventi come il Pisa Book Festival e FAMU. I laboratori per famiglie uniscono una visita guidata e un'attività pratica, con prenotazione obbligatoria: nel 2026 ci sono stati quelli sulla mostra della Belle Époque e, l'11 ottobre 2026, una visita interattiva gratuita per bambini dai 5 ai 12 anni.", sito: "https://palazzoblu.it/", festa: false },
     ],
     faq: [
       { domanda: "Dove si fa una festa di compleanno per bambini a Pisa?", risposta: "Al Piccolo Mondo, a Madonna dell'Acqua, che ha un salone e salette a tema dentro un parco divertimenti per bambini, oppure all'Isola delle Meraviglie di Navacchio, un parco giochi al chiuso di 800 mq con sale per le feste." },
@@ -2695,12 +2734,13 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "asti",
     citta: "Asti",
-    aggiornata: "2026-11-18",
+    aggiornata: "2026-11-29",
     rispostaBreve: "Ad Asti la festa di compleanno per bambini si fa al coperto, in centro: da Kids' Republic, in vicolo Monticone, una ludoteca con una sala con playground e gonfiabili, oppure da Happy Games, in via Assauto, un circolo con laser game dove si festeggia dai 4 anni in su. Chiedete per tempo le date libere e fatevi scrivere cosa comprende il prezzo.",
     intro: "Ad Asti i posti privati per i compleanni dei bambini sono due, tutti e due in centro e al chiuso. Sono molto diversi: uno è una ludoteca per i più piccoli, l'altro un laser game per chi ha già voglia di correre e fare squadra.",
     locali: [
       { nome: "Kids' Republic", zona: "Asti, centro (vicolo Monticone)", tipo: "ludoteca con sala feste e baby parking", sito: "https://kidsrepublic.it/", descrizione: "Ludoteca in centro ad Asti, in vicolo Monticone, che fa anche baby parking a ore. Per i compleanni il sito descrive una sala di 300 mq con playground e gonfiabili, uno spazio riservato per la festa e pacchetti a tema, con un'animatrice per tre ore nella formula di base; la festa nella sala allestita si fa con almeno 12 bambini e comprende il rinfresco. I prezzi non sono pubblicati: si chiedono alla ludoteca, insieme alle date libere." },
       { nome: "Happy Games Asti", zona: "Asti, centro (via Assauto)", tipo: "laser game con sala giochi e feste di compleanno", sito: "https://www.happygamesasti.it/", descrizione: "Circolo con laser game, ludoteca e sala giochi con biliardi e calciobalilla in via Assauto 5, nel cortile interno, ad Asti. I compleanni sono per bambini dai 4 anni in su; se giocano bambini sotto i 6 anni in arena entra anche un adulto. La formula comprende partite di laser game, bibite, patatine, pop corn e caramelle, area riservata e pulizia; si può aggiungere la pizza. Le attività sono per i soci, con tessera annuale. Le date libere si controllano passando di persona al circolo." },
+      { nome: "Biblioteca Astense Giorgio Faletti", zona: "Asti, corso Alfieri 375", tipo: "biblioteca con letture per bambini", descrizione: "Biblioteca civica di Asti, in corso Alfieri 375, con una sezione per bambini e ragazzi e una sala dedicata ai più piccoli, da 0 a 6 anni. Aderisce a Nati per Leggere e propone letture ad alta voce e incontri per bambini e famiglie. Il programma Crescerleggendo 2025/26 va da ottobre 2025 a maggio 2026, con appuntamenti il sabato in biblioteca. Le iscrizioni passano dalla sezione ragazzi del sito o dalla mail della sezione.", sito: "https://bibliotecastense.it/bibliobimbi/", festa: false },
     ],
     faq: [
       { domanda: "Dove si fa una festa di compleanno per bambini ad Asti?", risposta: "In centro e al coperto: da Kids' Republic in vicolo Monticone, una ludoteca con sala feste, playground e gonfiabili, oppure da Happy Games in via Assauto, dove la festa è una sfida a laser game." },
@@ -2713,13 +2753,15 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "pavia",
     citta: "Pavia",
-    aggiornata: "2026-11-27",
+    aggiornata: "2026-12-06",
     rispostaBreve: "A Pavia la festa di compleanno per bambini si fa da SpazioGioco, una ludoteca in via Allende che la domenica si affitta per le feste dei bambini fino a 6 anni, oppure, da marzo a ottobre, al Parco Giochi Minerva di viale Cesare Battisti, un parco di gonfiabili all'aperto che riserva un'area per la festa. Chiedete per tempo le date libere.",
     intro: "A Pavia città trovate due soluzioni molto diverse: una ludoteca gestita da un'associazione, piccola e pensata per i più piccoli, da affittare e allestire da soli, e un parco di gonfiabili all'aperto per la bella stagione.",
     locali: [
       { nome: "SpazioGioco Pavia", zona: "Pavia, via Allende", tipo: "ludoteca da affittare per le feste", sito: "https://www.spaziogiocopavia.it/", descrizione: "Ludoteca senza scopo di lucro in via Allende, a Pavia, gestita da un circolo ARCI. La domenica la ludoteca si affitta per i compleanni: è pensata per bambini da 0 a 6 anni e ospita al massimo 25 persone, adulti compresi. Si affitta solo lo spazio: organizzazione, merenda e pulizia finale sono a carico della famiglia. Alla prenotazione si versa una caparra, restituita se la sala torna pulita. Non serve la tessera ARCI; il prezzo si chiede alla ludoteca." },
       { nome: "Parco Giochi Minerva", zona: "Pavia, viale Cesare Battisti", tipo: "parco divertimenti all'aperto con gonfiabili e feste di compleanno", sito: "https://www.parcogiochiminerva.it/", descrizione: "Parco di gonfiabili all'aperto in viale Cesare Battisti, accanto al centro commerciale Minerva. Il sito lo dà aperto da marzo a ottobre, tutti i giorni, mattina e pomeriggio, chiuso solo con il maltempo. Per i compleanni riserva un'area privata con addobbi a tema e giochi senza limiti di tempo. I prezzi non sono pubblicati: si chiedono al parco. D'inverno è chiuso." },
       { nome: "Teatro Fraschini – Teatro Ragazzi", zona: "Pavia, corso Strada Nuova 136 e Politeama", tipo: "teatro per bambini", descrizione: "Il Teatro Fraschini di Pavia ha una rassegna Teatro Ragazzi pensata per i bambini, con spettacoli di solito il sabato pomeriggio, divisi per età e quasi tutti al Cinema Teatro Politeama. La stagione 2026/27 comprende «Biancaneve Show» (7 novembre 2026), «La conta di Natale» (5 dicembre), «Il Minotauro» (16 gennaio 2027), «Storia d'amore e alberi» (13 febbraio) e «Le peripezie di Pinco Pallino» (22 maggio 2027, al Fraschini). I biglietti si comprano in biglietteria o online.", sito: "https://www.teatrofraschini.it/", festa: false },
+      { nome: "Kosmos – Museo di Storia Naturale", zona: "Pavia, centro (piazza Botta 9)", tipo: "museo con laboratori per bambini", descrizione: "Kosmos è il Museo di Storia Naturale dell'Università di Pavia, in piazza Botta 9, aperto dal martedì alla domenica dalle 10 alle 18. Nei fine settimana propone visite-gioco e laboratori per famiglie, curati da ADMaiora e divisi per età: per bambini dai 3 ai 5 anni e dai 6 agli 11 anni, su prenotazione. Per esempio domenica 10 maggio 2026 c'erano un laboratorio per i 3-5 anni la mattina e alle 15 la visita-gioco «Avventura negli abissi del tempo» per i 6-11 anni. Il calendario degli appuntamenti è pubblicato sul sito del museo.", sito: "https://museokosmos.eu/", festa: false },
+      { nome: "Orto Botanico di Pavia", zona: "Pavia, centro (via Sant'Epifanio)", tipo: "orto botanico con laboratori per bambini", descrizione: "L'Orto Botanico dell'Università di Pavia è in via Sant'Epifanio, in centro. Durante l'anno organizza giornate e attività per famiglie: domenica 22 marzo 2026 la Festa di Primavera, dalle 10 alle 18, con attività per bambini, visite guidate e mostre, e sabato 18 aprile 2026 «Disegniamo l'arte», un pomeriggio per osservare le piante da vicino. Per Halloween 2026 ha proposto «Magia in Orto», per i 6-12 anni. Le attività sono su prenotazione e sono raccolte nella pagina Famiglie del sito.", sito: "https://ortobotanico.unipv.eu/", festa: false },
     ],
     faq: [
       { domanda: "Dove si fa una festa di compleanno per bambini a Pavia?", risposta: "Da SpazioGioco, la ludoteca di via Allende che la domenica si affitta per le feste dei bambini fino a 6 anni, oppure, da marzo a ottobre, al Parco Giochi Minerva di viale Cesare Battisti, con i gonfiabili all'aperto." },
@@ -2732,12 +2774,13 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "ragusa",
     citta: "Ragusa",
-    aggiornata: "2026-11-19",
+    aggiornata: "2026-12-01",
     rispostaBreve: "A Ragusa la festa di compleanno per bambini si fa in ludoteca: da Batti Cinque, in viale Europa, con una sala feste al chiuso e un'area all'aperto, oppure alla Bacchetta Magica, nella zona industriale, con sala feste, ludoteca e baby parking. Chiedete per tempo le date libere e fatevi scrivere cosa comprende il prezzo.",
     intro: "A Ragusa i compleanni dei bambini si festeggiano soprattutto nelle ludoteche, che mettono la sala e, se volete, anche allestimento e animazione. Qui trovate le due che hanno una pagina ufficiale con l'indirizzo e i servizi.",
     locali: [
       { nome: "Batti Cinque Ludoteca", zona: "Ragusa, viale Europa", tipo: "ludoteca con sala feste e area all'aperto", sito: "https://batticinqueludoteca.it/", descrizione: "Ludoteca in viale Europa con una sala feste al chiuso e un'area esterna usata per gli eventi. Per i compleanni lo staff può curare allestimento, giochi e animazione; in alternativa si affittano solo gli spazi e la famiglia organizza da sé. Gli orari cambiano tra estate e inverno e sul sito non coincidono in tutte le pagine: per le date e i prezzi conviene telefonare." },
       { nome: "La Bacchetta Magica Ragusa", zona: "Ragusa, zona industriale", tipo: "ludoteca con sala feste e baby parking", sito: "https://www.labacchettamagica.com/ragusa", descrizione: "Nella zona industriale di Ragusa, prima fase: il sito del marchio la presenta come sala feste, ludoteca e baby parking. Orari e prezzi non sono pubblicati e i numeri di telefono cambiano da una pagina all'altra: per la festa chiedete tutto direttamente alla ludoteca. Lo stesso marchio ha un'altra sede a Marina di Ragusa." },
+      { nome: "Teatro Donnafugata – dei Piccoli", zona: "Ragusa Ibla", tipo: "teatro per bambini", descrizione: "Il Teatro Donnafugata, a Ragusa Ibla, ha una rassegna per famiglie, «Donnafugata dei Piccoli», per bambini dai 4 ai 13 anni. Gli spettacoli sono la domenica pomeriggio con due turni, alle 17 e alle 18.30. L'edizione 2026/2027 è partita il 22 novembre 2026, dentro il festival «Ragusa Dietro il Sipario», e prosegue con date a dicembre e nei mesi successivi fino alla primavera 2027.", sito: "https://teatrodonnafugata.it/", festa: false },
     ],
     faq: [
       { domanda: "Dove si fa una festa di compleanno per bambini a Ragusa?", risposta: "In ludoteca: da Batti Cinque in viale Europa, che ha una sala feste al chiuso e un'area all'aperto, oppure alla Bacchetta Magica nella zona industriale, con sala feste e ludoteca." },
@@ -2786,12 +2829,14 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "rovigo",
     citta: "Rovigo",
-    aggiornata: "2026-11-21",
+    aggiornata: "2026-12-03",
     rispostaBreve: "A Rovigo la festa di compleanno per bambini si fa da Ludosfera, una ludoteca con playground, area per i più piccoli, sale per le feste e pizzeria, oppure al Bosco delle Meraviglie, in via del Commercio, una sala compleanni con ludoteca dove la festa può avere laboratori creativi e un'animatrice. Chiedete per tempo le date libere.",
     intro: "A Rovigo trovate due posti al chiuso con il loro sito ufficiale: una ludoteca grande, dove si va anche solo a giocare il pomeriggio e la sera si può cenare, e una sala compleanni più raccolta, che punta sui laboratori e sulle fiabe animate.",
     locali: [
       { nome: "Ludosfera", zona: "Rovigo", tipo: "ludoteca con playground e sale feste", sito: "https://ludosfera.net/", descrizione: "Family park in viale del Lavoro a Rovigo, accanto al Brico, con un ampio parcheggio. Ci sono un playground su tre livelli con scivoli, percorsi sospesi e reti elastiche, un'area montessoriana per i bimbi da 0 a 4 anni, due sale feste, una sala laboratori, il bar e la pizzeria nelle sere del fine settimana. Per giocare non serve prenotare. Per i compleanni ci sono due formule, Base e Deluxe, da personalizzare; ogni festa ha il suo spazio delimitato anche quando ce ne sono altre. Apre ogni giorno dalle 16, fino alle 23 dal venerdì alla domenica." },
       { nome: "Il Bosco delle Meraviglie", zona: "Rovigo, via del Commercio", tipo: "sala feste con ludoteca e laboratori", sito: "https://www.boscomeraviglie.it/", descrizione: "Sala compleanni con ludoteca in via del Commercio; la stessa gestione ha una sede anche a Ferrara. Il sito elenca laboratori, ludoteca, sala compleanni e intrattenimento per i bambini; per le feste propone pacchetti di animazione fino a tre ore con un'animatrice, con giochi, laboratori creativi e fiabe animate. I prezzi non sono pubblicati: si chiedono alla struttura." },
+      { nome: "Teatro Sociale di Rovigo", zona: "Rovigo, centro", tipo: "teatro per bambini", descrizione: "Il teatro comunale di Rovigo, con una stagione che comprende anche il Teatroragazzi e spettacoli per famiglie. Il tariffario del Comune del 2025 prevede per gli spettacoli per famiglie un posto unico da 5 euro e il biglietto Ticketfamily per quattro persone, due delle quali sotto i 15 anni. La stagione 2026/27 è stata presentata il 25 settembre 2026: titoli, età consigliate e date degli spettacoli per famiglie si controllano sul sito del Comune.", sito: "https://www.comune.rovigo.it/teatrosociale/stagione_teatrale/concertistica", festa: false },
+      { nome: "Palazzo Roverella", zona: "Rovigo, centro (via Laurenti 8/10)", tipo: "museo e sede di mostre con laboratori per bambini", descrizione: "Palazzo Roverella, in via Laurenti 8/10 nel centro di Rovigo, è la sede delle grandi mostre e della Pinacoteca. Per ogni mostra organizza laboratori la domenica pomeriggio: i bambini fanno una visita guidata pensata per loro e poi un'attività creativa, e i genitori possono partecipare o tornare a prenderli alla fine. Con la mostra su Man Ray (dal 13 novembre 2026 al 31 gennaio 2027) ci sono «Cadeau Man Ray» domenica 13 dicembre 2026 per i 4-12 anni e «Fotochic!» domenica 24 gennaio 2027 per i 6-12 anni, alle 15.30, della durata di un'ora e mezza, a 10 euro a bambino con l'ingresso compreso. Durante la mostra precedente, nella primavera 2026, c'era anche GiocaMuseo, un percorso in mostra per famiglie con indizi e quiz, il sabato pomeriggio.", sito: "https://www.palazzoroverella.com/", festa: false },
     ],
     faq: [
       { domanda: "Dove si fa una festa di compleanno per bambini a Rovigo?", risposta: "Al chiuso: da Ludosfera, una ludoteca con playground, sale feste e pizzeria, oppure al Bosco delle Meraviglie in via del Commercio, una sala compleanni con ludoteca e laboratori." },
@@ -2804,12 +2849,13 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "collegno",
     citta: "Collegno",
-    aggiornata: "2026-11-22",
+    aggiornata: "2026-11-29",
     rispostaBreve: "A Collegno la festa di compleanno per bambini si fa da Allegropolis, in via Tommaseo, uno spazio per feste ed eventi privati con giochi per bambini da 0 a 12 anni, oppure da Mi Ci Porti, il baby parking di via Vittorio Sassi che affitta la sala in esclusiva con addobbi, inviti e musica compresi. Chiedete per tempo le date libere.",
     intro: "A Collegno, alle porte di Torino, trovate due posti al chiuso con il loro sito ufficiale: uno spazio per eventi privati pensato per le famiglie, e un baby parking che nei momenti liberi diventa una sala feste per i più piccoli.",
     locali: [
       { nome: "Allegropolis", zona: "Collegno, via Tommaseo", tipo: "sala feste con area giochi per bambini", sito: "https://www.allegropolis.it/", descrizione: "Spazio per bambini da 0 a 12 anni in via Tommaseo 3/1, a Collegno, che si affitta per eventi privati: feste di compleanno, battesimi, baby shower, gender reveal e pranzi o cene di classe. Le famiglie con bambini piccoli possono usare la struttura anche per corsi e attività, e il sito propone un corso di ludo-fitness, attività di fitness per mamme e laboratori su prenotazione. Il listino prezzi è un file da scaricare dal sito; per pacchetti e disponibilità si chiede alla struttura." },
       { nome: "Mi Ci Porti Baby Parking", zona: "Collegno, via Vittorio Sassi", tipo: "sala feste in un baby parking", sito: "https://babyparkingmiciporti.it/", descrizione: "Baby parking in via Vittorio Sassi, a Collegno, per bambini dai 13 mesi ai 6 anni, che affitta la sala in esclusiva per compleanni, battesimi, baby shower e feste a tema, nei giorni festivi o in settimana dopo le 16. Il compleanno comprende la sala con frigorifero per le bibite, addobbi, tavoli e sedie, inviti di carta o digitali, la musica, il «Tanti auguri» all'arrivo della torta e la pulizia prima e dopo. A parte si aggiunge l'animazione con baby dance, giochi, trucchi e palloncini. I prezzi non sono pubblicati: si chiedono alla struttura." },
+      { nome: "Lavanderia a Vapore", zona: "Collegno, corso Pastrengo 51", tipo: "centro di danza con laboratori per famiglie", descrizione: "Centro per la danza contemporanea di Collegno, in corso Pastrengo 51, che oltre agli spettacoli propone attività per bambini e famiglie. Con l'Associazione Didee organizza Tanz Tanz, laboratori mensili per bambini e famiglie che uniscono una parte di esperienza a un momento finale di costruzione coreografica o di visione di uno spettacolo. Nell'autunno 2026 ha cercato dieci bambini tra i 5 e gli 11 anni per un laboratorio di tre pomeriggi a novembre, gratuito su prenotazione. Date e iscrizioni vanno controllate sul sito, perché cambiano di mese in mese.", sito: "https://www.lavanderiaavapore.eu/", festa: false },
     ],
     faq: [
       { domanda: "Dove si fa una festa di compleanno per bambini a Collegno?", risposta: "Al chiuso: da Allegropolis in via Tommaseo, uno spazio per eventi privati con giochi da 0 a 12 anni, oppure da Mi Ci Porti in via Vittorio Sassi, un baby parking che affitta la sala in esclusiva." },
@@ -2822,18 +2868,107 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "biella",
     citta: "Biella",
-    aggiornata: "2026-11-27",
+    aggiornata: "2026-12-07",
     rispostaBreve: "A Biella la festa di compleanno per bambini si fa da Cappuccetto Giallo, in centro tra via Vescovado e via Losana: una libreria per ragazzi con uno spazio a parte per laboratori e feste, anche serali dai 6 anni. Chi vuole una festa in acqua può farla alla piscina Rivetti di viale Macallè, la domenica pomeriggio con giochi guidati dagli animatori.",
     intro: "Biella ha due posti con il loro sito ufficiale dove festeggiare il compleanno dei bambini: uno spazio in centro con libri, laboratori e una sala per le feste, e la piscina comunale, per chi sa già stare in acqua o ha voglia di provarci.",
     locali: [
       { nome: "Cappuccetto Giallo", zona: "Biella, via Vescovado angolo via Losana", tipo: "ludoteca con libreria per ragazzi", descrizione: "Spazio per bambini nel centro di Biella, in via Vescovado angolo via Losana, che riunisce una libreria per ragazzi, un piccolo angolo di giocattoli, una caffetteria e un'area nursery. A parte c'è uno spazio per laboratori, corsi e feste di compleanno; il calendario propone laboratori il sabato divisi per età e d'estate c'è un campus. La festa del pomeriggio dura due ore e mezza e comprende inviti digitali, torta decorata, merenda, bevande e un laboratorio di animazione a scelta; per chi ha almeno 6 anni c'è anche il Night Party dalle 19 alle 22.", sito: "https://www.cappuccettogiallo.it/" },
       { nome: "In Sport Biella – piscina Rivetti", zona: "Biella, viale Macallè 23", tipo: "piscina con feste di compleanno", descrizione: "Centro sportivo «Massimo Rivetti», gestito da In Sport: una piscina coperta da 50 metri divisibile in due vasche, una vasca didattica per i bambini e, all'aperto, una vasca da 33 metri. Ha corsi di nuoto per bambini (Cuccioli con il genitore, Baby, Ragazzi dai 6 ai 15 anni) e un corso multisportivo per i 7-12 anni il sabato. Organizza feste di compleanno la domenica pomeriggio, con giochi in acqua guidati da animatori.", sito: "https://www.insportsrl.it/biella/" },
+      { nome: "Biblioteca Ragazzi di Biella", zona: "Biella, Palazzina Piacenza (piazza La Marmora 5)", tipo: "biblioteca per bambini e ragazzi", descrizione: "La Sezione Ragazzi «Rosalia Aglietta Anderi» è la biblioteca comunale per bambini e ragazzi di Biella, nella Palazzina Piacenza in piazza La Marmora. Con un avviso del gennaio 2026 il Comune ha annunciato la ripartenza del servizio da lunedì 16 febbraio al piano terra della palazzina, in ristrutturazione: sono tornati il prestito per tutti e le attività con le classi. La pagina della sezione descrive uno spazio Nati per Leggere per i bambini da 0 a 6 anni e un'area per l'allattamento e il cambio. Per letture e laboratori conviene chiedere alla biblioteca.", sito: "https://comune.biella.it/vivere-il-comune/il-territorio/biblioteca/sezione-ragazzi-rosalia-aglietta-anderi-palazzina-piacenza/", festa: false },
     ],
     faq: [
       { domanda: "Dove si fa una festa di compleanno per bambini a Biella?", risposta: "In centro da Cappuccetto Giallo, che ha uno spazio per feste e laboratori accanto alla libreria per ragazzi, oppure alla piscina Rivetti di viale Macallè, con giochi in acqua la domenica pomeriggio." },
       { domanda: "Quanto costa la festa?", risposta: "Nessuno dei due pubblica prezzi con l'anno: chiedeteli al momento della prenotazione, con il numero degli invitati." },
       { domanda: "Che cosa è compreso da Cappuccetto Giallo?", risposta: "Secondo il sito, la festa del pomeriggio dura due ore e mezza e comprende inviti digitali, torta decorata, merenda, bevande e un laboratorio di animazione a scelta. Dai 6 anni c'è anche la festa serale, dalle 19 alle 22." },
       { domanda: "Vanno bene anche d'inverno?", risposta: "Sì: lo spazio di Cappuccetto Giallo è al chiuso e la piscina Rivetti ha la vasca coperta." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+    ],
+  },
+  {
+    slug: "gorizia",
+    citta: "Gorizia",
+    aggiornata: "2026-12-03",
+    rispostaBreve: "A Gorizia la festa di compleanno per bambini si può fare in piscina: la piscina comunale di via Capodistria, da ottobre a maggio, la domenica fa feste con giochi, gonfiabili e merenda. Per i più grandi c'è il Kinemax di piazza Vittoria, con un pacchetto compleanno che comprende film, pop-corn e bibita per ogni invitato.",
+    intro: "Gorizia ha due posti con il loro sito ufficiale dove festeggiare il compleanno: la piscina comunale, con una formula completa la domenica, e il cinema del centro, per una festa diversa davanti a un film. Tutti e due sono al chiuso e vanno bene anche d'inverno.",
+    locali: [
+      { nome: "Piscina comunale di Gorizia", zona: "Gorizia, via Capodistria 8", tipo: "piscina con feste di compleanno", descrizione: "Piscina comunale di via Capodistria 8, gestita dall'associazione Gorizia Nuoto, con scuola nuoto, corsi per adulti e fitness in acqua: i corsi della stagione 2026/27 sono ripresi il 17 settembre 2026. Da ottobre a maggio fa feste di compleanno la domenica, dalle 11 alle 18, con giochi e gonfiabili. La formula completa comprende l'ingresso, i giochi e una merenda con pizza, bibita e pop-corn; la torta confezionata si può portare da casa, buffet e bar sono a parte. La festa si paga in segreteria almeno 8 giorni prima, ed è lì che va chiesto il prezzo.", sito: "https://www.gorizianuoto.it/" },
+      { nome: "Kinemax Gorizia", zona: "Gorizia, piazza Vittoria 41", tipo: "cinema con pacchetto compleanno", descrizione: "Cinema multisala nel centro di Gorizia, in piazza Vittoria 41. Per i compleanni ha un pacchetto a partecipante con il biglietto del film, un pop-corn piccolo e una bibita piccola o una bottiglietta d'acqua; per i ragazzi fino a 14 anni, ogni 10 partecipanti un adulto entra gratis. La festa si prenota per telefono negli orari di apertura o con il modulo da chiedere alle casse. A Gorizia non c'è una sala feste: lo spazio per i compleanni del Kinemax (SpazioKinemax) è nella sede di Monfalcone.", sito: "https://www.kinemax.it/" },
+      { nome: "CTA Gorizia – Pomeriggi d'inverno", zona: "Gorizia, Kulturni Center Lojze Bratuž (viale XX Settembre 85)", tipo: "teatro per bambini", descrizione: "Il CTA – Centro Teatro Animazione e Figure è un centro di teatro di figura con sede a Gorizia, in via Coronini 17. Cura «Pomeriggi d'inverno», la stagione di teatro di figura per bambini e famiglie, che nel 2026/2027 è alla 26ª edizione, dal 7 novembre 2026 al 27 febbraio 2027. Gli spettacoli sono il sabato alle 16.30 al Kulturni Center Lojze Bratuž, con compagnie di teatro ragazzi di diverse regioni. I biglietti si comprano negli uffici del CTA e online: prezzi e date si controllano sul sito.", sito: "https://www.ctagorizia.it/", festa: false },
+    ],
+    faq: [
+      { domanda: "Dove si fa una festa di compleanno per bambini a Gorizia?", risposta: "Alla piscina comunale di via Capodistria, la domenica da ottobre a maggio, con giochi, gonfiabili e merenda; oppure al Kinemax di piazza Vittoria, con un pacchetto che comprende film, pop-corn e bibita." },
+      { domanda: "Quanto costa la festa?", risposta: "Nessuno dei due pubblica un prezzo con l'anno: chiedetelo alla segreteria della piscina o alle casse del cinema, con il numero degli invitati." },
+      { domanda: "Si può portare la torta?", risposta: "In piscina sì, purché sia confezionata. Al cinema il pacchetto comprende pop-corn e bibita: per la torta chiedete al momento della prenotazione." },
+      { domanda: "Per che età va bene?", risposta: "La festa in piscina va bene per chi si diverte in acqua con i gonfiabili. Il cinema è più adatto ai bambini che riescono a stare seduti per tutto il film: scegliete un film per la loro età." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+    ],
+  },
+  {
+    slug: "villafranca-di-verona",
+    citta: "Villafranca di Verona",
+    aggiornata: "2026-12-06",
+    rispostaBreve: "A Villafranca di Verona la festa di compleanno per bambini si fa al Dinosauro, la ludoteca di via dei Colli con oltre 650 metri quadrati di gonfiabili e stanze a tema, oppure allo Spray Park di Aquamore, in viale Olimpia, l'area di giochi d'acqua al coperto della piscina.",
+    intro: "Villafranca ha due posti con il loro sito ufficiale dove festeggiare il compleanno dei bambini: una grande ludoteca con i gonfiabili e la piscina comunale con i giochi d'acqua. Tutti e due hanno spazi al coperto e vanno bene anche d'inverno.",
+    locali: [
+      { nome: "Il Dinosauro", zona: "Villafranca di Verona, via dei Colli 54", tipo: "ludoteca con gonfiabili", descrizione: "Il Dinosauro è la ludoteca di Villafranca, gestita da un'associazione di promozione sociale, per bambini e ragazzi da 0 a 16 anni. Ha oltre 650 metri quadrati di gonfiabili, reti per saltare, un campo da calcetto, un playground e il calcio balilla, con aree al coperto e all'aperto, stanze a tema e un palco; per i più piccoli c'è lo Spazio Baby, dai 10 ai 36 mesi. L'ingresso è riservato ai soci con la tessera dell'anno e agli invitati alle feste. Organizza feste di compleanno con cinque pacchetti, dal Mini al Mega Party: nei più ricchi ci sono l'animazione, una mascotte e il trucco per i bambini. Nell'estate 2026 ha organizzato il centro estivo Olimpiando, dall'8 giugno al 7 agosto 2026.", sito: "https://ildinosauro.it/" },
+      { nome: "Aquamore Villafranca", zona: "Villafranca di Verona, viale Olimpia 1", tipo: "piscina con feste di compleanno", descrizione: "Centro natatorio Aquamore di viale Olimpia, a Villafranca, con una piscina coperta da 25 metri e lo Spray Park, un'area di giochi d'acqua al coperto; d'estate apre il parco all'aperto con la vasca olimpionica, gli scivoli e uno spazio d'acqua per i bambini. Ha corsi di nuoto per bambini e ragazzi e, nell'estate 2026, il centro estivo Aquacamp, da giugno a settembre, diviso per età dai 3 ai 13 anni. Organizza feste di compleanno allo Spray Park, con un'area riservata agli invitati da prenotare con una caparra.", sito: "https://www.aquamore.it/villafranca/" },
+    ],
+    faq: [
+      { domanda: "Dove si fa una festa di compleanno per bambini a Villafranca di Verona?", risposta: "Al Dinosauro di via dei Colli, una ludoteca con gonfiabili e stanze a tema, oppure allo Spray Park di Aquamore, in viale Olimpia, con i giochi d'acqua al coperto." },
+      { domanda: "Quanto costa la festa?", risposta: "Nessuno dei due pubblica un prezzo con l'anno: chiedetelo al momento della prenotazione, con il numero degli invitati. Da Aquamore l'area dello Spray Park si blocca con una caparra." },
+      { domanda: "Serve la tessera per entrare al Dinosauro?", risposta: "Per giocare negli altri giorni sì: secondo il sito l'ingresso è riservato ai soci con la tessera dell'anno. Gli invitati a una festa entrano senza." },
+      { domanda: "Vanno bene anche d'inverno?", risposta: "Sì: la ludoteca ha aree al coperto e lo Spray Park di Aquamore è al chiuso." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+    ],
+  },
+  {
+    slug: "lissone",
+    citta: "Lissone",
+    aggiornata: "2026-12-07",
+    rispostaBreve: "A Lissone la festa di compleanno per bambini si fa a Funnyland, il parco con i gonfiabili di via Bottego, aperto da marzo a ottobre: le feste si prenotano nei pomeriggi feriali o nel weekend, con un acconto. In città c'è anche il MAC, il museo d'arte contemporanea del Comune, con laboratori per bambini e famiglie.",
+    intro: "Lissone ha un parco all'aperto con i gonfiabili dove festeggiare il compleanno nella bella stagione e un museo comunale che propone laboratori d'arte per bambini durante l'anno.",
+    locali: [
+      { nome: "Funnyland", zona: "Lissone, via Vittorio Bottego 80", tipo: "parco divertimenti con gonfiabili all'aperto", descrizione: "Funnyland è un parco giochi con gonfiabili all'aperto a Lissone, con anche un'area acquatica. È aperto da marzo a ottobre: per la stagione 2027 il sito indica l'apertura dal 13 marzo al 3 ottobre, con orari che possono cambiare in base al meteo. Organizza feste di compleanno nei pomeriggi feriali (16-19), nelle mattine del weekend (10-12.30) e nei pomeriggi di sabato, domenica e festivi; si prenota con un acconto di 50 euro (stagione 2026).", sito: "https://www.funnyland.eu/" },
+      { nome: "MAC Museo d'Arte Contemporanea", zona: "Lissone, viale Padania 6", tipo: "museo con laboratori per bambini", descrizione: "Il MAC è il museo d'arte contemporanea del Comune di Lissone. Accanto alle mostre propone laboratori per bambini e famiglie: per esempio «Il colore delle emozioni», per i 6-12 anni, domenica 4 gennaio 2026. Sabato 26 settembre 2026 il museo ha esposto le didascalie scritte dai bambini di una scuola dell'infanzia per una mostra, con un pomeriggio di attività. Il programma degli eventi è sul sito del Comune.", sito: "https://www.comune.lissone.mb.it/", festa: false },
+    ],
+    faq: [
+      { domanda: "Dove si fa una festa di compleanno per bambini a Lissone?", risposta: "A Funnyland, il parco con i gonfiabili di via Bottego, nei pomeriggi feriali o nel weekend. Il parco è all'aperto e apre da marzo a ottobre." },
+      { domanda: "Quanto costa la festa?", risposta: "Il sito non pubblica un prezzo chiaro con l'anno: per la stagione 2026 chiedeva un acconto di 50 euro per prenotare. Il prezzo va chiesto al parco, con il numero degli invitati." },
+      { domanda: "Si può festeggiare d'inverno?", risposta: "A Funnyland no: il parco è all'aperto e chiude da ottobre a marzo. D'inverno conviene guardare le città vicine, come Monza." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+    ],
+  },
+  {
+    slug: "campi-bisenzio",
+    citta: "Campi Bisenzio",
+    aggiornata: "2026-12-07",
+    rispostaBreve: "A Campi Bisenzio la festa di compleanno per bambini si fa in piscina all'Hidron di via di Gramignano: il listino invernale 2026-2027 ha quattro formule con giochi in acqua, una con lo spettacolo di magia per i 3-6 anni. Per chi preferisce il teatro, il Teatrodante Carlo Monni ha spettacoli e letture per bambini la domenica.",
+    intro: "Campi Bisenzio ha un grande centro sportivo con piscine dove si fanno le feste di compleanno tutto l'anno e un teatro in centro con un programma per bambini e famiglie.",
+    locali: [
+      { nome: "Hidron", zona: "Campi Bisenzio, via di Gramignano", tipo: "piscina con feste di compleanno", descrizione: "Hidron è un centro sportivo con piscine, palestra, padel e ristorante a Campi Bisenzio; d'estate c'è anche un parco acquatico. Ha una scuola nuoto per bambini e corsi di acquaticità. Per i compleanni il listino invernale 2026-2027 ha quattro formule con giochi in acqua: MAGIC per i 3-6 anni il giovedì, con uno spettacolo di magia, e EASY, COMPLETE ed EXCLUSIVE per i 5-14 anni; nella formula EASY si paga a bambino, 20 euro il venerdì e 25 euro nel weekend (listino 2026-2027). Si prenota per email con un acconto di 50 euro.", sito: "https://hidron.it/" },
+      { nome: "Teatrodante Carlo Monni", zona: "Campi Bisenzio, piazza Dante 23", tipo: "teatro per bambini", descrizione: "Il Teatrodante Carlo Monni, nel centro di Campi Bisenzio, ha un progetto per bambini e ragazzi con spettacoli la domenica pomeriggio, incontri e laboratori, nella stagione 2026/2027. Ci sono letture animate per i 4-7 anni con l'associazione Sale in Zucca, gratuite su prenotazione, e il laboratorio teatrale «Legami» per bambini e adulti insieme. La scuola di teatro ha corsi divisi per età (3-5, 6-9 e 9-12 anni). D'estate il teatro cura le rassegne Luglio Bambino e Settembre Bambina.", sito: "https://www.teatrodante.it/", festa: false },
+    ],
+    faq: [
+      { domanda: "Dove si fa una festa di compleanno per bambini a Campi Bisenzio?", risposta: "All'Hidron di via di Gramignano, in piscina, con giochi in acqua guidati e formule diverse per età." },
+      { domanda: "Quanto costa la festa all'Hidron?", risposta: "Nel listino invernale 2026-2027 la formula EASY costa 20 euro a bambino il venerdì e 25 nel weekend; le altre formule si chiedono al centro. Si prenota con un acconto di 50 euro." },
+      { domanda: "C'è una festa per i più piccoli?", risposta: "Sì: la formula MAGIC è pensata per i 3-6 anni, il giovedì, con uno spettacolo di magia." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+    ],
+  },
+  {
+    slug: "ercolano",
+    citta: "Ercolano",
+    aggiornata: "2026-12-07",
+    rispostaBreve: "A Ercolano la festa di compleanno per bambini si fa alla Fabbrica del Divertimento, in via Madonnelle: un centro con un'area verde e una sala al coperto, dove la festa comprende un laboratorio a scelta di arte, musica o natura. In città c'è anche il Parco Archeologico, con laboratori per bambini nelle giornate speciali.",
+    intro: "Ercolano ha un centro ludico con spazi all'aperto e al coperto dove festeggiare il compleanno e gli scavi dell'antica città romana, che durante l'anno propongono visite e laboratori per famiglie.",
+    locali: [
+      { nome: "La Fabbrica del Divertimento", zona: "Ercolano, via Madonnelle 29", tipo: "centro ludico-didattico con feste", descrizione: "La Fabbrica del Divertimento è un centro di attività ludiche e didattiche a Ercolano, vicino ai caselli di Ercolano e Portici. Ha un'area verde alberata di circa 2.000 metri quadrati con gazebo e una sala eventi climatizzata. Organizza laboratori di arte, musica e natura, eventi per famiglie e un campo estivo: quello del 2026 festeggiava i vent'anni del centro. Fa feste di compleanno con un laboratorio a scelta, all'aperto nel verde o al coperto se piove.", sito: "https://www.lafabbricadeldivertimento.it/" },
+      { nome: "Parco Archeologico di Ercolano", zona: "Ercolano, scavi e Villa Campolieto", tipo: "museo e sito archeologico con laboratori", descrizione: "Il Parco Archeologico di Ercolano comprende gli scavi dell'antica città romana e propone durante l'anno visite e laboratori per famiglie. Nel 2026 ci sono stati un laboratorio per famiglie alle Giornate Europee dell'Archeologia (12-14 giugno 2026) e, alle Giornate Europee del Patrimonio del 26 e 27 settembre 2026, il laboratorio per bambini «C'era una volta» con riproduzioni di tavolette cerate. Ci sono anche visite tematiche per famiglie, gratuite con il biglietto d'ingresso e su prenotazione. Il calendario è sul sito del Parco.", sito: "https://ercolano.cultura.gov.it/", festa: false },
+    ],
+    faq: [
+      { domanda: "Dove si fa una festa di compleanno per bambini a Ercolano?", risposta: "Alla Fabbrica del Divertimento, in via Madonnelle, con un laboratorio a scelta di arte, musica o natura." },
+      { domanda: "Quanto costa la festa?", risposta: "Il sito non pubblica prezzi con l'anno: chiedeteli al centro, con il numero degli invitati." },
+      { domanda: "Va bene anche se piove?", risposta: "Sì: oltre all'area verde c'è una sala eventi climatizzata al coperto." },
       { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },

@@ -56,6 +56,32 @@ const { spawnSync } = await import("node:child_process");
 const controllo = spawnSync("node", ["scripts/date-pagine.mjs", "--controlla"], { encoding: "utf8" });
 ok("date-pagine.json allineato ai sorgenti", controllo.status === 0, (controllo.stderr || controllo.stdout).trim());
 
+
+// Cantiere 4 (30/11/2026): una pagina per tabellina, dal 2 al 10. Titolo con la ricerca,
+// la tabella giusta, i trucchi e le FAQ nel JSON-LD. Il gioco che parte già sulla
+// tabellina (?tabellina=7) lo prova la batteria giochi.
+{
+  const giuste = [];
+  for (let n = 2; n <= 10; n++) {
+    const del = n === 8 ? "dell'8" : `del ${n}`;
+    const html = (await testo(`/tabelline/tabellina-${n === 8 ? "dell-8" : `del-${n}`}`)).replace(/&#x27;|&#39;/g, "'");
+    const titolo = (html.match(/<title>([^<]*)<\/title>/) ?? [])[1] ?? "";
+    const celle = [...html.matchAll(/<td[^>]*>(\d+)<\/td>/g)].map((m) => Number(m[1]));
+    if (
+      titolo.toLowerCase().includes(`tabellina ${del}`) &&
+      celle.join(",") === Array.from({ length: 10 }, (_, i) => n * (i + 1)).join(",") &&
+      html.includes("data-trucchi") &&
+      html.includes('"FAQPage"') && html.includes(`Come si impara la tabellina ${del}?`) &&
+      html.includes(`/giochi/tabelline/gioca?tabellina=${n}`)
+    ) giuste.push(n);
+  }
+  ok("tabelline: nove pagine con titolo, tabella giusta, trucchi, FAQ e link al gioco", giuste.length === 9, giuste.join(","));
+  const r = await fetch(`${BASE}/tabelline`, { redirect: "manual" });
+  ok("tabelline: /tabelline porta alla pagina del gioco", [301, 308].includes(r.status) && (r.headers.get("location") ?? "").endsWith("/giochi/tabelline"));
+  const mappa = await testo("/sitemap.xml");
+  ok("tabelline: le nove pagine sono nella sitemap", [2, 3, 4, 5, 6, 7, 8, 9, 10].every((n) => mappa.includes(`/tabelline/tabellina-${n === 8 ? "dell-8" : `del-${n}`}`)));
+}
+
 // 2-quater. Directory: gli indirizzi cambiati di categoria (content/directory-spostamenti.json)
 // reindirizzano in modo permanente a una pagina viva della sitemap, e non
 // sono più in sitemap loro stessi.
@@ -252,6 +278,53 @@ ok(
     `${coppie.length} coppie; sconosciute: ${[...new Set(sconosciute)].join(", ")}; mancanti: ${mancanti.slice(0, 4).join(" | ")}`);
 }
 
+// 3-sexies. I disegni da colorare da stampare (4/12/2026, cantiere 9): la pagina ha
+// i sei PDF del gioco (veri PDF), il PDF con tutti, il riquadro verso quelli di Natale,
+// è nella sitemap e ci portano il gioco «Colora con Mizi» e la pagina di Natale.
+{
+  const html = await testo("/disegni-da-colorare");
+  const pdf = [...html.matchAll(/href="(\/stampabili\/[a-z-]+\.pdf)"/g)].map((m) => m[1]);
+  const veri = await Promise.all(pdf.map(async (u) => { const r = await fetch(`${BASE}${u}`); const b = Buffer.from(await r.arrayBuffer()); return r.ok && b.subarray(0, 5).toString() === "%PDF-"; }));
+  const anteprime = [...html.matchAll(/src="(\/stampabili\/[a-z-]+\.webp)"/g)].map((m) => m[1]);
+  const viste = await Promise.all(anteprime.map(async (u) => (await fetch(`${BASE}${u}`)).ok));
+  ok("disegni da colorare: titolo, sei PDF veri più quello con tutti, sei anteprime",
+    /<title>Disegni da colorare da stampare/.test(html) && pdf.length === 7 && pdf.includes("/stampabili/tutti.pdf") && veri.every(Boolean) && anteprime.length === 6 && viste.every(Boolean) && html.includes('"FAQPage"'),
+    `${pdf.length} PDF (${veri.filter((v) => !v).length} rotti), ${anteprime.length} anteprime`);
+  const mappa = await (await fetch(`${BASE}/sitemap.xml`)).text();
+  const gioco = await testo("/giochi/colora-con-mizi");
+  const natale = await testo("/natale/disegni-da-colorare");
+  ok("disegni da colorare: nella sitemap, col riquadro di Natale, e ci portano il gioco e la pagina di Natale",
+    mappa.includes("/disegni-da-colorare</loc>") && html.includes('href="/natale/disegni-da-colorare"') && gioco.includes('href="/disegni-da-colorare"') && natale.includes('href="/disegni-da-colorare"'));
+}
+
+// Le biblioteche non finiscono tra le sale feste (5/12/2026): non fanno feste, e la
+// categoria di riserva «sale feste» le prendeva tutte. I loro indirizzi vecchi rimandano ai nuovi.
+{
+  const mappa = await (await fetch(`${BASE}/sitemap.xml`)).text();
+  const locs = [...mappa.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+  const biblioSaleFeste = locs.filter((u) => u.includes("/sale-feste/") && u.includes("bibliotec"));
+  const vecchio = await fetch(`${BASE}/sale-feste/udine/biblioteca-joppi-sezione-ragazzi`, { redirect: "manual" });
+  const dove = vecchio.headers.get("location") ?? "";
+  ok("le biblioteche stanno tra associazioni e laboratori, non tra le sale feste",
+    biblioSaleFeste.length === 0 && locs.some((u) => u.endsWith("/associazioni-per-bambini/udine/biblioteca-joppi-sezione-ragazzi")) && [301, 308].includes(vecchio.status) && dove.endsWith("/associazioni-per-bambini/udine/biblioteca-joppi-sezione-ragazzi"),
+    `${biblioSaleFeste.length} biblioteche tra le sale feste; vecchio indirizzo: ${vecchio.status} ${dove}`);
+}
+
+// La guida sul tempo di schermo (rivista il 6/12/2026): i numeri della SIP confermati il
+// 27/1/2026 e dell'OMS 2019, il nome giusto del sito e il riquadro verso le guide pratiche
+// per impostare i limiti (Tempo di utilizzo, Family Link, Android, tablet che non si spegne).
+{
+  const html = await testo("/guide/tempo-davanti-allo-schermo");
+  const riquadro = html.split("data-strumenti-guida")[1]?.split("</section>")[0] ?? "";
+  const attesi = ["/guide/tempo-di-utilizzo-iphone-ipad", "/guide/google-family-link", "/guide/come-limitare-il-tempo-sul-tablet-android", "/guide/figlio-che-non-vuole-spegnere-il-tablet-cosa"];
+  const mancano = attesi.filter((h) => !riquadro.includes(`href="${h}"`));
+  ok("guida del tempo di schermo: porta alle guide per impostare i limiti", riquadro.length > 0 && mancano.length === 0, `mancano: ${mancano.join(", ")}`);
+  const corpo = html.split("<main")[1] ?? html;
+  // «Gioca con Mizi» resta solo come alternateName nei dati strutturati: nel testo si dice Giocamizi.
+  ok("guida del tempo di schermo: numeri della SIP con la data, smartphone a 13 anni, il nome Giocamizi",
+    corpo.includes("27 gennaio 2026") && /meno di un.ora al giorno tra i 2 e i 5 anni/.test(corpo) && corpo.includes("13 anni") && corpo.includes("Come lo applichiamo noi su Giocamizi"));
+}
+
 // 3-quinquies. Gli strumenti di una guida (dal 24/11/2026): la guida della festa
 // porta all'invito, al kit, ai posti per città e al biglietto di ringraziamento.
 {
@@ -261,6 +334,20 @@ ok(
   const mancano = attesi.filter((h) => !riquadro.includes(`href="${h.replace(/&/g, "&amp;")}"`));
   ok("guida della festa: il riquadro porta agli strumenti gratis", riquadro.length > 0 && mancano.length === 0, `mancano: ${mancano.join(", ")}`);
   ok("guida della festa: niente «bimbo» e il nome giusto del sito", !/\bbimb[oi]\b/i.test(html.split("<main")[1] ?? html) && !html.includes("Gioca con Mizi gli inviti"));
+}
+
+// La guida delle tabelline (rivista il 2/12/2026) porta alle pagine di ogni
+// tabellina e al gioco, e i suoi conti (100 → 64 → 36 → 21) sono veri.
+{
+  const html = await testo("/guide/tabelline-senza-lacrime");
+  const riquadro = html.split("data-strumenti-guida")[1]?.split("</section>")[0] ?? "";
+  const attesi = ["/tabelline/tabellina-del-7", "/tabelline/tabellina-dell-8", "/tabelline/tabellina-del-6", "/tabelline/tabellina-del-9", "/giochi/tabelline"];
+  const mancano = attesi.filter((h) => !riquadro.includes(`href="${h}"`));
+  const r = [...Array(8)].flatMap((_, i) => [...Array(8)].map((__, j) => [i + 2, j + 2]));
+  const diversi = r.filter(([a, b]) => a <= b);
+  const nuovi = diversi.filter(([a, b]) => ![a, b].includes(2) && ![a, b].includes(5));
+  ok("guida delle tabelline: porta alle pagine delle tabelline e al gioco", riquadro.length > 0 && mancano.length === 0, `mancano: ${mancano.join(", ")}`);
+  ok("guida delle tabelline: i conti 64, 36 e 21 sono giusti e scritti", r.length === 64 && diversi.length === 36 && nuovi.length === 21 && /ne restano 21/.test(html) && !/magic/i.test(html.split("<main")[1] ?? ""));
 }
 
 // 3-bis. I dati strutturati di ogni pagina (dal 04/11/2026, scripts/verifica/jsonld.mjs):

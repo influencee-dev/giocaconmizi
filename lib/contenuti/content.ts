@@ -69,12 +69,6 @@ function html(markdown: string): string {
   return marked.parse(markdown, { async: false });
 }
 
-export function tuttiGliHub(): Hub[] {
-  return leggiCartella("hubs")
-    .map((f) => hub(f.replace(/\.md$/, "")))
-    .filter((h): h is Hub => h !== null);
-}
-
 export function hub(slug: string): Hub | null {
   const file = leggiFile("hubs", `${slug}.md`);
   if (!file) return null;

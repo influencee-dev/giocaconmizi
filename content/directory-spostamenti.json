@@ -19,7 +19,7 @@
         },
         {
           "da": "/sale-feste/bari/playhouse",
-          "a": "/animatori-per-feste/bari/playhouse"
+          "a": "/feste/bari"
         },
         {
           "da": "/sale-feste/verona/trattoria-da-maick",
@@ -126,6 +126,168 @@
         {
           "da": "/laser-game/fiumicino/parco-avventura-fregene",
           "a": "/parchi-avventura/fiumicino/parco-avventura-fregene"
+        }
+      ]
+    },
+    {
+      "data": "2026-11-29",
+      "motivo": "14 schede tolte perché l'attività non ha nessuna traccia online o risulta chiusa (decisione di Giorgia del 29/11/2026, testi in content/directory-tolte.json); gli elenchi rimasti con un solo locale portano alla pagina feste della città",
+      "indirizzi": [
+        {
+          "da": "/parchi-all-aperto/roma/il-pozzo-ai-massimi",
+          "a": "/feste/roma"
+        },
+        {
+          "da": "/ludoteche/roma/mondo-caramella",
+          "a": "/ludoteche/roma"
+        },
+        {
+          "da": "/ludoteche/napoli/universita-del-divertimento",
+          "a": "/ludoteche/napoli"
+        },
+        {
+          "da": "/sale-feste/napoli/spac-eventi",
+          "a": "/feste/napoli"
+        },
+        {
+          "da": "/ludoteche/napoli/butterfly-party",
+          "a": "/ludoteche/napoli"
+        },
+        {
+          "da": "/ludoteche/genova/giocomondo",
+          "a": "/feste/genova"
+        },
+        {
+          "da": "/animatori-per-feste/bari/playhouse",
+          "a": "/feste/bari"
+        },
+        {
+          "da": "/sale-feste/bari/fuori-di-festa",
+          "a": "/sale-feste/bari"
+        },
+        {
+          "da": "/ludoteche/venezia/bimbiland",
+          "a": "/feste/venezia"
+        },
+        {
+          "da": "/parchi-giochi-al-coperto/padova/danilandia",
+          "a": "/feste/padova"
+        },
+        {
+          "da": "/ludoteche/trieste/ludoteca-piccole-canaglie",
+          "a": "/feste/trieste"
+        },
+        {
+          "da": "/sale-feste/trieste/sala-magicoloso",
+          "a": "/sale-feste/trieste"
+        },
+        {
+          "da": "/ludoteche/brescia/ludoteca-gatto-matto",
+          "a": "/feste/brescia"
+        },
+        {
+          "da": "/ludoteche/taranto/il-paese-dei-balocchi",
+          "a": "/feste/taranto"
+        },
+        {
+          "da": "/ludoteche/brescia",
+          "a": "/feste/brescia"
+        },
+        {
+          "da": "/ludoteche/genova",
+          "a": "/feste/genova"
+        },
+        {
+          "da": "/ludoteche/taranto",
+          "a": "/feste/taranto"
+        },
+        {
+          "da": "/ludoteche/venezia",
+          "a": "/feste/venezia"
+        },
+        {
+          "da": "/parchi-giochi-al-coperto/padova",
+          "a": "/feste/padova"
+        },
+        {
+          "da": "/sale-feste/napoli",
+          "a": "/feste/napoli"
+        }
+      ]
+    },
+    {
+      "data": "2026-12-05",
+      "motivo": "le biblioteche non sono sale feste: vanno tra associazioni e laboratori (regola della categoria)",
+      "indirizzi": [
+        {
+          "da": "/sale-feste/foggia/biblioteca-dei-ragazzi-la-magna-capitana",
+          "a": "/associazioni-per-bambini/foggia/biblioteca-dei-ragazzi-la-magna-capitana"
+        },
+        {
+          "da": "/sale-feste/novara/biblioteca-civica-carlo-negroni-sezione-0-18",
+          "a": "/associazioni-per-bambini/novara/biblioteca-civica-carlo-negroni-sezione-0-18"
+        },
+        {
+          "da": "/sale-feste/arezzo/biblioteca-citta-di-arezzo-ragazzi",
+          "a": "/associazioni-per-bambini/arezzo/biblioteca-citta-di-arezzo-ragazzi"
+        },
+        {
+          "da": "/sale-feste/udine/biblioteca-joppi-sezione-ragazzi",
+          "a": "/associazioni-per-bambini/udine/biblioteca-joppi-sezione-ragazzi"
+        },
+        {
+          "da": "/sale-feste/treviso/brat-biblioteca-dei-ragazzi-dematte",
+          "a": "/associazioni-per-bambini/treviso/brat-biblioteca-dei-ragazzi-dematte"
+        },
+        {
+          "da": "/sale-feste/varese/biblioteca-dei-ragazzi-gianni-rodari",
+          "a": "/associazioni-per-bambini/varese/biblioteca-dei-ragazzi-gianni-rodari"
+        },
+        {
+          "da": "/sale-feste/trapani/biblioteca-fardelliana",
+          "a": "/associazioni-per-bambini/trapani/biblioteca-fardelliana"
+        },
+        {
+          "da": "/sale-feste/busto-arsizio/biblioteca-comunale-g-b-roggia",
+          "a": "/associazioni-per-bambini/busto-arsizio/biblioteca-comunale-g-b-roggia"
+        },
+        {
+          "da": "/sale-feste/imola/casa-piani-biblioteca-ragazzi",
+          "a": "/associazioni-per-bambini/imola/casa-piani-biblioteca-ragazzi"
+        },
+        {
+          "da": "/sale-feste/vigevano/biblioteca-dei-ragazzi-gianni-cordone",
+          "a": "/associazioni-per-bambini/vigevano/biblioteca-dei-ragazzi-gianni-cordone"
+        },
+        {
+          "da": "/sale-feste/la-spezia/biblioteca-civica-beghi",
+          "a": "/associazioni-per-bambini/la-spezia/biblioteca-civica-beghi"
+        },
+        {
+          "da": "/sale-feste/asti/biblioteca-astense-giorgio-faletti",
+          "a": "/associazioni-per-bambini/asti/biblioteca-astense-giorgio-faletti"
+        }
+      ]
+    },
+    {
+      "data": "2026-12-05",
+      "motivo": "tre schede senza traccia online tolte su richiesta di Giorgia (content/directory-tolte.json): le schede e gli elenchi rimasti senza abbastanza posti vanno alla pagina della città",
+      "indirizzi": [
+        {
+          "da": "/parchi-giochi-al-coperto/padova/castello-di-cavilot",
+          "a": "/feste/padova"
+        },
+        {
+          "da": "/sale-feste/parma/la-bacchetta-magica",
+          "a": "/feste/parma"
+        },
+        {
+          "da": "/ludoteche/busto-arsizio/la-tana-di-nini",
+          "a": "/feste/busto-arsizio"
+        },
+        {
+          "da": "/ludoteche/busto-arsizio",
+          "a": "/feste/busto-arsizio"
         }
       ]
     }

@@ -1,0 +1,45 @@
+# Il crawler di Giocamizi (scripts/crawler/crawler.ts): legge i siti ufficiali delle schede e le
+# pagine degli eventi e scrive i segnali nel ramo «dati-crawler» (solo dati pubblici, niente email
+# né telefoni). Gira il lunedì notte, quando si cambia l'elenco degli eventi da controllare, o a mano.
+name: Crawler
+
+on:
+  schedule:
+    - cron: "17 2 * * 1"
+  push:
+    branches: [main]
+    paths:
+      - "content/crawler/**"
+      - "scripts/crawler/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: crawler
+  cancel-in-progress: false
+
+jobs:
+  crawler:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - name: Giro del crawler
+        run: npx tsx scripts/crawler/crawler.ts --uscita /tmp/dati-crawler
+      - name: Risultati nel ramo dati-crawler
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd /tmp/dati-crawler
+          git init -q
+          git checkout -q -b dati-crawler
+          git add .
+          git -c user.name="giocamizi-crawler" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Crawler $(date -u +%F)"
+          git push -q -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" dati-crawler

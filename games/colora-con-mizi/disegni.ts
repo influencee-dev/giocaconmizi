@@ -20,6 +20,10 @@ export interface Disegno {
   id: string;
   nome: string;
   istruzione: string;
+  /** Un disegno vero (6/12/2026): il percorso del PNG/WebP a linee nere. Con
+   *  l'immagine le parti non servono: il secchiello riempie le zone chiuse dalle
+   *  linee (riempi-logica.ts). */
+  immagine?: string;
   parti: Parte[];
   dettagli?: { forma: Forma; pieno?: boolean }[];
 }

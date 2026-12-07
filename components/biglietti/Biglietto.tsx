@@ -1,4 +1,5 @@
 import qrcode from "qrcode-generator";
+import { TEMI_STAGIONALI } from "@/cards/registry";
 import { Disegno } from "@/games/_engine/arte";
 import { linkConferma, numeroWhatsApp } from "@/lib/biglietti/biglietti";
 import { CSS_DA_COLORARE, Sfondo, inchiostro, type Variante } from "./Sfondo";
@@ -97,9 +98,10 @@ const TITOLI: Record<DatiBiglietto["tipo"], string> = {
   ringraziamento: "GRAZIE",
 };
 
-/** Gli auguri con lo sfondo di Natale sono auguri di Natale, non di compleanno. */
+/** Gli auguri con uno sfondo di stagione (Natale, Capodanno) non sono di compleanno. */
 export function titoloBiglietto(dati: Pick<DatiBiglietto, "tipo" | "tema">): string {
-  return dati.tipo === "auguri" && dati.tema === "natale" ? "BUON NATALE" : TITOLI[dati.tipo];
+  const stagione = dati.tipo === "auguri" ? TEMI_STAGIONALI[dati.tema ?? ""] : undefined;
+  return stagione?.titoloAuguri ?? TITOLI[dati.tipo];
 }
 
 export function Biglietto({

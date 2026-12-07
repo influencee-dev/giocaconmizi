@@ -50,18 +50,130 @@
       "volume": 18100,
       "difficolta": 19,
       "sezione": "matematica",
-      "pagina": null,
-      "stato": "manca",
-      "cosa_fare": "Una pagina per tabellina (dal 2 al 10): gioco già filtrato più tabella e trucchi."
+      "pagina": "/tabelline/tabellina-del-7",
+      "stato": "fatto",
+      "cosa_fare": "Una pagina per tabellina (dal 2 al 10): gioco già filtrato più tabella e trucchi.",
+      "fatto": {
+        "data": "2026-11-30",
+        "come": "Pagina sua (/tabelline/…): tabella, trucchi di quel numero, quante ne restano e il gioco che parte già su quella tabellina (?tabellina=N). Cantiere 4."
+      }
     },
     {
       "ricerca": "tabelline del 3",
       "volume": 9900,
       "difficolta": 30,
       "sezione": "matematica",
-      "pagina": null,
-      "stato": "manca",
-      "cosa_fare": "Come sopra: «La tabellina del 3»."
+      "pagina": "/tabelline/tabellina-del-3",
+      "stato": "fatto",
+      "cosa_fare": "Come sopra: «La tabellina del 3».",
+      "fatto": {
+        "data": "2026-11-30",
+        "come": "Pagina sua (/tabelline/…): tabella, trucchi di quel numero, quante ne restano e il gioco che parte già su quella tabellina (?tabellina=N). Cantiere 4."
+      }
+    },
+    {
+      "ricerca": "tabellina del 7",
+      "volume": 18100,
+      "difficolta": 28,
+      "sezione": "matematica",
+      "pagina": "/tabelline/tabellina-del-7",
+      "stato": "fatto",
+      "misurata": "2026-11-30",
+      "fatto": {
+        "data": "2026-11-30",
+        "come": "Pagina sua (/tabelline/…): tabella, trucchi di quel numero, quante ne restano e il gioco che parte già su quella tabellina (?tabellina=N). Cantiere 4."
+      }
+    },
+    {
+      "ricerca": "tabellina del 6",
+      "volume": 12100,
+      "difficolta": 30,
+      "sezione": "matematica",
+      "pagina": "/tabelline/tabellina-del-6",
+      "stato": "fatto",
+      "misurata": "2026-11-30",
+      "fatto": {
+        "data": "2026-11-30",
+        "come": "Pagina sua (/tabelline/…): tabella, trucchi di quel numero, quante ne restano e il gioco che parte già su quella tabellina (?tabellina=N). Cantiere 4."
+      }
+    },
+    {
+      "ricerca": "tabellina del 9",
+      "volume": 12100,
+      "difficolta": 18,
+      "sezione": "matematica",
+      "pagina": "/tabelline/tabellina-del-9",
+      "stato": "fatto",
+      "misurata": "2026-11-30",
+      "fatto": {
+        "data": "2026-11-30",
+        "come": "Pagina sua (/tabelline/…): tabella, trucchi di quel numero, quante ne restano e il gioco che parte già su quella tabellina (?tabellina=N). Cantiere 4."
+      }
+    },
+    {
+      "ricerca": "tabellina dell'8",
+      "volume": 12100,
+      "difficolta": 23,
+      "sezione": "matematica",
+      "pagina": "/tabelline/tabellina-dell-8",
+      "stato": "fatto",
+      "misurata": "2026-11-30",
+      "fatto": {
+        "data": "2026-11-30",
+        "come": "Pagina sua (/tabelline/…): tabella, trucchi di quel numero, quante ne restano e il gioco che parte già su quella tabellina (?tabellina=N). Cantiere 4."
+      }
+    },
+    {
+      "ricerca": "tabellina del 4",
+      "volume": 9900,
+      "difficolta": 34,
+      "sezione": "matematica",
+      "pagina": "/tabelline/tabellina-del-4",
+      "stato": "fatto",
+      "misurata": "2026-11-30",
+      "fatto": {
+        "data": "2026-11-30",
+        "come": "Pagina sua (/tabelline/…): tabella, trucchi di quel numero, quante ne restano e il gioco che parte già su quella tabellina (?tabellina=N). Cantiere 4."
+      }
+    },
+    {
+      "ricerca": "tabellina del 2",
+      "volume": 6600,
+      "difficolta": 21,
+      "sezione": "matematica",
+      "pagina": "/tabelline/tabellina-del-2",
+      "stato": "fatto",
+      "misurata": "2026-11-30",
+      "fatto": {
+        "data": "2026-11-30",
+        "come": "Pagina sua (/tabelline/…): tabella, trucchi di quel numero, quante ne restano e il gioco che parte già su quella tabellina (?tabellina=N). Cantiere 4."
+      }
+    },
+    {
+      "ricerca": "tabellina del 5",
+      "volume": 2900,
+      "difficolta": 23,
+      "sezione": "matematica",
+      "pagina": "/tabelline/tabellina-del-5",
+      "stato": "fatto",
+      "misurata": "2026-11-30",
+      "fatto": {
+        "data": "2026-11-30",
+        "come": "Pagina sua (/tabelline/…): tabella, trucchi di quel numero, quante ne restano e il gioco che parte già su quella tabellina (?tabellina=N). Cantiere 4."
+      }
+    },
+    {
+      "ricerca": "tabellina del 10",
+      "volume": 880,
+      "difficolta": 24,
+      "sezione": "matematica",
+      "pagina": "/tabelline/tabellina-del-10",
+      "stato": "fatto",
+      "misurata": "2026-11-30",
+      "fatto": {
+        "data": "2026-11-30",
+        "come": "Pagina sua (/tabelline/…): tabella, trucchi di quel numero, quante ne restano e il gioco che parte già su quella tabellina (?tabellina=N). Cantiere 4."
+      }
     },
     {
       "ricerca": "frazioni",
@@ -420,9 +532,26 @@
       "volume": 40500,
       "difficolta": 15,
       "sezione": "giochi",
-      "pagina": null,
-      "stato": "manca",
-      "cosa_fare": "Mancano disegni stampabili: i disegni del gioco si possono offrire anche in PDF."
+      "pagina": "/disegni-da-colorare",
+      "stato": "fatto",
+      "cosa_fare": "Mancano disegni stampabili: i disegni del gioco si possono offrire anche in PDF.",
+      "fatto": {
+        "data": "2026-12-04",
+        "come": "pagina /disegni-da-colorare con i sei disegni di Colora con Mizi in PDF A4 (scripts/disegni-da-colorare.ts) e i dieci di Natale"
+      }
+    },
+    {
+      "ricerca": "biglietti di natale da colorare",
+      "volume": 590,
+      "difficolta": 15,
+      "sezione": "natale",
+      "pagina": "/natale/biglietti-di-natale-da-colorare",
+      "stato": "fatto",
+      "cosa_fare": "Picco a dicembre: 5.400 ricerche (Ubersuggest, 5/12/2026). Quattro biglietti già pronti da colorare in PDF.",
+      "fatto": {
+        "data": "2026-12-05",
+        "come": "pagina /natale/biglietti-di-natale-da-colorare con quattro biglietti veri del creatore a contorni e il PDF A4 (scripts/biglietti-natale-da-colorare.mjs)"
+      }
     },
     {
       "ricerca": "disegni da colorare di natale",
@@ -831,6 +960,20 @@
       "pagina": "/natale/letterina-babbo-natale",
       "stato": "c-e",
       "cosa_fare": "Già coperta."
+    },
+    {
+      "ricerca": "auguri di buon anno",
+      "volume": 18100,
+      "difficolta": 24,
+      "sezione": "natale",
+      "pagina": "/natale/auguri-di-buon-anno",
+      "stato": "fatto",
+      "misurata": "2026-12-01",
+      "nota": "Picco: 165.000 ricerche a dicembre, 60.500 a gennaio.",
+      "fatto": {
+        "data": "2026-12-01",
+        "come": "Pagina sua con frasi brevi per chi le riceve, FAQ e lo sfondo «Capodanno» nel creatore di biglietti."
+      }
     },
     {
       "ricerca": "bonus nido 2026",

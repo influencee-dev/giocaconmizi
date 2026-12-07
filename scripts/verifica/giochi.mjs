@@ -154,25 +154,59 @@ for (let r = 0; r < 6; r++) {
 }
 ok("robot: sei coreografie, gemelli compresi", coreografie === 6, `${coreografie}/6`);
 
-// Unisci i puntini: tutte e 5 le figure, toccando i punti in ordine.
-// Due punti troppo vicini si rubano il tocco a vicenda (bersaglio r=9):
-// se succede, la sequenza si blocca e la partita non arriva alla festa.
-await page.goto(`${BASE}/giochi/unisci-i-puntini/gioca`, { waitUntil: "networkidle" });
-await page.waitForTimeout(800);
-for (let f = 0; f < 5; f++) {
-  const gruppi = page.locator("svg[viewBox='-6 -6 112 112'] g");
-  const quanti = await gruppi.count();
-  for (let i = 0; i < quanti; i++) {
-    await gruppi.nth(i).tap().catch(() => {});
-    await page.waitForTimeout(100);
-  }
-  // 2200ms è l'attesa del motore prima della figura successiva.
-  await page.waitForTimeout(2700);
+// Unisci i puntini (rivisto il 7/12/2026): il tocco va al puntino più vicino,
+// dai 6 anni il prossimo si accende solo dopo due errori, 4 figure a 5 anni e
+// 5 dopo. Si tocca sulle coordinate vere, come un dito.
+async function centroPuntino(n) {
+  return page.evaluate((n) => {
+    const c = document.querySelector(`[data-puntino="${n}"] circle`);
+    if (!c) return null;
+    const r = c.getBoundingClientRect();
+    return { x: r.left + r.width / 2, y: r.top + r.height / 2 };
+  }, n);
 }
-ok(
-  "puntini: cinque figure completate fino alla festa",
-  await page.locator("[data-festa]").isVisible().catch(() => false),
-);
+const statoPuntini = () =>
+  page.evaluate(() => {
+    const el = document.querySelector("[data-figura]");
+    return el ? { fatti: +el.dataset.fatti, punti: +el.dataset.punti, figure: +el.dataset.figure, aiuto: el.dataset.aiutoAttivo } : null;
+  });
+await page.goto(`${BASE}/giochi/unisci-i-puntini/gioca?eta=7`, { waitUntil: "networkidle" });
+await page.waitForTimeout(800);
+{
+  const prima = await statoPuntini();
+  ok("puntini: a 7 anni cinque figure e il prossimo puntino spento all'inizio", prima?.figure === 5 && prima?.aiuto === "0", JSON.stringify(prima));
+  // Due tocchi sbagliati (sul 3 invece che sull'1): il prossimo si accende.
+  for (let k = 0; k < 2; k++) {
+    const p3 = await centroPuntino(3);
+    await page.touchscreen.tap(p3.x, p3.y);
+    await page.waitForTimeout(150);
+  }
+  const dopo = await statoPuntini();
+  ok("puntini: dopo due errori il prossimo puntino si accende", dopo?.aiuto === "1" && dopo?.fatti === 0, JSON.stringify(dopo));
+  // Un tocco fuori centro, spostato di un terzo verso il puntino 2: conta l'1.
+  const a = await centroPuntino(1);
+  const b2 = await centroPuntino(2);
+  await page.touchscreen.tap(a.x + (b2.x - a.x) / 3, a.y + (b2.y - a.y) / 3);
+  await page.waitForTimeout(150);
+  ok("puntini: un tocco impreciso va al puntino più vicino", (await statoPuntini())?.fatti === 1);
+  // Si finisce la partita toccando ogni volta il prossimo puntino.
+  for (let giri = 0; giri < 80; giri++) {
+    if (await page.locator("[data-festa]").isVisible().catch(() => false)) break;
+    const s = await statoPuntini();
+    if (s && s.fatti < s.punti) {
+      const p = await centroPuntino(s.fatti + 1);
+      if (p) await page.touchscreen.tap(p.x, p.y);
+      await page.waitForTimeout(120);
+    } else await page.waitForTimeout(400);
+  }
+  ok("puntini: cinque figure completate fino alla festa", await page.locator("[data-festa]").isVisible().catch(() => false));
+}
+await page.goto(`${BASE}/giochi/unisci-i-puntini/gioca?eta=5`, { waitUntil: "networkidle" });
+await page.waitForTimeout(800);
+{
+  const s = await statoPuntini();
+  ok("puntini: a 5 anni quattro figure e il prossimo puntino sempre acceso", s?.figure === 4 && s?.aiuto === "1", JSON.stringify(s));
+}
 
 // Cosa manca?: partita completa. Il mancante non è scritto da nessuna parte:
 // si deduce confrontando il vassoio prima e dopo "Ho guardato!", che è
@@ -257,7 +291,7 @@ for (let r = 0; r < 8; r++) {
   await banco.waitFor({ timeout: 5000 }).catch(() => null);
   if (!(await banco.count())) break;
   const [n, d] = (await banco.getAttribute("data-frazione")).split("/").map(Number);
-  const tipo = await banco.getAttribute("data-round");
+  const tipo = await banco.getAttribute("data-tipo");
   if (tipo === "leggi") {
     if (!aiutoLeggi) {
       const bottoni = banco.locator("button");
@@ -291,6 +325,150 @@ ok("pizza delle frazioni: risposta sbagliata → aiuto, il round resta", aiutoLe
 ok("pizza delle frazioni: una fetta di troppo → «Sono troppe» → togli", aiutoFai);
 ok("pizza delle frazioni: otto pizze fino alla festa",
   pizzeFatte === 8 && (await page.locator("[data-festa]").isVisible().catch(() => false)), `${pizzeFatte}/8`);
+
+// La pizza sul nucleo (29/11/2026): lo smemorato sbaglia due volte per round,
+// poi segue l'aiuto (in "leggi" dondola la giusta, in "fai" si accendono le
+// fette da toccare); ogni risposta giusta arriva con due tocchi nello stesso
+// istante, e il round deve avanzare di uno solo.
+await page.goto(`${BASE}/giochi/pizza-delle-frazioni/gioca`, { waitUntil: "networkidle" });
+await page.waitForTimeout(800);
+let aiutiPizza = 0;
+let saltiPizza = 0;
+let roundPizza = 0;
+for (let r = 1; r <= 8; r++) {
+  const banco = page.locator("[data-pizza]");
+  const pronto = await page.waitForFunction((k) => { const c = document.querySelector("[data-pizza]"); return c?.getAttribute("data-round") === String(k) && c?.getAttribute("data-partita") === "gioca"; }, r, { timeout: 8000 }).then(() => true, () => false);
+  if (!pronto) { saltiPizza++; break; }
+  const [n, d] = (await banco.getAttribute("data-frazione")).split("/").map(Number);
+  const tipo = await banco.getAttribute("data-tipo");
+  for (let e = 0; e < 2; e++) {
+    if (tipo === "leggi") {
+      const bottoni = banco.locator("button");
+      for (let i = 0; i < (await bottoni.count()); i++) {
+        if ((await bottoni.nth(i).getAttribute("aria-label")) !== aVoce(n, d)) { await bottoni.nth(i).tap(); break; }
+      }
+    } else {
+      await page.getByRole("button", { name: "Fatto" }).tap();
+    }
+    await page.waitForTimeout(250);
+  }
+  if (tipo === "leggi") {
+    const giusta = page.locator("[data-aiuto-opzione='si']");
+    if ((await giusta.count()) === 1 && (await giusta.getAttribute("aria-label")) === aVoce(n, d)) aiutiPizza++;
+    await giusta.evaluate((el) => { el.click(); el.click(); }).catch(() => {});
+  } else {
+    if ((await page.locator("[data-aiuto-fetta='si']").count()) === n) aiutiPizza++;
+    for (let k = 0; k < 10; k++) {
+      const accesa = page.locator("[data-aiuto-fetta='si']").first();
+      if (!(await accesa.count())) break;
+      await accesa.dispatchEvent("click");
+      await page.waitForTimeout(80);
+    }
+    await page.getByRole("button", { name: "Fatto" }).evaluate((el) => { el.click(); el.click(); });
+  }
+  await page.waitForTimeout(500);
+  const dopo = Number((await banco.getAttribute("data-round").catch(() => null)) ?? 0);
+  if (r < 8 && dopo > r + 1) saltiPizza++;
+  roundPizza++;
+}
+await page.waitForTimeout(1600);
+ok("pizza delle frazioni: dopo due errori l'aiuto indica la giusta (dondola, o fette accese)", aiutiPizza === 8, `${aiutiPizza}/8`);
+ok("pizza delle frazioni: lo smemorato arriva alla festa, due tocchi insieme non saltano round",
+  roundPizza === 8 && saltiPizza === 0 && (await page.locator("[data-festa]").isVisible().catch(() => false)), `${roundPizza}/8, salti ${saltiPizza}`);
+
+// I punti di Mizi (29/11/2026, richiesta di Giorgia): nei giochi a punti il
+// contatore sale di 10 a ogni livello, la festa dice i punti guadagnati
+// (10 per livello + 20 per stella) e il totale si somma partita dopo partita,
+// sul telefono. Senza profilo stanno nel salvadanaio «ospite», che passa al
+// bambino quando si crea il profilo. Niente punti nella demo e negli altri giochi.
+{
+  const ctxP = await b.newContext({ viewport: { width: 390, height: 664 }, isMobile: true, hasTouch: true });
+  await ctxP.addInitScript(() => { try { localStorage.setItem("mizi.form-proposto-2", "1"); } catch {} });
+  const pp = await ctxP.newPage();
+  const partitaSalto = async () => {
+    await pp.goto(`${BASE}/giochi/salto-di-mizi/gioca`, { waitUntil: "networkidle" });
+    await pp.waitForTimeout(600);
+    const viste = [];
+    for (let r = 1; r <= 6; r++) {
+      await pp.waitForFunction((k) => { const c = document.querySelector("[data-partita]"); return c?.getAttribute("data-round") === String(k) && c?.getAttribute("data-partita") === "gioca"; }, r, { timeout: 8000 }).catch(() => {});
+      viste.push(Number(await pp.locator("[data-punti-live]").getAttribute("data-punti-live").catch(() => -1)));
+      const opzioni = pp.locator("[data-opzione]");
+      for (let i = 0; i < (await opzioni.count()); i++) {
+        await opzioni.nth(i).tap();
+        await pp.waitForTimeout(350);
+        if ((await pp.locator("[data-partita]").getAttribute("data-partita").catch(() => "finito")) !== "gioca") break;
+      }
+    }
+    await pp.locator("[data-festa]").waitFor({ timeout: 8000 }).catch(() => {});
+    const esito = pp.locator("[data-esito-punti]");
+    return {
+      viste,
+      guadagnati: Number(await esito.getAttribute("data-esito-punti").catch(() => -1)),
+      totale: Number(await esito.getAttribute("data-punti-totale").catch(() => -1)),
+      stelle: Number(await pp.locator("[data-stelle]").getAttribute("data-stelle").catch(() => 0)),
+    };
+  };
+  const p1 = await partitaSalto();
+  ok("punti: il contatore sale di 10 a ogni livello", p1.viste.join(",") === "0,10,20,30,40,50", p1.viste.join(","));
+  ok("punti: alla festa 10 per livello e 20 per stella", p1.guadagnati === 60 + 20 * p1.stelle && p1.totale === p1.guadagnati, JSON.stringify(p1));
+  const p2 = await partitaSalto();
+  ok("punti: la seconda partita si somma alla prima", p2.viste[0] === p1.totale && p2.totale === p1.totale + p2.guadagnati, `${p1.totale} + ${p2.guadagnati} = ${p2.totale}`);
+  await pp.evaluate(() => localStorage.setItem("giocamizi-profilo", JSON.stringify({ mamma: "Prova", bimbi: [{ nome: "Lia", eta: 8 }], attivo: 0, email: "", posta: false, creato: "2026-11-29" })));
+  await pp.goto(`${BASE}/giochi/missione-ghiaccio/gioca`, { waitUntil: "networkidle" });
+  await pp.waitForTimeout(800);
+  const salvadanaio = await pp.evaluate(() => JSON.parse(localStorage.getItem("giocamizi-punti") || "{}"));
+  ok("punti: col profilo nuovo i punti dell'ospite passano al bambino",
+    Number(await pp.locator("[data-punti-live]").getAttribute("data-punti-live").catch(() => -1)) === p2.totale && salvadanaio.bimbi?.["bimbo:lia"]?.totale === p2.totale && !salvadanaio.bimbi?.ospite);
+  await pp.goto(`${BASE}/profilo`, { waitUntil: "networkidle" });
+  pp.once("dialog", (d) => d.accept());
+  await pp.locator("[data-cancella]").tap().catch(() => {});
+  await pp.waitForTimeout(400);
+  const dopoCancella = await pp.evaluate(() => localStorage.getItem("giocamizi-punti") || "");
+  ok("punti: «Cancella i miei dati» toglie i nomi ma non i punti", !dopoCancella.includes("lia") && JSON.parse(dopoCancella).bimbi?.ospite?.totale === p2.totale);
+  await pp.goto(`${BASE}/giochi/pizza-delle-frazioni/gioca`, { waitUntil: "networkidle" });
+  const inPizza = await pp.locator("[data-punti-live]").count();
+  await pp.goto(`${BASE}/giochi/vesti-mizi/gioca?demo=1`, { waitUntil: "networkidle" });
+  ok("punti: niente punti negli altri giochi e nella demo", inPizza === 0 && (await pp.locator("[data-punti-live]").count()) === 0);
+  // I buoni amore: ogni 1000 punti un buono da usare con mamma o papà. A 950
+  // punti una partita fa superare i 1000: la festa mostra il buono n. 1, l'album
+  // lo tiene «da usare» finché il genitore non lo segna come usato.
+  await pp.evaluate(() => localStorage.setItem("giocamizi-punti", JSON.stringify({ versione: 1, bimbi: { ospite: { totale: 950, partite: 9, giochi: {}, buoni: [] } } })));
+  const p3 = await partitaSalto();
+  const buonoVinto = await pp.locator("[data-buono-vinto] [data-buono]").getAttribute("data-buono").catch(() => null);
+  const versoIlProssimo = Number(await pp.locator("[data-esito-punti] [data-verso-buono]").getAttribute("data-verso-buono").catch(() => -1));
+  ok("buoni: superati i 1000 punti la festa dà il buono amore n. 1", buonoVinto === "1" && versoIlProssimo === 1000 - (p3.totale % 1000), `${p3.totale} punti, buono ${buonoVinto}, mancano ${versoIlProssimo}`);
+  await pp.goto(`${BASE}/giochi/album`, { waitUntil: "networkidle" });
+  const daUsare = await pp.locator("[data-buoni-amore] [data-usa-buono]").count();
+  await pp.locator("[data-usa-buono='1']").tap().catch(() => {});
+  await pp.waitForTimeout(300);
+  const usato = await pp.locator("[data-buoni-amore] [data-buono='1'][data-buono-usato='si']").count();
+  const salvato = await pp.evaluate(() => JSON.parse(localStorage.getItem("giocamizi-punti") || "{}").bimbi?.ospite?.buoni?.[0]?.usato);
+  ok("buoni: nell'album il genitore lo segna come usato", daUsare === 1 && usato === 1 && /^\d{4}-\d{2}-\d{2}$/.test(salvato ?? ""), `da usare ${daUsare}, usato ${usato}, ${salvato}`);
+  const p4 = await partitaSalto();
+  ok("buoni: la partita dopo non ridà lo stesso buono", (await pp.locator("[data-buono-vinto]").count()) === 0 && p4.totale < 2000);
+
+  // La home: dopo il riquadro viola del gioco di oggi, tutti i giochi che scorrono da soli.
+  await pp.goto(`${BASE}/`, { waitUntil: "networkidle" });
+  const caro = pp.locator("[data-home-app] [data-giochi-per-tutti]");
+  const dopoIlViola = await pp.evaluate(() => {
+    const oggi = document.querySelector("[data-home-app] [data-gioca-oggi]");
+    const c = document.querySelector("[data-home-app] [data-giochi-per-tutti]");
+    return Boolean(oggi && c && oggi.compareDocumentPosition(c) & Node.DOCUMENT_POSITION_FOLLOWING);
+  });
+  const nelCarosello = await caro.locator("[data-gioco-carosello]").evaluateAll((els) => els.map((e) => ({ slug: e.getAttribute("data-gioco-carosello"), punti: e.getAttribute("data-a-punti") })));
+  ok("home: «Giochi per tutti» dopo il gioco di oggi, con tutti i giochi e quelli a punti davanti",
+    dopoIlViola && nelCarosello.length >= 50 && nelCarosello.slice(0, 3).every((g) => g.punti === "si"), `${nelCarosello.length} giochi`);
+  const x0 = await caro.locator("ul").evaluate((u) => u.scrollLeft);
+  await pp.waitForTimeout(7000);
+  ok("home: il carosello scorre da solo", (await caro.locator("ul").evaluate((u) => u.scrollLeft)) > x0);
+  await ctxP.close();
+}
+
+// Tabelline (30/11/2026, cantiere SEO 4): dalla pagina /tabelline/tabellina-del-7 il
+// gioco parte già sulla tabellina del 7, senza la schermata di scelta.
+await page.goto(`${BASE}/giochi/tabelline/gioca?tabellina=7`, { waitUntil: "networkidle" });
+const primaDel7 = await page.locator("[data-domanda]").first().getAttribute("data-domanda", { timeout: 8000 }).catch(() => null);
+ok("tabelline: ?tabellina=7 fa partire il gioco già sulla tabellina del 7", Boolean(primaDel7?.startsWith("7x")) && (await page.locator("[data-scelta-tabellina]").count()) === 0, primaDel7 ?? "");
 
 // Il catalogo dei giochi: il filtro per competenza restringe la griglia
 await page.goto(`${BASE}/giochi`, { waitUntil: "networkidle" });
@@ -385,21 +563,34 @@ ok("og:image di una città", await ogServita("/feste/milano"));
   ok("vesti Mizi: fino alla festa, senza errori", (await page.locator("[data-festa]").isVisible().catch(() => false)) && erroriJs === prima);
 }
 
-// Colora il Natale (25/11/2026): stesso gioco, quattro disegni di Natale. Il
-// primo è l'albero: il secchiello riempie il piano di sotto, «Fatto» porta al
-// pupazzo di neve.
+// Colora il Natale: dal 6/12/2026 i disegni veri fatti con ChatGPT. Il primo è
+// l'albero: il secchiello riempie la zona toccata (il pixel diventa verde),
+// «Annulla» la toglie, «Fatto» porta al pupazzo di neve.
 {
   const prima = erroriJs;
   await page.goto(`${BASE}/giochi/colora-il-natale/gioca`, { waitUntil: "networkidle" });
-  await page.waitForTimeout(800);
+  await page.locator('[data-disegno="albero-di-natale"][data-pronto="si"]').waitFor({ timeout: 8000 }).catch(() => null);
   await page.locator('[data-colore="verde"]').tap();
-  await page.locator('[data-parte="piano-basso"]').dispatchEvent("click");
-  const verde = await page.locator('[data-parte="piano-basso"]').getAttribute("fill");
+  const foglio = page.locator("[data-disegno]");
+  const box = await foglio.boundingBox();
+  // Prova qualche punto nella chioma finché uno cade in una zona (non su una linea).
+  let punto = null;
+  for (const [fx, fy] of [[0.5, 0.3], [0.42, 0.45], [0.6, 0.45], [0.35, 0.55], [0.65, 0.55], [0.5, 0.6]]) {
+    const n = Number(await foglio.getAttribute("data-riempiti"));
+    await page.mouse.click(box.x + box.width * fx, box.y + box.height * fy);
+    await page.waitForTimeout(150);
+    if (Number(await foglio.getAttribute("data-riempiti")) > n) { punto = [fx, fy]; break; }
+  }
+  const colorePunto = () => foglio.evaluate((c, [fx, fy]) => Array.from(c.getContext("2d").getImageData(Math.floor(c.width * fx), Math.floor(c.height * fy), 1, 1).data).slice(0, 3).join(","), punto ?? [0.5, 0.3]);
+  const dopo = punto ? await colorePunto() : "";
+  await page.locator("[data-annulla]").tap();
+  await page.waitForTimeout(150);
+  const annullato = punto ? await colorePunto() : "";
   await page.locator("[data-fatto]").tap();
-  await page.waitForTimeout(400);
-  ok("colora il Natale: l'albero si riempie e «Fatto» porta al pupazzo di neve",
-    verde === "#43A047" && (await page.locator('[data-parte="naso"]').count()) === 1 && erroriJs === prima,
-    `fill ${verde}`);
+  await page.locator('[data-disegno="pupazzo-di-neve"]').waitFor({ timeout: 5000 }).catch(() => null);
+  ok("colora il Natale: il disegno vero si riempie, «Annulla» lo toglie, «Fatto» porta al pupazzo di neve",
+    dopo === "67,160,71" && annullato === "255,255,255" && (await page.locator('[data-disegno="pupazzo-di-neve"]').count()) === 1 && erroriJs === prima,
+    `punto ${punto} colore ${dopo} dopo annulla ${annullato}`);
 }
 
 // Colora con Mizi: secchiello, pennello col dito, annulla, salva, sei disegni.
@@ -1125,6 +1316,69 @@ ok("og:image di una città", await ogServita("/feste/milano"));
   await ctxM.close();
 }
 
+// Addizioni entro 20 (3/12/2026, skill game-designer-mizi): otto addizioni
+// tutte diverse che salgono a gradini, sempre quattro risposte, l'errore vero
+// di chi dimentica il 10, dopo un errore i pesci o la strada per il 10 (mai il
+// risultato), i pesci da contare per i più piccoli e «Ancora» con addizioni nuove.
+{
+  const ctxA = await b.newContext({ viewport: { width: 320, height: 568 }, isMobile: true, hasTouch: true });
+  await ctxA.addInitScript(() => { window.__voceMizi = []; try { localStorage.setItem("mizi.form-proposto-2", "1"); } catch {} });
+  const pa = await ctxA.newPage();
+  let erroriA = 0;
+  pa.on("pageerror", () => erroriA++);
+  const campoA = pa.locator("[data-scelta-multipla]");
+  const ordine = ["pesci", "entro10", "senza-cambio", "cambio"];
+  /** Una partita intera; `sbadato` = a ogni addizione prima una risposta sbagliata. */
+  const partitaA = async (sbadato) => {
+    await campoA.waitFor({ timeout: 10000 });
+    const totali = Number(await campoA.getAttribute("data-round-totali"));
+    const viste = [];
+    for (let r = 1; r <= totali; r++) {
+      await pa.waitForFunction((n) => { const e = document.querySelector("[data-scelta-multipla]"); return e?.getAttribute("data-round") === String(n) && e.getAttribute("data-partita") === "gioca"; }, r, { timeout: 8000 }).catch(() => {});
+      const [x, y] = ((await pa.locator("[data-domanda]").getAttribute("data-domanda")) ?? "0+0").split("+").map(Number);
+      const gradino = await pa.locator("[data-domanda]").getAttribute("data-gradino");
+      const opzioni = (await pa.locator("[data-opzione]").evaluateAll((e) => e.map((o) => o.textContent.trim()))).map(Number);
+      const pesci = await pa.locator("[data-pesci]").count();
+      let aiuto = null;
+      let sborda = false;
+      if (sbadato) {
+        await pa.locator(`[data-opzione][data-stato=libera]:not([aria-label="Numero ${x + y}"])`).first().tap();
+        await pa.waitForTimeout(250);
+        aiuto = gradino === "pesci" ? "" : ((await pa.locator("[data-aiuto-visivo]").textContent({ timeout: 3000 }).catch(() => null)) ?? null);
+        sborda = await pa.evaluate(() => document.documentElement.scrollWidth > document.documentElement.clientWidth + 1);
+      }
+      viste.push({ x, y, gradino, opzioni, pesci, aiuto, sborda });
+      await pa.locator(`[data-opzione][aria-label="Numero ${x + y}"]`).tap();
+    }
+    const festa = await pa.locator("[data-festa]").waitFor({ timeout: 8000 }).then(() => true, () => false);
+    return { totali, viste, festa };
+  };
+
+  await pa.goto(`${BASE}/giochi/addizioni-entro-20/gioca?eta=8`, { waitUntil: "networkidle" });
+  const otto = await partitaA(true);
+  const chiavi = new Set(otto.viste.map((d) => `${Math.min(d.x, d.y)}+${Math.max(d.x, d.y)}`));
+  ok("addizioni: otto addizioni tutte diverse, a gradini dalla più facile", otto.totali === 8 && chiavi.size === 8 && otto.viste.every((d, i) => i === 0 || ordine.indexOf(d.gradino) >= ordine.indexOf(otto.viste[i - 1].gradino)), otto.viste.map((d) => `${d.x}+${d.y}`).join(" "));
+  ok("addizioni: a 8 anni si passa la decina (8 + 5) e c'è l'errore di chi dimentica il 10", otto.viste.filter((d) => d.gradino === "cambio").length >= 3 && otto.viste.filter((d) => d.gradino === "cambio").every((d) => d.x + d.y > 10 && d.opzioni.includes(d.x + d.y - 10)));
+  ok("addizioni: sempre quattro risposte diverse fra 0 e 20, con quella giusta", otto.viste.every((d) => d.opzioni.length === 4 && new Set(d.opzioni).size === 4 && d.opzioni.includes(d.x + d.y) && d.opzioni.every((n) => n >= 0 && n <= 20)));
+  const conAiuto = otto.viste.filter((d) => d.gradino !== "pesci");
+  ok("addizioni: dopo un errore compare l'aiuto da guardare, senza il risultato", conAiuto.length > 0 && conAiuto.every((d) => d.aiuto !== null && !new RegExp(`\\b${d.x + d.y}\\b`).test(d.aiuto)), conAiuto.map((d) => `${d.x}+${d.y}: ${d.aiuto}`).join(" | "));
+  ok("addizioni: a 320 px l'aiuto non fa sbordare la pagina", otto.viste.every((d) => !d.sborda));
+  const dettoA = (await pa.evaluate(() => window.__voceMizi ?? [])).map((v) => v.testo);
+  ok("addizioni: Mizi legge le addizioni del copione", otto.viste.every((d) => dettoA.includes(`Quanto fa ${d.x} più ${d.y}?`)));
+  ok("addizioni: sbagliando a ogni addizione si arriva alla festa, senza errori JS", otto.festa && erroriA === 0);
+
+  // «Ancora» ripesca: la partita dopo non è la stessa.
+  await pa.locator("[data-festa] [data-ancora]").tap();
+  const dopo = await partitaA(false);
+  ok("addizioni: «Ancora» pesca addizioni nuove", dopo.festa && dopo.viste.map((d) => `${d.x}+${d.y}`).join() !== otto.viste.map((d) => `${d.x}+${d.y}`).join());
+
+  // A 6 anni: i pesci da contare nelle prime tre e niente decina da passare.
+  await pa.goto(`${BASE}/giochi/addizioni-entro-20/gioca?eta=6`, { waitUntil: "networkidle" });
+  const sei = await partitaA(false);
+  ok("addizioni a 6 anni: i pesci da contare nelle prime tre, nessuna decina da passare", sei.viste.slice(0, 3).every((d) => d.gradino === "pesci" && d.pesci === 1) && sei.viste.every((d) => d.gradino !== "cambio"), sei.viste.map((d) => `${d.x}+${d.y}:${d.gradino}`).join(" "));
+  await ctxA.close();
+}
+
 // Gli undici giochi della seconda elementare (22/11/2026): ognuno gioca da solo
 // fino alla festa. Tutto quello che Mizi dice è registrato (non le sillabe e i
 // numeri toccati, che restano alla sintesi), i disegni di public/figure si
@@ -1203,7 +1457,7 @@ ok("og:image di una città", await ogServita("/feste/milano"));
   await ctx.addInitScript(() => { try { localStorage.setItem("mizi.form-proposto-2", "1"); } catch {} });
   const pg = await ctx.newPage();
   const fuori = [];
-  for (const slug of ["abbina-i-colori", "trova-la-forma", "le-parti-della-pianta", "l-orologio", "salvadanaio", "puzzle-facile", "labirinto-a-blocchi", "colora-con-mizi"]) {
+  for (const slug of ["abbina-i-colori", "trova-la-forma", "le-parti-della-pianta", "l-orologio", "salvadanaio", "puzzle-facile", "labirinto-a-blocchi", "colora-con-mizi", "pizza-delle-frazioni"]) {
     await pg.goto(`${BASE}/giochi/${slug}/gioca?eta=6`, { waitUntil: "networkidle" });
     await pg.waitForTimeout(900);
     const sotto = await pg.evaluate(() => [...document.querySelectorAll("[data-campo-di-gioco] button")]

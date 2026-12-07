@@ -274,6 +274,38 @@ export const MOTIVI: Record<string, Tema> = {
       </>
     ),
   },
+  capodanno: {
+    tinte: ["#9B6DD6", "#F9C846", "#3DB5E6"],
+    motivo: (t) => (
+      <>
+        {/* fuoco d'artificio: otto raggi e le scintille in punta */}
+        <g stroke={c(t, 1)} strokeWidth="1.6" strokeLinecap="round">
+          <path d="M12 6 V10" />
+          <path d="M12 18 V22" />
+          <path d="M4 14 H8" />
+          <path d="M16 14 H20" />
+          <path d="M6.3 8.3 L9 11" />
+          <path d="M15 17 L17.7 19.7" />
+          <path d="M17.7 8.3 L15 11" />
+          <path d="M9 17 L6.3 19.7" />
+        </g>
+        <circle cx="12" cy="14" r="1.6" fill={c(t, 0)} />
+        {/* orologio alla mezzanotte */}
+        <circle cx="28" cy="28" r="8" fill="#FFFFFF" stroke={c(t, 0)} strokeWidth="1.8" />
+        <path d="M28 28 V22.5" stroke="#1F2430" strokeWidth="1.6" strokeLinecap="round" />
+        <path d="M28 28 V24" stroke={c(t, 0)} strokeWidth="2.2" strokeLinecap="round" />
+        <circle cx="28" cy="21.8" r="0.7" fill="#1F2430" />
+        <circle cx="34.2" cy="28" r="0.7" fill="#1F2430" />
+        <circle cx="28" cy="34.2" r="0.7" fill="#1F2430" />
+        <circle cx="21.8" cy="28" r="0.7" fill="#1F2430" />
+        {/* stella filante e coriandoli */}
+        <path d="M24 6 Q28 9 31 6 Q34 3 37 6" fill="none" stroke={c(t, 2)} strokeWidth="1.6" strokeLinecap="round" />
+        <rect x="5" y="30" width="2.4" height="2.4" rx="0.5" fill={c(t, 2)} transform="rotate(20 6 31)" />
+        <rect x="11" y="34" width="2.4" height="2.4" rx="0.5" fill={c(t, 1)} transform="rotate(-15 12 35)" />
+        <circle cx="36" cy="14" r="1.3" fill={c(t, 1)} />
+      </>
+    ),
+  },
   /* Le cornici in più della letterina di Natale (14/11/2026): non sono temi
      del creatore di biglietti (non stanno in cards/registry.ts), solo cornici. */
   "natale-neve": {

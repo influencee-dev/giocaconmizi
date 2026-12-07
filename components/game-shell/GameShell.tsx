@@ -5,7 +5,9 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { parla, zittisci, type Lingua } from "@/lib/giochi/audio";
 import { suona } from "@/lib/giochi/suoni";
 import { GIOCHI_PER_COCCARDA, leggiAlbum, prossimiGiochi } from "@/lib/giochi/album";
+import { conPunti, PUNTI_LIVELLO, usePunti } from "@/lib/giochi/punti";
 import { FigurinaGioco } from "@/components/icone";
+import { CartaBuono, VersoIlBuono } from "@/components/giochi/BuoniAmore";
 import { usePartita, type Partita } from "./partita";
 
 /**
@@ -19,6 +21,12 @@ import { usePartita, type Partita } from "./partita";
  * L'istruzione è SEMPRE anche scritta, nel fumetto di Mizi: la voce può non
  * partire (telefono muto, browser senza sintesi) e senza testo lo schermo
  * sembra rotto. Il fumetto è il piano A, la voce il piano B.
+ *
+ * I giochi a punti (lib/giochi/punti.ts, dal 29/11/2026) hanno in più il
+ * contatore dei punti in alto, che sale a ogni livello finito, e vanno a tutto
+ * schermo al primo tocco dove il browser lo permette (Android, tablet,
+ * computer; sull'iPhone Safari non lo concede, e il guscio copre già tutta la
+ * pagina). Alla festa si vedono i punti guadagnati e il totale.
  */
 
 export interface GameShellProps {
@@ -49,6 +57,30 @@ export function GameShell({
   const livello = Math.min(round + 1, totaleRound);
   const partita = usePartita();
   const azzera = partita?.azzera;
+  const aPunti = conPunti(partita?.slug) && !partita?.demo;
+  const { conto, pronto: puntiPronti } = usePunti();
+  const segnaLivelli = partita?.segnaLivelli;
+
+  useEffect(() => {
+    segnaLivelli?.(totaleRound);
+  }, [segnaLivelli, totaleRound]);
+
+  // Tutto schermo al primo tocco (serve un gesto: il browser non lo concede da
+  // solo). Uscendo dal gioco si torna alla pagina normale.
+  const radice = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!aPunti) return;
+    const el = radice.current;
+    if (!el || !document.fullscreenEnabled) return;
+    const entra = () => {
+      if (!document.fullscreenElement) void document.documentElement.requestFullscreen({ navigationUI: "hide" }).catch(() => {});
+    };
+    el.addEventListener("pointerdown", entra, { once: true });
+    return () => {
+      el.removeEventListener("pointerdown", entra);
+      if (document.fullscreenElement) void document.exitFullscreen().catch(() => {});
+    };
+  }, [aPunti]);
 
   // «Ancora»: la figurina della partita prima non va mostrata alla prossima festa.
   useEffect(() => {
@@ -73,7 +105,7 @@ export function GameShell({
   return (
     // z-50: lo schermo di gioco copre tutto, banner informativo compreso —
     // l'avviso è per i genitori, non deve comparire sopra un gioco.
-    <div className="fixed inset-0 z-50 flex flex-col bg-crema">
+    <div ref={radice} className="fixed inset-0 z-50 flex flex-col bg-crema" data-a-punti={aPunti ? "si" : undefined}>
       <header className="flex items-center justify-between gap-3 px-4 py-3 basso:py-1">
         <Link
           href="/giochi"
@@ -88,7 +120,15 @@ export function GameShell({
           <span className="rounded-bolla bg-viola px-4 py-1 text-sm font-extrabold text-white">
             Livello {livello} di {totaleRound}
           </span>
-          <Progresso round={round} totale={totaleRound} />
+          <div className="flex items-center gap-2">
+            <Progresso round={round} totale={totaleRound} />
+            {/* I punti: quelli già messi da parte più 10 per ogni livello finito in questa partita. */}
+            {aPunti && puntiPronti && (
+              <span className="rounded-full bg-giallo px-2.5 py-0.5 text-sm font-black tabular-nums text-notte" aria-label={`${conto.totale + round * PUNTI_LIVELLO} punti`} data-punti-live={conto.totale + (finito ? 0 : round * PUNTI_LIVELLO)}>
+                ★ {conto.totale + (finito ? 0 : round * PUNTI_LIVELLO)}
+              </span>
+            )}
+          </div>
         </div>
 
         <button
@@ -230,6 +270,35 @@ function Festa({ stelle, onAncora, partita }: { stelle: number; onAncora: () => 
           ))}
         </p>
         <p className="text-3xl font-extrabold text-notte">Evviva, ce l&apos;hai fatta!</p>
+
+        {partita?.punti && (
+          <div className="flex w-full flex-col gap-3 rounded-morbido bg-giallo p-4 text-left" data-esito-punti={partita.punti.guadagnati} data-punti-totale={partita.punti.totale}>
+            <div className="flex items-center gap-3">
+              <span className="text-4xl font-black tabular-nums text-notte">+{partita.punti.guadagnati}</span>
+              <span className="flex min-w-0 flex-col">
+                <span className="text-lg font-extrabold leading-tight text-notte">
+                  {partita.punti.record ? "Punti: la partita migliore!" : "Punti guadagnati"}
+                </span>
+                <span className="text-sm font-bold text-notte">
+                  {partita.punti.nome ? `${partita.punti.nome} ne ha ${partita.punti.totale}` : `Ne hai ${partita.punti.totale}`}: restano qui e si sommano a ogni partita.
+                </span>
+              </span>
+            </div>
+            {/* Ogni 1000 punti un buono amore da usare con mamma o papà (components/giochi/BuoniAmore). */}
+            {partita.punti.buoniNuovi.length > 0 && (
+              <div className="flex flex-col gap-2" data-buono-vinto>
+                <span className="text-lg font-extrabold text-notte">🎁 Hai vinto un buono amore! Fallo vedere a mamma o papà.</span>
+                {partita.punti.buoniNuovi.map((b) => (
+                  <CartaBuono key={b.n} buono={b} nuovo />
+                ))}
+                <Link href="/giochi/album#buoni" className="text-sm font-black text-notte underline underline-offset-4">
+                  Tutti i tuoi buoni sono nell&apos;album
+                </Link>
+              </div>
+            )}
+            <VersoIlBuono totale={partita.punti.totale} />
+          </div>
+        )}
 
         {partita && esito && questo && (
           <div className="flex w-full flex-col gap-3 rounded-morbido border-2 border-crema-scuro bg-white p-4" data-esito-album>

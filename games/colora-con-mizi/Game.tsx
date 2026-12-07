@@ -6,6 +6,7 @@ import { GameShell } from "@/components/game-shell/GameShell";
 import { parla } from "@/lib/giochi/audio";
 import type { GameProps } from "@/games/_engine/tipi";
 import { DISEGNI, type Disegno, type Forma } from "./disegni";
+import { muriDa, riempiZona, zoneDellaDemo } from "./riempi-logica";
 
 /**
  * Colora con Mizi (3–8 anni): i colori, con il secchiello o con il dito.
@@ -45,7 +46,9 @@ const LATO = 800; // pixel del canvas (il disegno è 400 × 400, a doppia defini
 
 type Strumento = "secchiello" | "pennello" | "gomma";
 type Tratto = { colore: string; px: number; gomma: boolean; punti: [number, number][] };
-type Gesto = { tipo: "riempi"; parte: string; prima: string | undefined } | { tipo: "tratto" };
+type Gesto = { tipo: "riempi"; parte: string; prima: string | undefined } | { tipo: "tratto" } | { tipo: "pixel"; prima: ImageData };
+
+const rgb = (hex: string): [number, number, number] => [parseInt(hex.slice(1, 3), 16), parseInt(hex.slice(3, 5), 16), parseInt(hex.slice(5, 7), 16)];
 
 function Figura({ f, ...props }: { f: Forma } & React.SVGProps<SVGElement>) {
   const p = props as Record<string, unknown>;
@@ -101,6 +104,74 @@ export function Colora({ onComplete, onProgress, demo, disegni, titolo }: GamePr
   const svgColori = useRef<SVGSVGElement>(null);
   const svgContorni = useRef<SVGSVGElement>(null);
   const disegno = DISEGNI[Math.min(livello, DISEGNI.length - 1)];
+  // Disegni veri (immagine a linee nere): tre tele, colori sotto e linee sopra.
+  const conImmagine = Boolean(disegno.immagine);
+  const teleColori = useRef<HTMLCanvasElement>(null);
+  const teleLinee = useRef<HTMLCanvasElement>(null);
+  const muri = useRef<Uint8Array | null>(null);
+  const [pronto, setPronto] = useState(false);
+  const [riempiti, setRiempiti] = useState(0);
+
+  const sbianca = useCallback(() => {
+    const ctx = teleColori.current?.getContext("2d");
+    if (!ctx) return;
+    ctx.fillStyle = "#FFFFFF";
+    ctx.fillRect(0, 0, LATO, LATO);
+  }, []);
+
+  // Carica il disegno: lo mette al centro del foglio quadrato e ne ricava i muri.
+  useEffect(() => {
+    if (!disegno.immagine) return;
+    setPronto(false);
+    muri.current = null;
+    let vivo = true;
+    const img = new Image();
+    img.onload = () => {
+      if (!vivo) return;
+      const scala = Math.min(LATO / img.naturalWidth, LATO / img.naturalHeight) * 0.96;
+      const w = img.naturalWidth * scala;
+      const h = img.naturalHeight * scala;
+      const appoggio = document.createElement("canvas");
+      appoggio.width = LATO;
+      appoggio.height = LATO;
+      const a = appoggio.getContext("2d", { willReadFrequently: true })!;
+      a.fillStyle = "#FFFFFF";
+      a.fillRect(0, 0, LATO, LATO);
+      a.drawImage(img, (LATO - w) / 2, (LATO - h) / 2, w, h);
+      muri.current = muriDa(a.getImageData(0, 0, LATO, LATO).data, LATO, LATO);
+      const linee = teleLinee.current?.getContext("2d");
+      if (linee) {
+        linee.clearRect(0, 0, LATO, LATO);
+        linee.drawImage(appoggio, 0, 0);
+      }
+      sbianca();
+      setPronto(true);
+    };
+    img.src = disegno.immagine;
+    return () => {
+      vivo = false;
+    };
+  }, [disegno.immagine, sbianca]);
+
+  /** Il secchiello sul disegno vero: riempie la zona chiusa intorno al punto. */
+  const riempiPunto = useCallback(
+    (x: number, y: number, hex: string) => {
+      const ctx = teleColori.current?.getContext("2d", { willReadFrequently: true });
+      if (!ctx || !muri.current) return;
+      const dati = ctx.getImageData(0, 0, LATO, LATO);
+      const prima = new ImageData(new Uint8ClampedArray(dati.data), LATO, LATO);
+      if (!riempiZona(muri.current, dati.data, LATO, LATO, x, y, rgb(hex))) return;
+      ctx.putImageData(dati, 0, 0);
+      setGesti((g): Gesto[] => [...g, { tipo: "pixel" as const, prima }].slice(-20));
+      setRiempiti((n) => n + 1);
+    },
+    [],
+  );
+  const toccaDisegno = (e: React.MouseEvent<HTMLCanvasElement>) => {
+    if (strumento !== "secchiello") return;
+    const r = e.currentTarget.getBoundingClientRect();
+    riempiPunto(((e.clientX - r.left) / r.width) * LATO, ((e.clientY - r.top) / r.height) * LATO, colore);
+  };
 
   useEffect(() => onProgress?.(livello, DISEGNI.length), [livello, onProgress, DISEGNI.length]);
 
@@ -113,11 +184,13 @@ export function Colora({ onComplete, onProgress, demo, disegni, titolo }: GamePr
 
   const pulisci = useCallback(() => {
     setRiempite({});
+    setRiempiti(0);
+    sbianca();
     setGesti([]);
     tratti.current = [];
     inCorso.current = null;
     ridisegna();
-  }, [ridisegna]);
+  }, [ridisegna, sbianca]);
 
   const scegliColore = (c: (typeof COLORI)[number]) => {
     setColore(c.hex);
@@ -164,7 +237,10 @@ export function Colora({ onComplete, onProgress, demo, disegni, titolo }: GamePr
     const ultimo = gesti[gesti.length - 1];
     if (!ultimo) return;
     setGesti((g) => g.slice(0, -1));
-    if (ultimo.tipo === "riempi") {
+    if (ultimo.tipo === "pixel") {
+      teleColori.current?.getContext("2d")?.putImageData(ultimo.prima, 0, 0);
+      setRiempiti((n) => Math.max(0, n - 1));
+    } else if (ultimo.tipo === "riempi") {
       setRiempite((r) => {
         const n = { ...r };
         if (ultimo.prima) n[ultimo.parte] = ultimo.prima;
@@ -191,7 +267,25 @@ export function Colora({ onComplete, onProgress, demo, disegni, titolo }: GamePr
 
   // ?demo=1: si colora da solo, una parte ogni mezzo secondo.
   useEffect(() => {
-    if (!demo || finito) return;
+    if (!demo || finito || !conImmagine || !pronto || !muri.current) return;
+    const zone = zoneDellaDemo(muri.current, LATO, LATO, 6);
+    let i = 0;
+    const id = window.setInterval(() => {
+      const z = zone[i];
+      if (!z) {
+        window.clearInterval(id);
+        window.setTimeout(fatto, 800);
+        return;
+      }
+      riempiPunto(z[0], z[1], COLORI[(i * 5 + 2) % COLORI.length].hex);
+      i++;
+    }, 500);
+    return () => window.clearInterval(id);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [demo, livello, finito, pronto]);
+
+  useEffect(() => {
+    if (!demo || finito || conImmagine) return;
     let i = 1;
     const id = window.setInterval(() => {
       const parte = disegno.parti[i];
@@ -235,9 +329,17 @@ export function Colora({ onComplete, onProgress, demo, disegni, titolo }: GamePr
       ctx.drawImage(img, 0, 0, LATO, LATO);
       URL.revokeObjectURL(url);
     };
-    await svgInImmagine(svgColori.current);
-    if (tela.current) ctx.drawImage(tela.current, 0, 0);
-    await svgInImmagine(svgContorni.current);
+    if (conImmagine) {
+      if (teleColori.current) ctx.drawImage(teleColori.current, 0, 0);
+      if (tela.current) ctx.drawImage(tela.current, 0, 0);
+      ctx.globalCompositeOperation = "multiply";
+      if (teleLinee.current) ctx.drawImage(teleLinee.current, 0, 0);
+      ctx.globalCompositeOperation = "source-over";
+    } else {
+      await svgInImmagine(svgColori.current);
+      if (tela.current) ctx.drawImage(tela.current, 0, 0);
+      await svgInImmagine(svgContorni.current);
+    }
     const a = document.createElement("a");
     a.download = `${disegno.id}-colorato-giocamizi.png`;
     a.href = out.toDataURL("image/png");
@@ -255,6 +357,21 @@ export function Colora({ onComplete, onProgress, demo, disegni, titolo }: GamePr
       <div className="flex w-full max-w-xl flex-col items-center gap-3 basso:gap-2">
         {/* Il foglio */}
         <div className="relative aspect-square w-[min(100%,44vh)] basso:w-[min(100%,36dvh)] overflow-hidden rounded-[1.6rem] border-2 border-crema-scuro bg-white shadow-sm">
+          {conImmagine && (
+            <canvas
+              ref={teleColori}
+              width={LATO}
+              height={LATO}
+              onClick={toccaDisegno}
+              className="absolute inset-0 h-full w-full"
+              style={{ cursor: strumento === "secchiello" ? "pointer" : undefined }}
+              aria-label={`Disegno da colorare: ${disegno.nome}`}
+              data-disegno={disegno.id}
+              data-pronto={pronto ? "si" : "no"}
+              data-riempiti={riempiti}
+            />
+          )}
+          {!conImmagine && (
           <svg ref={svgColori} viewBox="0 0 400 400" className="absolute inset-0 h-full w-full" data-colori>
             {disegno.parti.map((p) => (
               <Figura
@@ -267,6 +384,7 @@ export function Colora({ onComplete, onProgress, demo, disegni, titolo }: GamePr
               />
             ))}
           </svg>
+          )}
           <canvas
             ref={tela}
             width={LATO}
@@ -280,6 +398,10 @@ export function Colora({ onComplete, onProgress, demo, disegni, titolo }: GamePr
             aria-label="Foglio per disegnare con il dito"
             data-tela
           />
+          {conImmagine && (
+            <canvas ref={teleLinee} width={LATO} height={LATO} className="pointer-events-none absolute inset-0 h-full w-full" style={{ mixBlendMode: "multiply" }} aria-hidden />
+          )}
+          {!conImmagine && (
           <svg ref={svgContorni} viewBox="0 0 400 400" className="pointer-events-none absolute inset-0 h-full w-full" aria-hidden>
             {/* Ogni contorno è nascosto dove una parte disegnata dopo lo copre:
                 si vedono solo le linee vere, come in un album da colorare. */}
@@ -300,6 +422,7 @@ export function Colora({ onComplete, onProgress, demo, disegni, titolo }: GamePr
               <Figura key={i} f={d.forma} fill={d.pieno ? "#1F2430" : "none"} stroke="#1F2430" strokeWidth={5} strokeLinecap="round" />
             ))}
           </svg>
+          )}
         </div>
 
         {/* Strumenti */}

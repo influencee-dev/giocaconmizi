@@ -168,8 +168,11 @@ Scelte confermate da Giorgia con tre risposte a scelta, dopo due letture sbaglia
 - Area attività (fase 1): `/la-tua-scheda/[codice]` (link personale: il
   locale approva, modifica o chiede di togliere la scheda) e
   `/admin/[codice]` (Giorgia decide). Database in `supabase/directory.sql`,
-  incollato a mano da Giorgia nel SQL Editor: il sito usa solo la chiave
-  pubblica e funzioni RPC; nel DB solo impronte SHA-256 dei codici. I
+  incollato a mano da Giorgia nel SQL Editor. Dal 28/11/2026 le funzioni RPC
+  le chiama SOLO il server con la chiave di servizio (`dbServizio()` in
+  lib/supabase/servizio.ts): la chiave pubblica non esegue più niente in public.
+  Ogni modifica nuova al database è un file numerato in `supabase/migrazioni/`
+  (LEGGIMI.md lì: ordine e regole). Nel DB solo impronte SHA-256 dei codici. I
   codici veri non vanno MAI nel repo. Le pagine pubbliche leggono le
   risposte accettate con `pubblicate()` (lib/directory/directory-db.ts) e si
   rigenerano ogni 10 minuti o subito dopo una decisione.
@@ -203,8 +206,8 @@ Scelte confermate da Giorgia con tre risposte a scelta, dopo due letture sbaglia
   mittente, dominio e bottone di prova; un invio fallito lascia
   `[brevo] email «…» non partita` nei log di Vercel.
   Posta di Mizi (iscrizione con doppio opt-in → email di conferma → pagina
-  /iscrizione-confermata → email di benvenuto con la foto di Giorgia e
-  Domiziana, lib/email/brevo-benvenuto.ts) provata dal vivo fino in fondo il
+  /iscrizione-confermata → email di benvenuto, lib/email/brevo-benvenuto.ts,
+  senza foto dal 29/11/2026) provata dal vivo fino in fondo il
   13/11/2026: arrivate tutte e due. Se si blocca, la risposta di /api/brevo
   riporta il messaggio esatto di Brevo (es. «Sender is invalid / inactive»
   = mittente da riverificare). Posta di giocamizi.it su
@@ -374,16 +377,33 @@ guardare gli ultimi commit (`git log --oneline -10`) per non ripetersi.
   vecchie non si spediscono. Il testo lo fa lo strumento (`--realta` con il
   JSON tratto dal foglio «archivio-contatti-giocamizi-influencee», una volta
   sola: poi le righe restano nel registro e si portano avanti da sole).
-- Invio (decisione di Giorgia del 23/11/2026, che sostituisce «le mail non si
-  spediscono mai»): le spedisce Claude dal connettore Zoho, da
+- Invio (decisione di Giorgia del 23/11/2026, confermata il 7/12/2026): le
+  spedisce Claude dal connettore Zoho, da
   giorgia@influencee.it con ciao@giocamizi.it in copia, con il testo del
   registro, al massimo 40 al giorno, solo righe «Pronta da inviare» con email
   presa da fonte ufficiale. Dopo ogni invio, nel registro: Stato «Inviata» e
   Data invio. Mai a un'attività segnata «da controllare» (sito fermo da anni,
   forse chiusa, nome che non corrisponde). Prima del primo invio Giorgia ha
   visto due mail di prova arrivate a ciao@giocamizi.it.
+  Dal 29/11/2026 lo fa ogni giorno la routine «Giocamizi · Mail alle attività»
+  (12:58): parte dal registro più recente e ne carica uno nuovo. Chi prepara il
+  registro (il co-work delle 7:00) lo carica PRIMA delle 12:58; chi lavora dopo
+  riparte sempre dal registro più recente, per non cancellare gli «Inviata».
   Le 81 bozze Zoho del 31/10 hanno il testo vecchio, senza video: non vanno
   spedite; si cancellano solo con il sì di Giorgia.
+- Niente Brevo per le mail alle attività (Giorgia, 29/11/2026): indirizzi presi
+  online, non iscritti; le regole di Brevo lo vietano e l'account «Gioca Mizi»
+  manda anche le email del sito.
+- Email agli iscritti (29/11/2026): stile «lettera», niente bottoni colorati né
+  riquadri da DEM, firma di Giorgia con Mizi in fondo (lib/email/serie-benvenuto.ts).
+  Mai la foto di Giorgia con Domiziana nelle email (Giorgia, 29/11/2026).
+- Il 6/12/2026 Giorgia aveva chiesto le bozze in Zoho invece degli invii; il
+  7/12/2026 ha deciso «Si manda direttamente senza bozze»: vale di nuovo
+  l'invio diretto del 23/11 qui sopra, fatto dalla routine «Giocamizi · Mail
+  alle attività» (12:58). Prima di spedire si controlla con curl che il link
+  della scheda e le due pagine «come reclamare» rispondano 200 (il 7/12 un
+  locale ha scritto che il link ricevuto non funzionava). Mai spedire le bozze
+  vecchie del 31/10. La routine senza il connettore Zoho non spedisce niente.
 
 ## Video di Mizi (15/11/2026, docs/video-tutorial.md)
 - Nei video parla SEMPRE Mizi, in prima persona: pinguina-bambina di ~10 anni,
@@ -546,6 +566,25 @@ guardare gli ultimi commit (`git log --oneline -10`) per non ripetersi.
   «Vedi tutto in una pagina») e kit della festa su /biglietti/kit-festa
   (Editor `parte="kit"`, arriva col biglietto in ?b=, senza foto né nomi
   degli invitati). Le prove sull'invito toccano prima [data-vedi-tutto].
+
+## Portale feste ed esperienze (7/12/2026, Drive 1 Progetti)
+- Decisione di Giorgia: la directory diventa un portale stile matrimonio.com
+  in sei rami (feste di compleanno, occasioni, eventi ed esperienze, cosa fare
+  con i bambini, fornitori, idee e strumenti). Il lavoro parte SEMPRE da
+  Drive, 1 Progetti / «Portale feste ed esperienze (alberatura, SEO, UX)»
+  (id 1XElQ_Y0fDKh9HY7ggbVbEMVncztAjpZm), dal suo «00 LEGGIMI»: piano,
+  ricerche Ubersuggest, alberature dei concorrenti, eventi di Natale.
+- Le 383 schede e le pagine di oggi non cambiano indirizzo; si aggiungono hub
+  per regione e per occasione solo sopra soglia (niente pagine sottili).
+- Ogni posto prende le «occasioni» che ospita (compleanno, battesimo,
+  comunione, cresima, cerimonie, serate, laboratori), ognuna con la pagina del
+  sito che lo dice.
+- I siti si leggono con il crawler (scripts/crawler/crawler.ts), non con
+  l'intelligenza artificiale (Giorgia: «in futuro non usiamo token ma
+  parsing»). Gira su GitHub Actions (.github/workflows/crawler.yml) il lunedì
+  notte e quando cambia content/crawler/; i risultati stanno nel ramo
+  «dati-crawler» (`git fetch origin dati-crawler`). Niente email né telefoni
+  nei risultati: il repo è pubblico.
 
 ## Instagram (8/11/2026, docs/instagram.md)
 - Post del giorno da `lib/social/post.ts` (carosello da articolo, foto di una

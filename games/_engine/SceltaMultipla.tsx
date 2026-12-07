@@ -66,6 +66,12 @@ export interface Round {
   lode?: string;
   /** Il trucco da dire (e mostrare) dopo un errore, al posto del solito «Riprova». */
   aiuto?: string;
+  /**
+   * Un aiuto da guardare, senza parole nuove da registrare (3/12/2026): compare
+   * sotto il centro dopo il primo errore del round (i pesci da contare, la strada
+   * per arrivare a 10). Non deve mai mostrare la risposta.
+   */
+  centroAiuto?: ReactNode;
   /** Colonne solo per questo round: vince sulle colonne del gioco. */
   colonne?: number;
 }
@@ -147,6 +153,11 @@ export function SceltaMultipla({
       <div data-scelta-multipla {...partita.attributi} className="flex h-full w-full max-w-3xl flex-col items-center justify-center gap-6 basso:gap-3">
         {corrente.centro && (
           <div key={indice} className="centro-entra palco figura-ombra flex items-center justify-center">{corrente.centro}</div>
+        )}
+        {corrente.centroAiuto && sbagliate.length > 0 && (
+          <div key={`aiuto-${indice}`} className="centro-entra flex max-w-xl items-center justify-center rounded-2xl bg-giallo/20 px-3 py-2" data-aiuto-visivo>
+            {corrente.centroAiuto}
+          </div>
         )}
 
         <div

@@ -1,0 +1,141 @@
+{
+  "descrizione": "Schede tolte dalla directory, con il testo com'era sul sito: non si cancella niente. Per rimetterne una, si ricopia l'oggetto nella sua città in lib/directory/feste.ts e si toglie il suo reindirizzamento da content/directory-spostamenti.json.",
+  "tolte": [
+    {
+      "data": "2026-11-29",
+      "rif": "ZO-085",
+      "citta": "roma",
+      "indirizzo": "/parchi-all-aperto/roma/il-pozzo-ai-massimi",
+      "motivo": "nessuna traccia online dell'attività (ricerche del 28 e 29/11/2026): tolta su richiesta di Giorgia",
+      "scheda": "{\n        nome: \"Il Pozzo ai Massimi\",\n        zona: \"Portuense\",\n        tipo: \"giardino con playground\",\n        descrizione:\n          \"Ampio giardino con playground e area feste con gazebo dedicati, vicino alla riserva naturale della Valle dei Casali: la scelta per le feste all'aperto.\",\n      },"
+    },
+    {
+      "data": "2026-11-29",
+      "rif": "ZO-087",
+      "citta": "roma",
+      "indirizzo": "/ludoteche/roma/mondo-caramella",
+      "motivo": "nessuna traccia online dell'attività (ricerche del 28 e 29/11/2026): tolta su richiesta di Giorgia",
+      "scheda": "{\n        nome: \"Mondo Caramella\",\n        zona: \"Magliana\",\n        tipo: \"ludoteca 0–3 anni\",\n        descrizione:\n          \"Ludoteca con sala feste e playground pensata per i più piccoli, da 0 a 3 anni: una rarità preziosa per i primi compleanni.\",\n      },"
+    },
+    {
+      "data": "2026-11-29",
+      "rif": "ZO-094",
+      "citta": "napoli",
+      "indirizzo": "/ludoteche/napoli/universita-del-divertimento",
+      "motivo": "nessuna traccia online dell'attività (ricerche del 28 e 29/11/2026): tolta su richiesta di Giorgia",
+      "scheda": "{\n        nome: \"Università del Divertimento\",\n        zona: \"Vomero\",\n        tipo: \"ludoteca\",\n        descrizione:\n          \"Ludoteca storica del Vomero per feste di compleanno in una delle zone più comode della città.\",\n      },"
+    },
+    {
+      "data": "2026-11-29",
+      "rif": "ZO-095",
+      "citta": "napoli",
+      "indirizzo": "/sale-feste/napoli/spac-eventi",
+      "motivo": "nessuna traccia online dell'attività (ricerche del 28 e 29/11/2026): tolta su richiesta di Giorgia",
+      "scheda": "{\n        nome: \"Spac Eventi\",\n        zona: \"Bagnoli\",\n        tipo: \"sala eventi\",\n        descrizione: \"Sale esclusive con mascotte e animazione.\",\n      },"
+    },
+    {
+      "data": "2026-11-29",
+      "rif": "ZO-097",
+      "citta": "napoli",
+      "indirizzo": "/ludoteche/napoli/butterfly-party",
+      "motivo": "nessuna traccia online dell'attività (ricerche del 28 e 29/11/2026): tolta su richiesta di Giorgia",
+      "scheda": "{\n        nome: \"Butterfly Party\",\n        zona: \"Calvizzano\",\n        tipo: \"ludoteca e sala eventi\",\n        descrizione: \"Ludoteca e sala eventi dell'area nord, per feste e ricorrenze.\",\n      },"
+    },
+    {
+      "data": "2026-11-29",
+      "rif": "ZO-102",
+      "citta": "palermo",
+      "indirizzo": "/ludoteche/genova/giocomondo",
+      "motivo": "nessuna traccia online dell'attività (ricerche del 28 e 29/11/2026): tolta su richiesta di Giorgia",
+      "scheda": "{\n        nome: \"Giocomondo\",\n        zona: \"Sampierdarena\",\n        tipo: \"ludoteca con baby parking\",\n        descrizione:\n          \"Ludoteca di via Nicol\\u00f2 Daste dove la festa si organizza direttamente in struttura, con servizio di baby parking.\",\n      },"
+    },
+    {
+      "data": "2026-11-29",
+      "rif": "ZO-111",
+      "citta": "firenze",
+      "indirizzo": "/animatori-per-feste/bari/playhouse",
+      "motivo": "nessuna traccia online dell'attività (ricerche del 28 e 29/11/2026): tolta su richiesta di Giorgia",
+      "scheda": "{\n        nome: \"Playhouse\",\n        zona: \"Bari\",\n        tipo: \"organizzazione feste\",\n        descrizione:\n          \"Feste a tema con buffet a pacchetti in tre fasce di prezzo per bambino, da confermare col preventivo.\",\n      },"
+    },
+    {
+      "data": "2026-11-29",
+      "rif": "ZO-113",
+      "citta": "bari",
+      "indirizzo": "/sale-feste/bari/fuori-di-festa",
+      "motivo": "nessuna traccia online dell'attività (ricerche del 28 e 29/11/2026): tolta su richiesta di Giorgia",
+      "scheda": "{\n        nome: \"Fuori di Festa\",\n        zona: \"Valenzano\",\n        tipo: \"sala feste con baby parking\",\n        descrizione:\n          \"Sala per compleanni e feste a tema alle porte della citt\\u00e0, con servizio di baby parking.\",\n      },"
+    },
+    {
+      "data": "2026-11-29",
+      "rif": "ZO-119",
+      "citta": "venezia",
+      "indirizzo": "/ludoteche/venezia/bimbiland",
+      "motivo": "nessuna traccia online dell'attività (ricerche del 28 e 29/11/2026): tolta su richiesta di Giorgia",
+      "scheda": "{\n        nome: \"Bimbiland\",\n        zona: \"Mestre (via Don Luigi Peron)\",\n        tipo: \"ludoteca\",\n        descrizione: \"Ludoteca con sala eventi dedicata alle feste di compleanno.\",\n      },"
+    },
+    {
+      "data": "2026-11-29",
+      "rif": "ZO-124",
+      "citta": "padova",
+      "indirizzo": "/parchi-giochi-al-coperto/padova/danilandia",
+      "motivo": "nessuna traccia online dell'attività (ricerche del 28 e 29/11/2026): tolta su richiesta di Giorgia",
+      "scheda": "{\n        nome: \"Danilandia\",\n        zona: \"Curtarolo\",\n        tipo: \"parco a tema spazio\",\n        descrizione:\n          \"Parco a tema spaziale con zona baby dedicata ai bimbi da 0 a 3 anni, gonfiabili e pacchetti festa personalizzabili.\",\n      },"
+    },
+    {
+      "data": "2026-11-29",
+      "rif": "ZO-125",
+      "citta": "padova",
+      "indirizzo": "/ludoteche/trieste/ludoteca-piccole-canaglie",
+      "motivo": "nessuna traccia online dell'attività (ricerche del 28 e 29/11/2026): tolta su richiesta di Giorgia",
+      "scheda": "{\n        nome: \"Ludoteca Piccole Canaglie\",\n        zona: \"via Capodistria\",\n        tipo: \"ludoteca\",\n        descrizione:\n          \"Circa mille metri quadri, tra gli spazi pi\\u00f9 grandi della citt\\u00e0: feste in sede o a domicilio con gonfiabili e catering, per bambini da 1 a 10 anni.\",\n      },"
+    },
+    {
+      "data": "2026-11-29",
+      "rif": "ZO-126",
+      "citta": "padova",
+      "indirizzo": "/sale-feste/trieste/sala-magicoloso",
+      "motivo": "nessuna traccia online dell'attività (ricerche del 28 e 29/11/2026): tolta su richiesta di Giorgia",
+      "scheda": "{\n        nome: \"Sala Magicoloso\",\n        zona: \"via Milano\",\n        tipo: \"sala feste\",\n        descrizione:\n          \"Circa 200 mq con percorso ludo-didattico per i bambini e zona relax per i genitori.\",\n      },"
+    },
+    {
+      "data": "2026-11-29",
+      "rif": "ZO-129",
+      "citta": "brescia",
+      "indirizzo": "/ludoteche/brescia/ludoteca-gatto-matto",
+      "motivo": "nessuna traccia online dell'attività (ricerche del 28 e 29/11/2026): tolta su richiesta di Giorgia",
+      "scheda": "{\n        nome: \"Ludoteca Gatto Matto\",\n        zona: \"via Manara\",\n        tipo: \"ludoteca\",\n        descrizione:\n          \"La ludoteca gestita da ArciRagazzi, tra gli indirizzi storici segnalati dalla guida cittadina per le feste dei bambini.\",\n      },"
+    },
+    {
+      "data": "2026-11-29",
+      "rif": "ZO-132",
+      "citta": "brescia",
+      "indirizzo": "/ludoteche/taranto/il-paese-dei-balocchi",
+      "motivo": "nessuna traccia online dell'attività (ricerche del 28 e 29/11/2026): tolta su richiesta di Giorgia",
+      "scheda": "{\n        nome: \"Il Paese dei Balocchi\",\n        zona: \"zona Lama\",\n        tipo: \"ludoteca\",\n        descrizione: \"Ludoteca in zona Lama, tra gli indirizzi segnalati dalle guide cittadine.\",\n      },"
+    },
+    {
+      "data": "2026-12-05",
+      "rif": "ZO-123",
+      "citta": "padova",
+      "indirizzo": "/parchi-giochi-al-coperto/padova/castello-di-cavilot",
+      "motivo": "nessuna traccia online dell'attività oltre agli elenchi (ricerche del 28/11 e dell'1/12/2026): tolta su richiesta di Giorgia del 5/12/2026",
+      "scheda": "      {\n        nome: \"Castello di Cavilot\",\n        zona: \"Limena\",\n        tipo: \"parco a tema medievale\",\n        descrizione:\n          \"Seicento metri quadri a tema medievale con castello gonfiabile e aree divise per fasce d'et\\u00e0, dai 3 ai 10 anni.\",\n      },"
+    },
+    {
+      "data": "2026-12-05",
+      "rif": "ZO-139",
+      "citta": "parma",
+      "indirizzo": "/sale-feste/parma/la-bacchetta-magica",
+      "motivo": "nessuna traccia online dell'attività oltre agli elenchi (ricerche del 28/11 e dell'1/12/2026): tolta su richiesta di Giorgia del 5/12/2026",
+      "scheda": "      {\n        nome: 'La Bacchetta Magica',\n        zona: 'via Rubini',\n        tipo: 'sala feste e ludoteca',\n        descrizione:\n          'Sala per feste di compleanno e feste a tema, con baby parking e ludoteca.',\n      },"
+    },
+    {
+      "data": "2026-12-05",
+      "rif": "ZO-232",
+      "citta": "busto-arsizio",
+      "indirizzo": "/ludoteche/busto-arsizio/la-tana-di-nini",
+      "motivo": "nessuna traccia online dell'attività oltre agli elenchi (ricerche del 28/11 e dell'1/12/2026): tolta su richiesta di Giorgia del 5/12/2026",
+      "scheda": "      { nome: \"La Tana di Ninì\", zona: \"Gallarate, viale Milano, a pochi chilometri da Busto Arsizio\", tipo: \"ludoteca con laboratori e giardino per feste\", descrizione: \"Una ludoteca con laboratori creativi per bambini da 12 mesi a 10 anni, con uno spazio interno e un ampio giardino. Per i compleanni ci sono più formule: solo l'affitto degli spazi, la festa con allestimento a tema e animazione, oppure una festa con un allestimento più ricco. Si possono chiedere anche laboratori privati per il compleanno; gli spazi accolgono circa 25-30 persone.\" },"
+    }
+  ]
+}

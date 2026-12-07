@@ -1,4 +1,5 @@
 import { site, url } from "@/lib/seo/seo";
+import { SOCIETA, TITOLARE } from "@/lib/contenuti/legal";
 
 /**
  * Inietta un blocco JSON-LD. Il contenuto è generato da noi, mai da input utente,
@@ -15,19 +16,69 @@ export function JsonLd({ data }: { data: Record<string, unknown> }) {
   );
 }
 
+/** Chi c'è dietro il sito: gli stessi @id in tutte le pagine, così motori e AI riconoscono un'entità sola. */
+export const ID_ORGANIZZAZIONE = url("/#organizzazione");
+export const ID_GIORGIA = url("/chi-siamo#giorgia-palazzo");
+
+/** La fondatrice: la stessa persona che firma le guide. */
+export function jsonLdGiorgia() {
+  return {
+    "@type": "Person",
+    "@id": ID_GIORGIA,
+    name: site.autore,
+    url: url("/chi-siamo"),
+    description: "Mamma di Domiziana, ideatrice di Giocamizi, CEO di Partidea SRL.",
+    worksFor: { "@id": ID_ORGANIZZAZIONE },
+  };
+}
+
+/** L'organizzazione con fondatrice, società titolare e profili veri (SOCIETA in lib/contenuti/legal.ts). */
+export function jsonLdOrganizzazione() {
+  return {
+    "@type": "Organization",
+    "@id": ID_ORGANIZZAZIONE,
+    name: site.nome,
+    alternateName: "Gioca con Mizi",
+    url: url("/"),
+    logo: { "@type": "ImageObject", url: url("/mizi/giocamizi-logo.webp") },
+    description: site.descrizioneDefault,
+    email: TITOLARE.email,
+    founder: jsonLdGiorgia(),
+    foundingDate: "2026",
+    areaServed: { "@type": "Country", name: "Italia" },
+    knowsAbout: [
+      "giochi educativi per bambini",
+      "feste di compleanno per bambini",
+      "ludoteche e parchi per bambini in Italia",
+      "storie per bambini",
+      "inviti di compleanno",
+    ],
+    parentOrganization: {
+      "@type": "Organization",
+      name: SOCIETA.ragioneSociale,
+      vatID: `IT${SOCIETA.piva}`,
+      address: { "@type": "PostalAddress", streetAddress: "Via Antonio Beltramelli 13", postalCode: "47923", addressLocality: "Rimini", addressRegion: "RN", addressCountry: "IT" },
+    },
+    sameAs: ["https://www.instagram.com/giocamizi/"],
+  };
+}
+
 /** Organizzazione + sito: va nel layout pubblico, una volta sola. */
 export function jsonLdSito() {
   return {
     "@context": "https://schema.org",
-    "@type": "WebSite",
-    name: site.nome,
-    url: url("/"),
-    inLanguage: site.lingua,
-    publisher: {
-      "@type": "Organization",
-      name: site.nome,
-      url: url("/"),
-    },
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": url("/#sito"),
+        name: site.nome,
+        alternateName: "Gioca con Mizi",
+        url: url("/"),
+        inLanguage: site.lingua,
+        publisher: { "@id": ID_ORGANIZZAZIONE },
+      },
+      jsonLdOrganizzazione(),
+    ],
   };
 }
 
@@ -69,6 +120,7 @@ export function jsonLdGioco(gioco: {
     },
     provider: {
       "@type": "Organization",
+      "@id": ID_ORGANIZZAZIONE,
       name: site.nome,
       url: url("/"),
     },
@@ -116,14 +168,10 @@ export function jsonLdArticolo(
     isAccessibleForFree: true,
     datePublished: guida.pubblicata ?? guida.aggiornata,
     dateModified: guida.aggiornata,
-    author: {
-      "@type": "Person",
-      name: "Giorgia Palazzo",
-      description: "Mamma e creatrice di Gioca con Mizi",
-      url: url("/chi-siamo"),
-    },
+    author: { "@type": "Person", "@id": ID_GIORGIA, name: site.autore, url: url("/chi-siamo") },
     publisher: {
       "@type": "Organization",
+      "@id": ID_ORGANIZZAZIONE,
       name: site.nome,
       url: url("/"),
     },
@@ -179,6 +227,7 @@ export function jsonLdStoria(storia: {
     timeRequired: `PT${storia.minutes}M`,
     publisher: {
       "@type": "Organization",
+      "@id": ID_ORGANIZZAZIONE,
       name: site.nome,
       url: url("/"),
     },

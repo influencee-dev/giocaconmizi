@@ -2,6 +2,7 @@
 
 import { createContext, useContext } from "react";
 import type { EsitoAlbum, GiocoBreve } from "@/lib/giochi/album";
+import type { EsitoPunti } from "@/lib/giochi/punti";
 
 /**
  * Quello che il guscio dei giochi deve sapere della partita in corso per fare
@@ -18,6 +19,12 @@ export interface Partita {
   esito: EsitoAlbum | null;
   /** Si ricomincia («Ancora»): l'esito della partita prima non vale più. */
   azzera: () => void;
+  /** Partita dimostrativa (?demo=1, per i reel): niente album, niente punti. */
+  demo: boolean;
+  /** I punti della partita appena finita, nei giochi a punti (lib/giochi/punti.ts). */
+  punti: EsitoPunti | null;
+  /** Il guscio dice quanti livelli ha la partita: servono per contare i punti. */
+  segnaLivelli: (quanti: number) => void;
 }
 
 export const ContestoPartita = createContext<Partita | null>(null);

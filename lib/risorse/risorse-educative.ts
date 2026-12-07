@@ -122,15 +122,6 @@ export const percorsoRisorsa = (r: Pick<Risorsa, "slug">) => `${PERCORSO_RISORSE
 export const risorsaDaSlug = (slug: string) => RISORSE.find((r) => r.slug === slug);
 export const risorsaDaChiave = (chiave: string) => RISORSE.find((r) => chiaveRisorsa(r) === chiave);
 
-export function eSezione(valore: unknown): valore is Sezione {
-  return typeof valore === "string" && valore in SEZIONI;
-}
-
-/** Vista completa: ogni risorsa una volta sola, nella sua sezione principale. */
-export function principaliDi<T extends Risorsa>(sezione: Sezione, elenco: T[] = RISORSE as T[]): T[] {
-  return elenco.filter((r) => r.sezioni[0] === sezione);
-}
-
 /** Vista filtrata: tutte le risorse che toccano la sezione. */
 export function tutteDi<T extends Risorsa>(sezione: Sezione, elenco: T[] = RISORSE as T[]): T[] {
   return elenco.filter((r) => r.sezioni.includes(sezione));
@@ -138,19 +129,6 @@ export function tutteDi<T extends Risorsa>(sezione: Sezione, elenco: T[] = RISOR
 
 export function contaRisorse(): number {
   return RISORSE.length;
-}
-
-/** Una pagina di risultati; `null` se la pagina chiesta non esiste. */
-export function paginaDi<T extends Risorsa>(sezione: Sezione, pagina: number, elenco: T[] = RISORSE as T[]) {
-  const tutte = tutteDi(sezione, elenco);
-  const pagine = Math.max(1, Math.ceil(tutte.length / PER_PAGINA));
-  if (!Number.isInteger(pagina) || pagina < 1 || pagina > pagine) return null;
-  return {
-    voci: tutte.slice((pagina - 1) * PER_PAGINA, pagina * PER_PAGINA),
-    pagina,
-    pagine,
-    totale: tutte.length,
-  };
 }
 
 /** Il dominio leggibile del sito ufficiale, per il testo del link. */
