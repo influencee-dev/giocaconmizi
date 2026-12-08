@@ -635,7 +635,10 @@ guardare gli ultimi commit (`git log --oneline -10`) per non ripetersi.
   Drive: 1 Progetti → «02 Editoria Giocamizi · Amazon e Libretti» (standard globale, cartelle V01, V02…).
   Master delle storie in `docs/libri-master-storia.md` (ogni volume parte da uno spunto educativo o da un
   evento), brief per ChatGPT in `docs/libri-brief-chatgpt.md`, procedura in `docs/libri-kdp.md`: leggerli
-  PRIMA di toccare un libro.
+  PRIMA di toccare un libro. Dall'8/12/2026 vale la procedura v3: una cartella per volume («Vnn · Titolo»,
+  anche il V01), un «Vnn · Registro approvazioni» in cui ogni ok di Giorgia è una riga (senza, Claude non
+  impagina), copertina panoramica da ChatGPT obbligatoria, Scheda KDP per volume (modello in «00 STANDARD
+  v3 · si parte da qui»), PDF in 04 PDF_KDP_FINALI solo dopo l'ok ai PDF. Documenti vecchi superati: elenco nella procedura.
 - Un volume = una scheda `content/libri/<codice>.json` (modello: `_modello.json`; dati comuni a tutti i
   volumi in `_collana.json`) + `npm run libro -- <codice>`: fa interno, copertina, ingrandimento, controlli
   e report in `/tmp/libri/<codice>/out`. Si ferma da solo se manca un file o un dato non è definitivo:
