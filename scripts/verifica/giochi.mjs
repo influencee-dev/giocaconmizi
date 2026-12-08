@@ -183,10 +183,16 @@ await page.waitForTimeout(800);
   }
   const dopo = await statoPuntini();
   ok("puntini: dopo due errori il prossimo puntino si accende", dopo?.aiuto === "1" && dopo?.fatti === 0, JSON.stringify(dopo));
-  // Un tocco fuori centro, spostato di un terzo verso il puntino 2: conta l'1.
+  // Un tocco fuori centro, spostato verso il puntino 2: conta l'1. Lo spostamento
+  // resta entro metà del raggio del tocco (12 unità su 112 del disegno) e entro un
+  // terzo della distanza 1-2: con un terzo e basta, sulle figure coi puntini lontani
+  // il tocco usciva dal raggio e la prova falliva a caso (8/12/2026).
   const a = await centroPuntino(1);
   const b2 = await centroPuntino(2);
-  await page.touchscreen.tap(a.x + (b2.x - a.x) / 3, a.y + (b2.y - a.y) / 3);
+  const scala = await page.evaluate(() => document.querySelector("[data-figura] svg, svg[viewBox='-6 -6 112 112']").getBoundingClientRect().width / 112);
+  const dist = Math.hypot(b2.x - a.x, b2.y - a.y);
+  const passo = Math.min(dist / 3, 6 * scala) / dist;
+  await page.touchscreen.tap(a.x + (b2.x - a.x) * passo, a.y + (b2.y - a.y) * passo);
   await page.waitForTimeout(150);
   ok("puntini: un tocco impreciso va al puntino più vicino", (await statoPuntini())?.fatti === 1);
   // Si finisce la partita toccando ogni volta il prossimo puntino.
