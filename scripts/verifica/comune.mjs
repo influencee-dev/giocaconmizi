@@ -62,3 +62,16 @@ export function contatore() {
     },
   };
 }
+
+/**
+ * La sitemap intera (dall'8/12/2026 /sitemap.xml è un indice di sitemap per
+ * ramo): segue l'indice e restituisce i testi dei rami uno dopo l'altro, così
+ * le prove possono cercare <url> e <loc> come prima.
+ */
+export async function sitemapIntera(base = BASE) {
+  const indice = await fetch(`${base}/sitemap.xml`).then((r) => r.text());
+  if (!indice.includes("<sitemapindex")) return indice;
+  const rami = [...indice.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => new URL(m[1]).pathname);
+  const testi = await Promise.all(rami.map((p) => fetch(`${base}${p}`).then((r) => r.text())));
+  return testi.join("\n");
+}

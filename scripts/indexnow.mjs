@@ -15,7 +15,10 @@ const arg = (n) => { const i = process.argv.indexOf(`--${n}`); return i > -1 ? p
 
 async function indirizzi() {
   if (arg("solo")) return [SITO + arg("solo")];
-  const xml = await (await fetch(`${SITO}/sitemap.xml`)).text();
+  // /sitemap.xml è l'indice dei rami (8/12/2026): si leggono tutti.
+  const indice = await (await fetch(`${SITO}/sitemap.xml`)).text();
+  const rami = indice.includes("<sitemapindex") ? [...indice.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]) : [];
+  const xml = rami.length ? (await Promise.all(rami.map(async (u) => (await fetch(u)).text()))).join("\n") : indice;
   return [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]).filter((u) => u.startsWith(SITO));
 }
 

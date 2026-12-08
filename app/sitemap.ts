@@ -16,16 +16,30 @@ import { percorsoRisorsa } from "@/lib/risorse/risorse-educative";
 import { PERCORSO_TUTORIAL, TUTORIAL, percorsoTutorial } from "@/lib/contenuti/tutorial";
 import { categorieAttive, listingRisorse, percorsoCategoriaRisorse, percorsoListingRisorse } from "@/lib/risorse/risorse-categorie";
 import { risorseVisibili } from "@/lib/risorse/risorse-reclamo";
+import { RAMI_SITEMAP, type RamoSitemap } from "@/lib/seo/sitemap-rami";
 import { PERCORSO as TEST_GENITORI, PERCORSO_PUBBLICO as TEST_GENITORI_PUBBLICO } from "@/lib/famiglia/sotto-pressione";
 
 /**
  * Sitemap generata dal registry e dai contenuti: un nuovo gioco o una nuova
  * storia entrano in sitemap con il commit, senza passaggi manuali (§4.4).
+ *
+ * Dall'8/12/2026 è divisa per ramo (piano «Portale feste ed esperienze»):
+ * /sitemap/<ramo>.xml, e /sitemap.xml è l'indice (app/sitemap.xml/route.ts).
+ * Così Search Console mostra le pagine indicizzate di ogni ramo.
  */
 // Si rigenera ogni 10 minuti: una scheda tolta dal titolare esce anche da qui.
 export const revalidate = 600;
 
-export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+export async function generateSitemaps() {
+  return RAMI_SITEMAP.map((id) => ({ id }));
+}
+
+export default async function sitemap({ id }: { id: string | Promise<string> }): Promise<MetadataRoute.Sitemap> {
+  const ramo = String(await id).replace(/\.xml$/, "") as RamoSitemap;
+  return (await vociPerRamo())[ramo] ?? [];
+}
+
+async function vociPerRamo(): Promise<Record<RamoSitemap, MetadataRoute.Sitemap>> {
   const risposte = await pubblicate();
   const tolta = (s: (typeof SCHEDE)[number]) => risposte.get(chiaveScheda(s))?.tipo === "rimuovi";
   const risorse = await risorseVisibili();
@@ -120,7 +134,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Immagini le trova legate alla pagina giusta. Solo foto già consegnate.
   const immagini = (percorsi: string[]) => (percorsi.length ? { images: percorsi.map((p) => url(p)) } : {});
 
-  const voci: MetadataRoute.Sitemap = [
+  const pagine: MetadataRoute.Sitemap = [
     ...statiche.map((percorso) => ({
       url: url(percorso),
       lastModified: dataDi(pagina(percorso), ...(DATI_INDICE[percorso] ?? [])),
@@ -166,6 +180,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.7,
     })),
 
+  ];
+
+  const feste: MetadataRoute.Sitemap = [
     // Gli eventi di Natale per città: solo le città con eventi non ancora finiti.
     ...CITTA_EVENTI.filter((c) => eventiAttivi(c).length > 0).map((c) => ({
       url: url(`/natale/eventi/${c.slug}`),
@@ -179,6 +196,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.9,
     })),
 
+  ];
+
+  const directory: MetadataRoute.Sitemap = [
     // La directory: categoria → città → scheda (docs/piano-directory.md)
     ...CATEGORIE_ATTIVE.map((c) => ({
       url: url(`/${c.slug}`),
@@ -198,6 +218,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: "monthly" as const,
       priority: 0.6,
     })),
+  ];
+
+  const risorseEducative: MetadataRoute.Sitemap = [
     // La directory delle risorse educative: categorie, province e la scheda di
     // ogni realtà (lib/risorse/risorse-categorie.ts). Le rimosse sono già fuori.
     ...categorieAttive(risorse).map((c) => ({
@@ -219,6 +242,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: r.reclamata ? 0.6 : 0.5,
     })),
 
+  ];
+
+  pagine.push(
     // I video tutorial di Mizi: l'hub e una pagina per video, con il video in sitemap.
     {
       url: url(PERCORSO_TUTORIAL),
@@ -243,6 +269,15 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       ],
     })),
 
+    ...[5, 6, 7].map((anni) => ({
+      url: url(`/storie/eta/${anni}-anni`),
+      lastModified: ultimaStoria,
+      changeFrequency: "weekly" as const,
+      priority: 0.7,
+    })),
+  );
+
+  const guide: MetadataRoute.Sitemap = [
     // Le guide per i genitori: contenuto evergreen, priorità alta (AEO)
     ...GUIDE.map((g) => ({
       url: url(`/guide/${g.slug}`),
@@ -252,13 +287,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       ...immagini([fotoGuida(g.slug, g.foto.alt)?.src].filter((s): s is string => !!s)),
     })),
 
-    ...[5, 6, 7].map((anni) => ({
-      url: url(`/storie/eta/${anni}-anni`),
-      lastModified: ultimaStoria,
-      changeFrequency: "weekly" as const,
-      priority: 0.7,
-    })),
+  ];
 
+  const giochi: MetadataRoute.Sitemap = [
     ...games.map((g) => ({
       url: url(`/giochi/${g.slug}`),
       lastModified: dataGioco(g.slug),
@@ -266,6 +297,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: g.status === "live" ? 0.8 : 0.5,
     })),
 
+  ];
+
+  const storiePagine: MetadataRoute.Sitemap = [
     ...storie.map((s) => ({
       url: url(`/storie/${s.slug}`),
       lastModified: dataDi(`content/stories/${s.slug}.md`),
@@ -273,6 +307,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.7,
     })),
 
+  ];
+
+  const biglietti: MetadataRoute.Sitemap = [
     // Le pagine dei biglietti sono generate da template (piano §14.2)
     ...tutteLePagine().map(({ slug }) => ({
       url: url(`/biglietti/${slug}`),
@@ -291,5 +328,5 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     })),
   ];
 
-  return voci;
+  return { pagine, giochi, storie: storiePagine, guide, feste, directory, risorse: risorseEducative, biglietti };
 }

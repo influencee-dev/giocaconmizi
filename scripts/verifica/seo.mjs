@@ -3,7 +3,7 @@
 // Nata dal 24/10/2026: il sito dichiarava un dominio mai collegato e Google
 // scartava ogni pagina. Il server locale risponde su BASE: i percorsi
 // dichiarati si riscrivono lì, gli host si confrontano tra loro.
-import { conServer, contatore, BASE } from "./comune.mjs";
+import { conServer, contatore, BASE, sitemapIntera } from "./comune.mjs";
 import { validaJsonLd } from "./jsonld.mjs";
 
 const servito = await conServer();
@@ -28,7 +28,15 @@ const COLLEGATO = "https://giocamizi.it";
 ok("robots: il dominio è quello collegato su Vercel", dominio === COLLEGATO, `${dominio} (atteso ${COLLEGATO})`);
 
 // 2. sitemap: tutti gli URL sul dominio, nessun doppione, numero plausibile.
-const sitemap = await testo(locale(sitemapUrl));
+// /sitemap.xml è l'indice dei rami (8/12/2026): ogni ramo risponde 200 e ha pagine.
+const indice = await testo(locale(sitemapUrl));
+const rami = [...indice.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+const RAMI = ["pagine", "giochi", "storie", "guide", "feste", "directory", "risorse", "biglietti"];
+const ramiPieni = await Promise.all(rami.map(async (u) => { const r = await fetch(`${BASE}${locale(u)}`); return r.ok && (await r.text()).includes("<url>"); }));
+ok("sitemap: /sitemap.xml è l'indice di tutti i rami, ognuno risponde con le sue pagine",
+  indice.includes("<sitemapindex") && RAMI.every((r) => rami.some((u) => u === `${dominio}/sitemap/${r}.xml`)) && ramiPieni.every(Boolean),
+  `${rami.length} rami, vuoti o rotti: ${rami.filter((_, i) => !ramiPieni[i]).join(" ")}`);
+const sitemap = await sitemapIntera();
 const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
 const fuori = locs.filter((l) => new URL(l).origin !== dominio);
 ok("sitemap: tutti gli URL sul dominio", fuori.length === 0, fuori.slice(0, 3).join(" "));
@@ -78,7 +86,7 @@ ok("date-pagine.json allineato ai sorgenti", controllo.status === 0, (controllo.
   ok("tabelline: nove pagine con titolo, tabella giusta, trucchi, FAQ e link al gioco", giuste.length === 9, giuste.join(","));
   const r = await fetch(`${BASE}/tabelline`, { redirect: "manual" });
   ok("tabelline: /tabelline porta alla pagina del gioco", [301, 308].includes(r.status) && (r.headers.get("location") ?? "").endsWith("/giochi/tabelline"));
-  const mappa = await testo("/sitemap.xml");
+  const mappa = await sitemapIntera();
   ok("tabelline: le nove pagine sono nella sitemap", [2, 3, 4, 5, 6, 7, 8, 9, 10].every((n) => mappa.includes(`/tabelline/tabellina-${n === 8 ? "dell-8" : `del-${n}`}`)));
 }
 
@@ -290,7 +298,7 @@ ok(
   ok("disegni da colorare: titolo, sei PDF veri più quello con tutti, sei anteprime",
     /<title>Disegni da colorare da stampare/.test(html) && pdf.length === 7 && pdf.includes("/stampabili/tutti.pdf") && veri.every(Boolean) && anteprime.length === 6 && viste.every(Boolean) && html.includes('"FAQPage"'),
     `${pdf.length} PDF (${veri.filter((v) => !v).length} rotti), ${anteprime.length} anteprime`);
-  const mappa = await (await fetch(`${BASE}/sitemap.xml`)).text();
+  const mappa = await sitemapIntera();
   const gioco = await testo("/giochi/colora-con-mizi");
   const natale = await testo("/natale/disegni-da-colorare");
   ok("disegni da colorare: nella sitemap, col riquadro di Natale, e ci portano il gioco e la pagina di Natale",
@@ -300,7 +308,7 @@ ok(
 // Le biblioteche non finiscono tra le sale feste (5/12/2026): non fanno feste, e la
 // categoria di riserva «sale feste» le prendeva tutte. I loro indirizzi vecchi rimandano ai nuovi.
 {
-  const mappa = await (await fetch(`${BASE}/sitemap.xml`)).text();
+  const mappa = await sitemapIntera();
   const locs = [...mappa.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
   const biblioSaleFeste = locs.filter((u) => u.includes("/sale-feste/") && u.includes("bibliotec"));
   const vecchio = await fetch(`${BASE}/sale-feste/udine/biblioteca-joppi-sezione-ragazzi`, { redirect: "manual" });

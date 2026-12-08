@@ -6,7 +6,7 @@
 // - le risposte NON lascino il browser, si riprendano dopo un ricarico e si
 //   cancellino davvero.
 import { readFileSync } from "node:fs";
-import { apriBrowser, conServer, contatore, BASE } from "./comune.mjs";
+import { apriBrowser, conServer, contatore, BASE, sitemapIntera } from "./comune.mjs";
 
 const servito = await conServer();
 const { ok, chiudi } = contatore();
@@ -20,7 +20,7 @@ const pubblico = /PERCORSO_PUBBLICO = true/.test(sorgente);
 const risposta = await fetch(BASE + PERCORSO);
 const html = await risposta.text();
 ok("pagina: risponde 200 con un solo H1", risposta.status === 200 && (html.match(/<h1/g) ?? []).length === 1);
-const sitemap = await fetch(`${BASE}/sitemap.xml`).then((r) => r.text());
+const sitemap = await sitemapIntera();
 const noindex = /<meta name="robots" content="[^"]*noindex/.test(html);
 if (pubblico) {
   ok("pubblica: indicizzabile e in sitemap", !noindex && sitemap.includes(PERCORSO));

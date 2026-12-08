@@ -188,3 +188,16 @@ link in entrata: i motori non sono ancora passati.
   Tutti i `publisher` puntano allo stesso `@id`.
 - **Da Giorgia** (non si fa da qui): in Search Console mandare la sitemap e chiedere
   l'indicizzazione della home; in Bing Webmaster Tools importare il sito da Search Console.
+
+## 11 · sitemap divisa per ramo · 8/12/2026
+
+`/sitemap.xml` (lo stesso indirizzo già dato a Search Console e a robots.txt) è ora un
+**indice** che porta a otto sitemap, una per ramo: `/sitemap/pagine.xml`, `giochi`, `storie`,
+`guide`, `feste` (città delle feste ed eventi di Natale), `directory` (categorie, listing,
+schede), `risorse`, `biglietti`. I rami stanno in `lib/seo/sitemap-rami.ts`, l'indice in
+`app/sitemap.xml/route.ts`. Perché: Search Console → Sitemap mostra «pagine indicizzate» per
+ogni sitemap, così si vede quale ramo Google non prende (piano «Portale feste ed esperienze»).
+Le verifiche leggono la sitemap intera con `sitemapIntera()` (scripts/verifica/comune.mjs);
+`npm run seo:indexnow` segue l'indice. **Da Giorgia**: in Search Console → Sitemap riaprire
+`sitemap.xml` (Google trova da solo le otto sitemap figlie) e dopo qualche giorno guardare le
+pagine indicizzate ramo per ramo.

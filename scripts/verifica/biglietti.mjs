@@ -1,7 +1,7 @@
 // Il percorso completo del creatore di biglietti, da telefono (390x844).
 import { writeFileSync, readFileSync, statSync } from "node:fs";
 import { tmpdir } from "node:os";
-import { apriBrowser, conServer, contatore, BASE, FOTO_PROVA } from "./comune.mjs";
+import { apriBrowser, conServer, contatore, BASE, FOTO_PROVA, sitemapIntera } from "./comune.mjs";
 
 const servito = await conServer();
 const b = await apriBrowser();
@@ -191,7 +191,7 @@ ok("capodanno: creatore «di buon anno», biglietto «BUON ANNO» e frasi di buo
   const pdfBiglietti = await fetch(`${BASE}/stampabili/biglietti-di-natale-da-colorare.pdf`);
   const testaPdf = Buffer.from(await pdfBiglietti.arrayBuffer()).subarray(0, 5).toString();
   const bigliettiNatale = await (await fetch(`${BASE}/natale/biglietti-di-natale`)).text();
-  const mappaB = await (await fetch(`${BASE}/sitemap.xml`)).text();
+  const mappaB = await sitemapIntera();
   ok("biglietti di Natale da colorare: quattro biglietti, PDF A4 vero, nella sitemap e collegati",
     /<title>Biglietti di Natale da colorare/.test(colorare) && (colorare.match(/data-biglietto-stampa="/g) ?? []).length === 4 && colorare.includes('"FAQPage"') &&
     pdfBiglietti.ok && testaPdf === "%PDF-" && bigliettiNatale.includes('href="/natale/biglietti-di-natale-da-colorare"') && mappaB.includes("/natale/biglietti-di-natale-da-colorare</loc>"));
