@@ -110,6 +110,13 @@
 // Pozzuoli (famiglie ferme al 2022); a Salerno Teatro delle Arti solo su portali; a
 // Sesto San Giovanni, Aprilia, Pomezia e Casoria niente di solido (di riserva le
 // biblioteche Manzù di Aprilia e Tognazzi di Pomezia).
+// L'8/12/2026 aperta San Donà di Piave (Fantasypark, MUB). Posti nuovi nelle città grandi
+// con poche schede: Genova, Bari, Venezia, Messina, Padova, Brescia, Taranto. Scartate: Rieti
+// (La Casa di Mommi e Pippi senza un anno scritto sul sito: il 2026 era solo dedotto; il Teatro
+// Flavio Vespasiano ha il Teatro Ragazzi 2026 sul sito del Comune: si apre quando Mommi e Pippi
+// scrive l'anno); Civitanova Marche (solo Disco Bowling; il Teatro Annibal Caro ha la stagione
+// famiglie 2026/27 solo su AMAT e stampa); Cernusco sul Naviglio (Cineteatro Agorà senza anno);
+// Alghero, Settimo Torinese, Grugliasco (siti senza anno 2026). Lunardelli è a Musile di Piave.
 // Il 6/12/2026 aperta Villafranca di Verona (32.785 abitanti; Il Dinosauro e Aquamore).
 // Scartate: Cernusco sul Naviglio (solido solo Enjoy Sport, via Buonarroti 44, con
 // segnale febbraio 2026: si apre col secondo locale; Barcobaleno con campus fermo al
@@ -655,7 +662,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "genova",
     citta: "Genova",
-    aggiornata: "2026-11-25",
+    aggiornata: "2026-12-08",
     rispostaBreve:
       "A Genova il compleanno dei bambini si festeggia in ludoteca \u2014 dal centro a Sampierdarena \u2014 o nelle sale di quartiere e parrocchiali, molto usate e pi\u00f9 economiche: la sala di via Donghi a San Fruttuoso \u00e8 tra le pi\u00f9 richieste. I pacchetti delle strutture attrezzate partono da circa 220 euro nei giorni feriali (260 nel weekend) per la fascia 15:30\u201318:30, spesso con addobbi e pulizie inclusi.",
     intro:
@@ -686,6 +693,7 @@ export const CITTA_FESTE: CittaFeste[] = [
       },
       { nome: "Parco Avventura Righi", zona: "Genova, Righi (sulle alture della città)", tipo: "parco avventura con percorsi sugli alberi", descrizione: "Parco avventura in via Carso, sulle colline del Righi, a 10 minuti di funicolare dal centro di Genova. Ha undici percorsi tra gli alberi con ponti tibetani, carrucole e reti; il percorso Cip e Ciop, con 7 piattaforme, è per i bambini dai 3 ai 6 anni. I minorenni vengono con un adulto e la prenotazione è sempre obbligatoria. Organizza feste di compleanno da 10 bambini in su, tutti i giorni, con tavoli, panche e gazebo riservati; ci sono anche barbecue per gruppi e famiglie e un centro estivo.", sito: "https://parcoavventuragenova.it/", },
       { nome: "La Città dei Bambini e dei Ragazzi", zona: "Genova, Porto Antico (Ponte Spinola)", tipo: "museo interattivo per bambini", descrizione: "Museo interattivo per bambini dai 2 ai 12 anni a Ponte Spinola, nel Porto Antico di Genova, gestito insieme all'Acquario. Ha oltre quaranta installazioni da toccare e provare dedicate ai cinque sensi e alla scienza; nei fine settimana e nei festivi lo staff propone i Science Snack, brevi attività di 15-20 minuti comprese nel biglietto. La prenotazione della data e della fascia oraria è obbligatoria e i biglietti si comprano online o alla biglietteria dell'Acquario. Organizza feste di compleanno per le fasce 2-4 e 5-12 anni, con un operatore dedicato, accesso ai giochi e uno spazio riservato per la torta; il cibo non è compreso.", sito: "https://www.cittadeibambini.net/" },
+      { nome: "Teatro della Tosse", zona: "Genova, centro storico (piazza Renato Negri 6)", tipo: "teatro con rassegna per famiglie", descrizione: "Teatro storico del centro di Genova, in piazza Renato Negri 6. Nella stagione 2026/27 ha la rassegna «La Tosse in Famiglia»: spettacoli per bambini e famiglie la domenica pomeriggio, ognuno preceduto da un laboratorio diverso. Alcune date si tengono al Teatro del Ponente, a Voltri. Per la stagione famiglie c'è un carnet da dieci ingressi, valido fino a maggio 2027.", sito: "https://teatrodellatosse.it/", festa: false },
     ],
     faq: [
       {
@@ -860,7 +868,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "bari",
     citta: "Bari",
-    aggiornata: "2026-11-25",
+    aggiornata: "2026-12-08",
     rispostaBreve:
       "A Bari le feste di compleanno per bambini si fanno nelle ludoteche e sale feste della citt\u00e0 \u2014 da Poggiofranco a via Amendola \u2014 e nei comuni alle porte, come Valenzano: i pacchetti comprendono in genere animazione, buffet a fasce di prezzo e spesso anche addobbi e pulizie. Molte strutture seguono anche battesimi e feste a tema: chiedete un preventivo scritto con l'elenco di cosa \u00e8 incluso.",
     intro:
@@ -896,6 +904,7 @@ export const CITTA_FESTE: CittaFeste[] = [
           "Tra le sale pi\u00f9 spaziose della guida cittadina, con animatore e spesso catering e pulizie inclusi.",
       },
       { nome: "Teatro Casa di Pulcinella", zona: "Bari, Arena della Vittoria", tipo: "teatro di burattini per bambini", descrizione: "Teatro stabile di burattini e marionette fondato nel 1988 dalla compagnia Granteatrino, dentro l'Arena della Vittoria, a Bari. Ha una stagione per famiglie con spettacoli il sabato e la domenica, in genere alle 18, divisi per età dai 3 ai 10 anni: in cartellone per l'autunno 2026 ci sono «Il brutto anatroccolo», «Melina» e spettacoli di Natale fino al 20 dicembre 2026. Nella stagione 2026/27 il biglietto della maggior parte degli spettacoli costa 8 euro. Fa anche spettacoli per le scuole e, su richiesta, uno spettacolo dedicato al festeggiato per i compleanni.", sito: "https://casadipulcinella.it/" },
+      { nome: "Teatro Kismet", zona: "Bari, strada San Giorgio Martire 22/F", tipo: "teatro con rassegna per famiglie", descrizione: "Teatro dei Teatri di Bari in strada San Giorgio Martire 22/F. La stagione 2026/27 ha un filone pomeridiano, «Famiglie a teatro», con dieci spettacoli da novembre ad aprile, ognuno con l'età consigliata (dai 3 agli 8 anni); tra questi «Ninì e la balena» il 13 dicembre 2026 e «Grammatica della fantasia» il 24 gennaio 2027. I biglietti si comprano al botteghino o online.", sito: "https://www.teatridibari.it/", festa: false },
     ],
     faq: [
       {
@@ -1078,7 +1087,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "venezia",
     citta: "Venezia",
-    aggiornata: "2026-11-15",
+    aggiornata: "2026-12-08",
     rispostaBreve:
       "A Venezia la maggior parte delle feste di compleanno per bambini si fa in terraferma, tra Mestre e dintorni: trampoline park con sala privata (pacchetto base 120 \u20ac nei feriali, 150 \u20ac nel weekend), ristoranti per eventi con area giochi e perfino il compleanno in fattoria. In centro storico gli spazi sono pochissimi (la ludoteca comunale di Castello \u00e8 chiusa dal 2022), quindi chi abita in laguna di solito festeggia oltre il ponte.",
     intro:
@@ -1117,6 +1126,7 @@ export const CITTA_FESTE: CittaFeste[] = [
         sito: "https://www.ilgiardinodelleciliegie.it",
       },
       { nome: "Caribe Bay", zona: "Jesolo, sul litorale veneziano", tipo: "parco acquatico", descrizione: "Parco acquatico a tema caraibico a Jesolo, aperto d'estate: nel 2026 tutti i giorni dal 30 maggio al 13 settembre. Per le famiglie con bambini piccoli c'è Pirates' Bay, una baia con la spiaggia di sabbia bianca e le attrazioni per i bambini. I bambini fino a 100 cm entrano gratis e tra 100 e 140 cm pagano il ridotto. Dal 2026 dal parco si arriva anche al minigolf a tema, con 24 buche, su prenotazione.", sito: "https://www.caribebay.it/", festa: false },
+      { nome: "M9 - Museo del '900", zona: "Mestre, via Giovanni Pascoli 11", tipo: "museo con laboratori per bambini", descrizione: "Museo del Novecento nel centro di Mestre, in via Giovanni Pascoli 11. Per scuole e famiglie propone laboratori divisi per età (tinkering, robotica, arte), camp nelle vacanze e giornate a tema. Organizza compleanni: un laboratorio di un'ora e mezza, oppure laboratorio e taglio della torta in uno spazio riservato, con almeno 10 bambini. Il catalogo delle attività educative 2026/27 è sul sito.", sito: "https://www.m9museum.it/" },
     ],
     faq: [
       {
@@ -1144,7 +1154,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "messina",
     citta: "Messina",
-    aggiornata: "2026-10-23",
+    aggiornata: "2026-12-08",
     rispostaBreve:
       "A Messina la festa di compleanno per bambini si fa nei parchi giochi con gonfiabili e playground \u2014 i pi\u00f9 grandi sono lungo la costa, da Galati Marina a Torre Faro \u2014 oppure in ludoteca in centro citt\u00e0. Per i pi\u00f9 grandi c'\u00e8 anche il lasergame con la caccia al tesoro. Quasi tutti propongono pacchetti con animazione e sale a tema: fatevi elencare per iscritto cosa \u00e8 compreso.",
     intro:
@@ -1189,6 +1199,7 @@ export const CITTA_FESTE: CittaFeste[] = [
           "Lasergame ed escape room con due sedi a Messina: in centro (Galleria Vittorio Emanuele) e a Tremestieri. I pacchetti compleanno comprendono una o due partite da 30 minuti nell'arena e un menù a scelta con bibite (pizza, hamburger o rustici); i pacchetti più ricchi aggiungono invito digitale, zona torta allestita e, nel fluo party, trucco e gadget fluo. Come extra ci sono la caccia al tesoro (in centro), il laser maze (a Tremestieri), le escape room e le animatrici, obbligatorie per i gruppi fino a 12 anni. Non si possono portare cibi da fuori.",
         sito: "https://www.lasergamemessina.it",
       },
+      { nome: "Parco Avventura dei Peloritani", zona: "Messina, Monti Peloritani (SP 50 bis)", tipo: "parco avventura con percorsi sugli alberi", descrizione: "Parco avventura in una pineta dei Monti Peloritani, lungo la strada provinciale 50 bis, a circa mille metri di quota. Ha percorsi sospesi divisi per età e altezza: il più facile è per i 4-6 anni, e fino a 10 anni i bambini usano una linea di vita continua. Organizza compleanni nel parco e affitta tavoli da picnic. La stagione 2026 è partita il 12 aprile; nei mesi freddi apre su prenotazione.", sito: "https://www.parcoavventuradeipeloritani.com/" },
     ],
     faq: [
       {
@@ -1216,7 +1227,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "padova",
     citta: "Padova",
-    aggiornata: "2026-12-06",
+    aggiornata: "2026-12-08",
     rispostaBreve:
       "A Padova si festeggia in playroom in citt\u00e0 \u2014 con l'area giochi riservata e la sala buffet separata \u2014 ma il grosso delle feste si fa nella cintura: Legnaro, Albignasego, Maser\u00e0, Limena e Curtarolo hanno ludoteche e parchi con gonfiabili, sale fino a 50 invitati e perfino un castello a tema medievale. Molte strutture offrono anche catering e feste a domicilio: fatevi mettere tutto nel preventivo.",
     intro:
@@ -1255,6 +1266,7 @@ export const CITTA_FESTE: CittaFeste[] = [
         sito: "https://www.allarrembaggio.com/",
       },
       { nome: "Teatro ai Colli", zona: "Padova, via Monte Lozzo 16", tipo: "teatro per bambini", descrizione: "Teatro in via Monte Lozzo, a Padova, che accanto alla stagione di prosa ha una rassegna per bambini e famiglie, «Famiglie a Teatro». La stagione 2026/2027 ha 15 spettacoli la domenica alle 16.30, dal 29 novembre 2026 al 4 aprile 2027, con compagnie di teatro ragazzi di tutta Italia. Nella stagione 2026/2027 il biglietto costa 8 euro e l'abbonamento ai 15 spettacoli 100 euro. I biglietti si comprano online sul sito del teatro o in biglietteria; per le scuole c'è anche una programmazione al mattino.", sito: "https://www.teatroaicolli.it/", festa: false },
+      { nome: "MUSME - Museo di Storia della Medicina", zona: "Padova, centro (via San Francesco 94)", tipo: "museo con laboratori per bambini", descrizione: "Museo interattivo di storia della medicina in via San Francesco 94, nel centro di Padova. Il sabato pomeriggio propone i laboratori EsperiMUSME per i bambini dai 6 agli 11 anni, oltre a visite guidate e attività per famiglie (a dicembre 2026, per esempio, il laboratorio «TEXERE»). Organizza compleanni: un'ora di laboratorio o di visita guidata, poi un'ora per torta e regali nel chiostro.", sito: "https://www.musme.it/" },
     ],
     faq: [
       {
@@ -1340,7 +1352,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "brescia",
     citta: "Brescia",
-    aggiornata: "2026-12-04",
+    aggiornata: "2026-12-08",
     rispostaBreve:
       "A Brescia la festa di compleanno per bambini si fa in ludoteca o in una sala affittata: in centro c'\u00e8 perfino il parco scientifico con la sala da 100 \u20ac per la mezza giornata (animazione esclusa, fino a una trentina di bambini), e per i pi\u00f9 grandi il lasergame da 17 \u20ac a partecipante. In Valtrompia, a Concesio, la ludoteca col ristorante fa stare comodi anche i genitori.",
     intro:
@@ -1379,6 +1391,7 @@ export const CITTA_FESTE: CittaFeste[] = [
         sito: "https://www.magomimu.it/",
       },
       { nome: "Museo di Santa Giulia – famiglie", zona: "Brescia, centro storico (Museo di Santa Giulia)", tipo: "museo con laboratori per famiglie", descrizione: "La Fondazione Brescia Musei organizza laboratori per bambini e famiglie al Museo di Santa Giulia, nel centro storico di Brescia, e negli altri musei civici della città. Per le feste di Natale 2026 c'è il programma «Il Museo per il tuo Natale»: sabato 12 dicembre 2026 alle 15.30, per esempio, «Aspettando Santa Lucia» propone due laboratori in parallelo, uno per i bambini dai 3 ai 5 anni e uno dai 6 agli 11, a 8 euro per i bambini e 8 euro per gli adulti. Durante le vacanze c'è il Winter Camp «Avventure di Natale» per i 6-11 anni, dalle 8.30 alle 15.30: nel 2026 costa 50 euro per il 23 e 24 dicembre e 85 euro dal 28 al 31 dicembre, con sconti per il secondo figlio. Le attività si prenotano al Centro Unico Prenotazioni della Fondazione.", sito: "https://www.bresciamusei.com/", festa: false },
+      { nome: "Teatro Telaio", zona: "Brescia (Teatro Borsoni e Teatro Colonna; sede in via Villa Glori 10/B)", tipo: "teatro con rassegna per famiglie", descrizione: "Compagnia di teatro per ragazzi di Brescia che da quasi trent'anni cura la rassegna «Storie Storie Storie»: spettacoli per famiglie la domenica alle 16, soprattutto al Teatro Borsoni e al Teatro Colonna, con uno «Speciale Piccolissimi» per gli 0-3 anni. Tiene anche corsi di teatro per bambini e, dal 18 al 28 febbraio 2027, il festival TRAME per le nuove generazioni.", sito: "https://www.teatrotelaio.it/", festa: false },
     ],
     faq: [
       {
@@ -1406,7 +1419,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "taranto",
     citta: "Taranto",
-    aggiornata: "2026-10-24",
+    aggiornata: "2026-12-08",
     rispostaBreve:
       "A Taranto la festa di compleanno per bambini si fa in sala feste: tra viale Jonio, il Rinascimento e la zona Lama ci sono sale con gonfiabili, playground e animatori, quasi sempre con buffet su ordinazione e formule da concordare di persona. Molte lavorano solo su appuntamento e i prezzi non sono pubblicati: telefonate presto e fatevi scrivere il preventivo.",
     intro:
@@ -1447,6 +1460,7 @@ export const CITTA_FESTE: CittaFeste[] = [
           "Spazio per l'infanzia nel centro storico di Leporano, vicino al castello Muscettola, che è anche asilo nido e ludoteca Montessori bilingue. La sala eventi si usa per feste di compleanno e altri eventi: la struttura è di 170 mq, con sale interne, una playroom tutta in legno e senza plastica, un giardino per il taglio della torta e una terrazza panoramica. Per informazioni su date e servizi della festa si scrive o si chiama la struttura.",
         sito: "https://mamainfanzia.it/sala-eventi",
       },
+      { nome: "Teatro Crest - Auditorium TaTÀ", zona: "Taranto, Tamburi (via Grazia Deledda)", tipo: "teatro con rassegna per famiglie", descrizione: "Compagnia teatrale che gestisce l'Auditorium TaTÀ, in via Grazia Deledda, ai Tamburi. La rassegna per famiglie «favole&TAmburi» ha spettacoli la domenica alle 18 da ottobre a marzo; nella stagione 2026/27 ci sono, tra gli altri, «La fabbrica del tempo» il 6 dicembre e «Il più piccolo di tutti» il 14 febbraio 2027. Per un compleanno si possono prenotare i posti per uno spettacolo e il taglio della torta nel foyer.", sito: "https://www.teatrocrest.it/" },
     ],
     faq: [
       {
@@ -2969,6 +2983,23 @@ export const CITTA_FESTE: CittaFeste[] = [
       { domanda: "Dove si fa una festa di compleanno per bambini a Ercolano?", risposta: "Alla Fabbrica del Divertimento, in via Madonnelle, con un laboratorio a scelta di arte, musica o natura." },
       { domanda: "Quanto costa la festa?", risposta: "Il sito non pubblica prezzi con l'anno: chiedeteli al centro, con il numero degli invitati." },
       { domanda: "Va bene anche se piove?", risposta: "Sì: oltre all'area verde c'è una sala eventi climatizzata al coperto." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+    ],
+  },
+  {
+    slug: "san-dona-di-piave",
+    citta: "San Donà di Piave",
+    aggiornata: "2026-12-08",
+    rispostaBreve: "A San Donà di Piave la festa di compleanno per bambini si fa al Fantasypark, il parco giochi al coperto di via Armellina con sei sale e quattro pacchetti per le feste, oppure al MUB, il Museo della Bonifica di viale Primavera, che organizza compleanni con un educatore per i bambini dai 6 agli 11 anni.",
+    intro: "San Donà ha due posti con il loro sito ufficiale dove festeggiare il compleanno dei bambini: un parco giochi al coperto con le sale per le feste e il museo civico, che fa compleanni tra le vetrine con attività guidate. Sono due idee diverse: una per giocare e saltare, l'altra per i bambini più grandi che amano scoprire.",
+    locali: [
+      { nome: "Fantasypark", zona: "San Donà di Piave, via Armellina 3/A (Caposile)", tipo: "parco giochi al chiuso", descrizione: "Parco giochi al coperto di circa 600 metri quadrati in via Armellina 3/A, a Caposile, con sei sale. Si entra con il biglietto giornaliero oppure si prenota una sala per la festa di compleanno: il sito propone quattro pacchetti (Happy, Fantasy, Fai da te e Fai da te plus) e le fasce orarie per le feste dal giovedì alla domenica. Per il Natale 2026 ha in programma la consegna dei regali con Babbo Natale il 22 dicembre.", sito: "https://www.fantasypark.it/" },
+      { nome: "MUB - Museo della Bonifica", zona: "San Donà di Piave, viale Primavera 45", tipo: "museo con laboratori per famiglie", descrizione: "Il museo civico della storia del territorio e della bonifica, in viale Primavera 45. Propone laboratori creativi, percorsi guidati ed esperienze per scuole e famiglie, come il laboratorio sull'Antico Egitto della Giornata delle Famiglie al Museo dell'11 ottobre 2026. Organizza «Compleanno al MUB» per i bambini dai 6 agli 11 anni, fino a 20 partecipanti, con attività tra le vetrine seguite da un educatore.", sito: "https://www.museicivici.sandonadipiave.net/myportal" },
+    ],
+    faq: [
+      { domanda: "Dove si fa una festa di compleanno per bambini a San Donà di Piave?", risposta: "Al Fantasypark di via Armellina, un parco giochi al coperto con le sale per le feste, oppure al MUB, il Museo della Bonifica di viale Primavera, con il compleanno tra le vetrine per i bambini dai 6 agli 11 anni." },
+      { domanda: "Quanto costa la festa?", risposta: "Nessuno dei due pubblica sul sito un prezzo con l'anno: chiedetelo quando prenotate, con il numero degli invitati. Al Fantasypark il prezzo cambia con il pacchetto scelto." },
+      { domanda: "Vanno bene anche d'inverno?", risposta: "Sì: il Fantasypark è al coperto e il compleanno al MUB si fa dentro il museo." },
       { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
