@@ -195,6 +195,10 @@ ok("capodanno: creatore «di buon anno», biglietto «BUON ANNO» e frasi di buo
   ok("biglietti di Natale da colorare: quattro biglietti, PDF A4 vero, nella sitemap e collegati",
     /<title>Biglietti di Natale da colorare/.test(colorare) && (colorare.match(/data-biglietto-stampa="/g) ?? []).length === 4 && colorare.includes('"FAQPage"') &&
     pdfBiglietti.ok && testaPdf === "%PDF-" && bigliettiNatale.includes('href="/natale/biglietti-di-natale-da-colorare"') && mappaB.includes("/natale/biglietti-di-natale-da-colorare</loc>"));
+  // «Biglietti di Natale da stampare» (9/12/2026): i passi per stamparli e la domanda sul PDF.
+  ok("biglietti di Natale: la sezione «da stampare e personalizzare», coi quattro passi e la domanda sul PDF",
+    bigliettiNatale.includes("data-da-stampare") && /Biglietti di Natale da stampare e personalizzare, gratis<\/h2>/.test(bigliettiNatale) &&
+    (bigliettiNatale.match(/Foglio A4 \(4 copie\)/g) ?? []).length >= 1 && bigliettiNatale.includes("Ci sono anche in PDF?"));
 }
 
 // Il resto delle prove sull'invito, con tutto in una pagina

@@ -10,7 +10,7 @@ import { PERCORSO_BIGLIETTI_NATALE, PERCORSO_BIGLIETTI_NATALE_COLORARE, PERCORSO
 export const metadata: Metadata = {
   title: "Auguri di Natale: biglietti con frasi pronte da stampare, gratis",
   description:
-    "Biglietti di auguri di Natale da personalizzare con il nome, da stampare, mandare su WhatsApp o colorare. Frasi di auguri di Natale brevi per nonni, maestre, amici e famiglia. Gratis, senza registrazione.",
+    "Biglietti di Natale da stampare e personalizzare con il nome, gratis: quattro per foglio A4, da mandare su WhatsApp o da colorare. Frasi di auguri di Natale brevi per nonni, maestre, amici e famiglia. Senza registrazione.",
   alternates: { canonical: PERCORSO_BIGLIETTI_NATALE },
 };
 
@@ -39,10 +39,26 @@ const FAQ = [
       "Una frase breve e personale funziona meglio di una lunga: «Grazie di esserci, buone feste!» per la maestra, «Ti auguro un Natale caldo come una tazza di cioccolata» per i nonni. Nel creatore trovi le frasi pronte e le puoi cambiare.",
   },
   {
+    domanda: "I biglietti di Natale da stampare sono gratis? Ci sono anche in PDF?",
+    risposta:
+      "Sì, sono gratis e senza registrazione. Quelli che personalizzi nel creatore si scaricano come immagine (PNG), anche già impaginati in quattro copie su un foglio A4. I quattro biglietti di Natale da colorare già pronti si scaricano invece in PDF A4, da stampare e tagliare.",
+  },
+  {
     domanda: "In che formato si stampa?",
     risposta:
       "A6 per il biglietto di carta classico (ne entrano quattro in un foglio A4, con i segni di taglio), A5 se lo vuoi più grande, verticale per WhatsApp e le storie.",
   },
+];
+
+/**
+ * Come si stampa (9/12/2026, ricerche «biglietti di Natale da stampare» 2.400,
+ * «… gratis» 1.600, «… e personalizzare» 480 + 320, «… pdf» 260 al mese).
+ */
+const PASSI_STAMPA = [
+  "Scegli uno dei biglietti qui sopra: si apre il creatore con lo sfondo di Natale.",
+  "Scrivi il nome di chi lo riceve e tocca una frase pronta, oppure scrivi la tua.",
+  "Nel formato A6 scarica «Foglio A4 (4 copie)»: quattro biglietti su un foglio, con i segni di taglio.",
+  "Stampa su carta un po' spessa (almeno 160 grammi), taglia e piega a metà, oppure lascialo come cartolina.",
 ];
 
 /** Frasi di auguri di Natale brevi, per chi le riceve (24/11/2026, ricerche «auguri di Natale brevi»). */
@@ -129,6 +145,25 @@ export default function BigliettiNatalePage() {
           </Link>
         ))}
       </div>
+
+      <section className="mt-12" data-da-stampare>
+        <h2 className="text-2xl font-extrabold text-notte sm:text-3xl">Biglietti di Natale da stampare e personalizzare, gratis</h2>
+        <ol className="mt-4 grid max-w-3xl gap-3">
+          {PASSI_STAMPA.map((p, i) => (
+            <li key={p} className="flex gap-3 rounded-xl bg-crema px-4 py-3 text-notte">
+              <span className="font-extrabold text-viola">{i + 1}.</span>
+              <span>{p}</span>
+            </li>
+          ))}
+        </ol>
+        <p className="mt-4 max-w-2xl text-notte-tenue">
+          Preferisci un PDF già pronto? I{" "}
+          <Link href={PERCORSO_BIGLIETTI_NATALE_COLORARE} className="font-bold text-viola underline">
+            biglietti di Natale da colorare
+          </Link>{" "}
+          sono quattro, in un PDF A4 da stampare e tagliare.
+        </p>
+      </section>
 
       <section className="mt-12">
         <h2 className="text-2xl font-extrabold text-notte sm:text-3xl">Le frasi pronte nel creatore</h2>
