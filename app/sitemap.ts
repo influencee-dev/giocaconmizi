@@ -6,6 +6,7 @@ import { esempiPubblicati } from "@/lib/biglietti/esempi";
 import { GUIDE } from "@/lib/contenuti/guide";
 import { CITTA_FESTE } from "@/lib/directory/feste";
 import { CITTA_EVENTI, eventiAttivi } from "@/lib/natale/eventi-natale";
+import { percorsoRegione, regioniEventi } from "@/lib/natale/eventi-regioni";
 import { CATEGORIE_ATTIVE, LISTING, SCHEDE, percorsoScheda } from "@/lib/directory/directory";
 import { classi, eta, url } from "@/lib/seo/seo";
 import { NUMERI_TABELLINE, percorsoTabellina } from "@/lib/seo/tabelline";
@@ -187,6 +188,11 @@ async function vociPerRamo(): Promise<Record<RamoSitemap, MetadataRoute.Sitemap>
     ...CITTA_EVENTI.filter((c) => eventiAttivi(c).length > 0).map((c) => ({
       url: url(`/natale/eventi/${c.slug}`),
       lastModified: dataDi("lib/natale/eventi-natale.ts"),
+    })),
+    // Gli eventi di Natale per regione (10/12/2026): solo le regioni con almeno tre eventi non finiti.
+    ...regioniEventi().map((r) => ({
+      url: url(percorsoRegione(r)),
+      lastModified: dataDi("lib/natale/eventi-regionali-dati.ts", "lib/natale/eventi-natale.ts"),
     })),
     // Le pagine locali delle feste: una per città, keyword locale (GEO)
     ...CITTA_FESTE.map((c) => ({

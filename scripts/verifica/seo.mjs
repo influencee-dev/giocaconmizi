@@ -305,6 +305,23 @@ ok(
     mappa.includes("/disegni-da-colorare</loc>") && html.includes('href="/natale/disegni-da-colorare"') && gioco.includes('href="/disegni-da-colorare"') && natale.includes('href="/disegni-da-colorare"'));
 }
 
+// Eventi di Natale per regione (10/12/2026, scelta di Giorgia): la pagina eventi porta alle
+// regioni, ogni regione ha almeno tre eventi, un Event per evento, i link alle pagine città,
+// ed è nella sitemap. Una regione che non esiste dà 404.
+{
+  const hub = await testo("/natale/eventi");
+  const regioni = [...new Set([...hub.matchAll(/href="(\/natale\/eventi\/regione\/[a-z-]+)"/g)].map((m) => m[1]))];
+  const veneto = await testo("/natale/eventi/regione/veneto");
+  const quanti = +(veneto.match(/data-eventi-regione="(\d+)"/)?.[1] ?? 0);
+  const event = (veneto.match(/"@type":"Event"/g) ?? []).length;
+  const mappa = await sitemapIntera();
+  const finta = await fetch(`${BASE}/natale/eventi/regione/atlantide`);
+  ok("eventi di Natale per regione: pagina eventi → regioni, almeno tre eventi con Event, link alla città, in sitemap, 404 sulle regioni finte",
+    regioni.length >= 5 && hub.includes("data-regioni-eventi") && /<h1[^>]*>Eventi di Natale per bambini (<!-- -->)?in Veneto<\/h1>/.test(veneto) &&
+    quanti >= 3 && event === quanti && veneto.includes('href="/natale/eventi/verona"') && regioni.every((r) => mappa.includes(`${r}</loc>`)) && finta.status === 404,
+    `${regioni.length} regioni; Veneto: ${quanti} eventi, ${event} Event; finta: ${finta.status}`);
+}
+
 // Le biblioteche non finiscono tra le sale feste (5/12/2026): non fanno feste, e la
 // categoria di riserva «sale feste» le prendeva tutte. I loro indirizzi vecchi rimandano ai nuovi.
 {
