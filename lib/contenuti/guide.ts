@@ -193,8 +193,8 @@ const GUIDE_BREVI: Guida[] = [
       "Il pensiero computazionale si può iniziare a 3-4 anni con giochi di sequenze (anche senza schermo); dai 5-6 anni funzionano frecce e blocchi visuali, dai 8-10 i cicli e le condizioni, dai 10-12 il primo codice vero. L'obiettivo non è formare programmatori: è imparare a scomporre un problema, prevedere un risultato e correggere gli errori senza frustrazione.",
     etaMin: 3,
     etaMax: 12,
-    minutiLettura: 7,
-    aggiornata: "2026-09-26",
+    minutiLettura: 9,
+    aggiornata: "2026-12-10",
     sezioni: [
       {
         titolo: "Cosa insegna davvero il coding (non è \"fare i programmatori\")",
@@ -225,6 +225,17 @@ const GUIDE_BREVI: Guida[] = [
         ],
       },
       {
+        titolo: "Cinque giochi di coding senza computer da fare a casa",
+        paragrafi: [
+          "Il «coding unplugged», cioè senza schermo, è il modo migliore per cominciare tra i 4 e i 7 anni, e funziona anche con i fratelli più grandi. Servono un pavimento, un po' di nastro adesivo di carta e qualche foglio. Ecco cinque giochi che allenano le stesse idee dei giochi di programmazione.",
+          "1. Il robot di casa. Un genitore fa il robot e il bambino gli dà i comandi: «avanti di due passi, gira a destra, prendi il cuscino». Il robot esegue alla lettera, anche quando il comando è sbagliato. Il bambino scopre da solo che l'ordine dei passi conta e che un'istruzione deve essere precisa.",
+          "2. La scacchiera sul pavimento. Con il nastro adesivo si disegna una griglia di 4 per 4 caselle; in una si mette un pupazzo, in un'altra il «tesoro». Il bambino scrive il percorso con frecce disegnate su foglietti, le mette in fila e poi le prova camminando. Se il pupazzo non arriva, si cerca la freccia sbagliata: è il debug.",
+          "3. La ricetta del panino. Il bambino detta, passo per passo, come si prepara un panino, e l'adulto esegue proprio quello che sente («metti il prosciutto»… ma il pane non è ancora aperto). Si ride molto e si capisce perché i computer hanno bisogno di istruzioni complete.",
+          "4. Il ciclo con le perle. Si infilano perle o si colorano quadretti seguendo una regola: «rosso, blu, blu, ripeti 3 volte». Poi si inverte: il bambino guarda una collana già fatta e prova a scrivere la regola più corta che la descrive. È il ciclo, l'idea più importante dopo la sequenza.",
+          "5. Se piove, allora. Un gioco di carte fatto in casa: su ogni carta c'è una condizione e un'azione («se la carta è rossa, salta», «se è un numero pari, batti le mani»). Chi sbaglia esce dal giro. Dai 6-7 anni funziona bene ed è la porta d'ingresso alle condizioni dei blocchi visuali.",
+        ],
+      },
+      {
         titolo: "Gli errori da evitare",
         paragrafi: [
           "Non correggetegli il programma: fatelo eseguire e chiedete \"dove ha sbagliato Mizi?\". Trovare l'errore da soli vale dieci volte la soluzione suggerita.",
@@ -237,6 +248,11 @@ const GUIDE_BREVI: Guida[] = [
         domanda: "A che età un bambino può iniziare col coding?",
         risposta:
           "A 3-4 anni con giochi di sequenze e percorsi (anche senza schermo), a 5-6 con le frecce da mettere in fila, a 6-9 con i blocchi visuali, cicli e condizioni, dai 10 col primo codice vero.",
+      },
+      {
+        domanda: "Cos'è il coding unplugged e come si fa a casa?",
+        risposta:
+          "È il coding fatto senza computer: percorsi con le frecce su una griglia disegnata col nastro adesivo, un adulto che fa il robot ed esegue i comandi alla lettera, collane e disegni da costruire seguendo una regola che si ripete. Allena le stesse idee dei giochi di programmazione (sequenza, ciclo, condizione, debug) e va bene già dai 4 anni.",
       },
       {
         domanda: "Serve saper leggere per programmare?",
