@@ -573,11 +573,11 @@
       "voce": "pratica",
       "priorita": 2,
       "ordine": 26,
-      "stato": "da-fare",
+      "stato": "pubblicato",
       "dataPianificata": "2026-12-02",
-      "fontiVerificateIl": null,
+      "fontiVerificateIl": "2026-12-10",
       "correlati": [],
-      "pubblicataIl": null
+      "pubblicataIl": "2026-12-10"
     },
     {
       "id": 40,
