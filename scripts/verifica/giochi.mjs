@@ -281,6 +281,54 @@ ok("salvadanaio: troppo → togli una moneta → paga", autocorretto);
 ok("salvadanaio: otto acquisti fino alla festa",
   pagamenti === 8 && (await page.locator("[data-festa]").isVisible().catch(() => false)), `${pagamenti}/8`);
 
+// Il salvadanaio rivisto (11/12/2026): a 6 anni solo euro interi; dopo due errori
+// sullo stesso acquisto compare, scritto, quanto c'è nel borsellino; «Ancora» pesca
+// una partita nuova (data-giro). Si gioca toccando i bottoni, come un dito.
+async function pagaGiusto(prezzo) {
+  let resto = prezzo;
+  for (const m of [200, 100, 50]) {
+    while (resto >= m) {
+      await page.getByRole("button", { name: `Aggiungi ${NOMI_MONETA[m]}` }).tap();
+      resto -= m;
+    }
+  }
+  await page.getByRole("button", { name: "Paga" }).tap();
+  await page.waitForTimeout(1700);
+}
+{
+  await page.goto(`${BASE}/giochi/salvadanaio/gioca?eta=6`, { waitUntil: "networkidle" });
+  await page.waitForTimeout(800);
+  const prezzi6 = [];
+  for (let r = 0; r < 8; r++) {
+    const banco = page.locator("[data-prezzo]");
+    if (!(await banco.waitFor({ timeout: 5000 }).then(() => true).catch(() => false))) break;
+    const prezzo = Number(await banco.getAttribute("data-prezzo"));
+    prezzi6.push(prezzo);
+    await pagaGiusto(prezzo);
+  }
+  ok("salvadanaio: a 6 anni otto acquisti, solo euro interi e senza la moneta da 50 centesimi",
+    prezzi6.length === 8 && prezzi6.every((p) => p % 100 === 0), prezzi6.join(" "));
+  const festa6 = await page.locator("[data-festa]").isVisible().catch(() => false);
+  await page.locator("[data-ancora]").first().tap().catch(() => null);
+  await page.waitForTimeout(800);
+  const giro = await page.locator("[data-prezzo]").getAttribute("data-giro").catch(() => null);
+  ok("salvadanaio: «Ancora» ricomincia con una partita nuova", festa6 && giro === "1", `festa ${festa6}, giro ${giro}`);
+
+  await page.goto(`${BASE}/giochi/salvadanaio/gioca?eta=8`, { waitUntil: "networkidle" });
+  await page.waitForTimeout(800);
+  const primo = Number(await page.locator("[data-prezzo]").getAttribute("data-prezzo"));
+  // Due volte poco: solo 1 euro, se il prezzo è più alto (lo è sempre: il più basso è 1,50 €).
+  await page.getByRole("button", { name: "Aggiungi 1 euro" }).tap();
+  await page.getByRole("button", { name: "Paga" }).tap();
+  await page.waitForTimeout(300);
+  const primaDelleDue = await page.locator("[data-aiuto-borsellino]").count();
+  await page.getByRole("button", { name: "Paga" }).tap();
+  await page.waitForTimeout(300);
+  const aiuto = await page.locator("[data-aiuto-borsellino]").getAttribute("data-aiuto-borsellino").catch(() => null);
+  ok("salvadanaio: dopo due errori compare quanto c'è nel borsellino, non prima",
+    primo > 100 && primaDelleDue === 0 && aiuto === "100", `prezzo ${primo}, aiuto ${aiuto}`);
+}
+
 // La pizza delle frazioni: partita completa. La frazione giusta sta in
 // data-frazione. Nel primo round "leggi" si sceglie apposta una sbagliata
 // (deve comparire l'aiuto e il round non deve chiudersi); nel primo round

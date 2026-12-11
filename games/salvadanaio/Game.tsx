@@ -17,6 +17,12 @@ import { stelle, type GameProps } from "@/games/_engine/tipi";
  * 1 € e 2 € nei primi round, poi anche i 50 centesimi.
  * Le monete sono disegni generici (cerchio bicolore + valore), non le facce
  * nazionali dell'euro.
+ *
+ * Rivisto l'11/12/2026: a 6 anni solo euro interi, dai 7 i 50 centesimi negli
+ * ultimi tre acquisti; «Ancora» pesca oggetti e prezzi nuovi; dopo due errori
+ * sullo stesso acquisto compare, scritto e non detto, quanto c'è nel borsellino
+ * (l'aiuto non toglie la somma da fare: la mostra solo a chi si è bloccato).
+ * Prezzi e oggetti restano quelli del copione: nessuna frase nuova da registrare.
  */
 
 type Moneta = 50 | 100 | 200; // in centesimi
@@ -32,9 +38,25 @@ const OGGETTI: { figura: NomeFigura; nome: string }[] = [
   { figura: "razzo", nome: "il razzo" },
 ];
 
-/** Prezzi in centesimi: interi, poi con i 50 centesimi. */
-const PREZZI = [200, 300, 400, 500, 700, 150, 250, 350];
+/** Prezzi in centesimi (tutti nel copione della voce): interi e con i 50 centesimi. */
+const INTERI = [200, 300, 400, 500, 700];
+const CON_CENTESIMI = [150, 250, 350];
+const ROUND = 8;
 const MAX_MONETE = 10;
+/** Dopo quanti errori sullo stesso acquisto compare il totale del borsellino. */
+export const AIUTO_DOPO = 2;
+
+/**
+ * Gli otto prezzi di una partita. A 6 anni (e meno) solo euro interi, dal più
+ * basso al più alto; dai 7 anni cinque interi mescolati e poi tre con i 50 centesimi.
+ */
+export function prezziPerEta(eta: number): number[] {
+  if (eta <= 6) {
+    const doppi = mescola([...INTERI, ...INTERI]).slice(0, ROUND);
+    return doppi.sort((a, b) => a - b);
+  }
+  return [...mescola(INTERI), ...mescola(CON_CENTESIMI)];
+}
 
 /** "3 €" / "1,50 €" per l'etichetta del prezzo. */
 const cifre = (cent: number) =>
@@ -95,11 +117,20 @@ function DisegnoMoneta({ valore, lato = 64 }: { valore: Moneta; lato?: number })
 // Lodi che vanno bene con ogni oggetto, maschile o femminile («Tutto tuo la palla» no).
 const LODI = ["Giusto! Mizi ha comprato", "Perfetto! Ecco", "Evviva! Hai pagato", "Esatto! Ora Mizi ha"];
 
-export default function Game({ onProgress, onComplete, demo = false }: GameProps) {
+export default function Game({ age, onProgress, onComplete, demo = false }: GameProps) {
+  // «Ancora» incrementa giro: oggetti e prezzi nuovi a ogni partita.
+  const [giro, setGiro] = useState(0);
   const round = useMemo(() => {
     const oggetti = mescola(OGGETTI);
-    return PREZZI.map((prezzo, i) => ({ ...oggetti[i % oggetti.length], prezzo }));
+    return prezziPerEta(age).map((prezzo, i) => ({ ...oggetti[i % oggetti.length], prezzo }));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [age, giro]);
+  const timer = useRef<number | null>(null);
+  const ferma = useCallback(() => {
+    if (timer.current !== null) window.clearTimeout(timer.current);
+    timer.current = null;
   }, []);
+  useEffect(() => ferma, [ferma]);
 
   const [indice, setIndice] = useState(0);
   const [borsellino, setBorsellino] = useState<Moneta[]>([]);
@@ -164,7 +195,8 @@ export default function Game({ onProgress, onComplete, demo = false }: GameProps
         setPagato(true);
         setAvviso(null);
         parla(`${LODI[indice % LODI.length]} ${corrente.nome}!`);
-        window.setTimeout(() => prossimoRound(errori === 0), 1300);
+        ferma();
+        timer.current = window.setTimeout(() => prossimoRound(errori === 0), 1300);
         return;
       }
       setErrori((e) => e + 1);
@@ -177,7 +209,7 @@ export default function Game({ onProgress, onComplete, demo = false }: GameProps
       setAvviso(frase);
       parla(frase);
     },
-    [borsellino, corrente, errori, finito, indice, prossimoRound],
+    [borsellino, corrente, errori, ferma, finito, indice, prossimoRound],
   );
 
   // Demo per i reel: mette le monete giuste e paga.
@@ -192,6 +224,8 @@ export default function Game({ onProgress, onComplete, demo = false }: GameProps
   }, [demo, finito, pagato, corrente.prezzo, paga]);
 
   const ricomincia = useCallback(() => {
+    ferma();
+    setGiro((g) => g + 1);
     setIndice(0);
     setBorsellino([]);
     setPunti(0);
@@ -200,7 +234,10 @@ export default function Game({ onProgress, onComplete, demo = false }: GameProps
     setPagato(false);
     setAvviso(null);
     chiuso.current = false;
-  }, []);
+  }, [ferma]);
+
+  const nelBorsellino = borsellino.reduce((a, m) => a + m, 0);
+  const aiuto = errori >= AIUTO_DOPO && !pagato && borsellino.length > 0;
 
   return (
     <GameShell
@@ -216,6 +253,7 @@ export default function Game({ onProgress, onComplete, demo = false }: GameProps
         {/* Il banco: l'oggetto col cartellino. data-prezzo (centesimi) serve alla verifica e2e. */}
         <div
           data-prezzo={corrente.prezzo}
+          data-giro={giro}
           className={`flex items-center gap-4 rounded-bolla border-4 bg-white px-6 py-3 transition-colors ${pagato ? "border-verde" : "border-crema-scuro"}`}
         >
           <Disegno id={corrente.figura} className="h-16 w-16" />
@@ -253,6 +291,12 @@ export default function Game({ onProgress, onComplete, demo = false }: GameProps
         <p className="min-h-7 text-center text-lg font-bold text-notte" aria-live="polite">
           {avviso}
         </p>
+        {/* L'aiuto dopo due errori: solo scritto, la voce non lo dice. */}
+        {aiuto && (
+          <p data-aiuto-borsellino={nelBorsellino} className="-mt-3 rounded-xl bg-giallo/30 px-4 py-2 text-center text-lg font-extrabold text-notte">
+            Nel borsellino ci sono {cifre(nelBorsellino)}
+          </p>
+        )}
 
         {/* Le monete da prendere: tap target grandi. */}
         <div className="flex items-center justify-center gap-5">
