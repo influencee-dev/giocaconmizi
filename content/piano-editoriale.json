@@ -156,11 +156,11 @@
       "voce": "pratica",
       "priorita": 1,
       "ordine": 27,
-      "stato": "da-fare",
+      "stato": "pubblicato",
       "dataPianificata": "2026-12-03",
-      "fontiVerificateIl": null,
+      "fontiVerificateIl": "2026-12-11",
       "correlati": [],
-      "pubblicataIl": null
+      "pubblicataIl": "2026-12-11"
     },
     {
       "id": 75,
