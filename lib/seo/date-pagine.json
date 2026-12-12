@@ -1,5 +1,5 @@
 {
-  "app/(public)/[categoria]/[citta]/[attivita]/page.tsx": "2026-11-28",
+  "app/(public)/[categoria]/[citta]/[attivita]/page.tsx": "2026-12-12",
   "app/(public)/[categoria]/[citta]/page.tsx": "2026-11-28",
   "app/(public)/[categoria]/page.tsx": "2026-11-28",
   "app/(public)/admin/[codice]/candidature/page.tsx": "2026-11-08",
@@ -29,7 +29,7 @@
   "app/(public)/compiti-vacanze/[classe]/page.tsx": "2026-11-23",
   "app/(public)/cookie/page.tsx": "2026-11-03",
   "app/(public)/disegni-da-colorare/page.tsx": "2026-12-04",
-  "app/(public)/feste/[citta]/page.tsx": "2026-11-22",
+  "app/(public)/feste/[citta]/page.tsx": "2026-12-12",
   "app/(public)/feste/page.tsx": "2026-11-16",
   "app/(public)/genitori/sotto-pressione/page.tsx": "2026-11-23",
   "app/(public)/giochi/[slug]/gioca/page.tsx": "2026-11-22",
