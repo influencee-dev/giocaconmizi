@@ -110,6 +110,14 @@
 // Pozzuoli (famiglie ferme al 2022); a Salerno Teatro delle Arti solo su portali; a
 // Sesto San Giovanni, Aprilia, Pomezia e Casoria niente di solido (di riserva le
 // biblioteche Manzù di Aprilia e Tognazzi di Pomezia).
+// Il 12/12/2026 nessuna città nuova; 7 posti nuovi a Parma (Teatro delle Briciole, ora con
+// date 2026), Reggio Emilia, Livorno (La Ruzzeria), Foggia, Lucca, Viterbo, Pisa. Ciampino NON
+// aperta: il menu «2026-2027» del Mondial Bowling sta su una pagina indicizzata più di due anni
+// fa, e la Biblioteca Pasolini non ha letture per bambini datate 2026. Scartate: Frascati,
+// Cerveteri, Formia, Cassino, Nardò, Scandiano, Mola di Bari (solo elenchi); Fasano (Zoosafari
+// solido ma senza feste) e Castelfranco Emilia (Teatro Dadà solido, «La domenica al Dadà
+// 2026/27») aspettano un locale con le feste; Ostuni (Ciuchino Birichino senza anno). A Como,
+// Siracusa e Ancona nessun posto nuovo.
 // L'11/12/2026 aperta Rovereto (Fondazione Museo Civico, con le feste alla Casetta del Bosco
 // della Città; Festival dei Piccoli). Il Mart resta nella pagina di Trento. Posti nuovi a
 // Monza, Treviso, Varese, Pavia, La Spezia, Savona. Scartate: Thiene (ancora un solo posto
@@ -1706,7 +1714,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: 'parma',
     citta: 'Parma',
-    aggiornata: "2026-12-05",
+    aggiornata: "2026-12-12",
     rispostaBreve:
       'A Parma la festa di compleanno per bambini si fa nei parchi giochi al coperto — il più grande supera i 1.600 mq, con pacchetti tutto compreso o sale da noleggiare — o nelle ludoteche con playground e laboratori creativi, dove si può personalizzare il pacchetto. Ci sono anche sale più raccolte per le feste a tema: chiedete un preventivo scritto con tutto incluso.',
     intro:
@@ -1736,6 +1744,7 @@ export const CITTA_FESTE: CittaFeste[] = [
         instagram: 'https://www.instagram.com/magicomondoparma/',
       },
       { nome: "Teatro Regio – Regio Young", zona: "Parma, centro (strada Garibaldi)", tipo: "teatro per bambini", descrizione: "Il Teatro Regio di Parma, il teatro d'opera della città in strada Garibaldi, ha una stagione per bambini e ragazzi chiamata Regio Young, con spettacoli musicali e d'opera e repliche per le famiglie e per le scuole. Nella stagione 2026/2027 c'è, tra gli altri, «Piccolo Orso e la montagna di ghiaccio», fiaba musicale sullo scioglimento dei ghiacciai per i 6-14 anni, con due repliche per le famiglie sabato 5 dicembre 2026 alle 15 e alle 18; a febbraio 2027 c'è «Opera meno 9», viaggio musicale per famiglie in attesa. Nel listino della stagione il biglietto di «Piccolo Orso» costa 10 euro intero e 8 euro ridotto fino a 15 anni. I biglietti per gli spettacoli famiglie sono in vendita dall'8 settembre 2026 in biglietteria e dal 9 settembre online.", sito: "https://teatroregioparma.it/", festa: false },
+      { nome: "Teatro delle Briciole", zona: "Parma, Teatro al Parco (Parco Ducale 1)", tipo: "teatro con rassegna per famiglie", descrizione: "Il teatro per ragazzi di Solares Fondazione delle Arti, al Teatro al Parco nel Parco Ducale, con tre sale, un'area cinema all'aperto e un grande foyer. Oltre alle rassegne per le scuole propone spettacoli e laboratori per bambini e famiglie: dal 9 al 19 dicembre 2026 c'è «Conta che ti racconto…», con narrazioni teatrali e laboratori creativi.", sito: "https://www.solaresdellearti.it/", festa: false },
     ],
     faq: [
       {
@@ -1763,7 +1772,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "reggio-emilia",
     citta: "Reggio Emilia",
-    aggiornata: "2026-12-01",
+    aggiornata: "2026-12-12",
     rispostaBreve: "A Reggio Emilia una festa di compleanno per bambini si fa al Bowling 2000 di Cella, che organizza feste con bowling e laser game per bambini e ragazzi dai 4 ai 18 anni, oppure in fattoria: con gli asini dell'Asineria al Mauriziano o tra gli animali di Fattoria Alex a Quattro Castella. Se scegliete una festa all'aperto, chiedete sempre qual è il piano B in caso di pioggia: all'Asineria, per esempio, con il maltempo l'attività con gli asini viene annullata.",
     intro: "Reggio Emilia è una città a misura di bambino, con una lunga tradizione educativa e una campagna che comincia a pochi minuti dal centro. Per il compleanno si può scegliere tra una sfida al laser game o un pomeriggio in fattoria con gli animali.",
     locali: [
@@ -1771,6 +1780,7 @@ export const CITTA_FESTE: CittaFeste[] = [
       { nome: "Asineria Asini di Reggio Emilia", zona: "Mauriziano (Reggio Emilia)", tipo: "fattoria didattica, spazi all'aperto", descrizione: "Nella fattoria «L'asino dell'Ariosto» e nel vicino Palazzo Vecchio del Mauriziano ci sono aree verdi recintate e sale a uso esclusivo per i compleanni; su richiesta si aggiungono circa due ore di animazione con gli asini, nella stagione del «Compleanno con raglio» (in primavera-estate e da settembre a fine ottobre). Servono scarpe chiuse e, se piove, l'attività con gli asini viene annullata.", sito: "https://www.asinidireggioemilia.it/" },
       { nome: "Fattoria Alex", zona: "Quattro Castella", tipo: "fattoria didattica, spazi all'aperto", descrizione: "Fattoria sulle colline reggiane che organizza compleanni all'aperto con animazione, contatto con gli animali e laboratori a scelta, come le erbe aromatiche o la caccia al tesoro. Per i mesi freddi c'è un salone riscaldato da circa 35 persone.", sito: "https://fattoriaalex.it/" },
       { nome: "I Teatri di Reggio Emilia – Famiglie", zona: "Reggio Emilia, Teatro Ariosto e Teatro Cavallerizza (viale Allegri)", tipo: "teatro per bambini", descrizione: "La Fondazione I Teatri di Reggio Emilia ha una Stagione Famiglie con spettacoli la domenica al Teatro Cavallerizza e al Teatro Ariosto, ciascuno con l'età consigliata (per esempio 3-8 o 6-10 anni). Per la stagione 2026/2027 l'abbonamento a cinque spettacoli costa 35 euro per gli adulti e 30 euro sotto i 12 anni; abbonamenti e biglietti si comprano su Vivaticket e in biglietteria. Accanto alla stagione c'è la rassegna «1,2,3 stella» per bambini e ragazzi dai 2 ai 14 anni, e al Teatro Municipale Valli ci sono visite guidate dietro le quinte per bambini dagli 8 anni.", sito: "https://www.iteatri.re.it/", festa: false },
+      { nome: "Centro Internazionale Loris Malaguzzi", zona: "Reggio Emilia, viale Ramazzini 72/A", tipo: "centro con laboratori e atelier per bambini e famiglie", descrizione: "Il centro di Reggio Children, con atelier stabili aperti a famiglie, bambini e scuole: la creta, i segreti della carta, l'atelier Raggio di Luce, gli ingranaggi e i paesaggi digitali. Una domenica al mese, da settembre a maggio, apre a bambini e famiglie con «Bambini al Centro». Il sito indica la chiusura invernale dal 24 dicembre 2026 al 6 gennaio 2027.", sito: "https://www.reggiochildren.it/centro-internazionale-loris-malaguzzi/", festa: false },
     ],
     faq: [
       { domanda: "Dove festeggiare a Reggio Emilia con bambini piccoli?", risposta: "Per i più piccoli la fattoria è la scelta più tranquilla: l'Asineria al Mauriziano e Fattoria Alex a Quattro Castella propongono compleanni con il contatto diretto con gli animali, in spazi verdi e con una sala per quando fa freddo o piove." },
@@ -1839,7 +1849,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "livorno",
     citta: "Livorno",
-    aggiornata: "2026-10-26",
+    aggiornata: "2026-12-12",
     rispostaBreve: "A Livorno una festa di compleanno per bambini si fa volentieri all'Acquario, con formule per 4-6 e 7-12 anni e un'attività guidata di un'ora e mezza, o al Museo di Storia Naturale del Mediterraneo, con un laboratorio scientifico per gruppi fino a 30 persone. Per giocare e muoversi c'è il fun center di Porta a Mare con sale feste e playground, e sulle colline una fattoria didattica affitta aula, giardino e parco giochi. Al museo le feste si fanno solo il giovedì e la domenica da settembre a maggio: fissate la data con anticipo.",
     intro: "Livorno offre alle famiglie un mix raro: feste educative tra acquario e museo di scienze naturali, un grande centro di divertimento al porto e spazi verdi in collina. Che il festeggiato ami il mare, gli esperimenti o correre all'aria aperta, c'è un posto adatto a ogni età e a ogni stagione.",
     locali: [
@@ -1870,7 +1880,8 @@ export const CITTA_FESTE: CittaFeste[] = [
         tipo: "fattoria didattica, spazi all'aperto",
         descrizione: "Fattoria didattica biologica che affitta i suoi spazi per le feste: un'aula di 120 mq ricavata da un'antica stalla, un parco giochi attrezzato, un campetto di calcetto, un grande gazebo e un giardino fiorito. Tavoli, sedie e riscaldamento in inverno sono compresi, mentre animazione e rinfresco restano a cura della famiglia.",
         sito: "https://limonenelverde.it"
-      }
+      },
+      { nome: "Ludoteca La Ruzzeria", zona: "Livorno, via Stenone 14", tipo: "ludoteca", descrizione: "Una delle tre ludoteche del servizio ludotecario del Comune di Livorno, per i bambini dai 3 ai 14 anni (sotto gli 8 anni con un adulto), con la tessera del servizio. Ogni mese pubblica un programma di laboratori creativi, giochi da tavolo e giochi tra genitori e bambini, come il programma di marzo 2026.", sito: "https://comune.livorno.it/it/vivere/la-ruzzeria", festa: false },
     ],
     faq: [
       {
@@ -1935,7 +1946,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "foggia",
     citta: "Foggia",
-    aggiornata: "2026-12-02",
+    aggiornata: "2026-12-12",
     rispostaBreve: "A Foggia la festa di compleanno per bambini si fa soprattutto nelle ludoteche con sala feste di città, oppure in spazi con giardino come l'Officina del Gioco, che ha 1000 mq all'aperto con gonfiabili e aree salto. Ogni ludoteca ha le sue regole (in una l'area giochi è fino ai 9 anni): chiedete subito quanti bambini comprende la formula e prenotate con largo anticipo.",
     intro: "Foggia ha una rete vivace di ludoteche di quartiere che d'inverno diventano il punto di riferimento per i compleanni dei più piccoli. Con la bella stagione, invece, si cercano spazi con giardino dove i bambini possano correre e saltare all'aperto.",
     locali: [
@@ -1943,6 +1954,7 @@ export const CITTA_FESTE: CittaFeste[] = [
       { nome: "La Città dei Giochi", zona: "Foggia, viale Manfredi", tipo: "ludoteca e sala feste", descrizione: "Si presenta come sala feste dedicata ai bambini e alle loro famiglie, con compleanni, spazi per il gioco libero e laboratori creativi. Le formule più complete includono la sala per due ore, animazione e buffet.", sito: "https://lacittadeigiochi.it/" },
       { nome: "L'Officina del Gioco (As.So.Ri.)", zona: "Foggia, via Benedetto Biagi", tipo: "ludoteca e sala feste", descrizione: "Ludoteca con un giardino di 1000 mq all'aperto con giochi, aree salto e gonfiabili, dove si organizzano feste personalizzate con allestimento e catering. Per i più grandi c'è un formato a parte con arena laser, sfide di ballo e calcetto al coperto.", sito: "https://asdassoriets.it/officina-del-gioco/" },
       { nome: "Biblioteca dei Ragazzi – la Magna Capitana", zona: "Foggia, biblioteca regionale la Magna Capitana (viale Michelangelo 1)", tipo: "biblioteca per bambini e ragazzi", descrizione: "La Biblioteca dei Ragazzi è la sezione per bambini e ragazzi della biblioteca regionale la Magna Capitana di Foggia, che ha riaperto la sede di viale Michelangelo il 1° settembre 2026. I bambini e i genitori scelgono i libri dagli scaffali insieme a un bibliotecario, e la prenotazione è obbligatoria. Durante l'anno ci sono letture e laboratori gratuiti con prenotazione: nell'estate 2026, per esempio, la rassegna «Aperto per ferie» dal 20 giugno al 18 luglio, e alla riapertura di settembre 2026 le storie del «Carretto delle storie» e le letture in più lingue del progetto MammaLingua. La biblioteca organizza anche il Buck Festival di letteratura per ragazzi, la cui 16ª edizione era in preparazione nel giugno 2026.", sito: "https://lamagnacapitana.regione.puglia.it/SebinaOpac/.do?sysb=ragazzi", festa: false },
+      { nome: "Teatro dei Limoni", zona: "Foggia, via Giardino 21", tipo: "teatro con rassegna per famiglie", descrizione: "Teatro indipendente di Foggia con una stagione serale e una per le famiglie: nella stagione 2026/27 ci sono fiabe e storie per i più piccoli, come «La gatta con gli stivali» dal 5 all'8 dicembre 2026 e «Viaggio nel paese delle meraviglie» dal 2 al 6 gennaio 2027. Tiene anche laboratori di teatro per i 6-10 e gli 11-13 anni. Agli spettacoli si entra con la tessera annuale da socio.", sito: "https://www.teatrodeilimoni.it/", festa: false },
     ],
     faq: [
       { domanda: "Dove fare una festa di compleanno per bambini a Foggia?", risposta: "Le scelte più comuni sono le ludoteche con sala feste in città, ad esempio in via Paolo Telesforo e in viale Manfredi. Se la festa è nella bella stagione, l'Officina del Gioco in via Benedetto Biagi ha un ampio giardino con gonfiabili." },
@@ -2319,7 +2331,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "lucca",
     citta: "Lucca",
-    aggiornata: "2026-12-07",
+    aggiornata: "2026-12-12",
     rispostaBreve: "A Lucca la festa di compleanno per bambini si fa spesso in pizzeria o al ristorante con l'area giochi: da Mara Meo, a Lammari, c'è un locale feste con stanza riservata e buffet nel pomeriggio, con le pulizie comprese, mentre al Ristorante La Corte di Santa Maria a Colle si festeggia in un gazebo affacciato sull'area giochi, con buffet di pizza. Chiedete sempre cosa comprende il pacchetto e le regole sulla torta.",
     intro: "A Lucca e dintorni il compleanno dei bambini si fa soprattutto dove si mangia bene e si gioca intorno: pizzerie e ristoranti con una stanza o un gazebo per la festa, spazi all'aperto e un buffet pensato per i bambini. Sono a pochi minuti dal centro, verso Capannori e verso le colline.",
     locali: [
@@ -2327,6 +2339,7 @@ export const CITTA_FESTE: CittaFeste[] = [
       { nome: "Ristorante La Corte", zona: "Santa Maria a Colle, Lucca", tipo: "ristorante, spazi all'aperto con giochi", descrizione: "Ristorante di cucina toscana a Santa Maria a Colle, vicino a Lucca, in un ampio parco verde. Le feste di compleanno dei bambini si fanno nel gazebo che si affaccia sull'area giochi: parco giochi per i più piccoli, campo da calcio e scivolo gonfiabile per i più grandi. Le feste si fanno nei giorni feriali o in date da concordare. Per i ragazzi dai 12 ai 17 anni c'è la pizzata serale con giro pizza e bibite, e il ristorante può occuparsi della torta. Il listino dei pacchetti si chiede al ristorante.", sito: "https://www.ristorantelacortedadino.com/" },
       { nome: "Teatro del Giglio Giacomo Puccini", zona: "Lucca, piazza del Giglio", tipo: "teatro per bambini", descrizione: "Teatro di tradizione nel centro storico di Lucca, con una stagione per ragazzi e famiglie accanto al cartellone «Teatro e Scuola». Nella stagione 2025/26 ha messo in scena spettacoli pomeridiani come «Pimpa - Il musical a pois» e «Piccolo Orso e la Montagna di ghiaccio»; il programma mescola prosa, teatro musicale e circo. Gli spettacoli per le classi hanno repliche al mattino e si prenotano con il modulo online. Il teatro ha anche un coro di voci bianche, con audizioni a settembre.", sito: "https://www.teatrodelgigliogiacomopuccini.it/it/", festa: false },
       { nome: "Orto Botanico di Lucca", zona: "Lucca, via del Giardino Botanico 14", tipo: "orto botanico con laboratori per bambini", descrizione: "L'Orto botanico comunale di Lucca è dentro le mura, in via del Giardino Botanico 14; la biglietteria è sulla rampa del Baluardo San Regolo. Durante l'anno propone laboratori e campus per bambini: nel 2026 ci sono stati il campus di Pasqua per i 6-11 anni, il laboratorio gratuito «Amici in giardino» del 18 aprile e il Campus Settembrini del 10 settembre 2026, dalle 9 alle 13 circa, per un massimo di 15 bambini, a 10 euro. Gli orari cambiano con la stagione e sono pubblicati sul sito.", sito: "https://ortobotanicodilucca.it/", festa: false },
+      { nome: "Puccini Museum", zona: "Lucca, corte San Lorenzo 9", tipo: "museo con laboratori per bambini", descrizione: "La casa natale di Giacomo Puccini, nel centro di Lucca. Propone laboratori artistici per i bambini dai 6 ai 12 anni nelle giornate per le famiglie, su prenotazione, come quello su Turandot per Famiglie al Museo dell'11 ottobre 2026, e percorsi con visita e laboratorio per le scuole.", sito: "https://www.puccinimuseum.org/", festa: false },
     ],
     faq: [
       { domanda: "Dove si festeggia un compleanno per bambini a Lucca?", risposta: "In pizzeria o al ristorante con l'area giochi: da Mara Meo a Lammari, con stanza riservata e buffet, o al Ristorante La Corte di Santa Maria a Colle, con il gazebo sull'area giochi all'aperto." },
@@ -2450,7 +2463,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "viterbo",
     citta: "Viterbo",
-    aggiornata: "2026-12-03",
+    aggiornata: "2026-12-12",
     rispostaBreve: "A Viterbo la festa di compleanno per bambini si fa al Parco Giochi Pratogiardino, nella villa comunale, con gonfiabili, pacchetti personalizzati, un regalo per il festeggiato e buffet o sala al bar del parco; nella sala con gonfiabili della piscina MGM, in Strada Castiglione; oppure, per i bambini dagli 8 ai 12 anni, con il compleanno dopo la scuola del Toto's, in sala riservata con gli animatori. Pratogiardino è all'aperto e ha orari stagionali: d'inverno puntate sulle sale al chiuso.",
     intro: "A Viterbo le feste dei bambini si dividono fra il parco giochi storico della villa comunale, la sala con gonfiabili di un centro sportivo e i locali che organizzano compleanni in sala riservata. Conviene prenotare con anticipo per il fine settimana.",
     locali: [
@@ -2458,6 +2471,7 @@ export const CITTA_FESTE: CittaFeste[] = [
       { nome: "MGM Pool", zona: "Viterbo, Strada Castiglione", tipo: "centro piscina con sala feste e gonfiabili", descrizione: "Centro sportivo con piscina in strada Castiglione 51/A a Viterbo, con vasca di 20×10 metri, corsi di nuoto per bambini dai pochi mesi e acquafitness. Nel centro c'è una sala per feste con gonfiabili, dove si organizzano compleanni e feste a tema: lo staff aiuta a organizzarli. Ci sono anche un bar e una caffetteria. Pacchetti e disponibilità si chiedono direttamente al centro.", sito: "https://www.piscinamgm.it/" },
       { nome: "Toto's", zona: "Viterbo, via Genova, vicino al centro", tipo: "ristorante con sala per compleanni", descrizione: "Pub ristorante in stile scozzese in via Genova 32/E, a Viterbo, aperto dal 1989, a pranzo e a cena tutto l'anno, con hamburgeria, pizzeria e cucina senza glutine. Per i ragazzi dagli 8 ai 12 anni propone il compleanno post-scuola: un'intera sala riservata al festeggiato e agli amici, con l'animazione del locale, mentre i genitori restano tranquilli. Menù e torta si scelgono insieme allo staff. Organizza anche altre feste di compleanno ed eventi privati.", sito: "https://www.totospub.it/" },
       { nome: "Teatro dell'Unione – Teatro Ragazzi", zona: "Viterbo, centro (piazza Verdi 10)", tipo: "teatro per bambini", descrizione: "Il Teatro dell'Unione è il teatro di piazza Verdi 10, nel centro di Viterbo, con stagioni di prosa e di opera. Ha anche una stagione Teatro Ragazzi per le famiglie: nel 2026/2027 gli spettacoli sono nel fine settimana alle 18, fino a marzo 2027, e per ognuno è indicata l'età consigliata, dai 3 o dai 5 anni. In cartellone ci sono, per esempio, «Toc Toc» della compagnia La Luna nel Letto (dai 3 anni), «Legami» e l'operina «La favola del flauto magico» (dai 5 anni). Per le scuole c'è una stagione di matinée 2026/2027. I biglietti si comprano al botteghino del teatro.", sito: "https://www.teatrounioneviterbo.it/", festa: false },
+      { nome: "Museo nazionale etrusco di Rocca Albornoz", zona: "Viterbo, piazza della Rocca 21b", tipo: "museo con attività per famiglie", descrizione: "Il museo statale nella Rocca Albornoz, dedicato agli Etruschi del territorio di Viterbo. Nelle feste propone pomeriggi di giochi per tutta la famiglia, come «C'era una volta il gioco. Venite a divertirvi come gli Etruschi!» del 3 gennaio 2026, e ha giornate a ingresso gratuito, tra cui la prima domenica del mese.", sito: "https://direzioneregionalemuseilazio.cultura.gov.it/luoghi/museo-nazionale-etrusco-rocca-albornoz/", festa: false },
     ],
     faq: [
       { domanda: "C'è un posto al coperto per una festa d'inverno a Viterbo?", risposta: "Sì: la sala con gonfiabili della piscina MGM, in Strada Castiglione, e la sala riservata del Toto's sono al chiuso. Il Parco Giochi Pratogiardino è all'aperto e segue orari stagionali." },
@@ -2769,7 +2783,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "pisa",
     citta: "Pisa",
-    aggiornata: "2026-12-01",
+    aggiornata: "2026-12-12",
     rispostaBreve: "A Pisa la festa di compleanno per bambini si fa al Piccolo Mondo, a Madonna dell'Acqua, un parco divertimenti per bambini con un salone e salette a tema per i compleanni, oppure all'Isola delle Meraviglie, a Navacchio, un parco giochi al chiuso di 800 mq con sale per le feste. Il Piccolo Mondo cambia orari con la stagione: chiedete sempre le date libere e cosa comprende il prezzo.",
     intro: "Intorno a Pisa i posti privati per festeggiare con tanti bambini sono due, molto diversi: un parco divertimenti alle porte della città, che d'estate ha anche le piscine, e un parco giochi al chiuso a Navacchio, nel comune di Cascina, a pochi chilometri.",
     locali: [
@@ -2777,6 +2791,7 @@ export const CITTA_FESTE: CittaFeste[] = [
       { nome: "L'Isola delle Meraviglie", zona: "Navacchio (Cascina)", tipo: "parco giochi al coperto con sale feste", sito: "https://www.isoladellemeraviglie.it/", descrizione: "Parco giochi al chiuso di 800 mq a Navacchio, nel comune di Cascina, per bambini fino a 12 anni. Il sito descrive un'area per i più piccoli con altalene, scivoli e casetta, un playground a forma di galeone e, per i più grandi, biliardino e air hockey. Organizza feste di compleanno e feste di classe e affitta le sale. Gli orari che si trovano in rete non coincidono tra loro: prima di andare conviene telefonare, e il prezzo della festa si chiede al parco." },
       { nome: "Ludoteca Scientifica", zona: "Pisa, via dei Macelli 2B (Largo Padre Renzo Spadoni)", tipo: "museo della scienza", descrizione: "Spazio di scienza da toccare all'interno del Museo degli Strumenti di Fisica dell'Università di Pisa, in via dei Macelli. Si visita solo su prenotazione, dal lunedì al venerdì dalle 9 alle 17, e i laboratori partono con almeno 8 partecipanti. Nel 2026 ha proposto attività per famiglie come i laboratori di primavera (6 euro nel 2026), «Il museo sotto le stelle» del 16 maggio per bambini dagli 8 anni e «Scienza da paura!» il 30 ottobre per bambini dai 6 ai 13 anni. D'estate, con «R-Estate 2026», ha accolto centri estivi con bambini dai 3 ai 12 anni dal 15 giugno all'11 settembre.", sito: "https://lus.sma.unipi.it/", festa: false },
       { nome: "Palazzo Blu", zona: "Pisa, centro", tipo: "museo con laboratori per bambini", descrizione: "Palazzo Blu è lo spazio di arte e cultura di Pisa che ospita mostre e collezioni. Organizza laboratori didattici per bambini il secondo e il quarto fine settimana del mese, più appuntamenti speciali legati a eventi come il Pisa Book Festival e FAMU. I laboratori per famiglie uniscono una visita guidata e un'attività pratica, con prenotazione obbligatoria: nel 2026 ci sono stati quelli sulla mostra della Belle Époque e, l'11 ottobre 2026, una visita interattiva gratuita per bambini dai 5 ai 12 anni.", sito: "https://palazzoblu.it/", festa: false },
+      { nome: "Scuola di Musica Giuseppe Bonamici", zona: "Pisa, via Vincenzo Cuoco 3", tipo: "scuola di musica con corsi per bambini", descrizione: "Scuola di musica nata nel 1979, con un dipartimento di musiche per l'infanzia: propedeutica musicale da 0 a 6 anni (0-3 con un genitore, 3-4 e 5-6), violino e violoncello col metodo Suzuki, coro di voci bianche e, d'estate, i Campi Solari Musicali per i 6-12 anni. Le iscrizioni per l'anno 2026/27 sono aperte sul sito.", sito: "https://www.scuolabonamici.it/", festa: false },
     ],
     faq: [
       { domanda: "Dove si fa una festa di compleanno per bambini a Pisa?", risposta: "Al Piccolo Mondo, a Madonna dell'Acqua, che ha un salone e salette a tema dentro un parco divertimenti per bambini, oppure all'Isola delle Meraviglie di Navacchio, un parco giochi al chiuso di 800 mq con sale per le feste." },
