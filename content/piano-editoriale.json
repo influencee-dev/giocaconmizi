@@ -1,7 +1,7 @@
 {
   "$schema": "Piano editoriale Giocamizi: un articolo al giorno. Regole in docs/routine-articoli.md; tipi in lib/piano-editoriale.ts.",
   "modalita": "pubblica-se-supera-i-controlli",
-  "aggiornato": "2026-12-11",
+  "aggiornato": "2026-12-12",
   "argomenti": [
     {
       "id": 1,
@@ -629,7 +629,7 @@
     },
     {
       "id": 12,
-      "slug": "lego-fortnite-cosa-sapere-prima-di-iniziare",
+      "slug": "lego-fortnite-bambini",
       "titolo": "LEGO Fortnite: cosa sapere prima di iniziare",
       "keyword": "LEGO Fortnite bambini",
       "keywordSecondarie": [],
