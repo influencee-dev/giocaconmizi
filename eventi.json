@@ -1,0 +1,1723 @@
+{
+ "quando": "2026-12-12T06:11:40.167Z",
+ "eventi": [
+  {
+   "citta": "Castelnuovo del Garda",
+   "nome": "Gardaland Magic Winter",
+   "fonte": "https://www.gardaland.it/esplora-gardaland/eventi-aperture-speciali/magic-winter/",
+   "dal": "2026-12-05",
+   "al": "2027-01-06",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Gardaland Magic Winter | Gardaland Resort",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 1,
+    "2027": 7
+   }
+  },
+  {
+   "citta": "Capriate San Gervasio",
+   "nome": "Natale Incantato a Leolandia",
+   "fonte": "https://www.qualitytravel.it/leolandia-ingressi-in-crescita-del-114-ad-halloween-dal-7-novembre-arriva-il-natale-incantato/194800",
+   "dal": "2026-11-07",
+   "al": "2027-01-06",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Leolandia, ingressi in crescita del 114% ad Halloween. Dal 7 novembre arriva il Natale Incantato - Qualitytravel.it",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [
+    {
+     "pagina": "https://www.qualitytravel.it/leolandia-ingressi-in-crescita-del-114-ad-halloween-dal-7-novembre-arriva-il-natale-incantato/194800",
+     "frase": "ali Leolandia ha ampliato l’offerta di intrattenimento e prolungato gli orari di apertura fino alle 21:30 nelle giornate di maggiore affluenza. «I risultati confermano il valore di un’offerta che"
+    }
+   ],
+   "anni": {
+    "2025": 0,
+    "2026": 4,
+    "2027": 1
+   }
+  },
+  {
+   "citta": "Govone",
+   "nome": "Il Magico Paese di Natale al Castello Reale di Govone",
+   "fonte": "https://www.magicopaesedinatale.com/evento/il-castello-reale-di-govone/",
+   "dal": "2026-11-14",
+   "al": "2026-12-20",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Natale al Castello Reale di Govone - Il Magico Paese di Natale",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 35,
+    "2027": 0
+   }
+  },
+  {
+   "citta": "Asti",
+   "nome": "Mercatino di Natale di Asti (Il Magico Paese di Natale)",
+   "fonte": "https://www.magicopaesedinatale.com/mercatino-di-asti/informazioni-utili/",
+   "dal": "2026-11-13",
+   "al": "2026-12-20",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Informazioni utili - Il Magico Paese di Natale",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 23,
+    "2027": 0
+   }
+  },
+  {
+   "citta": "Ornavasso",
+   "nome": "Grotta di Babbo Natale",
+   "fonte": "https://www.grottadibabbonatale.it/",
+   "dal": "2026-11-21",
+   "al": "2026-12-26",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Villaggio di Natale per famiglie | Grotta di Babbo Natale",
+   "controllo": {
+    "dal": true,
+    "al": false,
+    "anno": true,
+    "esito": "parziale"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 23,
+    "2027": 2
+   }
+  },
+  {
+   "citta": "Genova",
+   "nome": "Casa di Babbo Natale a Palazzo Tursi",
+   "fonte": "https://smart.comune.genova.it/articoli-comunicati-stampa/natale-2026-genova-si-prepara-con-un-cartellone-diffuso-tra-arte-eventi-e",
+   "dal": "2026-12-17",
+   "al": "2026-12-24",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Natale 2026: Genova si prepara con un cartellone diffuso tra arte, eventi e tradizione | Genova Smart",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [
+    {
+     "pagina": "https://smart.comune.genova.it/articoli-comunicati-stampa/natale-2026-genova-si-prepara-con-un-cartellone-diffuso-tra-arte-eventi-e",
+     "frase": "glietti-chico-natale-2005398822863?aff=odd... . Le prenotazioni saranno disponibili dalla serata di lunedì 30 novembre . Evento realizzato in collaborazione con Palazzo Foundation . LUMI"
+    }
+   ],
+   "anni": {
+    "2025": 1,
+    "2026": 9,
+    "2027": 0
+   }
+  },
+  {
+   "citta": "Santo Stefano d'Aveto",
+   "nome": "Il Castello di Babbo Natale",
+   "fonte": "https://www.mentelocale.it/genova/149744-il-castello-di-babbo-natale-a-santo-stefano-d-aveto-2026-date-e-orari.htm",
+   "dal": "2026-12-05",
+   "al": "2026-12-20",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Il Castello di Babbo Natale a Santo Stefano d'Aveto 2026: date e orari",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 12,
+    "2027": 2
+   }
+  },
+  {
+   "citta": "Genova",
+   "nome": "Natale al Porto Antico e pista sul ghiaccio",
+   "fonte": "https://portoantico.it/magazine-news/eventi-natale-al-porto-antico-2026/",
+   "dal": "2026-12-05",
+   "al": "2027-01-06",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "NATALE A Genova '26: Vivi la magia AL PORTO ANTICO - Porto Antico di Genova",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [
+    {
+     "pagina": "https://portoantico.it/magazine-news/eventi-natale-al-porto-antico-2026/",
+     "frase": "I DI PIU’ ICE PARTY NIGHT Giovedì 10 dicembre 2026 sulla Pista di Pattinaggio su ghiaccio serata musicale anni 70, 80 e 90! SCOPRI DI PIU’ QUANDO UNO NON BASTA, INCONTRO CON SERGIO OLIVO"
+    }
+   ],
+   "anni": {
+    "2025": 1,
+    "2026": 8,
+    "2027": 4
+   }
+  },
+  {
+   "citta": "Genova",
+   "nome": "Pista di pattinaggio al Lido di Genova",
+   "fonte": "https://www.genova24.it/2026/11/pista-pattinaggio-ghiaccio-lido-corso-italia-481737",
+   "dal": "2026-11-25",
+   "al": "2027-03-31",
+   "esito": "errore",
+   "stato": 403,
+   "titolo": "Just a moment...",
+   "controllo": {
+    "dal": false,
+    "al": false,
+    "anno": false,
+    "esito": "non trovato"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 0,
+    "2027": 0
+   }
+  },
+  {
+   "citta": "Bolzano",
+   "nome": "Mercatino di Natale di Bolzano",
+   "fonte": "https://tg24.sky.it/lifestyle/2026/11/14/mercatini-natale-bolzano-2026",
+   "dal": "2026-11-27",
+   "al": "2027-01-06",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Mercatini di Natale 2026 a Bolzano: date e cosa vedere. FOTO | Sky TG24",
+   "controllo": {
+    "dal": false,
+    "al": false,
+    "anno": true,
+    "esito": "non trovato"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 6,
+    "2027": 1
+   }
+  },
+  {
+   "citta": "Renon",
+   "nome": "Trenatale del Renon",
+   "fonte": "https://siviaggia.it/notizie/trenatale-del-renon-alto-adige-2026/606229/",
+   "dal": "2026-11-27",
+   "al": "2027-01-03",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Trenatale del Renon 2026: date, orari e come arrivare",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 12,
+    "2027": 4
+   }
+  },
+  {
+   "citta": "Merano",
+   "nome": "Mercatini di Natale di Merano",
+   "fonte": "https://www.suedtirol.info/it/it/stagioni/inverno/natale-mercatini/mercatini-originali-alto-adige/mercatini-di-natale-di-merano",
+   "dal": "2026-11-26",
+   "al": "2027-01-06",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Mercatini di Natale di Merano 2026: date, orari ed eventi",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [
+    {
+     "pagina": "https://www.suedtirol.info/it/it/stagioni/inverno/natale-mercatini/mercatini-originali-alto-adige/mercatini-di-natale-di-merano",
+     "frase": "bambini, una degustazione o uno spettacolo è consigliabile prevedere mezza giornata o una serata.</p>\\r\\n\"}}\" id=\"text-b01b51c7e1\" class=\"cmp-text \"> Per una visita essenziale, passeggia"
+    }
+   ],
+   "anni": {
+    "2025": 0,
+    "2026": 10,
+    "2027": 6
+   }
+  },
+  {
+   "citta": "Lana",
+   "nome": "Mercatino di Natale Polvere di Stelle",
+   "fonte": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-C430ACCCD9484D4AB36A43AE8F965F25-e-mercatino-di-natale-polvere-di-stelle.html",
+   "dal": "2026-11-27",
+   "al": "2026-12-31",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "I migliori eventi a Merano e dintorni - Mercatino di Natale Polvere di Stelle",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 7,
+    "2027": 0
+   }
+  },
+  {
+   "citta": "Arco",
+   "nome": "Mercatino di Natale di Arco",
+   "fonte": "https://www.gardatrentino.it/en/events/christmas-market-in-arco_9004",
+   "dal": "2026-11-13",
+   "al": "2027-01-06",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Christmas Market in Arco: dates and info",
+   "controllo": {
+    "dal": false,
+    "al": true,
+    "anno": true,
+    "esito": "parziale"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 20,
+    "2027": 6
+   }
+  },
+  {
+   "citta": "Vigolzone (Grazzano Visconti)",
+   "nome": "Il Natale di Grazzano Visconti",
+   "fonte": "https://www.piacenzasera.it/2026/10/grazzano-visconti-si-prepara-al-natale-dal-14-novembre-mercatini-e-tante-iniziative/667915",
+   "dal": "2026-11-14",
+   "al": "2027-01-06",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Grazzano Visconti si prepara al Natale, dal 14 novembre mercatini e tante iniziative - piacenzasera.it",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 5,
+    "2027": 0
+   }
+  },
+  {
+   "citta": "Bologna",
+   "nome": "Pista di pattinaggio in piazza XX Settembre",
+   "fonte": "https://www.bolognatoday.it/eventi/festivamente-natale-capodanno-epifania-2026-2027.html",
+   "dal": "2026-11-19",
+   "al": "2027-01-06",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "\"Festivamente\"",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 10,
+    "2027": 5
+   }
+  },
+  {
+   "citta": "Aosta",
+   "nome": "Marché Vert Noël",
+   "fonte": "https://bobine.tv/2026/11/10/valle-daosta-marche-vert-noel-2026-27/",
+   "dal": "2026-11-21",
+   "al": "2027-01-06",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Marché Vert Noël 2026/27: 48 chalet in piazza Chanoux fino al 6 gennaio - bobine.tv",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 5,
+    "2026": 23,
+    "2027": 5
+   }
+  },
+  {
+   "citta": "Udine",
+   "nome": "Casetta di Babbo Natale in piazza San Giacomo",
+   "fonte": "https://www.udinetoday.it/cronaca/appuntamenti-natale-2026-udoine-provincia.html",
+   "dal": "2026-12-05",
+   "al": "2026-12-24",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Natale 2026 a Udine e provincia: tutti gli appuntamenti tra mercatini, presepi e villaggi natalizi",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [
+    {
+     "pagina": "https://www.udinetoday.it/cronaca/appuntamenti-natale-2026-udoine-provincia.html",
+     "frase": "Tarvisio Centrale: discesa dei Krampus dal bosco alle 18.30; Rutte Piccolo: appuntamento dalle 20.30. Domenica 6 dicembre la tradizione si rinnova a Coccau, dalle 17.30, e a Cave del Predil,"
+    }
+   ],
+   "anni": {
+    "2025": 0,
+    "2026": 8,
+    "2027": 4
+   }
+  },
+  {
+   "citta": "Udine",
+   "nome": "Udine Ice Park",
+   "fonte": "https://www.friulioggi.it/udine/natale-udine-eventi-luci-spettacoli-grandi-novita-programma-feste-citta-17-novembre-2026/",
+   "dal": "2026-11-20",
+   "al": "2027-01-10",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Natale a Udine, oltre 230 eventi tra luci, spettacoli e grandi novità: il programma delle feste",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [
+    {
+     "pagina": "https://www.friulioggi.it/udine/natale-udine-eventi-luci-spettacoli-grandi-novita-programma-feste-citta-17-novembre-2026/",
+     "frase": "auguri”, decorato dai bambini delle scuole. Il calendario terminerà il 9 gennaio con una serata musicale dedicata al rap e al cantautorato udinese. A Sant’Osvaldo saranno organizzati la"
+    }
+   ],
+   "anni": {
+    "2025": 0,
+    "2026": 9,
+    "2027": 5
+   }
+  },
+  {
+   "citta": "Trieste",
+   "nome": "Pista di pattinaggio in piazza Ponterosso",
+   "fonte": "https://www.ilpiccolo.it/cronaca/natale-trieste-pista-pattinaggio-ghiaccio-ponterosso-r8g7t2v0",
+   "dal": "2026-11-28",
+   "al": "2027-01-10",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "A Trieste dal 28 novembre riapre la pista di pattinaggio su ghiaccio in piazza Ponterosso | Il Piccolo",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [
+    {
+     "pagina": "https://www.ilpiccolo.it/cronaca/natale-trieste-pista-pattinaggio-ghiaccio-ponterosso-r8g7t2v0",
+     "frase": "rerà 15 metri per 30. Fino al 10 gennaio al venerdì e sabato e nei prefestivi sarà aperta fino alle 21, negli altri giorni fino alle 20 Micol Brusaferro 17 novembre 2026 3 ' di lettura L’avvio"
+    }
+   ],
+   "anni": {
+    "2025": 0,
+    "2026": 2,
+    "2027": 0
+   }
+  },
+  {
+   "citta": "Pavia",
+   "nome": "Villaggio di Natale a Cascina Molinazzo",
+   "fonte": "https://siviaggia.it/notizie/natale-lombardia-2026/610383/",
+   "dal": "2026-11-21",
+   "al": "2026-12-22",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Natale in Lombardia 2026, mercatini e spettacoli da non perdere",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 14,
+    "2027": 4
+   }
+  },
+  {
+   "citta": "Clusone",
+   "nome": "Casa bergamasca di Babbo Natale",
+   "fonte": "https://siviaggia.it/notizie/natale-lombardia-2026/610383/",
+   "dal": "2026-11-28",
+   "al": "2027-01-04",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Natale in Lombardia 2026, mercatini e spettacoli da non perdere",
+   "controllo": {
+    "dal": false,
+    "al": false,
+    "anno": true,
+    "esito": "non trovato"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 14,
+    "2027": 4
+   }
+  },
+  {
+   "citta": "Bollate",
+   "nome": "Natale in Villa Arconati",
+   "fonte": "https://siviaggia.it/notizie/natale-lombardia-2026/610383/",
+   "dal": "2026-12-12",
+   "al": "2026-12-13",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Natale in Lombardia 2026, mercatini e spettacoli da non perdere",
+   "controllo": {
+    "dal": false,
+    "al": true,
+    "anno": true,
+    "esito": "parziale"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 14,
+    "2027": 4
+   }
+  },
+  {
+   "citta": "Olgiate Olona",
+   "nome": "Funtastic! Christmas Park",
+   "fonte": "https://www.mentelocale.it/milano/148364-al-via-il-funtastic-christmas-park-il-pi-grande-parco-natalizio-del-nord-italia.htm",
+   "dal": "2026-11-21",
+   "al": "2027-01-10",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Al via il Funtastic! Christmas Park: il più grande parco natalizio del Nord Italia",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [
+    {
+     "pagina": "https://www.mentelocale.it/milano/148364-al-via-il-funtastic-christmas-park-il-pi-grande-parco-natalizio-del-nord-italia.htm",
+     "frase": "ela Cristofori e Giacomo Poretti Biglietti Musica Kyohei Sorita, concerto di pianoforte - Serate Musicali Biglietti Pubblicità Iscriviti alla newsletter Mentelocale Web Srl · Piazza dell"
+    }
+   ],
+   "anni": {
+    "2025": 0,
+    "2026": 9,
+    "2027": 5
+   }
+  },
+  {
+   "citta": "Asiago",
+   "nome": "Giardini di Natale",
+   "fonte": "https://www.vicenzatoday.it/eventi/aprono-i-giardini-di-natale-ad-asiago-2026.html",
+   "dal": "2026-11-07",
+   "al": "2027-01-06",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Aprono i Giardini di Natale ad Asiago, orari e cosa si trova",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 7,
+    "2027": 3
+   }
+  },
+  {
+   "citta": "Rimini",
+   "nome": "Rimini Ice Village",
+   "fonte": "https://riminiturismo.it/en/events/rimini-ice-village-christmas-village-and-ice-skating-rink",
+   "dal": "2026-11-28",
+   "al": "2027-01-10",
+   "esito": "errore",
+   "errore": "fetch failed",
+   "controllo": {
+    "dal": false,
+    "al": false,
+    "anno": false,
+    "esito": "non letto"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 0,
+    "2027": 0
+   }
+  },
+  {
+   "citta": "Ferrara",
+   "nome": "Ferrara Winter Park",
+   "fonte": "https://www.ferraratoday.it/social/programma-eventi-natale-capodanno-epifania-luci-albero-pista-pattinaggio-ghiaccio-concerti-befana-videomapping.html",
+   "dal": "2026-11-21",
+   "al": "2027-01-06",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Albero, mercati, pattinaggio, videomapping e 'fuochi': gli eventi di Natale, Capodanno ed Epifania",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [
+    {
+     "pagina": "https://www.ferraratoday.it/social/programma-eventi-natale-capodanno-epifania-luci-albero-pista-pattinaggio-ghiaccio-concerti-befana-videomapping.html",
+     "frase": "sclusivo Gran Gala con cena ed elegante vista sul Castello. In piazza Castello, a partire dalle 22, ‘Aspettando Capodanno’ con Radio Bruno accompagnerà il pubblico verso il 2027 con dj set"
+    }
+   ],
+   "anni": {
+    "2025": 0,
+    "2026": 4,
+    "2027": 2
+   }
+  },
+  {
+   "citta": "Modena",
+   "nome": "Villaggio di Babbo Natale",
+   "fonte": "https://www.modenatoday.it/eventi/natale-modena-2026-luminarie-mercatini-pattinaggio.html",
+   "dal": "2026-11-20",
+   "al": "2027-01-06",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Natale a Modena 2026: dal 20 novembre luminarie, mercatini e pista di ghiaccio coperta",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 9,
+    "2027": 0
+   }
+  },
+  {
+   "citta": "Padova",
+   "nome": "Pista del ghiaccio in Prato della Valle",
+   "fonte": "https://www.comune.padova.it/vivere-il-comune/eventi/pista-del-ghiaccio-prato-della-valle-natale-padova-2026",
+   "dal": "2026-11-27",
+   "al": "2027-01-24",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Comune di Padova",
+   "controllo": {
+    "dal": false,
+    "al": false,
+    "anno": false,
+    "esito": "non trovato"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 0,
+    "2027": 0
+   }
+  },
+  {
+   "citta": "Padova",
+   "nome": "Villaggio Eremitani e Babbo Natale",
+   "fonte": "https://www.padovaoggi.it/eventi/eventi-natale-padova-2026-2027-dicembre-gennaio.html",
+   "dal": "2026-11-27",
+   "al": "2027-01-06",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Natale a Padova 2026, tutti gli eventi in città",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [
+    {
+     "pagina": "https://www.padovaoggi.it/eventi/eventi-natale-padova-2026-2027-dicembre-gennaio.html",
+     "frase": "6 gennaio, tutti i giorni dalle ore 9 alle 20 con proroga facoltativa del termine orario fino alle 22. Il 25 dicembre e l'1 gennaio apertura facoltativa solo per gli operatori ambulanti del s"
+    }
+   ],
+   "anni": {
+    "2025": 0,
+    "2026": 20,
+    "2027": 19
+   }
+  },
+  {
+   "citta": "Treviso",
+   "nome": "Treviso on Ice",
+   "fonte": "https://www.trevisotoday.it/eventi/natale-a-treviso-2026.html",
+   "dal": "2026-11-13",
+   "al": "2027-01-10",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Natale a Treviso 2026",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [
+    {
+     "pagina": "https://www.trevisotoday.it/eventi/natale-a-treviso-2026.html",
+     "frase": "10 alle 12 e tre turni di racconti e animazioni dalle ore 14 alle 16, dalle 16 alle 18 e dalle 18 alle 20. Tra le proposte teatrali figurano anche gli spettacoli del Centro di Produzione"
+    }
+   ],
+   "anni": {
+    "2025": 0,
+    "2026": 12,
+    "2027": 1
+   }
+  },
+  {
+   "citta": "Cison di Valmarino",
+   "nome": "Stelle a Natale",
+   "fonte": "https://www.qdpnews.it/comuni/quartier-del-piave-vallata/cison-di-valmarino/torna-stelle-a-natale-magia-tradizione-e-artigianato-in-uno-dei-borghi-piu-belli-ditalia/",
+   "dal": "2026-12-05",
+   "al": "2026-12-13",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Torna “Stelle a Natale”: magia, tradizione e artigianato in uno dei Borghi più belli d'Italia",
+   "controllo": {
+    "dal": false,
+    "al": true,
+    "anno": true,
+    "esito": "parziale"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 3,
+    "2026": 11,
+    "2027": 0
+   }
+  },
+  {
+   "citta": "Brescia",
+   "nome": "Natale al Parco Tarello",
+   "fonte": "https://bsnews.it/2026/12/05/brescia-natale-al-parco-tarello-oltre-50-eventi-gratuiti-per-bambini-e-famiglie-il-programma",
+   "dal": "2026-12-05",
+   "al": "2027-01-10",
+   "esito": "errore",
+   "stato": 403,
+   "titolo": "Attention Required! | Cloudflare",
+   "controllo": {
+    "dal": false,
+    "al": false,
+    "anno": false,
+    "esito": "non trovato"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 0,
+    "2027": 0
+   }
+  },
+  {
+   "citta": "Brescia",
+   "nome": "Villaggio di Natale in piazza Vittoria",
+   "fonte": "https://bsnews.it/2026/11/28/brescia-apre-oggi-il-villaggio-di-natale-in-piazza-vittoria-55-casette-e-attivita-per-bambini/",
+   "dal": "2026-11-28",
+   "al": "2026-12-27",
+   "esito": "errore",
+   "stato": 403,
+   "titolo": "Attention Required! | Cloudflare",
+   "controllo": {
+    "dal": false,
+    "al": false,
+    "anno": false,
+    "esito": "non trovato"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 0,
+    "2027": 0
+   }
+  },
+  {
+   "citta": "Bergamo",
+   "nome": "Villaggio di Natale in piazzale degli Alpini",
+   "fonte": "https://www.bergamonews.it/2026/11/13/torna-il-villaggio-di-natale-in-piazzale-degli-alpini-25-casette-e-un-mese-di-iniziative/936904/",
+   "dal": "2026-11-14",
+   "al": "2026-12-27",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Torna il Villaggio di Natale in piazzale degli Alpini: 25 casette e un mese di iniziative",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 3,
+    "2027": 0
+   }
+  },
+  {
+   "citta": "Bergamo",
+   "nome": "Bergamo On Ice e Star Garden",
+   "fonte": "https://www.bergamonews.it/2026/11/05/pista-di-pattinaggio-installazioni-luminose-ed-eventi-il-natale-al-piazzale-degli-alpini/934906",
+   "dal": "2026-11-20",
+   "al": "2027-01-10",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Pista di pattinaggio, installazioni luminose ed eventi: il Natale al Piazzale degli Alpini",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [
+    {
+     "pagina": "https://www.bergamonews.it/2026/11/05/pista-di-pattinaggio-installazioni-luminose-ed-eventi-il-natale-al-piazzale-degli-alpini/934906",
+     "frase": ". Oltre 25 iniziative animeranno gli spazi di NXT Bergamo, tra concerti dal vivo, DJ set, serate danzanti, spettacoli, comicità, incontri culturali e feste a tema. Gli eventi si svolgera"
+    }
+   ],
+   "anni": {
+    "2025": 0,
+    "2026": 5,
+    "2027": 2
+   }
+  },
+  {
+   "citta": "Montepulciano",
+   "nome": "Natale a Montepulciano – Castello di Babbo Natale",
+   "fonte": "https://www.viaggiapiccoli.com/natale-a-montepulciano-castello-di-babbo-natale/",
+   "dal": "2026-11-21",
+   "al": "2027-01-06",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Natale a Montepulciano: mercatini e Castello di Babbo Natale 2026 - Viaggiapiccoli",
+   "controllo": {
+    "dal": false,
+    "al": true,
+    "anno": true,
+    "esito": "parziale"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 1,
+    "2026": 9,
+    "2027": 2
+   }
+  },
+  {
+   "citta": "Montecatini Terme",
+   "nome": "Montecatini Terme Destinazione Natale – Villaggio di Babbo Natale",
+   "fonte": "https://www.visittuscany.com/it/eventi/montecatini-terme-destinazione-natale-novembre-gennaio-2027/",
+   "dal": "2026-11-14",
+   "al": "2027-01-06",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Destinazione Natale | Visit Tuscany",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 6,
+    "2027": 4
+   }
+  },
+  {
+   "citta": "Valmontone",
+   "nome": "Magic Christmas a MagicLand",
+   "fonte": "https://turismoroma.it/it/node/180209",
+   "dal": "2026-11-07",
+   "al": "2027-01-06",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Magic Christmas a MagicLand | Turismo Roma",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 1,
+    "2027": 2
+   }
+  },
+  {
+   "citta": "Palermo",
+   "nome": "Palermo Christmas Village e Palermo on Ice",
+   "fonte": "https://www.palermotoday.it/eventi/christmas-village-palermo-on-ice-natale-fiera-info-orari-biglietti.html",
+   "dal": "2026-12-05",
+   "al": "2027-01-10",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Mercatino gratuito, pista sul ghiaccio e tante nuove attrazioni: Palermo Christmas Village e Palermo on Ice riaccendono il Natale",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [
+    {
+     "pagina": "https://www.palermotoday.it/eventi/christmas-village-palermo-on-ice-natale-fiera-info-orari-biglietti.html",
+     "frase": "prendosi anche al pubblico dei ragazzi tra i 20 e i 30 anni e agli adulti in cerca di una serata originale con gli amici. Tra le novità il Big fly bag, un salto mozzafiato da ben 6 metri"
+    }
+   ],
+   "anni": {
+    "2025": 0,
+    "2026": 10,
+    "2027": 1
+   }
+  },
+  {
+   "citta": "Napoli",
+   "nome": "Luminaria – Natale insieme ai Musei nazionali del Vomero",
+   "fonte": "https://cultura.gov.it/evento/luminaria-natale-insieme-ai-musei-nazionali-del-vomero-villa-floridiana",
+   "dal": "2026-12-08",
+   "al": "2027-01-06",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "LUMINARIA. Natale insieme ai Musei nazionali del Vomero | Villa Floridiana - Ministero della cultura",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 23,
+    "2027": 7
+   }
+  },
+  {
+   "citta": "Napoli",
+   "nome": "Natale in piazza Garibaldi",
+   "fonte": "https://www.napolike.it/natale-piazza-garibaldi-napoli-2026-programma",
+   "dal": "2026-12-01",
+   "al": "2026-12-29",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Napoli, Natale in piazza Garibaldi 2026: 43 eventi fino al 29 dicembre",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 6,
+    "2027": 0
+   }
+  },
+  {
+   "citta": "Catania",
+   "nome": "Christmas Town – La Città del Natale",
+   "fonte": "https://www.cataniatoday.it/eventi/christmas-town-catania-dicembre-gennaio-2026-2027.html",
+   "dal": "2026-12-05",
+   "al": "2027-01-06",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Christmas Town a Catania: dal 5 dicembre al 6 gennaio 2027",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 9,
+    "2027": 6
+   }
+  },
+  {
+   "citta": "Cagliari",
+   "nome": "Villaggio di Natale in piazza del Carmine e mercatini del centro",
+   "fonte": "https://www.comune.cagliari.it/portale/page/it/il_villaggio_di_natale_in_piazza_del_carmine_sara_la_novita_delle_festivita_2026?contentId=NVT267365",
+   "dal": "2026-12-01",
+   "al": "2027-01-06",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Comune di Cagliari | Il Villaggio di Natale in Piazza del Carmine sarà la novità delle festività 2026",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 5,
+    "2027": 0
+   }
+  },
+  {
+   "citta": "Bari",
+   "nome": "Villaggio di Babbo Natale in piazza Garibaldi",
+   "fonte": "https://www.baritoday.it/eventi/natale-a-bari-programa-5-dicembre-2026-6-gennaio-2027.html",
+   "dal": "2026-12-06",
+   "al": "2027-01-06",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Natale a Bari 2026, “Il vero dono sei tu”, oltre 200 eventi per il lungo mese di festa: il programma dal 5 dicembre 2026 fino al 6 gennaio 2027",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 16,
+    "2027": 6
+   }
+  },
+  {
+   "citta": "Bari",
+   "nome": "Bari Christmas Park",
+   "fonte": "https://www.baritoday.it/eventi/bari-christmas-park-il-florpark-si-trasforma-in-un-grande-villaggio-di-natale-7-dicembre-2026-6-gennaio-2027.html",
+   "dal": "2026-12-07",
+   "al": "2027-01-06",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Bari Christmas Park: il FlorPark si trasforma in un grande villaggio di Natale dal 7 dicembre 2026 al 6 gennaio 2027",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [
+    {
+     "pagina": "https://www.baritoday.it/eventi/bari-christmas-park-il-florpark-si-trasforma-in-un-grande-villaggio-di-natale-7-dicembre-2026-6-gennaio-2027.html",
+     "frase": "tori la possibilità di concedersi un aperitivo, sorseggiare un cocktail o trascorrere una serata in compagnia, immersi nell'atmosfera natalizia del parco. Un'esperienza pensata non solta"
+    }
+   ],
+   "anni": {
+    "2025": 0,
+    "2026": 11,
+    "2027": 8
+   }
+  },
+  {
+   "citta": "Sammichele di Bari",
+   "nome": "Christmas to Meraviglie",
+   "fonte": "https://www.baritoday.it/eventi/christmas-to-meraviglie-11-dicembre-2026.html",
+   "dal": "2026-12-11",
+   "al": "2026-12-11",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "A Sammichele di Bari torna \"Christmas to Meraviglie\": mercatini, djset e villaggio di Babbo Natale al Castello Caracciolo 11 dicembre 2026",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [
+    {
+     "pagina": "https://www.baritoday.it/eventi/christmas-to-meraviglie-11-dicembre-2026.html",
+     "frase": "racciolo Indirizzo non disponibile Sammichele di Bari Quando Dal 11/12/2026 al 11/12/2026 dalle 19 Prezzo Prezzo non disponibile Altre informazioni Tema Natale Redazione {})\" aria-label=\"C"
+    }
+   ],
+   "anni": {
+    "2025": 0,
+    "2026": 12,
+    "2027": 4
+   }
+  },
+  {
+   "citta": "Lecce",
+   "nome": "Villaggio di Babbo Natale alla Villa Comunale",
+   "fonte": "http://www.leccesette.it/news/188499791366/natale-a-lecce-il-programma-degli-eventi-2026-27",
+   "dal": "2026-12-06",
+   "al": "2027-01-06",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Natale a Lecce: il programma degli eventi 2026-27",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [
+    {
+     "pagina": "http://www.leccesette.it/news/188499791366/natale-a-lecce-il-programma-degli-eventi-2026-27",
+     "frase": "ne e folkloristiche, 6,13,20,27 dicembre 2026 Salento Funk Orchestra il 26 dicembre 2026 (dalle 19.00 partenza da Piazza Napoli) Gamblind Band il 3 gennaio 2026 (dalle 18.00 partenza da Piazz"
+    }
+   ],
+   "anni": {
+    "2025": 0,
+    "2026": 45,
+    "2027": 18
+   }
+  },
+  {
+   "citta": "Brindisi",
+   "nome": "Villaggio di Babbo Natale in piazza Vittoria",
+   "fonte": "https://www.brundisium.net/index.php/natale-a-brindisi-il-clou-la-notte-di-capodanno-il-concerto-di-franco-126-e-ariete/",
+   "dal": "2026-12-08",
+   "al": "2027-01-06",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Natale a Brindisi, svelati i primi cinque eventi: si brinda al 2027 con il concerto di Franco126 e Ariete – Brindisi – Brundisium.net",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [
+    {
+     "pagina": "https://www.brundisium.net/index.php/natale-a-brindisi-rivelati-i-primi-cinque-eventi-si-brinda-al-2027-con-il-concerto-di-franco126-e-ariete/",
+     "frase": "volta in base al pubblico presente. Concerto Notte di Capodanno giovedì 31 dicembre 2026, dalle 20:30 La serata di San Silvestro vedrà sul palco Franco126 e Ariete. Ciccio Riccio curerà il pr"
+    }
+   ],
+   "anni": {
+    "2025": 0,
+    "2026": 9,
+    "2027": 5
+   }
+  },
+  {
+   "citta": "Brindisi",
+   "nome": "Teatro dei Burattini Ferraiolo",
+   "fonte": "https://www.brundisium.net/index.php/natale-a-brindisi-il-clou-la-notte-di-capodanno-il-concerto-di-franco-126-e-ariete/",
+   "dal": "2026-12-26",
+   "al": "2026-12-28",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Natale a Brindisi, svelati i primi cinque eventi: si brinda al 2027 con il concerto di Franco126 e Ariete – Brindisi – Brundisium.net",
+   "controllo": {
+    "dal": false,
+    "al": true,
+    "anno": true,
+    "esito": "parziale"
+   },
+   "sera": [
+    {
+     "pagina": "https://www.brundisium.net/index.php/natale-a-brindisi-rivelati-i-primi-cinque-eventi-si-brinda-al-2027-con-il-concerto-di-franco126-e-ariete/",
+     "frase": "volta in base al pubblico presente. Concerto Notte di Capodanno giovedì 31 dicembre 2026, dalle 20:30 La serata di San Silvestro vedrà sul palco Franco126 e Ariete. Ciccio Riccio curerà il pr"
+    }
+   ],
+   "anni": {
+    "2025": 0,
+    "2026": 9,
+    "2027": 5
+   }
+  },
+  {
+   "citta": "Salerno",
+   "nome": "Luci d'Artista 2026-27",
+   "fonte": "https://www.napolike.it/luci-d-artista-salerno-2026",
+   "dal": "2026-11-07",
+   "al": "2027-01-06",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Luci d'Artista a Salerno, 31 installazioni e 4 videomapping",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 7,
+    "2027": 4
+   }
+  },
+  {
+   "citta": "Caramanico Terme",
+   "nome": "Villaggio di Natale 2026/2027",
+   "fonte": "https://www.abruzzoturismo.it/it/eventi/villaggio-di-natale-20262027-caramanico-terme-pe",
+   "dal": "2026-11-14",
+   "al": "2027-01-06",
+   "esito": "errore",
+   "errore": "fetch failed",
+   "controllo": {
+    "dal": false,
+    "al": false,
+    "anno": false,
+    "esito": "non letto"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 0,
+    "2027": 0
+   }
+  },
+  {
+   "citta": "Castel di Sangro",
+   "nome": "Villaggio di Babbo Natale",
+   "fonte": "https://www.ilcapoluogo.it/2026/11/22/mercatini-di-natale-in-abruzzo-oltre-70-appuntamenti-dalla-montagna-alla-costa/",
+   "dal": "2026-12-05",
+   "al": "2027-01-10",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Mercatini di Natale in Abruzzo, oltre 70 appuntamenti dalla montagna alla costa - Il Capoluogo",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 7,
+    "2027": 3
+   }
+  },
+  {
+   "citta": "Cepagatti",
+   "nome": "Villaggio di Natale (5ª edizione)",
+   "fonte": "https://www.ilpescara.it/cultura/natale-cepagatti-2026-tutti-eventi-programma.html",
+   "dal": "2026-12-12",
+   "al": "2026-12-13",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Natale a Cepagatti: tutti gli eventi in programma per grandi e piccini",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 4,
+    "2027": 1
+   }
+  },
+  {
+   "citta": "Montesilvano",
+   "nome": "Villaggio di Babbo Natale in piazza Diaz",
+   "fonte": "https://abruzzolive.it/natale-2026-sulla-costa-abruzzese-tutti-gli-appuntamenti-tra-roseto-francavilla-e-montesilvano/",
+   "dal": "2026-12-08",
+   "al": "2026-12-08",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Natale 2026 sulla Costa Abruzzese: tutti gli appuntamenti tra Roseto, Francavilla e Montesilvano - AbruzzoLive",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 2,
+    "2026": 11,
+    "2027": 2
+   }
+  },
+  {
+   "citta": "Ancona",
+   "nome": "Villaggio di Babbo Natale – Ancona che brilla 2026",
+   "fonte": "https://www.anconatoday.it/attualita/ancona-che-brilla-eventi-natale-attrazioni-weekend-lungo.html",
+   "dal": "2026-11-28",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Ancona che brilla ancora pronta a stupire tra l'albero meccanico, il Bosco degli elfi e il Villaggio di Babbo Natale",
+   "controllo": {
+    "dal": false,
+    "al": false,
+    "anno": true,
+    "esito": "non trovato"
+   },
+   "sera": [
+    {
+     "pagina": "https://www.anconatoday.it/attualita/ancona-che-brilla-eventi-natale-attrazioni-weekend-lungo.html",
+     "frase": "ma e Damiano alle 17 concerto della Corale Marini insieme alla Corale Cruciani A Posatora dalle 18 alle 20 la Pasquella di Posatora. Al Teatro delle Muse alle 18 si terrà un appuntamento d"
+    }
+   ],
+   "anni": {
+    "2025": 6,
+    "2026": 8,
+    "2027": 0
+   }
+  },
+  {
+   "citta": "Jesi",
+   "nome": "Villaggio di Babbo Natale",
+   "fonte": "https://www.centropagina.it/jesi/attualita-jesi-natale-2026-festa-programma/",
+   "dal": "2026-12-05",
+   "al": "2026-12-30",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Jesi, l'installazione dell'albero di Natale in Piazza Pergolesi",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [
+    {
+     "pagina": "https://www.centropagina.it/jesi/attualita-jesi-natale-2026-festa-programma/",
+     "frase": "delibera di Giunta che approva il programma di massima degli eventi. Sabato 5 dicembre , dalle 18:00 in piazza Pergolesi “Accensione delle luminarie e apertura del Natale”, e successivo cort"
+    }
+   ],
+   "anni": {
+    "2025": 0,
+    "2026": 6,
+    "2027": 4
+   }
+  },
+  {
+   "citta": "Morrovalle",
+   "nome": "Casetta di Babbo Natale e Il Grande Natale dei Piccoli",
+   "fonte": "https://www.cronachemaceratesi.it/2026/12/05/luci-falo-e-presepe-vivente-a-morrovalle-si-accende-il-natale/2134396",
+   "dal": "2026-12-13",
+   "al": "2027-01-06",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Luci, falò e Presepe vivente: a Morrovalle si accende il Natale | Cronache Maceratesi",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [
+    {
+     "pagina": "https://www.cronachemaceratesi.it/2026/12/05/luci-falo-e-presepe-vivente-a-morrovalle-si-accende-il-natale/2134396",
+     "frase": "n Bartolomeo il tradizionale concerto di Natale del Corpo bandistico “Giuseppe Verdi”. Le serate delle feste si scaldano anche con la tombolata natalizia di Open Space alla Bocciofila di"
+    }
+   ],
+   "anni": {
+    "2025": 0,
+    "2026": 1,
+    "2027": 0
+   }
+  },
+  {
+   "citta": "Latina",
+   "nome": "Christmas Village",
+   "fonte": "https://www.latinatoday.it/eventi/christmas-village-2026-latina.html",
+   "dal": "2026-12-08",
+   "al": "2027-01-06",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Christmas Village: nel cuore di Latina Babbo Natale e gli elfi accolgono i bambini",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 8,
+    "2027": 5
+   }
+  },
+  {
+   "citta": "Sermoneta",
+   "nome": "Favole di Natale",
+   "fonte": "https://www.latinatoday.it/eventi/favole-di-natale-2026-sermoneta.html",
+   "dal": "2026-12-05",
+   "al": "2027-01-06",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Favole di Natale: a Sermoneta la magia delle feste tra presepi, arte e tradizioni",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 8,
+    "2027": 5
+   }
+  },
+  {
+   "citta": "Viterbo",
+   "nome": "Viterbo Christmas Village (10ª edizione)",
+   "fonte": "https://www.viaggiando-italia.it/?p=110563",
+   "dal": "2026-11-21",
+   "al": "2027-01-06",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "🎅🎄Viterbo Christmas Village 2026: la decima edizione nel quartiere medievale di San Pellegrino",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 2,
+    "2026": 41,
+    "2027": 4
+   }
+  },
+  {
+   "citta": "Firenze",
+   "nome": "Natale in Fortezza – Florence on Ice e Florence Eye",
+   "fonte": "https://www.lanazione.it/firenze/cosa-fare/ruota-panoramica-e-pista-di-pattinaggio-apre-il-villaggio-delle-feste-alla-fortezza-653dfae3",
+   "dal": "2026-12-04",
+   "al": "2027-01-11",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Ruota panoramica e pista di pattinaggio: apre il villaggio delle feste alla Fortezza",
+   "controllo": {
+    "dal": false,
+    "al": true,
+    "anno": true,
+    "esito": "parziale"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 4,
+    "2027": 0
+   }
+  },
+  {
+   "citta": "Montaione (Castelfalfi)",
+   "nome": "Natale nel borgo di Castelfalfi",
+   "fonte": "https://www.firenzetoday.it/eventi/castelfalfi-natale-5-8-dicembre-2026.html",
+   "dal": "2026-12-05",
+   "al": "2026-12-08",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Castelfalfi si trasforma in un borgo di Natale: mercatini, pista di pattinaggio e caccia al Grinch",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 9,
+    "2027": 2
+   }
+  },
+  {
+   "citta": "Siena",
+   "nome": "Siena Incanta – Family Park e Siena Christmas Ice",
+   "fonte": "https://sienanews.it/toscana/siena/mercato-nel-campo-family-park-e-pista-del-ghiaccio-siena-incanta-si-accende-per-il-ponte-dellimmacolata/",
+   "dal": "2026-12-05",
+   "al": "2027-01-05",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Mercato nel Campo, Family Park e pista del ghiaccio: Siena Incanta si accende per il ponte dell’Immacolata - Siena News",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [
+    {
+     "pagina": "https://sienanews.it/toscana/siena/mercato-nel-campo-family-park-e-pista-del-ghiaccio-siena-incanta-si-accende-per-il-ponte-dellimmacolata/",
+     "frase": "tura è in programma sabato 5 dicembre, dalle 16.30, a cura di Spettacolosenzamura, mentre dalle 20.30 spazio ai giovani con il “Santa’s House Party”, aperitivo e dj set riservato ai maggioren"
+    }
+   ],
+   "anni": {
+    "2025": 0,
+    "2026": 49,
+    "2027": 3
+   }
+  },
+  {
+   "citta": "Bevagna",
+   "nome": "Festival del Gioco e del Giocattolo – Villaggio di Babbo Natale",
+   "fonte": "https://www.umbria24.it/attualita/natale-a-bevagna-2026-due-mesi-di-eventi-tra-spettacoli-presepi-e-tradizioni/",
+   "dal": "2026-12-05",
+   "al": "2026-12-08",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Natale a Bevagna 2026, due mesi di eventi tra spettacoli, presepi e tradizioni - Umbria 24",
+   "controllo": {
+    "dal": false,
+    "al": true,
+    "anno": true,
+    "esito": "parziale"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 14,
+    "2027": 0
+   }
+  },
+  {
+   "citta": "Reggio Calabria",
+   "nome": "Borgo dei Presepi e Gallico Christmas Village",
+   "fonte": "https://www.strettoweb.com/2026/12/reggio-calabria-inaugurato-il-gallico-christmas-village-presepi-artigiani-e-sapori-a-borgo-cecilia-video/2190278/",
+   "dal": "2026-12-05",
+   "al": "2027-01-06",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Reggio Calabria, inaugurato il Gallico Christmas Village: presepi, artigiani e sapori a Borgo Cecilia | VIDEO",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 2,
+    "2027": 1
+   }
+  },
+  {
+   "citta": "Fiumara",
+   "nome": "Villaggio di Natale a Borgo Croce",
+   "fonte": "https://www.strettoweb.com/2026/12/la-magia-del-natale-torna-a-borgo-croce-il-borgo-dei-murales-si-trasforma-in-un-villaggio-incantato/2188149/",
+   "dal": "2026-12-06",
+   "al": "2027-01-06",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "La magia del Natale torna a Borgo Croce: il borgo dei murales si trasforma in un villaggio incantato",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 2,
+    "2027": 0
+   }
+  },
+  {
+   "citta": "Matera",
+   "nome": "Presepe Vivente nei Sassi (16ª edizione)",
+   "fonte": "https://ufficiostampabasilicata.it/2026/12/05/matera-inaugurato-il-presepe-vivente-nei-sassi/",
+   "dal": "2026-12-05",
+   "al": "2026-12-27",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Matera, inaugurato il Presepe vivente nei Sassi - Ufficio Stampa Basilicata",
+   "controllo": {
+    "dal": true,
+    "al": false,
+    "anno": true,
+    "esito": "parziale"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 3,
+    "2027": 1
+   }
+  },
+  {
+   "citta": "Matera",
+   "nome": "Villaggio di Natale al Parco del Boschetto",
+   "fonte": "https://www.sassilive.it/events/inaugurazione-villaggio-di-natale-con-pista-di-pattinaggio-casa-di-babbo-natale-laboratori-e-giochi-nel-parco-giovanni-paolo-ii-e-accensione-luminarie-la-luce-del-mediterraneo-nel-centro-storico/",
+   "dal": "2026-11-20",
+   "al": "2027-01-07",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Inaugurazione Villaggio di Natale con pista di pattinaggio, Casa di Babbo Natale, laboratori e giochi nel Parco Giovanni Paolo II e accensione luminarie \"La luce del Mediterraneo\" nel centro storico - Matera - SassiLive",
+   "controllo": {
+    "dal": true,
+    "al": false,
+    "anno": true,
+    "esito": "parziale"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 2,
+    "2027": 0
+   }
+  },
+  {
+   "citta": "Matera",
+   "nome": "Matera Christmas Village",
+   "fonte": "https://www.trmtv.it/attualita/2026_12_02/591948.html",
+   "dal": "2026-12-03",
+   "al": "2027-01-10",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Matera, al via domani il “Christmas Village”: oltre un mese di eventi tra luci, artigianato e tradizioni - trmtv",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 17,
+    "2027": 2
+   }
+  },
+  {
+   "citta": "Santo Stefano di Camastra",
+   "nome": "Villaggio di Babbo Natale",
+   "fonte": "https://www.messinatoday.it/santo-stefano-di-camastra-15678734.html",
+   "dal": "2026-12-13",
+   "al": "2027-01-17",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "santo stefano di camastra",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 0,
+    "2026": 7,
+    "2027": 1
+   }
+  },
+  {
+   "citta": "Santa Teresa di Riva",
+   "nome": "Villaggio di Babbo Natale",
+   "fonte": "https://www.messinatoday.it/eventi/natale-santa-teresa-di-riva-2026-programma-eventi.html",
+   "dal": "2026-12-08",
+   "al": "2027-01-06",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "Natale a Santa Teresa di Riva, un mese e mezzo di eventi tra musica, tradizioni e spettacoli",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [
+    {
+     "pagina": "https://www.messinatoday.it/eventi/natale-santa-teresa-di-riva-2026-programma-eventi.html",
+     "frase": "razione con la parrocchia Santa Maria di Porto Salvo e Cafe Sicilia. Domenica 7 dicembre, dalle 19.30, sarà la volta della \"Notte bianca di Natale\", con spettacoli, animazione per bambini, sp"
+    }
+   ],
+   "anni": {
+    "2025": 0,
+    "2026": 10,
+    "2027": 2
+   }
+  },
+  {
+   "citta": "Ragusa",
+   "nome": "Ibla Magia del Natale",
+   "fonte": "https://www.lasicilia.it/evento/eventi/3095690/la-magia-del-natale-prende-forma-tra-le-vie-e-le-piazza-di-ibla.html",
+   "dal": "2026-12-05",
+   "al": "2026-12-08",
+   "esito": "ok",
+   "stato": 200,
+   "titolo": "La magia del Natale prende forma tra le vie e le piazza di Ibla - La Sicilia",
+   "controllo": {
+    "dal": true,
+    "al": true,
+    "anno": true,
+    "esito": "confermato"
+   },
+   "sera": [],
+   "anni": {
+    "2025": 1,
+    "2026": 3,
+    "2027": 0
+   }
+  }
+ ]
+}
