@@ -15,6 +15,7 @@ import { Contatore } from "@/components/directory/Contatore";
 import { Globe, Instagram, MessageCircle, Phone } from "lucide-react";
 import { Etichetta } from "@/components/directory/Etichetta";
 import { ESPERIENZE } from "@/lib/directory/esperienze";
+import { cerimonieDi, elencoCerimonie } from "@/lib/directory/cerimonie";
 import { daChiedere as domandeDaChiedere, eSchedaEstesa, jsonLdEstesa, testoPrezzo, type Prezzo } from "@/lib/directory/scheda-campi";
 import { IconaLucide } from "@/components/directory/IconaLucide";
 import { BlocchiDettaglio, DaChiedere, DatiChiave, PrezziPacchetti, PuntiForza, VideoAttivita } from "@/components/directory/SchedaDettagli";
@@ -251,6 +252,16 @@ export default async function SchedaPage({ params }: P) {
                   : `${(valori.descrizione as string | undefined) ?? s.descrizione} ${s.nome} si trova a ${s.zona}.`
               }
             />
+            {cerimonieDi(s.cittaSlug, s.slug).length > 0 && (
+              <p data-cerimonie className="rounded-xl bg-crema px-4 py-3 text-notte">
+                Sul loro sito parlano anche di{" "}
+                <strong>{elencoCerimonie(cerimonieDi(s.cittaSlug, s.slug).map((c) => c.cerimonia))}</strong>
+                : chiedete a loro cosa propongono per la cerimonia.{" "}
+                <a href={cerimonieDi(s.cittaSlug, s.slug)[0].pagina} target="_blank" rel="nofollow noopener" className="font-bold text-viola underline underline-offset-2">
+                  Dove lo dicono ↗
+                </a>
+              </p>
+            )}
             <section data-cosa-offre>
               <TitoloSezione>Cosa offre</TitoloSezione>
               {offre.length > 0 ? (

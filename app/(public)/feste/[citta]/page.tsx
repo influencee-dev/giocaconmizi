@@ -3,13 +3,14 @@ import Link from "next/link";
 import { CtaAttivita } from "@/components/directory/Briciole";
 import { notFound } from "next/navigation";
 import { CITTA_FESTE, cittaFeste, localiDaFesta } from "@/lib/directory/feste";
-import { categoriaDi, slugify } from "@/lib/directory/directory";
+import { SCHEDE, categoriaDi, percorsoScheda, slugify } from "@/lib/directory/directory";
 import { pubblicate } from "@/lib/directory/directory-db";
 import { Contenitore, Faq, TitoloSezione } from "@/components/ui";
 import { ReelInstagram } from "@/components/feste/ReelInstagram";
 import { JsonLd, jsonLdBreadcrumb, jsonLdFaq } from "@/components/seo/JsonLd";
 import { site, titoloPagina } from "@/lib/seo/seo";
 import { cittaVicine } from "@/lib/directory/coordinate-citta";
+import { cerimonieDi, elencoCerimonie } from "@/lib/directory/cerimonie";
 
 /**
  * Pagina locale "Festa di compleanno per bambini a [città]" (piano SEO/GEO/AEO):
@@ -174,6 +175,33 @@ export default async function FestaCittaPage({
           .
         </p>
       </section>
+
+      {(() => {
+        const conCerimonie = SCHEDE.filter((s) => s.cittaSlug === voce.slug)
+          .map((s) => ({ s, c: cerimonieDi(s.cittaSlug, s.slug).map((x) => x.cerimonia) }))
+          .filter((x) => x.c.length > 0 && p.get(`${voce.slug}/${x.s.slug}`)?.tipo !== "rimuovi");
+        if (conCerimonie.length === 0) return null;
+        return (
+          <section className="mt-12" data-cerimonie-citta={conCerimonie.length}>
+            <TitoloSezione>Battesimi, comunioni e cresime a {voce.citta}</TitoloSezione>
+            <p className="max-w-2xl text-notte-tenue">
+              Questi posti, sul loro sito, parlano anche di cerimonie: chiedete a loro cosa propongono e un preventivo scritto.
+            </p>
+            <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+              {conCerimonie.map(({ s, c }) => (
+                <li key={s.slug} className="rounded-[1.2rem] border border-notte/10 bg-white p-4">
+                  <Link href={percorsoScheda(s)} className="font-extrabold text-viola underline underline-offset-2">
+                    {s.nome}
+                  </Link>
+                  <span className="block text-sm text-notte-tenue">
+                    {s.zona} · {elencoCerimonie(c)}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </section>
+        );
+      })()}
 
       <section className="mt-12">
         <TitoloSezione>Prima della festa, da qui</TitoloSezione>

@@ -305,6 +305,20 @@ ok(
     mappa.includes("/disegni-da-colorare</loc>") && html.includes('href="/natale/disegni-da-colorare"') && gioco.includes('href="/disegni-da-colorare"') && natale.includes('href="/disegni-da-colorare"'));
 }
 
+// Battesimi, comunioni e cresime (12/12/2026): le schede il cui sito ne parla lo dicono, col link
+// alla pagina del sito; la pagina feste della città le raccoglie. Le escluse a mano non compaiono.
+{
+  const milano = await testo("/feste/milano");
+  const sezione = milano.split("data-cerimonie-citta")[1] ?? "";
+  const linkScheda = sezione.match(/href="(\/[a-z-]+\/milano\/minimeg[a-z-]*)"/)?.[1];
+  const scheda = linkScheda ? await testo(linkScheda) : "";
+  const reggio = await testo("/feste/reggio-calabria");
+  const reggioSezione = reggio.includes("data-cerimonie-citta") ? reggio.split("data-cerimonie-citta")[1].split("</section>")[0] : "";
+  ok("cerimonie: la pagina feste elenca i posti che ne parlano, la scheda lo dice col link, le escluse restano fuori",
+    milano.includes("Battesimi, comunioni e cresime a") && !!linkScheda && scheda.includes("data-cerimonie") && /battesimi, comunioni e cresime/.test(scheda) && !/funny-club/.test(reggioSezione),
+    `scheda: ${linkScheda}`);
+}
+
 // Eventi di Natale per regione (10/12/2026, scelta di Giorgia): la pagina eventi porta alle
 // regioni, ogni regione ha almeno tre eventi, un Event per evento, i link alle pagine città,
 // ed è nella sitemap. Una regione che non esiste dà 404.

@@ -201,3 +201,16 @@ Le verifiche leggono la sitemap intera con `sitemapIntera()` (scripts/verifica/c
 `npm run seo:indexnow` segue l'indice. **Da Giorgia**: in Search Console → Sitemap riaprire
 `sitemap.xml` (Google trova da solo le otto sitemap figlie) e dopo qualche giorno guardare le
 pagine indicizzate ramo per ramo.
+
+## Occasioni nelle schede: battesimi, comunioni e cresime · 12/12/2026
+
+Dal piano «Portale feste ed esperienze» (Drive, 1 Progetti). Il crawler legge i siti delle schede e
+trova le parole battesimo, comunione, cresima; `scripts/crawler/cerimonie.ts` ne fa
+`lib/directory/cerimonie.json` (36 schede il 12/12, 4 escluse a mano dopo aver letto la frase).
+La scheda dice «Sul loro sito parlano anche di …» con il link alla pagina; la pagina feste della città
+ha la sezione «Battesimi, comunioni e cresime a <città>». Ricerche: ristorante per battesimo 1.300,
+location battesimo 260, location comunione 110 (Ubersuggest, 7/12). Si rigenera dopo ogni giro del
+crawler (il lunedì): `git fetch origin dati-crawler && git show FETCH_HEAD:schede.json > /tmp/schede.json
+&& npx tsx scripts/crawler/cerimonie.ts /tmp/schede.json`. Prossimo passo: le pagine per occasione
+(«location comunione a <città>») solo dove i posti sono almeno tre.
+
