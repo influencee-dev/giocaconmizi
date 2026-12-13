@@ -1,7 +1,7 @@
 {
   "$schema": "Piano editoriale Giocamizi: un articolo al giorno. Regole in docs/routine-articoli.md; tipi in lib/piano-editoriale.ts.",
   "modalita": "pubblica-se-supera-i-controlli",
-  "aggiornato": "2026-12-12",
+  "aggiornato": "2026-12-13",
   "argomenti": [
     {
       "id": 1,
@@ -651,7 +651,7 @@
     },
     {
       "id": 58,
-      "slug": "bambini-e-chat-vocali-nei-giochi-online",
+      "slug": "chat-vocale-videogiochi-bambini",
       "titolo": "Bambini e chat vocali nei giochi online",
       "keyword": "chat vocale videogiochi bambini",
       "keywordSecondarie": [],
