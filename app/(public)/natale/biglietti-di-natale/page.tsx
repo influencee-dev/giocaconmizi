@@ -39,6 +39,11 @@ const FAQ = [
       "Una frase breve e personale funziona meglio di una lunga: «Grazie di esserci, buone feste!» per la maestra, «Ti auguro un Natale caldo come una tazza di cioccolata» per i nonni. Nel creatore trovi le frasi pronte e le puoi cambiare.",
   },
   {
+    domanda: "Come si fa un biglietto di Natale fai da te con i bambini?",
+    risposta:
+      "Bastano un cartoncino A4 piegato a metà, tempera o pennarelli, colla e qualcosa da incollare (bottoni, adesivi, carta colorata). Le idee più semplici: l'albero fatto con le impronte delle mani, le palline di bottoni, la renna con l'impronta del piede, la finestrella che si apre e il pop-up con l'alberello. Dentro si scrive una frase breve e il nome di chi lo riceve.",
+  },
+  {
     domanda: "I biglietti di Natale da stampare sono gratis? Ci sono anche in PDF?",
     risposta:
       "Sì, sono gratis e senza registrazione. Quelli che personalizzi nel creatore si scaricano come immagine (PNG), anche già impaginati in quattro copie su un foglio A4. I quattro biglietti di Natale da colorare già pronti si scaricano invece in PDF A4, da stampare e tagliare.",
@@ -59,6 +64,33 @@ const PASSI_STAMPA = [
   "Scrivi il nome di chi lo riceve e tocca una frase pronta, oppure scrivi la tua.",
   "Nel formato A6 scarica «Foglio A4 (4 copie)»: quattro biglietti su un foglio, con i segni di taglio.",
   "Stampa su carta un po' spessa (almeno 160 grammi), taglia e piega a metà, oppure lascialo come cartolina.",
+];
+
+/**
+ * Fai da te con i bambini (13/12/2026, ricerche «biglietti di Natale fai da te» 2.400,
+ * «fatti a mano» 1.600, «fai da te originali» 590, «fatti a mano semplici» 320 al mese).
+ */
+const FAI_DA_TE = [
+  {
+    titolo: "L'albero con le impronte delle mani",
+    come: "Su un cartoncino piegato a metà il bambino appoggia la mano sporca di tempera verde tre volte, una sopra l'altra, con le dita verso il basso: diventano i rami. Sotto si disegna il tronco, sopra una stella di carta gialla.",
+  },
+  {
+    titolo: "Le palline di bottoni",
+    come: "Si disegna un albero semplice con il pennarello e si incollano bottoni colorati al posto delle palline. Va bene dai 4 anni con la colla vinilica; con i più piccoli si usano gli adesivi rotondi.",
+  },
+  {
+    titolo: "La renna con l'impronta del piede",
+    come: "L'impronta del piede in marrone, con il tallone in alto, è la testa della renna; le impronte delle due mani sopra sono le corna. Un pompon rosso per il naso e due occhietti disegnati.",
+  },
+  {
+    titolo: "La finestrella che si apre",
+    come: "Sul davanti del biglietto si taglia una finestra a forma di casetta (la tagliano i grandi). Dentro, al centro, il bambino disegna o incolla quello che si vede dalla finestra: la neve, la stella, la famiglia.",
+  },
+  {
+    titolo: "Il pop-up più facile",
+    come: "Dentro il biglietto piegato si fanno due tagli paralleli di 2 centimetri sulla piega, si spinge in dentro la linguetta e ci si incolla sopra un alberello di cartoncino: aprendo il biglietto, l'albero si alza.",
+  },
 ];
 
 /** Frasi di auguri di Natale brevi, per chi le riceve (24/11/2026, ricerche «auguri di Natale brevi»). */
@@ -163,6 +195,24 @@ export default function BigliettiNatalePage() {
           </Link>{" "}
           sono quattro, in un PDF A4 da stampare e tagliare.
         </p>
+      </section>
+
+      <section className="mt-12" data-fai-da-te>
+        <h2 className="text-2xl font-extrabold text-notte sm:text-3xl">Biglietti di Natale fai da te con i bambini: 5 idee semplici</h2>
+        <p className="mt-2 max-w-2xl text-notte-tenue">
+          Per un biglietto fatto a mano bastano un cartoncino piegato a metà, un po&apos; di colore e una frase breve dentro. Queste
+          cinque idee vanno bene dai 3-4 anni, con un grande che aiuta nei tagli.
+        </p>
+        <ol className="mt-6 grid gap-4 sm:grid-cols-2">
+          {FAI_DA_TE.map((idea, i) => (
+            <li key={idea.titolo} className="rounded-[1.2rem] border border-notte/10 bg-white p-4">
+              <h3 className="font-extrabold text-viola">
+                {i + 1}. {idea.titolo}
+              </h3>
+              <p className="mt-1 text-notte">{idea.come}</p>
+            </li>
+          ))}
+        </ol>
       </section>
 
       <section className="mt-12">

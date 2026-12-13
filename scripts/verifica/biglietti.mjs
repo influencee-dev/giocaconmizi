@@ -199,6 +199,10 @@ ok("capodanno: creatore «di buon anno», biglietto «BUON ANNO» e frasi di buo
   ok("biglietti di Natale: la sezione «da stampare e personalizzare», coi quattro passi e la domanda sul PDF",
     bigliettiNatale.includes("data-da-stampare") && /Biglietti di Natale da stampare e personalizzare, gratis<\/h2>/.test(bigliettiNatale) &&
     (bigliettiNatale.match(/Foglio A4 \(4 copie\)/g) ?? []).length >= 1 && bigliettiNatale.includes("Ci sono anche in PDF?"));
+  // «Biglietti di Natale fai da te» (13/12/2026): cinque idee con i bambini e la domanda.
+  ok("biglietti di Natale: la sezione «fai da te con i bambini» con cinque idee e la domanda",
+    bigliettiNatale.includes("data-fai-da-te") && (bigliettiNatale.split("data-fai-da-te")[1]?.split("</section>")[0].match(/<h3/g) ?? []).length === 5 &&
+    bigliettiNatale.includes("Come si fa un biglietto di Natale fai da te con i bambini?"));
 }
 
 // Il resto delle prove sull'invito, con tutto in una pagina
