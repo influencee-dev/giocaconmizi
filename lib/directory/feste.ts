@@ -110,6 +110,9 @@
 // Pozzuoli (famiglie ferme al 2022); a Salerno Teatro delle Arti solo su portali; a
 // Sesto San Giovanni, Aprilia, Pomezia e Casoria niente di solido (di riserva le
 // biblioteche Manzù di Aprilia e Tognazzi di Pomezia).
+// Il 14/12/2026 TOLTE su richiesta dei titolari: CH4 Sporting Club (Torino, email del 14/12) e
+// Stock a Party (Trieste, chiesto il 5/12 ma rimasta online per errore fino al 14/12). Il testo
+// è in content/directory-tolte.json: non rimetterle e non contattarle.
 // Il 14/12/2026 aperte Bollate (Riccio nel Parco, Villa Arconati), Castel San Pietro Terme
 // (Ludoteca Spassatempo, Biblioteca comunale) e Mirandola (Coopernuoto, Barchessone Vecchio);
 // 7 posti nuovi a Trapani, Fiumicino, Collegno, Biella (Cittadellarte, ora con la Bottega
@@ -550,14 +553,6 @@ export const CITTA_FESTE: CittaFeste[] = [
         descrizione:
           "Ludoteca in via Bardonecchia 63, a Torino (metro Rivoli), con un salone per i giochi e uno per le feste, per bambini dai 3 mesi ai 9 anni. Le feste comprendono l'ingresso all'area giochi, gli inviti, una sala riservata al festeggiato, il catering dolce e salato con bevande e torta in diversi pacchetti, un animatore per tutta la festa e giochi di gruppo e balli. La domenica e il lunedì si può prenotare tutta la struttura in esclusiva. Organizza anche pigiama party, battesimi e baby shower.",
         sito: "https://www.kidsland.to.it/",
-      },
-      {
-        nome: "CH4 Sporting Club",
-        zona: "Torino",
-        tipo: "centro sportivo con animazione",
-        descrizione:
-          "Centro sportivo in via Trofarello, a Torino, che organizza feste di compleanno con animazione per tutte le età. La festa dura due ore e mezza, con un animatore ogni 12 bambini, e si fa nel salone o nella palestrina (circa 50 persone) oppure nei gazebo all'aperto (circa 30). Ci sono feste sportive con un campo in più (pallavolo, basket, calcio a 5), feste a tema e, per chi ha dagli 11 anni, l'affitto del campo con spazio per la merenda. Le pulizie finali sono comprese; extra come truccabimbi e caccia al tesoro si aggiungono a parte.",
-        sito: "https://ch4sportingclub.it",
       },
       {
         nome: "Baby Luna Park",
@@ -1343,14 +1338,6 @@ export const CITTA_FESTE: CittaFeste[] = [
       "Trieste ha un suo modo di fare le feste: si affitta la sala \u2014 grande, media o parrocchiale \u2014 e ci si costruisce sopra la festa, con l'animazione scelta a parte. Ecco gli spazi di cui parlano le famiglie triestine.",
     locali: [
       {
-        nome: "Stock a Party",
-        zona: "via Lionello Stock",
-        tipo: "sala feste",
-        descrizione:
-          "Sala feste in via Lionello Stock, a Trieste, per compleanni dei bambini, feste private e incontri. Tema, decorazioni, menù e attività si scelgono insieme al locale; ci sono feste a tema, allestimenti con palloncini e un menù personalizzato. L'animazione, con giochi, magia, bolle di sapone e trucca bimbi, è affidata a un'agenzia partner, a cui va chiesto il preventivo per quella parte. La sala si prenota con il modulo sul sito o per telefono.",
-        sito: "https://www.stockaparty.it",
-      },
-      {
         nome: "Villa Rinascita (parrocchia San Marco)",
         zona: "via dei Modiano",
         tipo: "sala parrocchiale con esterno",
@@ -1373,7 +1360,7 @@ export const CITTA_FESTE: CittaFeste[] = [
       {
         domanda: "Dove si festeggia un compleanno per bambini a Trieste?",
         risposta:
-          "Quasi sempre in una sala affittata \u2014 via Lionello Stock, via Milano, la sala parrocchiale di via dei Modiano \u2014 oppure nella grande ludoteca di via Capodistria, che fa anche feste a domicilio.",
+          "Quasi sempre in una sala affittata \u2014 via Milano, la sala parrocchiale di via dei Modiano \u2014 oppure nella grande ludoteca di via Capodistria, che fa anche feste a domicilio.",
       },
       {
         domanda: "Qual \u00e8 l'opzione pi\u00f9 economica a Trieste?",

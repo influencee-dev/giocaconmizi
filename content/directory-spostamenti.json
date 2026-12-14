@@ -290,6 +290,24 @@
           "a": "/feste/busto-arsizio"
         }
       ]
+    },
+    {
+      "data": "2026-12-14",
+      "motivo": "schede tolte su richiesta dei titolari (CH4 Sporting Club il 14/12, Stock a Party il 5/12; content/directory-tolte.json): la scheda e l'elenco rimasto senza abbastanza posti vanno alla pagina della città",
+      "indirizzi": [
+        {
+          "da": "/laser-game/torino/ch4-sporting-club",
+          "a": "/feste/torino"
+        },
+        {
+          "da": "/laser-game/torino",
+          "a": "/feste/torino"
+        },
+        {
+          "da": "/sale-feste/trieste/stock-a-party",
+          "a": "/feste/trieste"
+        }
+      ]
     }
   ]
 }

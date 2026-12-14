@@ -136,6 +136,22 @@
       "indirizzo": "/ludoteche/busto-arsizio/la-tana-di-nini",
       "motivo": "nessuna traccia online dell'attività oltre agli elenchi (ricerche del 28/11 e dell'1/12/2026): tolta su richiesta di Giorgia del 5/12/2026",
       "scheda": "      { nome: \"La Tana di Ninì\", zona: \"Gallarate, viale Milano, a pochi chilometri da Busto Arsizio\", tipo: \"ludoteca con laboratori e giardino per feste\", descrizione: \"Una ludoteca con laboratori creativi per bambini da 12 mesi a 10 anni, con uno spazio interno e un ampio giardino. Per i compleanni ci sono più formule: solo l'affitto degli spazi, la festa con allestimento a tema e animazione, oppure una festa con un allestimento più ricco. Si possono chiedere anche laboratori privati per il compleanno; gli spazi accolgono circa 25-30 persone.\" },"
+    },
+    {
+      "data": "2026-12-05",
+      "rif": "ZO-026",
+      "citta": "trieste",
+      "indirizzo": "/sale-feste/trieste/stock-a-party",
+      "motivo": "il titolare ha chiesto di essere tolto (5/12/2026). Tolta davvero dal sito solo il 14/12/2026: il 5/12 era stata segnata nel registro ma la scheda era rimasta online. Non rimetterla e non contattarla.",
+      "scheda": "      {\n        nome: \"Stock a Party\",\n        zona: \"via Lionello Stock\",\n        tipo: \"sala feste\",\n        descrizione:\n          \"Sala feste in via Lionello Stock, a Trieste, per compleanni dei bambini, feste private e incontri. Tema, decorazioni, menù e attività si scelgono insieme al locale; ci sono feste a tema, allestimenti con palloncini e un menù personalizzato. L'animazione, con giochi, magia, bolle di sapone e trucca bimbi, è affidata a un'agenzia partner, a cui va chiesto il preventivo per quella parte. La sala si prenota con il modulo sul sito o per telefono.\",\n        sito: \"https://www.stockaparty.it\",\n      },"
+    },
+    {
+      "data": "2026-12-14",
+      "rif": "ZO-065",
+      "citta": "torino",
+      "indirizzo": "/laser-game/torino/ch4-sporting-club",
+      "motivo": "CH4 Team ha chiesto per email di togliere ogni riferimento al loro nome (14/12/2026): tolta su richiesta di Giorgia. Non rimetterla e non contattarla.",
+      "scheda": "      {\n        nome: \"CH4 Sporting Club\",\n        zona: \"Torino\",\n        tipo: \"centro sportivo con animazione\",\n        descrizione:\n          \"Centro sportivo in via Trofarello, a Torino, che organizza feste di compleanno con animazione per tutte le età. La festa dura due ore e mezza, con un animatore ogni 12 bambini, e si fa nel salone o nella palestrina (circa 50 persone) oppure nei gazebo all'aperto (circa 30). Ci sono feste sportive con un campo in più (pallavolo, basket, calcio a 5), feste a tema e, per chi ha dagli 11 anni, l'affitto del campo con spazio per la merenda. Le pulizie finali sono comprese; extra come truccabimbi e caccia al tesoro si aggiungono a parte.\",\n        sito: \"https://ch4sportingclub.it\",\n      },"
     }
   ]
 }
