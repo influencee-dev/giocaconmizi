@@ -779,8 +779,8 @@ const GUIDE_BREVI: Guida[] = [
       "Una poesia non si impara ripetendola tutta di fila: si spezza in blocchi di 2-4 versi, si lega ogni blocco a un'immagine o a un gesto, la si recita col suo ritmo (quasi cantata) e la si ripassa poco ma spesso \u2014 5 minuti oggi, 5 domani, 5 dopodomani. Tre giorni cos\u00ec battono una serata intera di ripetizioni, perch\u00e9 la memoria si fissa negli intervalli, non nello sforzo.",
     etaMin: 6,
     etaMax: 11,
-    minutiLettura: 5,
-    aggiornata: "2026-10-02",
+    minutiLettura: 7,
+    aggiornata: "2026-12-14",
     skill: "memoria",
     sezioni: [
       {
@@ -808,6 +808,14 @@ const GUIDE_BREVI: Guida[] = [
         ],
       },
       {
+        titolo: "La poesia di Natale per la recita: il piano di una settimana",
+        paragrafi: [
+          "A dicembre la poesia ha una scadenza precisa: la recita di Natale, davanti a tutti. Con una settimana di tempo basta il metodo a blocchi, distribuito così. Primo giorno: si legge insieme, si capisce cosa racconta e si divide in blocchi, con un disegnino per ognuno. Secondo e terzo giorno: due blocchi nuovi al giorno, sempre attaccati a quelli già imparati. Quarto giorno: tutta la poesia, con le immagini davanti. Quinto e sesto giorno: tutta la poesia senza immagini, una volta al mattino e una alla sera. Il giorno prima: una sola volta, poi a dormire.",
+          "Per la recita conta anche come la si dice. Si prova in piedi, guardando un punto in fondo alla stanza, con le pause dove ci sono i punti: la voce lenta aiuta anche la memoria. Ascoltatela recitare davanti alla famiglia o ai peluche, così il pubblico vero non è la prima volta.",
+          "Se il giorno prima ha paura di dimenticarla, ditegli che succede anche ai grandi e che basta la prima parola del verso per ripartire: chi è vicino può suggerirla. Toglie metà dell'ansia, e con l'ansia se ne va anche buona parte dei vuoti.",
+        ],
+      },
+      {
         titolo: "Quanto tempo serve (e quando non \u00e8 pigrizia)",
         paragrafi: [
           "Una poesia da 12-16 versi, col metodo a blocchi e 5-10 minuti al giorno, entra in 3-4 giorni per la maggior parte dei bambini di seconda-quinta. Quindi il segreto vero \u00e8 uno solo: iniziare quando la maestra la assegna, non la vigilia.",
@@ -825,6 +833,11 @@ const GUIDE_BREVI: Guida[] = [
         domanda: "Mio figlio la sa la sera e la dimentica la mattina: perch\u00e9?",
         risposta:
           "Perch\u00e9 l'ha imparata in una sola sessione: quella memoria \u00e8 fragile. Serve almeno una notte di sonno e un ripasso il giorno dopo perch\u00e9 si consolidi. \u00c8 il motivo per cui si inizia qualche giorno prima.",
+      },
+      {
+        domanda: "Come aiuto mio figlio a imparare la poesia di Natale per la recita?",
+        risposta:
+          "Cominciate una settimana prima: il primo giorno la capite insieme e la dividete in blocchi di 2-4 versi, poi aggiungete due blocchi al giorno attaccandoli ai precedenti, e negli ultimi due giorni la ripassate tutta, una volta al mattino e una alla sera. Provatela in piedi davanti alla famiglia, con le pause dove ci sono i punti. La sera prima basta un solo ripasso.",
       },
       {
         domanda: "\u00c8 utile far copiare la poesia?",

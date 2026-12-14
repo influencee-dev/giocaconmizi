@@ -20,6 +20,9 @@
     "comunione": "https://villaanzalone.it/",
     "cresima": "https://villaanzalone.it/"
   },
+  "cernusco-sul-naviglio/enjoy-sport": {
+    "battesimo": "https://www.enjoysport.eu/divertimento-educazione/feste-private/feste-kids-indoor/"
+  },
   "cesena/parco-rio-marano": {
     "battesimo": "https://www.riomaranocesena.it/",
     "comunione": "https://www.riomaranocesena.it/",
@@ -59,6 +62,10 @@
   },
   "milano/acquatica-park": {
     "comunione": "https://www.acquaticapark.it/it/informazioni/feste"
+  },
+  "milano/mini-club-scooby": {
+    "battesimo": "https://asilominiclubscoobymilano.it/affitto-sala-feste-per-bambini/",
+    "comunione": "https://asilominiclubscoobymilano.it/affitto-sala-feste-per-bambini/"
   },
   "milano/minimeg-ludoteca": {
     "battesimo": "https://www.ilmondodimeg.it/i-nostri-servizi/eventi/",
@@ -103,6 +110,10 @@
     "battesimo": "https://newjoyvillage.it/joy-party/",
     "comunione": "https://newjoyvillage.it/joy-party/"
   },
+  "pozzuoli/masseria-sardo": {
+    "battesimo": "https://masseriasardo.com/eventi-privati/",
+    "comunione": "https://masseriasardo.com/eventi-privati/"
+  },
   "prato/happy-party-space": {
     "battesimo": "https://www.happypartyplanner.it/",
     "comunione": "https://www.happypartyplanner.it/",
@@ -129,6 +140,10 @@
     "battesimo": "https://www.alvillaggioasd.it/feste-bambini/",
     "comunione": "https://www.alvillaggioasd.it/feste-bambini/",
     "cresima": "https://www.alvillaggioasd.it/feste-bambini/"
+  },
+  "siracusa/mama-party": {
+    "battesimo": "https://www.mamapartysiracusa.it/",
+    "comunione": "https://www.mamapartysiracusa.it/about/"
   },
   "torino/kidsland": {
     "battesimo": "https://www.kidsland.to.it/",
