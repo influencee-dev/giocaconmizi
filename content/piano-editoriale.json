@@ -1,7 +1,7 @@
 {
   "$schema": "Piano editoriale Giocamizi: un articolo al giorno. Regole in docs/routine-articoli.md; tipi in lib/piano-editoriale.ts.",
   "modalita": "pubblica-se-supera-i-controlli",
-  "aggiornato": "2026-12-13",
+  "aggiornato": "2026-12-14",
   "argomenti": [
     {
       "id": 1,
@@ -2246,7 +2246,7 @@
     },
     {
       "id": 103,
-      "slug": "regali-di-natale-per-bambini-sotto-i-20-euro",
+      "slug": "regali-natale-bambini-economici",
       "titolo": "Regali di Natale per bambini sotto i 20 euro",
       "keyword": "regali natale bambini economici",
       "keywordSecondarie": [],
