@@ -670,9 +670,47 @@ ok("og:image di una città", await ogServita("/feste/milano"));
   const scarico = page.waitForEvent("download", { timeout: 8000 }).catch(() => null);
   await page.locator("[data-salva]").tap();
   ok("colora: «Salva» scarica il disegno in PNG", (await scarico)?.suggestedFilename() === "mizi-colorato-giocamizi.png");
-  for (let k = 0; k < 6; k++) { await page.locator("[data-fatto]").tap(); await page.waitForTimeout(400); }
+  // 15/12/2026: sul foglio ancora bianco il primo «Fatto» non passa al disegno
+  // dopo: Mizi ripete cosa fare e il foglio si illumina; il secondo passa.
+  // (Il primo foglio qui ha avuto colore e tratto, poi annullati: conta come provato.)
+  const livelloOra = () => page.locator("[data-fatto]").getAttribute("data-livello");
+  await page.locator("[data-fatto]").tap();
+  await page.waitForTimeout(300);
+  const l1 = await livelloOra();
+  await page.locator("[data-fatto]").tap();
+  await page.waitForTimeout(300);
+  const invito = await page.locator('[data-invito="si"]').count();
+  const l1b = await livelloOra();
+  await page.waitForTimeout(600); // un tocco attaccato all'invito non conta
+  await page.locator("[data-fatto]").tap();
+  await page.waitForTimeout(300);
+  ok("colora: sul foglio bianco il primo «Fatto» invita a colorare, il secondo passa al disegno dopo",
+    l1 === "1" && invito === 1 && l1b === "1" && (await livelloOra()) === "2", `${l1} ${invito} ${l1b} ${await livelloOra()}`);
+  // Doppio tocco nello stesso istante: un disegno solo (prima saltava da 3 a 5).
+  await page.locator("[data-strumento=secchiello]").tap();
+  await page.locator("[data-parte]").nth(1).dispatchEvent("click");
+  await page.evaluate(() => { const f = document.querySelector("[data-fatto]"); f.click(); f.click(); });
+  await page.waitForTimeout(400);
+  ok("colora: due tocchi insieme su «Fatto» passano un disegno solo", (await livelloOra()) === "3", await livelloOra());
+  for (let k = 3; k < 6; k++) {
+    await page.locator("[data-parte]").nth(1).dispatchEvent("click");
+    await page.locator("[data-fatto]").tap();
+    await page.waitForTimeout(400);
+  }
   await page.waitForTimeout(600);
   ok("colora: sei disegni fino alla festa, senza errori", (await page.locator("[data-festa]").isVisible().catch(() => false)) && erroriJs === prima);
+}
+
+// Colora con Mizi su uno schermo piccolo (320×568): «Fatto» si tocca senza scorrere.
+{
+  const ctx = await b.newContext({ viewport: { width: 320, height: 568 }, isMobile: true, hasTouch: true });
+  await ctx.addInitScript(() => { try { localStorage.setItem("mizi.form-proposto-2", "1"); } catch {} });
+  const pg = await ctx.newPage();
+  await pg.goto(`${BASE}/giochi/colora-con-mizi/gioca`, { waitUntil: "networkidle" });
+  await pg.waitForTimeout(800);
+  const r = await pg.locator("[data-fatto]").boundingBox();
+  ok("colora: a 320×568 «Fatto» e «Salva» stanno nello schermo", r !== null && r.y + r.height <= 568, r ? `fondo ${Math.round(r.y + r.height)}` : "non trovato");
+  await ctx.close();
 }
 
 // ── Memory degli animali (upgrade del 15/11/2026) + album di Mizi ──

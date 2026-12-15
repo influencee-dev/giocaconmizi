@@ -111,6 +111,24 @@ export function Colora({ onComplete, onProgress, demo, disegni, titolo }: GamePr
   const muri = useRef<Uint8Array | null>(null);
   const [pronto, setPronto] = useState(false);
   const [riempiti, setRiempiti] = useState(0);
+  // «Fatto» chiude il disegno una volta sola: due tocchi nello stesso istante
+  // saltavano un disegno (1 → 3) e alla fine chiamavano onComplete due volte.
+  const chiuso = useRef(false);
+  // Il passaggio al disegno dopo nella demo: si ferma se si esce o si ricomincia.
+  const attesaDemo = useRef<number | undefined>(undefined);
+  // Foglio ancora bianco: al primo «Fatto» Mizi ripete cosa fare e il foglio
+  // si illumina; al secondo si passa lo stesso (non è un errore). Così a tre
+  // anni non si finisce la partita in dieci secondi toccando «Fatto» sei volte.
+  const colorato = useRef(false);
+  const invitato = useRef(false);
+  const invitatoAlle = useRef(0);
+  const [invito, setInvito] = useState(false);
+  useEffect(() => {
+    chiuso.current = false;
+    invitato.current = false;
+    setInvito(false);
+  }, [livello]);
+  useEffect(() => () => window.clearTimeout(attesaDemo.current), []);
 
   const sbianca = useCallback(() => {
     const ctx = teleColori.current?.getContext("2d");
@@ -162,6 +180,7 @@ export function Colora({ onComplete, onProgress, demo, disegni, titolo }: GamePr
       const prima = new ImageData(new Uint8ClampedArray(dati.data), LATO, LATO);
       if (!riempiZona(muri.current, dati.data, LATO, LATO, x, y, rgb(hex))) return;
       ctx.putImageData(dati, 0, 0);
+      colorato.current = true;
       setGesti((g): Gesto[] => [...g, { tipo: "pixel" as const, prima }].slice(-20));
       setRiempiti((n) => n + 1);
     },
@@ -189,6 +208,7 @@ export function Colora({ onComplete, onProgress, demo, disegni, titolo }: GamePr
     setGesti([]);
     tratti.current = [];
     inCorso.current = null;
+    colorato.current = false;
     ridisegna();
   }, [ridisegna, sbianca]);
 
@@ -200,6 +220,7 @@ export function Colora({ onComplete, onProgress, demo, disegni, titolo }: GamePr
 
   const riempi = (id: string) => {
     if (strumento !== "secchiello") return;
+    colorato.current = true;
     setGesti((g): Gesto[] => [...g, { tipo: "riempi" as const, parte: id, prima: riempite[id] }].slice(-60));
     setRiempite((r) => ({ ...r, [id]: colore }));
   };
@@ -230,6 +251,7 @@ export function Colora({ onComplete, onProgress, demo, disegni, titolo }: GamePr
     if (!inCorso.current) return;
     tratti.current.push(inCorso.current);
     inCorso.current = null;
+    colorato.current = true;
     setGesti((g) => [...g, { tipo: "tratto" as const }].slice(-60));
   };
 
@@ -254,6 +276,17 @@ export function Colora({ onComplete, onProgress, demo, disegni, titolo }: GamePr
   };
 
   const fatto = useCallback(() => {
+    if (chiuso.current) return;
+    // Un secondo tocco attaccato al primo non conta: l'invito si deve vedere.
+    if (invitato.current && performance.now() - invitatoAlle.current < 700) return;
+    if (!colorato.current && !invitato.current) {
+      invitato.current = true;
+      invitatoAlle.current = performance.now();
+      setInvito(true);
+      parla(disegno.istruzione);
+      return;
+    }
+    chiuso.current = true;
     parla(livello + 1 >= DISEGNI.length ? "Che capolavori!" : "Bellissimo!");
     if (livello + 1 >= DISEGNI.length) {
       setFinito(true);
@@ -263,7 +296,7 @@ export function Colora({ onComplete, onProgress, demo, disegni, titolo }: GamePr
     setLivello((l) => l + 1);
     pulisci();
     setStrumento("secchiello");
-  }, [livello, onComplete, pulisci, DISEGNI.length]);
+  }, [livello, onComplete, pulisci, DISEGNI.length, disegno.istruzione]);
 
   // ?demo=1: si colora da solo, una parte ogni mezzo secondo.
   useEffect(() => {
@@ -274,7 +307,7 @@ export function Colora({ onComplete, onProgress, demo, disegni, titolo }: GamePr
       const z = zone[i];
       if (!z) {
         window.clearInterval(id);
-        window.setTimeout(fatto, 800);
+        attesaDemo.current = window.setTimeout(fatto, 800);
         return;
       }
       riempiPunto(z[0], z[1], COLORI[(i * 5 + 2) % COLORI.length].hex);
@@ -291,9 +324,10 @@ export function Colora({ onComplete, onProgress, demo, disegni, titolo }: GamePr
       const parte = disegno.parti[i];
       if (!parte) {
         window.clearInterval(id);
-        window.setTimeout(fatto, 800);
+        attesaDemo.current = window.setTimeout(fatto, 800);
         return;
       }
+      colorato.current = true;
       setRiempite((r) => ({ ...r, [parte.id]: COLORI[i % COLORI.length].hex }));
       i++;
     }, 500);
@@ -302,6 +336,10 @@ export function Colora({ onComplete, onProgress, demo, disegni, titolo }: GamePr
   }, [demo, livello, finito]);
 
   const ancora = () => {
+    window.clearTimeout(attesaDemo.current);
+    chiuso.current = false;
+    invitato.current = false;
+    setInvito(false);
     setLivello(0);
     pulisci();
     setFinito(false);
@@ -356,7 +394,7 @@ export function Colora({ onComplete, onProgress, demo, disegni, titolo }: GamePr
     <GameShell titolo={titolo} istruzione={disegno.istruzione} round={livello} totaleRound={DISEGNI.length} finito={finito} stelle={3} onAncora={ancora}>
       <div className="flex w-full max-w-xl flex-col items-center gap-3 basso:gap-2">
         {/* Il foglio */}
-        <div className="relative aspect-square w-[min(100%,44vh)] basso:w-[min(100%,36dvh)] overflow-hidden rounded-[1.6rem] border-2 border-crema-scuro bg-white shadow-sm">
+        <div data-invito={invito ? "si" : "no"} className={`relative aspect-square w-[min(100%,44vh)] basso:w-[min(100%,36dvh)] [@media(max-height:600px)]:w-[min(100%,28dvh)] overflow-hidden rounded-[1.6rem] border-2 bg-white shadow-sm ${invito ? "border-viola ring-4 ring-viola/30 motion-safe:animate-pulse" : "border-crema-scuro"}`}>
           {conImmagine && (
             <canvas
               ref={teleColori}
@@ -447,7 +485,7 @@ export function Colora({ onComplete, onProgress, demo, disegni, titolo }: GamePr
         </div>
 
         {/* Colori */}
-        <div className="grid w-full grid-cols-6 gap-2" role="radiogroup" aria-label="Colori">
+        <div className="grid w-full grid-cols-6 gap-2 [@media(max-height:600px)]:gap-1.5" role="radiogroup" aria-label="Colori">
           {COLORI.map((c) => (
             <button
               key={c.hex}
@@ -486,7 +524,7 @@ export function Colora({ onComplete, onProgress, demo, disegni, titolo }: GamePr
           <button type="button" onClick={() => void salva()} className="flex flex-1 items-center justify-center gap-2 rounded-2xl border-2 border-viola bg-white py-3 font-black text-viola basso:py-2" data-salva>
             <Camera className="h-5 w-5" strokeWidth={2.6} aria-hidden /> Salva
           </button>
-          <button type="button" onClick={fatto} className="flex flex-1 items-center justify-center gap-2 rounded-2xl bg-viola py-3 text-lg font-black text-white basso:py-2" data-fatto>
+          <button type="button" onClick={fatto} className="flex flex-1 items-center justify-center gap-2 rounded-2xl bg-viola py-3 text-lg font-black text-white basso:py-2" data-fatto data-livello={livello}>
             <Check className="h-5 w-5" strokeWidth={3} aria-hidden /> Fatto
           </button>
         </div>
