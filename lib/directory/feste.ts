@@ -110,6 +110,15 @@
 // Pozzuoli (famiglie ferme al 2022); a Salerno Teatro delle Arti solo su portali; a
 // Sesto San Giovanni, Aprilia, Pomezia e Casoria niente di solido (di riserva le
 // biblioteche Manzù di Aprilia e Tognazzi di Pomezia).
+// Il 15/12/2026 aperte Abbiategrasso (I Leprotti, Biblioteca civica Romeo Brambilla) e
+// Civitanova Marche (Youngo Cuore Adriatico, Biblioteca Silvio Zavatti; Disco Bowling non
+// ricontrollato, non inserito); 5 posti nuovi a Lecce, Cremona (Teatro Ponchielli: ora c'è una
+// data per famiglie, 6/1/2027), Ragusa, Benevento, Busto Arsizio (Parco Alto Milanese).
+// Altamura (Museo Archeologico Nazionale) di riserva: niente per bambini con l'anno sul sito
+// dei musei pugliesi. Non aperte: Pontedera e Fasano (nessun locale con feste e sito proprio),
+// Castelfranco Emilia (Komodo: niente pagina feste, l'anno solo nel nome del PDF), Thiene
+// (biblioteca con date 2026 ma non scritte per bambini), Spoleto (Happy Park senza anno),
+// Limbiate, Città di Castello, Voghera. A Salerno, Cosenza, Pozzuoli e Catanzaro niente di solido.
 // Il 14/12/2026 TOLTE su richiesta dei titolari: CH4 Sporting Club (Torino, email del 14/12) e
 // Stock a Party (Trieste, chiesto il 5/12 ma rimasta online per errore fino al 14/12). Il testo
 // è in content/directory-tolte.json: non rimetterle e non contattarle.
@@ -2252,13 +2261,14 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "lecce",
     citta: "Lecce",
-    aggiornata: "2026-11-26",
+    aggiornata: "2026-12-15",
     rispostaBreve: "A Lecce la festa di compleanno per bambini si fa soprattutto nelle sale feste appena fuori città, verso Cavallino: LuluParty ha 200 m² climatizzati con playground, area buffet e spazio per la torta e un pacchetto con assistenti in sala e baby dance, mentre il Magic Land di Castromediano organizza feste di due ore con gioco gonfiabile, piscine di palline per i più piccoli e due animatori fino a 20 bambini. Le sale si riempiono presto: prenotate con mesi di anticipo e chiedete cosa è incluso, perché cibo e torta di solito si aggiungono a parte.",
     intro: "Lecce è una città raccolta, e molte sale per le feste dei bambini stanno nei comuni attaccati alla città, a pochi minuti di macchina. Per il compleanno si può scegliere tra una sala grande con playground e un pacchetto con l'animazione, oppure una sala con gonfiabile e giochi guidati dagli animatori, pensata soprattutto per i più piccoli.",
     locali: [
       { nome: "LuluParty", zona: "Cavallino (via Miglietta), alle porte di Lecce", tipo: "sala feste con playground", descrizione: "Sala feste per bambini a Cavallino, in via Miglietta, alle porte di Lecce. La sala climatizzata di 200 m² con playground è riservata a una festa alla volta, nelle fasce di mattina, pomeriggio o sera. La formula base comprende due assistenti fino a 20 bambini, popcorn, l'invito digitale e una mascotte al taglio della torta. Menu per i bambini, rosticceria per gli adulti e torta si aggiungono a scelta, anche pochi giorni prima. Sul sito c'è un preventivatore: disponibilità e costo finale si confermano con la sala.", sito: "https://luluparty.it/" },
       { nome: "Magic Land", zona: "Castromediano (Cavallino), alle porte di Lecce", tipo: "sala feste con animazione", descrizione: "La sala feste per bambini della scuola di ballo Puerta del Sol, alle porte di Lecce. La festa dura due ore, più venti minuti per salutare gli ospiti, e comprende un operatore all'accoglienza, due animatori fino a 20 bambini, un gonfiabile da 3x3 metri, piscine di palline con tappeti antitrauma e la sala climatizzata, con un'area divani per i genitori. Non c'è una cucina interna: merenda e catering li sceglie la famiglia. C'è una sola festa al giorno e l'agenda si riempie anche 6-8 mesi prima.", sito: "https://www.puerta.it/sala-compleanni-feste-bambini/" },
       { nome: "Teatro Koreja", zona: "Lecce, via Guido Dorso 48/50", tipo: "teatro per bambini", descrizione: "Centro di produzione teatrale (Cantieri Teatrali Koreja) con sede in via Guido Dorso, a Lecce. Ogni anno propone «La stagione dei ragazzi e delle ragazze», con spettacoli per bambini e famiglie, e rassegne pomeridiane come «Teatro in tasca». Per la stagione 2026/27 ha aperto le iscrizioni ai laboratori teatrali: il «Cantiere dei piccoli» per bambini dai 6 ai 10 anni, il venerdì da fine settembre a fine maggio, un nuovo gruppo per ragazzi dagli 11 ai 13 anni (da 12 a 20 iscritti) e un gruppo per i 14-17 anni.", sito: "https://www.teatrokoreja.it/", festa: false },
+      { nome: "Museo Ferroviario della Puglia", zona: "Lecce, via Giuseppe Codacci Pisanelli 3", tipo: "museo ferroviario per famiglie", descrizione: "Museo della storia delle ferrovie in Puglia, curato da un'associazione senza fini di lucro che conserva e studia i treni e i materiali ferroviari storici. Nelle sale ci sono, tra l'altro, una galleria sulle ferrovie concesse e una sala sulle ferrovie forestali. Ogni anno ospita la Borsa Scambio di modellismo ferroviario: nel 2026 si è tenuta domenica 31 maggio. Orari e biglietti sul sito non hanno l'anno: prima di andare conviene telefonare.", sito: "https://www.museoferroviariodellapuglia.it/", festa: false },
     ],
     faq: [
       { domanda: "Dove si festeggia un compleanno per bambini a Lecce?", risposta: "Nelle sale feste appena fuori città, verso Cavallino: LuluParty, con 200 m² di sala e playground, oppure il Magic Land di Castromediano, con gioco gonfiabile e animatori. Sono a pochi minuti di macchina dal centro." },
@@ -2390,13 +2400,14 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "cremona",
     citta: "Cremona",
-    aggiornata: "2026-12-02",
+    aggiornata: "2026-12-15",
     rispostaBreve: "A Cremona la festa di compleanno per bambini si fa da Tourlé, in via Gaspare Pedone: una pizzeria con area bimbi (scivoli, percorsi e vasche di palline) che apre il pomeriggio su prenotazione per i compleanni, con tavoli allestiti e giropizza per gli invitati. Chi preferisce la campagna trova a Ossalengo di Castelverde, a pochi minuti dalla città, la Fattoria Ca' Bianca, che su richiesta organizza gli AGRIcompleanni tra animali, giochi e merenda. Prenotate con anticipo e chiedete subito come funziona la torta.",
     intro: "A Cremona le feste dei bambini si dividono fra il pomeriggio in pizzeria con l'area giochi e la festa in fattoria didattica, nella campagna appena fuori città. La prima è al coperto e senza pensieri, la seconda all'aria aperta e a contatto con gli animali.",
     locali: [
       { nome: "Tourlé", zona: "Cremona, via Gaspare Pedone", tipo: "pizzeria con area bimbi e feste di compleanno", descrizione: "Pizzeria che apre tutti i pomeriggi, su prenotazione, per le feste di compleanno dei bambini. L'area bimbi ha scivoli, percorsi e vasche di palline ed è visibile dai tavoli, così i genitori tengono d'occhio i piccoli. La festa prevede tavoli allestiti, gioco libero nell'area bimbi e giropizza per gli invitati, con un giropizza dedicato ai bambini fino a 10 anni. La torta si può portare dalla propria pasticceria pagando il servizio piattini, oppure si sceglie quella proposta dal locale.", sito: "https://www.tourle.it/cremona" },
       { nome: "Fattoria Ca' Bianca", zona: "Ossalengo di Castelverde, a pochi minuti da Cremona", tipo: "fattoria didattica con compleanni in fattoria", descrizione: "Fattoria didattica di famiglia, attiva dal 1968, a Ossalengo di Castelverde, a pochi minuti da Cremona. Con gli AGRIcompleanni la fattoria resta riservata alla festa, con buffet preparato in cascina, animali e spazio per giocare; si festeggia tutto l'anno, d'inverno nel porticato riscaldato o nel salone interno per circa 35 persone. Si possono aggiungere un laboratorio di un'ora dai 3 anni, la torta contadina, palloncini e truccabimbi. Il prezzo vale per un minimo di 25 persone: la proposta si chiede su WhatsApp.", sito: "https://cabianca.eu/" },
       { nome: "Museo di Storia Naturale e Piccola Biblioteca", zona: "Cremona, via Ugolani Dati 4", tipo: "museo con letture e laboratori per bambini", descrizione: "Museo civico di storia naturale in via Ugolani Dati 4, a Cremona; secondo il sito l'ingresso è gratuito. Dentro c'è la Piccola Biblioteca, una biblioteca per bambini e ragazzi da 0 a 13 anni con molti libri su natura, ambiente e animali, che si possono anche prendere in prestito. Per i più piccoli ci sono letture gratuite con prenotazione obbligatoria: nel 2026 «La Piccola per i piccolissimi» è il sabato mattina (10 ottobre e 12 dicembre), alle 9.45 per i bambini da 25 mesi a 4 anni e alle 10.45 per quelli da 0 a 24 mesi. Il museo propone anche visite con laboratorio per le famiglie e percorsi per le scuole. Con l'orario invernale è chiuso la domenica e il lunedì.", sito: "https://musei.comune.cremona.it/it/musei/museo-di-storia-naturale", festa: false },
+      { nome: "Teatro Ponchielli", zona: "Cremona, corso Vittorio Emanuele II 52", tipo: "teatro con spettacoli per famiglie", descrizione: "Il teatro storico di Cremona. Nel cartellone delle feste 2026/27 c'è un musical per famiglie tratto da una fiaba di Andersen, mercoledì 6 gennaio 2027 alle 16, in cui adulti e bambini entrano nella storia. Il teatro ha anche «Oltreibanchi», gli spettacoli del mattino per le scuole dell'infanzia e primarie, da gennaio ad aprile 2027. I biglietti si comprano in biglietteria o online.", sito: "https://www.teatroponchielli.it/", festa: false },
     ],
     faq: [
       { domanda: "C'è un posto al coperto a Cremona per la festa di compleanno?", risposta: "Sì: Tourlé, in via Gaspare Pedone, apre il pomeriggio su prenotazione per i compleanni dei bambini, con l'area bimbi al coperto (scivoli, percorsi e vasche di palline) visibile dai tavoli." },
@@ -2525,13 +2536,14 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "busto-arsizio",
     citta: "Busto Arsizio",
-    aggiornata: "2026-12-05",
+    aggiornata: "2026-12-15",
     rispostaBreve: "A Busto Arsizio la festa di compleanno per bambini si può fare in fattoria da Erba Fina, in via Favana, tra animali, orto e laboratori, con un giardino e una serra al chiuso. A pochi chilometri, a Gallarate, c'è la Ludoteca Wonderland, con l'animazione per i compleanni. Prenotate con qualche settimana di anticipo, soprattutto per il fine settimana.",
     intro: "Intorno a Busto Arsizio le feste dei bambini si dividono fra la campagna, con gli animali e l'orto, e la ludoteca con i laboratori creativi. Conviene prenotare con anticipo per il fine settimana.",
     locali: [
       { nome: "Erba Fina", zona: "Busto Arsizio, via Favana", tipo: "fattoria didattica con spazi per feste", descrizione: "Fattoria didattica nata nel 2022 in via Favana, a Busto Arsizio, a qualche minuto dal centro: un bosco di robinie circonda i prati e piccoli animali vivono tra l'aia e l'orto. Le feste di compleanno per bambini possono avere laboratori creativi, esperienze con gli animali o nell'orto didattico, giochi sul prato e caccia al tesoro, guidati da operatori di fattoria didattica o da educatori. Per i ragazzi ci sono feste teen, come disco party o caccia al tesoro. D'estate propone le Settimane verdi.", sito: "https://www.erbafina.it", },
       { nome: "Ludoteca Wonderland", zona: "Gallarate, via Piceni, a pochi chilometri da Busto Arsizio", tipo: "ludoteca con sala feste e animazione", sito: "http://www.ludotecawonderland.it/", descrizione: "Ludoteca di Gallarate che il sito chiama «centro di cultura ludica». Per i compleanni propone l'animazione con giochi di gruppo e musicali, un'accoglienza con truccabimbi, magia comica e paracadute, e un buffet di pasticceria artigianale dolce e salata con la torta; allergie e intolleranze si segnalano alla prenotazione. Per gli adulti c'è una sala separata. Le feste non si sovrappongono: ogni festa ha la sala in esclusiva. I prezzi non sono pubblicati: si chiede un preventivo." },
       { nome: "Biblioteca comunale G. B. Roggia", zona: "Busto Arsizio, via Marliani 7", tipo: "biblioteca con letture per bambini", descrizione: "La biblioteca comunale di Busto Arsizio, in via Paolo Camillo Marliani 7, è ad accesso libero e gratuito. Dal 18 al 22 novembre 2026, per la settimana dei diritti dell'infanzia, il Comune ha proposto letture animate nella Sala BiBA Kids, divise per età dai 4-5 ai 6-10 anni, a ingresso libero fino a esaurimento posti. A maggio 2026 la biblioteca ha seguito anche il festival del libro BA Book, che comprendeva laboratori per bambini.", sito: "https://www.comune.bustoarsizio.va.it/it/vivere/708894", festa: false },
+      { nome: "Parco Alto Milanese", zona: "tra Busto Arsizio, Legnano e Castellanza (area Pinetina, ingresso da viale Borri)", tipo: "spazi all'aperto: parco con area giochi ed eventi per famiglie", descrizione: "Grande parco a cavallo tra Busto Arsizio, Legnano e Castellanza, gestito da un consorzio dei comuni. Nella zona Pinetina e Baitina ci sono giochi per bambini come altalene e scivoli. Nel 2026 ha organizzato quattro domeniche di festa a ingresso libero, da maggio a ottobre, con animazione, musica, laboratori e truccabimbi, e a settembre una serata di osservazioni astronomiche.", sito: "https://www.parcoaltomilanese.it/", festa: false },
     ],
     faq: [
       { domanda: "C'è un posto al coperto per una festa d'inverno a Busto Arsizio?", risposta: "Sì: da Erba Fina c'è la Serra Urbana, uno spazio al chiuso pensato anche per le feste, e a Gallarate la Ludoteca Wonderland ha la sua sala feste. Chiedete quale spazio è libero nella vostra data." },
@@ -2673,13 +2685,14 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "benevento",
     citta: "Benevento",
-    aggiornata: "2026-12-07",
+    aggiornata: "2026-12-15",
     rispostaBreve: "A Benevento la festa di compleanno per bambini si fa al coperto alla Ludoteca Un Due Tre Stella, in via Colonnette, pensata per i bambini fino a circa 7 anni; chi preferisce animali e laboratori può scegliere la Fattoria La Cinta, una fattoria didattica alle porte della città. In tutti e due i casi conviene prenotare con qualche settimana di anticipo e chiedere subito cosa è incluso.",
     intro: "A Benevento le feste per bambini si fanno in ludoteca, ma alle porte della città c'è anche una fattoria didattica che accoglie famiglie e gruppi. Conviene prenotare con anticipo per il fine settimana.",
     locali: [
       { nome: "Ludoteca Un Due Tre Stella", zona: "Benevento, via Colonnette, in centro", tipo: "ludoteca con feste di compleanno", descrizione: "Una ludoteca nel centro di Benevento, aperta nel 2024 e pensata per bambini fino a circa 7 anni. Organizza feste di compleanno, che si prenotano su WhatsApp, e durante l'anno propone laboratori creativi, baby dance e yoga per bambini." },
       { nome: "Fattoria La Cinta", zona: "Benevento, in campagna alle porte della città", tipo: "fattoria didattica con spazio per feste", descrizione: "Fattoria didattica e casa di campagna in contrada San Vitale, sulla collina alle porte di Benevento: cinque ettari con orto, vigna, oliveto e bosco. Ci sono asini, pecore, una capra, un cavallo e due maiali, un molino in pietra, i laboratori del formaggio e un'aula didattica che accoglie fino a 50 persone. Le visite didattiche sono pensate per l'età dei bambini e durano una giornata, con al massimo 50 bambini. Il sito non parla di feste di compleanno: chiedetelo direttamente alla fattoria.", sito: "https://fattorialacinta.it/", festa: false },
       { nome: "Teatro Comunale di Benevento", zona: "Benevento, Teatro Comunale Vittorio Emmanuele", tipo: "teatro con spettacoli per famiglie", descrizione: "Il Teatro Comunale «Vittorio Emmanuele» è il teatro cittadino di Benevento, affidato alla Fondazione Benevento Città Spettacolo. Dentro «InCanto di Natale», la rassegna natalizia del Comune (dal 14 novembre 2026 al 10 gennaio 2027), ospita «Il Natale dei Piccoli»: quattro spettacoli per bambini e famiglie alle 17, sabato 5, lunedì 7, martedì 8 e venerdì 11 dicembre 2026, tra cui «Lo Schiaccianoci» e «Fiabe sotto l'albero». Gli spettacoli sono a ingresso gratuito, con prenotazione. Per il resto della stagione conviene guardare il sito della Fondazione.", sito: "https://www.cittaspettacolo.it/teatro-comunale-vittorio-emmanuele/", festa: false },
+      { nome: "Teatro Romano di Benevento", zona: "Benevento, piazza Ponzio Telesino", tipo: "sito archeologico e museo all'aperto con eventi per famiglie", descrizione: "Il teatro romano di Benevento, sito archeologico statale che si visita tutti i giorni. Durante l'anno ospita eventi aperti anche ai bambini: domenica 7 giugno 2026, giornata a ingresso gratuito, un percorso con un club del libro pensato per adulti e bambini; il 23 maggio 2026, per la Notte Europea dei Musei, è rimasto aperto la sera. Gli orari cambiano con la stagione: conviene controllarli sul sito prima di andare.", sito: "https://museicampania.cultura.gov.it/", festa: false },
     ],
     faq: [
       { domanda: "C'è un posto al coperto per una festa d'inverno a Benevento?", risposta: "Sì: la Ludoteca Un Due Tre Stella è uno spazio al chiuso pensato per i più piccoli. Alla Fattoria La Cinta molte attività si fanno all'aperto: d'inverno chiedete quali si possono fare al coperto." },
@@ -2854,13 +2867,14 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "ragusa",
     citta: "Ragusa",
-    aggiornata: "2026-12-01",
+    aggiornata: "2026-12-15",
     rispostaBreve: "A Ragusa la festa di compleanno per bambini si fa in ludoteca: da Batti Cinque, in viale Europa, con una sala feste al chiuso e un'area all'aperto, oppure alla Bacchetta Magica, nella zona industriale, con sala feste, ludoteca e baby parking. Chiedete per tempo le date libere e fatevi scrivere cosa comprende il prezzo.",
     intro: "A Ragusa i compleanni dei bambini si festeggiano soprattutto nelle ludoteche, che mettono la sala e, se volete, anche allestimento e animazione. Qui trovate le due che hanno una pagina ufficiale con l'indirizzo e i servizi.",
     locali: [
       { nome: "Batti Cinque Ludoteca", zona: "Ragusa, viale Europa", tipo: "ludoteca con sala feste e area all'aperto", sito: "https://batticinqueludoteca.it/", descrizione: "Ludoteca in viale Europa con una sala feste al chiuso e un'area esterna usata per gli eventi. Per i compleanni lo staff può curare allestimento, giochi e animazione; in alternativa si affittano solo gli spazi e la famiglia organizza da sé. Gli orari cambiano tra estate e inverno e sul sito non coincidono in tutte le pagine: per le date e i prezzi conviene telefonare." },
       { nome: "La Bacchetta Magica Ragusa", zona: "Ragusa, zona industriale", tipo: "ludoteca con sala feste e baby parking", sito: "https://www.labacchettamagica.com/ragusa", descrizione: "Nella zona industriale di Ragusa, prima fase: il sito del marchio la presenta come sala feste, ludoteca e baby parking. Orari e prezzi non sono pubblicati e i numeri di telefono cambiano da una pagina all'altra: per la festa chiedete tutto direttamente alla ludoteca. Lo stesso marchio ha un'altra sede a Marina di Ragusa." },
       { nome: "Teatro Donnafugata – dei Piccoli", zona: "Ragusa Ibla", tipo: "teatro per bambini", descrizione: "Il Teatro Donnafugata, a Ragusa Ibla, ha una rassegna per famiglie, «Donnafugata dei Piccoli», per bambini dai 4 ai 13 anni. Gli spettacoli sono la domenica pomeriggio con due turni, alle 17 e alle 18.30. L'edizione 2026/2027 è partita il 22 novembre 2026, dentro il festival «Ragusa Dietro il Sipario», e prosegue con date a dicembre e nei mesi successivi fino alla primavera 2027.", sito: "https://teatrodonnafugata.it/", festa: false },
+      { nome: "Castello di Donnafugata", zona: "Ragusa, contrada Donnafugata", tipo: "castello e museo con parco storico e labirinto", descrizione: "Complesso museale del Comune di Ragusa, fuori dal centro: il castello con il Piano Nobile, il Museo del Costume e il parco storico con il labirinto. Dal 1° aprile 2026 è aperto con orario continuato dalle 9 alle 19; con l'orario invernale, da fine ottobre, chiude il lunedì. Ad agosto 2026 ha avuto anche aperture straordinarie il lunedì. La prima domenica del mese il biglietto per tutto il complesso costa meno.", sito: "https://www.comune.ragusa.it/it/vivere/754853", festa: false },
     ],
     faq: [
       { domanda: "Dove si fa una festa di compleanno per bambini a Ragusa?", risposta: "In ludoteca: da Batti Cinque in viale Europa, che ha una sala feste al chiuso e un'area all'aperto, oppure alla Bacchetta Magica nella zona industriale, con sala feste e ludoteca." },
@@ -3206,6 +3220,40 @@ export const CITTA_FESTE: CittaFeste[] = [
       { domanda: "Dove si fa una festa di compleanno per bambini a Mirandola?", risposta: "In piscina con Coopernuoto, in via Dorando Pietri 9: la domenica, da settembre a maggio, nell'impianto coperto, con o senza buffet in sala." },
       { domanda: "Quanto costa la festa?", risposta: "Il prezzo è nel volantino dei compleanni sul sito di Coopernuoto: controllate quello della stagione in corso e chiedete conferma quando prenotate." },
       { domanda: "Cosa si può fare con i bambini a Mirandola in primavera?", risposta: "Il Barchessone Vecchio, a San Martino Spino, apre il sabato e la domenica pomeriggio della bella stagione con laboratori per famiglie, burattini e camminate nelle valli." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+    ],
+  },
+  {
+    slug: "abbiategrasso",
+    citta: "Abbiategrasso",
+    aggiornata: "2026-12-15",
+    rispostaBreve: "Ad Abbiategrasso la festa di compleanno per bambini si fa ai Leprotti, agriturismo con fattoria didattica nel Parco del Ticino: sale interne, giardino, tavoli nel bosco e laghetto, con giochi e laboratori sulla natura su richiesta. Per letture e laboratori gratuiti c'è la Biblioteca Kids della biblioteca civica, nel Castello Visconteo.",
+    intro: "Abbiategrasso ha un agriturismo con fattoria didattica nel Parco del Ticino, che organizza feste di compleanno e feste a tema, e una biblioteca civica nel Castello Visconteo con uno spazio per i bambini.",
+    locali: [
+      { nome: "I Leprotti", zona: "Abbiategrasso, Strada Vicinale della Canova", tipo: "fattoria didattica con feste", descrizione: "Agriturismo con fattoria didattica nel Parco del Ticino, alle porte di Abbiategrasso. Per le feste di compleanno dei bambini mette a disposizione le sale interne, il giardino, i tavoli da picnic nel bosco e l'area del laghetto; su richiesta i responsabili della fattoria didattica organizzano giochi e laboratori sulla natura. Ci sono anche feste a tema per i 5-12 anni (Carnevale, Pasqua, Halloween, Natale): la festa di Halloween 2026 era il 31 ottobre, per i 4-12 anni, con la cena.", sito: "https://www.leprotti.com/it" },
+      { nome: "Biblioteca civica Romeo Brambilla", zona: "Abbiategrasso, piazza Castello (Castello Visconteo)", tipo: "biblioteca con letture e laboratori", descrizione: "La biblioteca civica di Abbiategrasso sta nel Castello Visconteo e ha uno spazio per i bambini, la Biblioteca Kids, con laboratori gratuiti durante l'anno: l'8 novembre 2026, per esempio, uno per fare un libro insieme. Ospita gli incontri di Nati per Leggere per le famiglie con bambini piccoli, gratuiti su iscrizione. È aperta anche la domenica pomeriggio.", sito: "https://www.abbiategrassodavivere.it", festa: false },
+    ],
+    faq: [
+      { domanda: "Dove si fa una festa di compleanno per bambini ad Abbiategrasso?", risposta: "Ai Leprotti, agriturismo con fattoria didattica nel Parco del Ticino: sale interne, giardino, bosco e laghetto, con giochi e laboratori sulla natura su richiesta." },
+      { domanda: "Quanto costa la festa?", risposta: "I Leprotti non pubblicano un listino con l'anno per i compleanni: chiedetelo quando prenotate, con il numero degli invitati." },
+      { domanda: "Ci sono letture per bambini ad Abbiategrasso?", risposta: "Sì: la Biblioteca Kids della biblioteca civica, nel Castello Visconteo, propone laboratori gratuiti, e ci sono gli incontri di Nati per Leggere per i più piccoli." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+    ],
+  },
+  {
+    slug: "civitanova-marche",
+    citta: "Civitanova Marche",
+    aggiornata: "2026-12-15",
+    rispostaBreve: "A Civitanova Marche la festa di compleanno per bambini si può fare da Youngo, nel centro commerciale Cuore Adriatico: pacchetti festa con la sala, animazione e torta personalizzata su richiesta, da prenotare online. Per letture gratuite divise per età c'è la biblioteca comunale Silvio Zavatti.",
+    intro: "Civitanova Marche ha una sala per feste di compleanno dentro il centro commerciale Cuore Adriatico e una biblioteca comunale con letture animate per bambini durante l'anno.",
+    locali: [
+      { nome: "Youngo Cuore Adriatico", zona: "Civitanova Marche, centro commerciale Cuore Adriatico", tipo: "spazio giochi per famiglie con feste di compleanno", descrizione: "Locale della catena Youngo nel centro commerciale Cuore Adriatico, per feste di compleanno, anniversari e altri eventi. Le feste hanno pacchetti con prezzi diversi per giorno feriale, weekend e festivi; su richiesta ci sono animazione e una torta personalizzata. Il calendario delle date libere e la prenotazione sono sul sito.", sito: "https://www.youngo.it/cuore-adriatico/" },
+      { nome: "Biblioteca Silvio Zavatti", zona: "Civitanova Marche, viale Vittorio Veneto 124", tipo: "biblioteca con letture e laboratori", descrizione: "La biblioteca comunale di Civitanova Marche organizza letture animate per bambini divise per età, da 3 a 6 anni e da 7 a 10 anni: nell'autunno 2026 ogni venerdì alle 17:30, dal 9 ottobre all'11 dicembre, con prenotazione obbligatoria per telefono. Partecipa a Nati per Leggere e d'estate propone le «Notti dei racconti» per bambini fino a 11 anni.", sito: "https://bibliotecazavatti.com", festa: false },
+    ],
+    faq: [
+      { domanda: "Dove si fa una festa di compleanno per bambini a Civitanova Marche?", risposta: "Da Youngo, nel centro commerciale Cuore Adriatico: pacchetti festa con la sala, animazione e torta personalizzata su richiesta, prenotabili online." },
+      { domanda: "Quanto costa la festa?", risposta: "Il prezzo cambia con il pacchetto e con il giorno (feriale, weekend o festivo): controllate la brochure aggiornata sul sito di Youngo prima di prenotare." },
+      { domanda: "Ci sono letture per bambini a Civitanova Marche?", risposta: "Sì: la biblioteca Silvio Zavatti, in viale Vittorio Veneto 124, propone letture animate per i 3-6 e i 7-10 anni, con prenotazione per telefono." },
       { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
