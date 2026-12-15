@@ -1,7 +1,7 @@
 {
   "$schema": "Piano editoriale Giocamizi: un articolo al giorno. Regole in docs/routine-articoli.md; tipi in lib/piano-editoriale.ts.",
   "modalita": "pubblica-se-supera-i-controlli",
-  "aggiornato": "2026-12-14",
+  "aggiornato": "2026-12-15",
   "argomenti": [
     {
       "id": 1,
@@ -2267,7 +2267,7 @@
     },
     {
       "id": 104,
-      "slug": "togliere-il-pannolino-quando-e-come-iniziare",
+      "slug": "togliere-il-pannolino",
       "titolo": "Togliere il pannolino: quando e come iniziare",
       "keyword": "togliere il pannolino",
       "keywordSecondarie": [],
