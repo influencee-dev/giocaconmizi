@@ -238,8 +238,10 @@ Cambiare lo stile = cambiare `content/libri/_collana.json` o `scripts/libri/libr
 
 ## Domande ancora aperte (le decide Giorgia)
 
-- **Crediti interni di pagina 2.** Oggi: «Testi: Giorgia Palazzo, con il supporto dell'intelligenza
-  artificiale» e «© anno Giorgia Palazzo». Con Domiziana coautrice in copertina e su Amazon, vanno allineati?
+Deciso il 16/12/2026: Domiziana coautrice anche a pagina 2 («Testi: Giorgia Palazzo e Domiziana Bonaccorso, …» e
+«© anno Giorgia Palazzo e Domiziana Bonaccorso», in `_collana.json`).
+
+
 - **Dopo la pubblicazione**: pagina autore su Amazon, versione ebook, marketing (cartelle 07 e 08 vuote).
   Fuori da questa procedura finché Giorgia non decide.
 
