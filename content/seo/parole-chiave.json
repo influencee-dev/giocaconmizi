@@ -623,9 +623,13 @@
       "volume": 880,
       "difficolta": 19,
       "sezione": "giochi",
-      "pagina": null,
-      "stato": "manca",
-      "cosa_fare": "Versione stampabile."
+      "pagina": "/unisci-i-puntini-da-stampare",
+      "stato": "fatto",
+      "cosa_fare": "Versione stampabile.",
+      "fatto": {
+        "data": "2026-12-16",
+        "come": "pagina /unisci-i-puntini-da-stampare con sette PDF A4 (scripts/puntini-da-stampare.ts) e il PDF con tutte"
+      }
     },
     {
       "ricerca": "inviti compleanno",

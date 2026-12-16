@@ -22,7 +22,7 @@ Stati: **fatto** · **in corso** · **da fare** · **da decidere** (serve una ri
 | 6 | «Vicino a me» negli hub della directory | parco avventura vicino a me 5.400, ludoteca 4.400, parco acquatico 3.600… | fatto il 26/11/2026 |
 | 7 | Inviti e biglietti: le parole che mancano | inviti digitali 1.900, frasi per inviti 880, cosa scrivere 390 | fatto il 27/11/2026 |
 | 8 | Storie: «favole della buonanotte» | 12.100 + 720 | fatto il 27/11/2026 |
-| 9 | Stampabili veri (PDF) | disegni da colorare da stampare 40.500, puntini 880 | in corso: /disegni-da-colorare il 4/12/2026 (i sei disegni di Colora con Mizi in PDF e i dieci di Natale); restano unisci i puntini e le foglie |
+| 9 | Stampabili veri (PDF) | disegni da colorare da stampare 40.500, puntini 880 | in corso: /disegni-da-colorare il 4/12/2026 (i sei disegni di Colora con Mizi in PDF e i dieci di Natale); /unisci-i-puntini-da-stampare il 16/12/2026 (sette figure); restano le foglie |
 | 10 | Autorità: bollino per i locali e link dalle scuole | tutte (autorità oggi 1/100) | da fare |
 | 11 | Search Console, Bing e IndexNow | tutte | in corso: IndexNow fatto il 29/11/2026; Search Console e Bing Webmaster da Giorgia |
 | 12 | Entità per le AI: chi c'è dietro Giocamizi | tutte le risposte AI | fatto il 29/11/2026 |
@@ -145,6 +145,13 @@ Fatto il 4/12/2026: pagina `/disegni-da-colorare` con i sei disegni di `colora-c
 contorni neri (`npx tsx scripts/disegni-da-colorare.ts` → `public/stampabili/`: anteprima WebP, PDF A4 per
 disegno e `tutti.pdf`) e un riquadro verso i dieci disegni di Natale; collegata dal gioco e dalla pagina
 dei disegni di Natale. Restano unisci i puntini e le foglie.
+
+Fatto il 16/12/2026 (co-work): pagina `/unisci-i-puntini-da-stampare` con sette figure a puntini numerati
+(`npx tsx scripts/puntini-da-stampare.ts` → `public/stampabili/puntini-*`: anteprima WebP, PDF A4 per figura e
+`puntini-tutti.pdf`). Le cinque del gioco (le coordinate ora stanno in `games/unisci-i-puntini/figure.ts`, così le
+usano gioco e script) più il cuore (12 puntini) e l'albero di Natale (15). Il numero sta fuori dall'angolo che il
+puntino fa con i vicini; il primo puntino è cerchiato. Collegata dalla scheda del gioco e da /disegni-da-colorare,
+nella sitemap e in llms.txt; «unisci i puntini da stampare pdf» (880) segnata fatta. Restano le foglie.
 
 ## 10. Autorità
 

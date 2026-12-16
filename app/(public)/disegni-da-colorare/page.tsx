@@ -148,7 +148,11 @@ export default function DisegniDaColorarePage() {
             <strong>Un colore alla volta.</strong> Mentre colora, chiedetegli il nome dei colori che usa: a 3-4 anni è il modo più naturale per impararli.
           </li>
           <li className="rounded-[1.2rem] bg-crema p-4 text-notte">
-            <strong>Un pomeriggio in classe.</strong> Il PDF con tutti e sei si stampa una volta e basta per un gruppo: ognuno sceglie il suo.
+            <strong>Un pomeriggio in classe.</strong> Il PDF con tutti e sei si stampa una volta e basta per un gruppo: ognuno sceglie il suo. Per chi conta già, ci sono anche gli{" "}
+            <Link href="/unisci-i-puntini-da-stampare" className="font-bold text-viola underline">
+              unisci i puntini da stampare
+            </Link>
+            .
           </li>
         </ul>
       </section>

@@ -305,6 +305,25 @@ ok(
     mappa.includes("/disegni-da-colorare</loc>") && html.includes('href="/natale/disegni-da-colorare"') && gioco.includes('href="/disegni-da-colorare"') && natale.includes('href="/disegni-da-colorare"'));
 }
 
+// 3-septies. Unisci i puntini da stampare (16/12/2026, cantiere 9): sette PDF veri più
+// quello con tutte, sette anteprime, FAQ, nella sitemap; ci portano la scheda del gioco
+// e la pagina dei disegni da colorare.
+{
+  const html = await testo("/unisci-i-puntini-da-stampare");
+  const pdf = [...html.matchAll(/href="(\/stampabili\/puntini-[a-z-]+\.pdf)"/g)].map((m) => m[1]);
+  const veri = await Promise.all(pdf.map(async (u) => { const r = await fetch(`${BASE}${u}`); const b = Buffer.from(await r.arrayBuffer()); return r.ok && b.subarray(0, 5).toString() === "%PDF-"; }));
+  const anteprime = [...html.matchAll(/src="(\/stampabili\/puntini-[a-z-]+\.webp)"/g)].map((m) => m[1]);
+  const viste = await Promise.all(anteprime.map(async (u) => (await fetch(`${BASE}${u}`)).ok));
+  ok("puntini da stampare: titolo, sette PDF veri più quello con tutte, sette anteprime, FAQ",
+    /<title>Unisci i puntini da stampare/.test(html) && pdf.length === 8 && pdf.includes("/stampabili/puntini-tutti.pdf") && veri.every(Boolean) && anteprime.length === 7 && viste.every(Boolean) && html.includes('"FAQPage"'),
+    `${pdf.length} PDF (${veri.filter((v) => !v).length} rotti), ${anteprime.length} anteprime`);
+  const mappa = await sitemapIntera();
+  const gioco = await testo("/giochi/unisci-i-puntini");
+  const disegni = await testo("/disegni-da-colorare");
+  ok("puntini da stampare: nella sitemap, ci portano il gioco e i disegni da colorare",
+    mappa.includes("/unisci-i-puntini-da-stampare</loc>") && gioco.includes('href="/unisci-i-puntini-da-stampare"') && disegni.includes('href="/unisci-i-puntini-da-stampare"'));
+}
+
 // Battesimi, comunioni e cresime (12/12/2026): le schede il cui sito ne parla lo dicono, col link
 // alla pagina del sito; la pagina feste della città le raccoglie. Le escluse a mano non compaiono.
 {

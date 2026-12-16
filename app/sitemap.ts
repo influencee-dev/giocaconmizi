@@ -77,6 +77,7 @@ async function vociPerRamo(): Promise<Record<RamoSitemap, MetadataRoute.Sitemap>
     "/natale/disegni-da-colorare": ["lib/natale/disegni-natale.ts"],
     "/natale/biglietti-di-natale-da-colorare": ["lib/natale/natale.ts", "app/(public)/natale/biglietti-di-natale-da-colorare/page.tsx"],
     "/disegni-da-colorare": ["lib/giochi/disegni-da-colorare.ts", "app/(public)/disegni-da-colorare/page.tsx"],
+    "/unisci-i-puntini-da-stampare": ["lib/giochi/puntini-da-stampare.ts", "app/(public)/unisci-i-puntini-da-stampare/page.tsx"],
     "/guide": [ultimaGuida],
     "/feste": [ultimaCitta],
     "/metodo": ["content/hubs/metodo.md"],
@@ -123,6 +124,7 @@ async function vociPerRamo(): Promise<Record<RamoSitemap, MetadataRoute.Sitemap>
     "/natale/disegni-da-colorare",
     "/natale/biglietti-di-natale-da-colorare",
     "/disegni-da-colorare",
+    "/unisci-i-puntini-da-stampare",
   ];
 
   const competenze = [

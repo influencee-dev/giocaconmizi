@@ -35,4 +35,4 @@ Dai cinque anni, quando la sequenza numerica è abbastanza solida da cercare un 
 Niente: la linea non si disegna e la voce dice quale numero cercare. Dopo due tentativi sbagliati il puntino giusto si colora. Non si perde e non si ricomincia. Se il dito tocca un po' di lato, conta il puntino più vicino.
 
 **Si può stampare?**
-Le versioni da stampare sono nella sezione stampabili, in preparazione. Questa versione è per lo schermo.
+Sì: le stesse figure, più un cuore e un albero di Natale, sono in PDF A4 nella pagina [Unisci i puntini da stampare](/unisci-i-puntini-da-stampare), una per una o tutte insieme.
