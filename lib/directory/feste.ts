@@ -110,6 +110,14 @@
 // Pozzuoli (famiglie ferme al 2022); a Salerno Teatro delle Arti solo su portali; a
 // Sesto San Giovanni, Aprilia, Pomezia e Casoria niente di solido (di riserva le
 // biblioteche Manzù di Aprilia e Tognazzi di Pomezia).
+// Il 16/12/2026 aperta Pomigliano d'Arco (Il Regno del Divertimento, Mondadori Bookstore: negozio di
+// catena con la pagina eventi ufficiale e laboratori per bambini datati 2026); 6 posti nuovi a San Donà
+// di Piave, Montebelluna, Villafranca di Verona, Lissone (biblioteche), Sesto San Giovanni (Parco Nord) e
+// Rovereto (Museo della Guerra, con i compleanni). Non aperte: Spoleto (Happy Park ancora senza anno),
+// Torre Annunziata, San Giorgio a Cremano, Maddaloni (solo social e portali), Eboli (Ludoteca Simba senza
+// anno), Caltagirone (Parco Schifaldi fermo al 2023; di riserva i presepi), Modugno (Babaluba senza anno),
+// Barcellona Pozzo di Gotto (Wonderland: personaggi protetti, nessun anno vero). Di riserva: MAV di
+// Ercolano (pagina feste senza data). Senigallia: Ludoland ha il sito ma nessun anno.
 // Il 15/12/2026 aperte Abbiategrasso (I Leprotti, Biblioteca civica Romeo Brambilla) e
 // Civitanova Marche (Youngo Cuore Adriatico, Biblioteca Silvio Zavatti; Disco Bowling non
 // ricontrollato, non inserito); 5 posti nuovi a Lecce, Cremona (Teatro Ponchielli: ora c'è una
@@ -2614,12 +2622,13 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "sesto-san-giovanni",
     citta: "Sesto San Giovanni",
-    aggiornata: "2026-11-11",
+    aggiornata: "2026-12-16",
     rispostaBreve: "A Sesto San Giovanni la festa di compleanno per bambini si fa al Sesto Regno di via Mazzini, una ludoteca con quattro sale feste a tema e un'area bimbi con gonfiabili e scivolo, oppure negli spazi di Al Villaggio, l'associazione di via Cavallotti che affitta saletta o salone in esclusiva per tre ore, anche a chi non è socio. Scegliete il pacchetto in base al numero di bambini e chiedete subito cosa comprende tra cibo e torta.",
     intro: "A Sesto San Giovanni ci sono sale feste in esclusiva per qualche ora, con area giochi, sia in ludoteca sia in un'associazione sportiva del quartiere. Conviene prenotare con anticipo per il fine settimana.",
     locali: [
       { nome: "Il Sesto Regno", zona: "Sesto San Giovanni, via Mazzini", tipo: "ludoteca con area bimbi e sale feste a tema", descrizione: "Ludoteca a tema fantasy a Sesto San Giovanni: di pomeriggio è una giocheria per bambini, la sera una ludoteca di giochi da tavolo per adulti. L'area bimbi ha scivolo, saltarello, gonfiabili, playground e un'area baby per i più piccoli. Ci sono quattro salette a tema per compleanni e occasioni speciali, con formule diverse e anche la festa su misura con menù personalizzato. Si può fare una pizzata mentre i bambini giocano. La giocheria apre dal martedì al venerdì 16-19, sabato e domenica anche 10-13.", sito: "https://ilsestoregno.it", },
       { nome: "Al Villaggio", zona: "Sesto San Giovanni, via Cavallotti", tipo: "associazione sportiva con saletta e salone per feste", descrizione: "Associazione sportiva in via Felice Cavallotti 226 a Sesto San Giovanni che affitta i suoi spazi per le feste dei bambini da 0 a 11 anni, anche a chi non è socio. Ci sono più pacchetti, dalla «festa fai da te» in su, tutti con il locale in esclusiva per tre ore: si sceglie la saletta con area giochi e spazio esterno, oppure anche il salone. Tavoli, sedie, frigorifero e pulizie sono compresi. Su richiesta c'è l'animazione per i più piccoli. Si prenota per email o su WhatsApp.", sito: "https://www.alvillaggioasd.it/", instagram: "https://www.instagram.com/al_villaggio/" },
+      { nome: "Parco Nord Milano", zona: "Sesto San Giovanni, via Clerici 150 (Cascina Centro Parco)", tipo: "spazi all'aperto: parco con laboratori e feste di compleanno", descrizione: "Grande parco metropolitano con la sede alla Cascina Centro Parco di Sesto San Giovanni. Nella cascina un'associazione che lavora con il parco propone nei fine settimana e nei festivi laboratori scientifici e naturalistici per bambini e famiglie, campus e feste di compleanno: il 22 marzo 2026, per esempio, un laboratorio sugli acquari per i 6-11 anni. Il parco organizza anche campus per le vacanze, a Carnevale e d'estate. Gli spazi del parco non si affittano per feste private: i compleanni si fanno con l'associazione, in cascina.", sito: "https://parconord.milano.it/" },
     ],
     faq: [
       { domanda: "C'è un posto al coperto per una festa d'inverno a Sesto San Giovanni?", risposta: "Sì: Il Sesto Regno ha sale feste e un'area bimbi interna con gonfiabili, scivolo e playground, e Al Villaggio mette a disposizione saletta o salone, oltre allo spazio esterno." },
@@ -3004,12 +3013,13 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "villafranca-di-verona",
     citta: "Villafranca di Verona",
-    aggiornata: "2026-12-06",
+    aggiornata: "2026-12-16",
     rispostaBreve: "A Villafranca di Verona la festa di compleanno per bambini si fa al Dinosauro, la ludoteca di via dei Colli con oltre 650 metri quadrati di gonfiabili e stanze a tema, oppure allo Spray Park di Aquamore, in viale Olimpia, l'area di giochi d'acqua al coperto della piscina.",
     intro: "Villafranca ha due posti con il loro sito ufficiale dove festeggiare il compleanno dei bambini: una grande ludoteca con i gonfiabili e la piscina comunale con i giochi d'acqua. Tutti e due hanno spazi al coperto e vanno bene anche d'inverno.",
     locali: [
       { nome: "Il Dinosauro", zona: "Villafranca di Verona, via dei Colli 54", tipo: "ludoteca con gonfiabili", descrizione: "Il Dinosauro è la ludoteca di Villafranca, gestita da un'associazione di promozione sociale, per bambini e ragazzi da 0 a 16 anni. Ha oltre 650 metri quadrati di gonfiabili, reti per saltare, un campo da calcetto, un playground e il calcio balilla, con aree al coperto e all'aperto, stanze a tema e un palco; per i più piccoli c'è lo Spazio Baby, dai 10 ai 36 mesi. L'ingresso è riservato ai soci con la tessera dell'anno e agli invitati alle feste. Organizza feste di compleanno con cinque pacchetti, dal Mini al Mega Party: nei più ricchi ci sono l'animazione, una mascotte e il trucco per i bambini. Nell'estate 2026 ha organizzato il centro estivo Olimpiando, dall'8 giugno al 7 agosto 2026.", sito: "https://ildinosauro.it/" },
       { nome: "Aquamore Villafranca", zona: "Villafranca di Verona, viale Olimpia 1", tipo: "piscina con feste di compleanno", descrizione: "Centro natatorio Aquamore di viale Olimpia, a Villafranca, con una piscina coperta da 25 metri e lo Spray Park, un'area di giochi d'acqua al coperto; d'estate apre il parco all'aperto con la vasca olimpionica, gli scivoli e uno spazio d'acqua per i bambini. Ha corsi di nuoto per bambini e ragazzi e, nell'estate 2026, il centro estivo Aquacamp, da giugno a settembre, diviso per età dai 3 ai 13 anni. Organizza feste di compleanno allo Spray Park, con un'area riservata agli invitati da prenotare con una caparra.", sito: "https://www.aquamore.it/villafranca/" },
+      { nome: "Biblioteca Mario Franzosi", zona: "Villafranca di Verona, piazza Villafranchetta 30", tipo: "biblioteca con letture e laboratori", descrizione: "La biblioteca comunale di Villafranca organizza «Letture ad alta voce» gratuite per bambini dai 4 ai 10 anni insieme ai genitori, come quella del 13 gennaio 2026. Il comitato della biblioteca porta le letture anche all'aperto, nei giardini del Castello Scaligero: il 19 settembre 2026 bastava una coperta per sedersi sul prato.", sito: "https://www.comune.villafranca.vr.it/it/vivere/biblioteca-comunale", festa: false },
     ],
     faq: [
       { domanda: "Dove si fa una festa di compleanno per bambini a Villafranca di Verona?", risposta: "Al Dinosauro di via dei Colli, una ludoteca con gonfiabili e stanze a tema, oppure allo Spray Park di Aquamore, in viale Olimpia, con i giochi d'acqua al coperto." },
@@ -3022,12 +3032,13 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "lissone",
     citta: "Lissone",
-    aggiornata: "2026-12-07",
+    aggiornata: "2026-12-16",
     rispostaBreve: "A Lissone la festa di compleanno per bambini si fa a Funnyland, il parco con i gonfiabili di via Bottego, aperto da marzo a ottobre: le feste si prenotano nei pomeriggi feriali o nel weekend, con un acconto. In città c'è anche il MAC, il museo d'arte contemporanea del Comune, con laboratori per bambini e famiglie.",
     intro: "Lissone ha un parco all'aperto con i gonfiabili dove festeggiare il compleanno nella bella stagione e un museo comunale che propone laboratori d'arte per bambini durante l'anno.",
     locali: [
       { nome: "Funnyland", zona: "Lissone, via Vittorio Bottego 80", tipo: "parco divertimenti con gonfiabili all'aperto", descrizione: "Funnyland è un parco giochi con gonfiabili all'aperto a Lissone, con anche un'area acquatica. È aperto da marzo a ottobre: per la stagione 2027 il sito indica l'apertura dal 13 marzo al 3 ottobre, con orari che possono cambiare in base al meteo. Organizza feste di compleanno nei pomeriggi feriali (16-19), nelle mattine del weekend (10-12.30) e nei pomeriggi di sabato, domenica e festivi; si prenota con un acconto di 50 euro (stagione 2026).", sito: "https://www.funnyland.eu/" },
       { nome: "MAC Museo d'Arte Contemporanea", zona: "Lissone, viale Padania 6", tipo: "museo con laboratori per bambini", descrizione: "Il MAC è il museo d'arte contemporanea del Comune di Lissone. Accanto alle mostre propone laboratori per bambini e famiglie: per esempio «Il colore delle emozioni», per i 6-12 anni, domenica 4 gennaio 2026. Sabato 26 settembre 2026 il museo ha esposto le didascalie scritte dai bambini di una scuola dell'infanzia per una mostra, con un pomeriggio di attività. Il programma degli eventi è sul sito del Comune.", sito: "https://www.comune.lissone.mb.it/", festa: false },
+      { nome: "Biblioteca civica di Lissone", zona: "Lissone, piazza IV Novembre 2", tipo: "biblioteca con letture e laboratori", descrizione: "La biblioteca civica ha una sezione ragazzi al piano terra e lo «Spazio Piccoli» per i bambini da 0 a 5 anni. Nel 2026 ha proposto la gara di lettura estiva «Acchiappalibri» per i 6-10 anni, con la festa finale il 13 giugno, «La notte dei pupazzi» per i 3-6 anni, i laboratori del festival Libritudine (9-11 ottobre) e il Festival delle Storie in autunno. Per molte attività si prenota con l'app del Comune.", sito: "https://www.comune.lissone.mb.it/vivere-il-comune/luoghi/biblioteca-civica/", festa: false },
     ],
     faq: [
       { domanda: "Dove si fa una festa di compleanno per bambini a Lissone?", risposta: "A Funnyland, il parco con i gonfiabili di via Bottego, nei pomeriggi feriali o nel weekend. Il parco è all'aperto e apre da marzo a ottobre." },
@@ -3073,12 +3084,13 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "san-dona-di-piave",
     citta: "San Donà di Piave",
-    aggiornata: "2026-12-08",
+    aggiornata: "2026-12-16",
     rispostaBreve: "A San Donà di Piave la festa di compleanno per bambini si fa al Fantasypark, il parco giochi al coperto di via Armellina con sei sale e quattro pacchetti per le feste, oppure al MUB, il Museo della Bonifica di viale Primavera, che organizza compleanni con un educatore per i bambini dai 6 agli 11 anni.",
     intro: "San Donà ha due posti con il loro sito ufficiale dove festeggiare il compleanno dei bambini: un parco giochi al coperto con le sale per le feste e il museo civico, che fa compleanni tra le vetrine con attività guidate. Sono due idee diverse: una per giocare e saltare, l'altra per i bambini più grandi che amano scoprire.",
     locali: [
       { nome: "Fantasypark", zona: "San Donà di Piave, via Armellina 3/A (Caposile)", tipo: "parco giochi al chiuso", descrizione: "Parco giochi al coperto di circa 600 metri quadrati in via Armellina 3/A, a Caposile, con sei sale. Si entra con il biglietto giornaliero oppure si prenota una sala per la festa di compleanno: il sito propone quattro pacchetti (Happy, Fantasy, Fai da te e Fai da te plus) e le fasce orarie per le feste dal giovedì alla domenica. Per il Natale 2026 ha in programma la consegna dei regali con Babbo Natale il 22 dicembre.", sito: "https://www.fantasypark.it/" },
       { nome: "MUB - Museo della Bonifica", zona: "San Donà di Piave, viale Primavera 45", tipo: "museo con laboratori per famiglie", descrizione: "Il museo civico della storia del territorio e della bonifica, in viale Primavera 45. Propone laboratori creativi, percorsi guidati ed esperienze per scuole e famiglie, come il laboratorio sull'Antico Egitto della Giornata delle Famiglie al Museo dell'11 ottobre 2026. Organizza «Compleanno al MUB» per i bambini dai 6 agli 11 anni, fino a 20 partecipanti, con attività tra le vetrine seguite da un educatore.", sito: "https://www.museicivici.sandonadipiave.net/myportal" },
+      { nome: "Biblioteca dei Ragazzi", zona: "San Donà di Piave, via Gorizia 5 (Casa dei Bambini)", tipo: "biblioteca con letture e laboratori", descrizione: "La biblioteca comunale per bambini e ragazzi di San Donà, nella Casa dei Bambini di via Gorizia. Propone letture ad alta voce, anche serali, laboratori e incontri con gli autori, e un gruppo di lettura. Al Festival del Patto per la Lettura 2026, dal 13 al 18 aprile, ha ospitato letture per i bambini da 1 a 3 anni, da 3 a 6 e dai 7, e un laboratorio per i 3-8 anni. Per Natale 2026 ha in programma letture e laboratori per i più piccoli.", sito: "https://www.biblioteca.sandonadipiave.net/biblioteca_ragazzi", festa: false },
     ],
     faq: [
       { domanda: "Dove si fa una festa di compleanno per bambini a San Donà di Piave?", risposta: "Al Fantasypark di via Armellina, un parco giochi al coperto con le sale per le feste, oppure al MUB, il Museo della Bonifica di viale Primavera, con il compleanno tra le vetrine per i bambini dai 6 agli 11 anni." },
@@ -3090,12 +3102,13 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "montebelluna",
     citta: "Montebelluna",
-    aggiornata: "2026-12-09",
+    aggiornata: "2026-12-16",
     rispostaBreve: "A Montebelluna la festa di compleanno per bambini si può fare in museo: il Museo di Storia Naturale e Archeologia di Villa Biagi e il MeVe, il Memoriale Veneto della Grande Guerra a Villa Correr Pisani, organizzano compleanni per gruppi fino a 20 bambini, con un'ora di animazione guidata da un educatore e una sala per la torta.",
     intro: "Montebelluna ha due musei che fanno anche le feste di compleanno: un'ora di gioco guidato, come una caccia al tesoro o un'escape room, poi la torta in una sala riservata. Vanno bene per chi vuole una festa diversa, al coperto e con un educatore che segue i bambini.",
     locali: [
       { nome: "Museo di Storia Naturale e Archeologia", zona: "Montebelluna, Villa Biagi (via Piave 51)", tipo: "museo con laboratori per bambini", descrizione: "Museo civico di storia naturale e archeologia nella Villa Biagi di via Piave 51, vicino alla stazione. Propone laboratori e minicorsi per bambini e ragazzi, attività per famiglie e le Vacanze al Museo 2026; dall'8 novembre 2026 al 27 giugno 2027 c'è la mostra interattiva SOUNDIVERSITY. Organizza feste di compleanno per gruppi fino a 20 bambini dai 4 ai 12 anni: un'ora di animazione con un educatore (per esempio caccia al tesoro o escape room archeologica) e una sala per la torta.", sito: "https://www.museomontebelluna.it/" },
       { nome: "MeVe - Memoriale Veneto della Grande Guerra", zona: "Montebelluna, Villa Correr Pisani (via Aglaia Anassillide 5)", tipo: "museo con laboratori per bambini", descrizione: "Museo della Grande Guerra nella Villa Correr Pisani di via Aglaia Anassillide 5, con visite guidate adatte anche ai bambini e attività nelle vacanze, come le Child Room estive 2026. Organizza feste di compleanno per gruppi fino a 20 bambini della scuola primaria, con circa un'ora di animazione guidata da un educatore e una sala allestita per la torta.", sito: "https://www.memorialegrandeguerra.it/" },
+      { nome: "Biblioteca comunale di Montebelluna", zona: "Montebelluna, Largo Dieci Martiri 1", tipo: "biblioteca con letture e spettacoli per famiglie", descrizione: "La biblioteca comunale ha una sezione per i bambini da 0 a 6 anni e uno spazio ragazzi, con letture ad alta voce dei lettori volontari, d'estate anche in giardino. Con una compagnia teatrale cura la rassegna «Echi di Fiabe»: spettacoli per famiglie la domenica alle 17.30 in Auditorium, preceduti dalle 15.30 da laboratori, cacce al tesoro e giochi compresi nel biglietto (nel 2026: 5 euro, 12 euro per una famiglia di tre, gratis sotto i 3 anni). Per i ragazzi dai 9 ai 14 anni c'è il gruppo di lettura «Parlalibro».", sito: "https://www.bibliotecamontebelluna.it/", festa: false },
     ],
     faq: [
       { domanda: "Dove si fa una festa di compleanno per bambini a Montebelluna?", risposta: "Al Museo di Storia Naturale e Archeologia di Villa Biagi, in via Piave, oppure al MeVe, il Memoriale Veneto della Grande Guerra a Villa Correr Pisani: tutti e due organizzano compleanni con un educatore e una sala per la torta." },
@@ -3124,12 +3137,13 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "rovereto",
     citta: "Rovereto",
-    aggiornata: "2026-12-11",
+    aggiornata: "2026-12-16",
     rispostaBreve: "A Rovereto la festa di compleanno per bambini si può fare alla Casetta al Bosco della Città, in località Vallunga, che la Fondazione Museo Civico mette a disposizione con una tettoia fino a 80 persone, una sala interna da 30 e un prato recintato. La domenica pomeriggio il Festival dei Piccoli porta il teatro per bambini alla Sala Filarmonica.",
     intro: "Rovereto ha un museo che presta il suo spazio nel bosco per le feste di compleanno e una rassegna di teatro per bambini con l'età consigliata per ogni spettacolo. Il Mart, a Rovereto, è nella pagina di Trento.",
     locali: [
       { nome: "Fondazione Museo Civico di Rovereto", zona: "Rovereto, Borgo Santa Caterina 41 (feste al Bosco della Città, Vallunga)", tipo: "museo con laboratori per bambini", descrizione: "La Fondazione gestisce il Museo di Scienze e Archeologia di Borgo Santa Caterina, con le sale di zoologia e il planetario, e il Museo della Città. Propone laboratori, visite per bambini dai 6 anni, proiezioni al planetario e campus, come il Campus Natura 2026. Per i compleanni mette a disposizione la Casetta al Bosco della Città, in Vallunga: una tettoia fino a 80 persone, una sala interna da 30 e un prato recintato.", sito: "https://www.fondazionemcr.it/" },
       { nome: "Festival dei Piccoli", zona: "Rovereto, Sala Filarmonica (corso Rosmini 86)", tipo: "teatro con rassegna per famiglie", descrizione: "La rassegna di teatro per bambini e famiglie della compagnia roveretana Elementare Teatro: spettacoli la domenica pomeriggio, soprattutto alla Sala Filarmonica di corso Rosmini e alcuni al Teatro Zandonai, ognuno con l'età consigliata, come «Isola del Tesoro» il 4 ottobre 2026, dai 4 anni. La compagnia tiene anche i corsi di teatro BANDUS per i bambini dai 3 ai 12 anni.", sito: "https://www.elementareteatro.it/", festa: false },
+      { nome: "Museo Storico Italiano della Guerra", zona: "Rovereto, via Castelbarco 7 (Castello di Rovereto)", tipo: "museo con laboratori e feste di compleanno", descrizione: "Il museo sta nel Castello di Rovereto e lungo il percorso ha testi semplificati, postazioni tattili e un angolo per i bambini. Ogni fine settimana propone laboratori e visite animate per famiglie: un laboratorio di Natale per i 6-10 anni sabato 19 dicembre 2026 e «Storie in maschera al Castello» per i 4-7 anni sabato 30 gennaio 2027. Per i compleanni dei bambini dai 5 agli 8 anni organizza una caccia al tesoro nel castello. I minori di 18 anni entrano gratis con un adulto; il percorso ha scale, attenzione con i passeggini.", sito: "https://museodellaguerra.it/" },
     ],
     faq: [
       { domanda: "Dove si fa una festa di compleanno per bambini a Rovereto?", risposta: "Alla Casetta al Bosco della Città, in località Vallunga, che la Fondazione Museo Civico di Rovereto mette a disposizione per i compleanni, con la tettoia, la sala interna e il prato recintato." },
@@ -3254,6 +3268,23 @@ export const CITTA_FESTE: CittaFeste[] = [
       { domanda: "Dove si fa una festa di compleanno per bambini a Civitanova Marche?", risposta: "Da Youngo, nel centro commerciale Cuore Adriatico: pacchetti festa con la sala, animazione e torta personalizzata su richiesta, prenotabili online." },
       { domanda: "Quanto costa la festa?", risposta: "Il prezzo cambia con il pacchetto e con il giorno (feriale, weekend o festivo): controllate la brochure aggiornata sul sito di Youngo prima di prenotare." },
       { domanda: "Ci sono letture per bambini a Civitanova Marche?", risposta: "Sì: la biblioteca Silvio Zavatti, in viale Vittorio Veneto 124, propone letture animate per i 3-6 e i 7-10 anni, con prenotazione per telefono." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+    ],
+  },
+  {
+    slug: "pomigliano-d-arco",
+    citta: "Pomigliano d'Arco",
+    aggiornata: "2026-12-16",
+    rispostaBreve: "A Pomigliano d'Arco la festa di compleanno per bambini si fa al Regno del Divertimento, in via Carlo Poerio 19 vicino al Teatro Gloria: la sala si prenota in esclusiva, con due animatori, un assistente e la torta. Per letture e laboratori per bambini c'è la libreria Mondadori di via Ercole Cantone.",
+    intro: "Pomigliano d'Arco ha una ludoteca con sala feste in centro, che organizza anche feste a tema durante l'anno, e una libreria che ospita laboratori e letture per bambini.",
+    locali: [
+      { nome: "Il Regno del Divertimento", zona: "Pomigliano d'Arco, via Carlo Poerio 19", tipo: "ludoteca con feste", descrizione: "Centro per le famiglie vicino al Teatro Gloria, con ludoteca e baby parking; il pomeriggio aiuta i bambini con i compiti. Per le feste di compleanno la sala si prenota in esclusiva, con due animatori, un assistente, l'invito a tema e la torta. Durante l'anno organizza anche feste a tema: nel 2026, per esempio, la festa di Carnevale.", sito: "http://www.ilregnodeldivertimento.it/" },
+      { nome: "Mondadori Bookstore Pomigliano", zona: "Pomigliano d'Arco, via Ercole Cantone 26", tipo: "libreria con letture e laboratori per bambini", descrizione: "Libreria che durante l'anno ospita laboratori per bambini con letture, giochi e attività creative. Nel 2026, per esempio, laboratori creativi a fine maggio, a giugno e a settembre. Gli appuntamenti sono nella pagina eventi del negozio.", sito: "https://eventi.mondadoristore.it/", festa: false },
+    ],
+    faq: [
+      { domanda: "Dove si fa una festa di compleanno per bambini a Pomigliano d'Arco?", risposta: "Al Regno del Divertimento, in via Carlo Poerio 19: sala in esclusiva con due animatori, un assistente, l'invito a tema e la torta." },
+      { domanda: "Quanto costa la festa?", risposta: "Il locale non pubblica un listino aggiornato con l'anno: chiedete il prezzo quando prenotate, con il numero degli invitati." },
+      { domanda: "Ci sono laboratori per bambini a Pomigliano d'Arco?", risposta: "Sì: la libreria Mondadori di via Ercole Cantone ospita durante l'anno laboratori con letture e attività creative; le date sono nella pagina eventi del negozio." },
       { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
