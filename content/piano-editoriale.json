@@ -1,7 +1,7 @@
 {
   "$schema": "Piano editoriale Giocamizi: un articolo al giorno. Regole in docs/routine-articoli.md; tipi in lib/piano-editoriale.ts.",
   "modalita": "pubblica-se-supera-i-controlli",
-  "aggiornato": "2026-12-15",
+  "aggiornato": "2026-12-16",
   "argomenti": [
     {
       "id": 1,
@@ -2288,7 +2288,7 @@
     },
     {
       "id": 105,
-      "slug": "vacanze-di-natale-con-i-bambini-cosa-fare-in",
+      "slug": "cosa-fare-con-i-bambini-a-natale",
       "titolo": "Vacanze di Natale con i bambini: cosa fare in casa e fuori",
       "keyword": "cosa fare con i bambini a natale",
       "keywordSecondarie": [],
