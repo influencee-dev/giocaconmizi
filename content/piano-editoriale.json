@@ -1,7 +1,7 @@
 {
   "$schema": "Piano editoriale Giocamizi: un articolo al giorno. Regole in docs/routine-articoli.md; tipi in lib/piano-editoriale.ts.",
   "modalita": "pubblica-se-supera-i-controlli",
-  "aggiornato": "2026-12-16",
+  "aggiornato": "2026-12-17",
   "argomenti": [
     {
       "id": 1,
@@ -742,7 +742,7 @@
     },
     {
       "id": 67,
-      "slug": "uno-come-giocare-con-bambini-di-diverse-eta",
+      "slug": "uno-regole-bambini",
       "titolo": "UNO: come giocare con bambini di diverse età",
       "keyword": "UNO regole bambini",
       "keywordSecondarie": [],
