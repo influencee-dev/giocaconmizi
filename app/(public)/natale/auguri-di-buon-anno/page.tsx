@@ -41,10 +41,39 @@ const FAQ = [
       "Fatelo diventare un lavoretto: stampate il biglietto nella versione «Da colorare», lasciate che lo colorino e scrivano il nome di chi lo riceve. I più piccoli possono firmare con un disegno; i più grandi possono scegliere la frase da soli.",
   },
   {
+    domanda: "Come si stampano i biglietti di buon anno?",
+    risposta:
+      "Scegli il biglietto di buon anno nel formato A6, scrivi il nome e la frase, poi scarica «Foglio A4 (4 copie)»: escono quattro biglietti su un foglio, con i segni di taglio. Stampa su carta un po' spessa, taglia e piega a metà.",
+  },
+  {
+    domanda: "Come si fa un biglietto dei buoni propositi con i bambini?",
+    risposta:
+      "Su un cartoncino piegato a metà, fuori si scrive «Buon anno» con un disegno; dentro il bambino scrive o disegna tre buoni propositi piccoli e concreti, come «leggo una storia ogni sera» o «aiuto a preparare la tavola». Si regala a qualcuno di casa, che a fine anno può controllare insieme a lui com'è andata.",
+  },
+  {
     domanda: "Quando si mandano gli auguri di buon anno?",
     risposta:
       "Di solito tra il 31 dicembre e i primi giorni di gennaio. Per i nonni lontani o la maestra conviene prepararli prima delle vacanze e mandarli su WhatsApp la mattina del primo gennaio.",
   },
+];
+
+/** Stampare i biglietti di buon anno (17/12/2026, co-work, giro biglietti): come per Natale. */
+const PASSI_STAMPA = [
+  "Scegli «Biglietto di buon anno» o «Da colorare» qui sopra: si apre il creatore con lo sfondo di Capodanno.",
+  "Scrivi il nome di chi lo riceve e tocca una frase pronta, oppure scrivi la tua.",
+  "Nel formato A6 scarica «Foglio A4 (4 copie)»: quattro biglietti su un foglio, con i segni di taglio.",
+  "Stampa su carta un po' spessa (almeno 160 grammi), taglia e piega a metà, oppure lascialo come cartolina.",
+];
+
+/**
+ * Il biglietto dei buoni propositi (17/12/2026): un lavoretto di Capodanno da fare con i
+ * bambini. Propositi piccoli e concreti, che si possono controllare: niente «essere più
+ * buono», che un bambino non sa come fare.
+ */
+const PROPOSITI = [
+  { eta: "3-5 anni (si disegnano)", esempi: ["Mi lavo i denti da solo, mattina e sera.", "Metto a posto i giochi prima di cena.", "Do da mangiare al pesce, al gatto o alle piante."] },
+  { eta: "6-8 anni", esempi: ["Leggo una storia con mamma o papà ogni sera.", "Aiuto a preparare la tavola.", "Imparo ad andare in bicicletta senza rotelle."] },
+  { eta: "9-12 anni", esempi: ["Preparo da solo lo zaino la sera prima.", "Imparo una ricetta e la cucino per tutti.", "Scrivo una lettera ai nonni ogni mese."] },
 ];
 
 /** Frasi di buon anno brevi, nostre, per chi le riceve. */
@@ -118,6 +147,46 @@ export default function AuguriBuonAnnoPage() {
             </div>
           ))}
         </div>
+      </section>
+
+      <section className="mt-12" data-da-stampare>
+        <h2 className="text-2xl font-extrabold text-notte sm:text-3xl">Biglietti di buon anno da stampare, gratis</h2>
+        <ol className="mt-4 grid max-w-3xl gap-3">
+          {PASSI_STAMPA.map((p, i) => (
+            <li key={p} className="flex gap-3 rounded-xl bg-crema px-4 py-3 text-notte">
+              <span className="font-extrabold text-viola">{i + 1}.</span>
+              <span>{p}</span>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <section className="mt-12" data-buoni-propositi>
+        <h2 className="text-2xl font-extrabold text-notte sm:text-3xl">Il biglietto dei buoni propositi, da fare con i bambini</h2>
+        <p className="mt-2 max-w-2xl text-notte-tenue">
+          Un lavoretto per il primo gennaio: su un cartoncino piegato a metà, fuori «Buon anno» e un disegno; dentro tre buoni propositi del bambino, scritti o disegnati. Lo regala a qualcuno di casa, che lo tiene fino al Capodanno dopo per vedere insieme com&apos;è andata. Funziona se i propositi sono piccoli e si vede quando sono fatti: «mi lavo i denti da solo» sì, «sono più buono» no.
+        </p>
+        <div className="mt-6 grid gap-4 sm:grid-cols-3">
+          {PROPOSITI.map((g) => (
+            <div key={g.eta} className="rounded-[1.2rem] border border-notte/10 bg-white p-4">
+              <h3 className="font-extrabold text-viola">{g.eta}</h3>
+              <ul className="mt-2 flex flex-col gap-2">
+                {g.esempi.map((e) => (
+                  <li key={e} className="text-notte">
+                    «{e}»
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+        <p className="mt-4 max-w-2xl text-notte-tenue">
+          Per la copertina va bene anche il biglietto di buon anno{" "}
+          <Link href={linkAlTool({ tipo: "auguri", tema: "capodanno", variante: "colorare", formato: "a6" })} className="font-bold text-viola underline">
+            da colorare
+          </Link>
+          : si stampa, lo colorano e dentro scrivono i propositi.
+        </p>
       </section>
 
       <section className="mt-12">

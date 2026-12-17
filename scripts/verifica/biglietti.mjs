@@ -181,6 +181,10 @@ ok("capodanno: creatore «di buon anno», biglietto «BUON ANNO» e frasi di buo
   ok("capodanno: pagina degli auguri di buon anno con frasi, FAQ e quattro biglietti",
     /<title>Auguri di buon anno/.test(html) && html.includes("data-frasi-brevi") && html.includes('"FAQPage"') &&
     scelte === 4 && html.includes("tema=capodanno") && !html.includes("{nome}"), `${scelte} biglietti`);
+  // Stampa in 4 copie e biglietto dei buoni propositi (17/12/2026).
+  ok("capodanno: la pagina dice come stampare in 4 copie e propone il biglietto dei buoni propositi",
+    html.includes("data-da-stampare") && html.includes("Foglio A4 (4 copie)") && html.includes("data-buoni-propositi") &&
+    html.includes("Come si fa un biglietto dei buoni propositi con i bambini?"));
   const auguri = await (await fetch(`${BASE}/biglietti/frasi-auguri-compleanno-bambini`)).text();
   ok("capodanno: gli auguri di buon anno non finiscono tra le frasi di compleanno", !auguri.includes("Tanti auguri di buon anno"));
   const hub = await (await fetch(`${BASE}/natale`)).text();
