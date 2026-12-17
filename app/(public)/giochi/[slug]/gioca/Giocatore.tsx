@@ -35,17 +35,16 @@ export function Giocatore({
 
   // L'età scelta dall'hub e la partita dimostrativa arrivano nell'indirizzo
   // («?eta=», «?demo=1») e si leggono qui: la pagina è uguale per tutti e sta
-  // in cache (anche senza connessione, public/sw.js). Il gioco parte solo dopo
-  // averle lette, così non si monta prima all'età sbagliata.
+  // in cache (anche senza connessione, public/sw.js). Il gioco si disegna
+  // subito all'età più piccola, così la pagina non salta; se l'indirizzo
+  // chiede altro, riparte all'età giusta prima del primo tocco.
   const [eta, setEta] = useState(etaMin);
   const [demo, setDemo] = useState(false);
-  const [pronto, setPronto] = useState(false);
   useEffect(() => {
     const domanda = new URLSearchParams(window.location.search);
     const scelta = Number(domanda.get("eta"));
     if (domanda.has("eta") && Number.isFinite(scelta) && scelta >= etaMin && scelta <= etaMax) setEta(scelta);
     if (domanda.get("demo") === "1") setDemo(true);
-    setPronto(true);
   }, [etaMin, etaMax]);
 
   const [finita, setFinita] = useState(false);
@@ -87,13 +86,11 @@ export function Giocatore({
   );
 
   if (!Gioco) return null;
-  // Un attimo, fino alla lettura dell'indirizzo: lo spazio resta, niente salti.
-  if (!pronto) return <div className="min-h-[70vh]" aria-busy="true" />;
 
   return (
     <ContestoPartita.Provider value={partita}>
       <Gioco
-        key={`${slug}-${eta}`}
+        key={`${slug}-${eta}-${demo ? "demo" : "partita"}`}
         age={eta}
         difficulty={difficolta}
         demo={demo}
