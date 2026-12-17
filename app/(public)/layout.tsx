@@ -45,7 +45,8 @@ function Logo() {
 function LogoGrande() {
   return (
     <Link href="/" aria-label="Giocamizi, torna alla home" className="w-fit">
-      <Image src="/mizi/giocamizi-logo.webp" alt="Giocamizi" width={640} height={430} className="h-auto w-56" />
+      {/* Versione a 448 px (si vede a 224): 34 kB invece di 75 (controllo della velocità, 17/12/2026). */}
+      <Image src="/mizi/giocamizi-logo-448.webp" alt="Giocamizi" width={448} height={301} className="h-auto w-56" />
     </Link>
   );
 }

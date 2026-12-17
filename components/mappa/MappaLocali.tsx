@@ -88,7 +88,7 @@ export function MappaLocali({
     g.clearLayers();
     const confini: [number, number][] = [];
     for (const p of punti) {
-      const dentro = p.numero !== undefined ? `<b>${p.numero}</b>` : `<img src="/icone/${p.icona}.png" alt="" width="22" height="22">`;
+      const dentro = p.numero !== undefined ? `<b>${p.numero}</b>` : `<img src="/icone/${p.icona}.webp" alt="" width="22" height="22">`;
       const icona = L.divIcon({
         className: "",
         html: `<span style="display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:999px;background:${p.colore};border:3px ${p.approssimativa ? "dashed" : "solid"} #fff;box-shadow:0 4px 12px rgba(31,36,48,.35);font-size:${p.numero !== undefined ? 15 : 19}px;color:#1F2430;font-family:Nunito,system-ui,sans-serif">${dentro}</span>`,

@@ -17,35 +17,35 @@ import { DopoIlGioco } from "@/components/form/DopoIlGioco";
 export function Giocatore({
   slug,
   titolo,
-  eta: etaDelServer,
   etaMin,
   etaMax,
   difficolta,
-  demo: demoDelServer,
   giochi,
 }: {
   slug: string;
   titolo: string;
-  eta: number;
   /** Le età del gioco: servono per rileggere «?eta=» dall'indirizzo. */
   etaMin: number;
   etaMax: number;
   difficolta: 1 | 2 | 3;
-  demo: boolean;
   /** Tutti i giochi giocabili: la festa finale ne propone uno. */
   giochi: GiocoBreve[];
 }) {
   const Gioco = componenti[slug];
 
-  // Senza connessione la pagina arriva dalla memoria del telefono, salvata con
-  // l'età più piccola (public/sw.js): l'età scelta si rilegge dall'indirizzo.
-  const [eta, setEta] = useState(etaDelServer);
-  const [demo, setDemo] = useState(demoDelServer);
+  // L'età scelta dall'hub e la partita dimostrativa arrivano nell'indirizzo
+  // («?eta=», «?demo=1») e si leggono qui: la pagina è uguale per tutti e sta
+  // in cache (anche senza connessione, public/sw.js). Il gioco parte solo dopo
+  // averle lette, così non si monta prima all'età sbagliata.
+  const [eta, setEta] = useState(etaMin);
+  const [demo, setDemo] = useState(false);
+  const [pronto, setPronto] = useState(false);
   useEffect(() => {
     const domanda = new URLSearchParams(window.location.search);
     const scelta = Number(domanda.get("eta"));
     if (domanda.has("eta") && Number.isFinite(scelta) && scelta >= etaMin && scelta <= etaMax) setEta(scelta);
     if (domanda.get("demo") === "1") setDemo(true);
+    setPronto(true);
   }, [etaMin, etaMax]);
 
   const [finita, setFinita] = useState(false);
@@ -87,6 +87,8 @@ export function Giocatore({
   );
 
   if (!Gioco) return null;
+  // Un attimo, fino alla lettura dell'indirizzo: lo spazio resta, niente salti.
+  if (!pronto) return <div className="min-h-[70vh]" aria-busy="true" />;
 
   return (
     <ContestoPartita.Provider value={partita}>

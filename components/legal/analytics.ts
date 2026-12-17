@@ -11,7 +11,7 @@
 
 export const GA_ID = "G-SMEEJZQBVJ";
 
-const CHIAVE_CONSENSO = "mizi.consenso-statistiche";
+export const CHIAVE_CONSENSO = "mizi.consenso-statistiche";
 
 export type Consenso = "si" | "no" | null;
 
