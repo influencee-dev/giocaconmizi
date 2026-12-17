@@ -128,7 +128,9 @@ Scelte confermate da Giorgia con tre risposte a scelta, dopo due letture sbaglia
   temi (motivi SVG in motivi.tsx), adesivi (stickers.tsx), QR RSVP,
   foto solo nel PNG mai nei link (lib/biglietti/condivisione.ts).
 - `components/icone.tsx` — libreria icone (Fluent Emoji MIT, public/icone/).
-- `lib/directory/feste.ts` — pagine locali /feste/[città] (SEO/GEO/AEO): 3 città nuove
+- `lib/directory/feste.ts` + `lib/directory/feste-2.ts` (dal 17/12/2026: feste.ts aveva superato i
+  500 kB; regole, tipi e note restano in feste.ts, le città nuove vanno in fondo a feste-2.ts)
+  — pagine locali /feste/[città] (SEO/GEO/AEO): 3 città nuove
   al giorno, SOLO locali reali trovati con la ricerca web, link nofollow ai
   siti ufficiali verificati, reel Instagram solo con URL vero (carica al
   tocco: niente cookie di terzi senza gesto). Ordine: città per popolazione.

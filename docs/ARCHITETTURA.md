@@ -28,7 +28,7 @@ Nella radice restano solo i file di configurazione (`package.json`, `next.config
 | Cartella | Argomento | File principali |
 |---|---|---|
 | `lib/giochi/` | Quello che i giochi hanno in comune fuori dal gioco: album di Mizi, voce, suoni, conto delle partite | `album.ts`, `audio.ts`, `suoni.ts`, `partite.ts`, `voce-id.ts`, `voce-registrata.json` (generato) |
-| `lib/directory/` | Feste per città e directory delle attività | `feste.ts` (i locali), `directory.ts` (categorie e schede), `esperienze.ts` (filtri), `etichette.ts`, `coordinate-citta.ts`, `directory-db.ts`, `posizioni.ts`, `statistiche.ts`, `rete.ts`, `reclamo.ts`, `admin.ts` |
+| `lib/directory/` | Feste per città e directory delle attività | `feste.ts` (regole, tipi e prima metà dei locali), `feste-2.ts` (seconda metà delle città: le nuove vanno in fondo qui), `directory.ts` (categorie e schede), `esperienze.ts` (filtri), `etichette.ts`, `coordinate-citta.ts`, `directory-db.ts`, `posizioni.ts`, `statistiche.ts`, `rete.ts`, `reclamo.ts`, `admin.ts` |
 | `lib/risorse/` | La directory delle risorse educative | `risorse-categorie.ts`, `risorse-educative.ts`, `risorse-educative-dati.ts`, `risorse-reclamo.ts`, `risorse-anteprime.ts` |
 | `lib/natale/` | Il Natale di Mizi | `natale.ts`, `natale-esporta.ts`, `eventi-natale.ts` |
 | `lib/biglietti/` | Inviti e kit della festa | `biglietti.ts`, `condivisione.ts`, `esempi.ts` |

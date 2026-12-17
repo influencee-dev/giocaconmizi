@@ -155,7 +155,7 @@ ok("mappa: nessuna mappa prima del tocco", (await page.locator(".leaflet-contain
 await page.locator("[data-apri-mappa]").first().tap();
 await page.locator(".leaflet-container").waitFor({ timeout: 10000 }).catch(() => null);
 ok("mappa: al tocco compare con le città", (await page.locator(".leaflet-marker-icon").count()) >= 40, `${await page.locator(".leaflet-marker-icon").count()} segnaposto`);
-const feste = readFileSync("lib/directory/feste.ts", "utf8");
+const feste = readFileSync("lib/directory/feste.ts", "utf8") + readFileSync("lib/directory/feste-2.ts", "utf8");
 const coord = readFileSync("lib/directory/coordinate-citta.ts", "utf8");
 const cittaSenza = [...feste.matchAll(/slug: ["']([a-z-]+)["']/g)].map((m) => m[1]).filter((c) => !coord.includes(`${c}:`) && !coord.includes(`"${c}":`));
 ok("mappa: ogni città ha le coordinate", cittaSenza.length === 0, cittaSenza.join(" "));

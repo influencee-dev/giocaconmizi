@@ -85,7 +85,7 @@ for f in sorted((RADICE / "content/stories").glob("*.md")):
 
 citta_feste = [
     {"slug": m.group(1), "citta": m.group(2), "data": m.group(3)}
-    for m in re.finditer(r"""^    slug: ["']([a-z0-9-]+)["'],\n    citta: ["']([^"'\n]+)["'],\n    aggiornata: ["']([0-9-]+)["']""", leggi("lib/directory/feste.ts"), re.M)
+    for m in re.finditer(r"""^    slug: ["']([a-z0-9-]+)["'],\n    citta: ["']([^"'\n]+)["'],\n    aggiornata: ["']([0-9-]+)["']""", leggi("lib/directory/feste.ts") + leggi("lib/directory/feste-2.ts"), re.M)
 ]
 
 # Pagine fisse che i post usano come punto di partenza: [tipo, titolo, indirizzo, età, tema, file della pagina]
