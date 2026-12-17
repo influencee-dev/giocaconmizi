@@ -134,7 +134,8 @@ cercate → `npm run seo:copertura` → riga segnata «fatto» → la batteria S
   ricerche nuove. I numeri nuovi aggiornano `content/seo/parole-chiave.json` (volumi e
   data in `fonte`) e la sezione «Da dove si parte» qui sopra.
 - Search Console (quando c'è la chiave): impressioni e posizione per pagina nel pannello.
-- Visibilità nelle risposte AI, il primo lunedì del mese: il giro di `docs/metodo-visibilita-ai.md` §7.
+- Visibilità nelle risposte AI, ogni settimana: «la cura» di `docs/metodo-visibilita-ai.md` §7
+  (routine «Giocamizi · Visibilità AI» del mercoledì; registro in `content/seo/cure-ai.json`).
 
 ## Il giro di un cantiere (in quest'ordine)
 

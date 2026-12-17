@@ -26,7 +26,7 @@ Stati: **fatto** · **in corso** · **da fare** · **da decidere** (serve una ri
 | 10 | Autorità: bollino per i locali e link dalle scuole | tutte (autorità oggi 1/100) | da fare |
 | 11 | Search Console, Bing e IndexNow | tutte | in corso: IndexNow fatto il 29/11/2026; Search Console e Bing Webmaster da Giorgia |
 | 12 | Entità per le AI: chi c'è dietro Giocamizi | tutte le risposte AI | fatto il 29/11/2026 |
-| 13 | Misura mensile della visibilità nelle risposte AI | tutte | in corso: metodo e strumenti il 17/12/2026 (`docs/metodo-visibilita-ai.md`), primo giro da fare nell'ambiente «Giocamizi» |
+| 13 | Visibilità nelle risposte AI: misura e cura ogni settimana | tutte | in corso: metodo e strumenti il 17/12/2026 (`docs/metodo-visibilita-ai.md`), routine del mercoledì «Giocamizi · Visibilità AI» |
 
 ## 1. Titoli per Google dei giochi · fatto il 23/11/2026
 
@@ -186,7 +186,8 @@ a ChatGPT (API OpenAI con ricerca web, 3 volte ciascuna) e salva in `content/seo
 `npm run seo:ai -- rapporto` calcola le metriche di Profound (motore per motore, poi media a
 pesi uguali), il quadrante di ogni tema e le fonti terze da conquistare. `middleware.ts` scrive
 `lettoreAI` nei log di Vercel per ogni pagina letta da un'AI (anche llms.txt e sitemap).
-Manca: il primo giro (serve la chiave OpenAI dell'ambiente «Giocamizi»), gli altri motori.
+Dal 17/12/2026 (Giorgia: «fagli fare la cura ogni settimana») la routine del mercoledì misura e
+fa una cura su un tema (§7 del metodo), registro in `content/seo/cure-ai.json`. Manca: gli altri motori.
 
 ## 11 e 12 · 29/11/2026
 

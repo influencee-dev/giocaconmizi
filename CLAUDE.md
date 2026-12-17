@@ -39,8 +39,11 @@ Partidea SRL (dati in lib/contenuti/legal.ts → SOCIETA). Mascotte: Mizi, una p
 - Misura: `npm run seo:copertura` (dopo la build; `-- --md file` per il rapporto). Una ricerca
   segnata «fatto» che perde le sue parole dal titolo o dall'H1 fa fallire la batteria seo.
 - Visibilità nelle risposte AI (17/12/2026, metodo copiato da Profound): `docs/metodo-visibilita-ai.md`,
-  domande in `content/seo/domande-ai.json`, misura `npm run seo:ai -- giro | rapporto`, giro il primo
-  lunedì del mese; i lettori AI del sito sono le righe `lettoreAI` nei log di Vercel (middleware.ts).
+  domande in `content/seo/domande-ai.json`, misura `npm run seo:ai -- giro | rapporto`. Ogni settimana
+  «la cura» (Giorgia, 17/12/2026): routine «Giocamizi · Visibilità AI» del mercoledì, misura + UNA
+  azione su un tema (pagina nostra sistemata subito; siti terzi da contattare solo in lista su Drive,
+  mai spediti senza Giorgia), registro in `content/seo/cure-ai.json` (§7 del metodo). I lettori AI del
+  sito sono le righe `lettoreAI` nei log di Vercel (middleware.ts).
 - Giochi: il `<title>` viene da `titoloSeo` nel frontmatter di `content/games/<slug>.md` (le
   parole cercate); il nome del gioco resta nell'H1, nel catalogo e nell'album.
 

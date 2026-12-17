@@ -74,8 +74,8 @@ persona, sempre le stesse da un giro all'altro.
   `citazioni`) finché non c'è un modo onesto di farlo in automatico. Con Ubersuggest
   (progetto con «brand» configurato) si avrebbero anche Gemini e AI Overviews ogni settimana:
   è una decisione di Giorgia (spende crediti del suo piano).
-- **Cadenza**: il primo lunedì del mese, un giro completo; dopo una pagina importante, un giro
-  solo sul suo tema (`--solo <tema>`).
+- **Cadenza**: ogni settimana, un giro completo dentro «la cura» (§7, decisione di Giorgia del
+  17/12/2026); dopo una pagina importante si può fare un giro solo sul suo tema (`--solo <tema>`).
 - **Cosa si salva**: solo i marchi nominati, le fonti citate e la frase in cui compare
   Giocamizi. Il testo intero delle risposte no (non è nostro e non serve).
 
@@ -118,20 +118,56 @@ sitemap. Tre famiglie, da leggere diversamente:
 
 Si leggono con il connettore Vercel (`get_runtime_logs` sul progetto, ricerca «lettoreAI»).
 Niente IP e niente dati di persone: solo il nome dichiarato e la pagina. Lo user-agent si può
-falsificare: è una stima. I log di Vercel durano poco, quindi il conteggio si fa nel giro mensile.
+falsificare: è una stima. I log di Vercel durano poco (ore o un giorno, secondo il piano): il
+conteggio della settimana è un campione delle ultime ore, non il totale. Per il totale servirebbe
+un contatore nel database o un drain dei log: da proporre a Giorgia se i numeri servono davvero.
 
-## 7. Il giro del mese (primo lunedì)
+## 7. La cura della settimana (routine «Giocamizi · Visibilità AI», mercoledì)
 
-1. `npm run seo:ai -- giro` nell'ambiente cloud «Giocamizi» (serve il segreto di rete per
-   api.openai.com). Esce `content/seo/giri-ai/<data>-openai.json`.
-2. Gli altri motori a mano, se c'è tempo: stesso formato, file `<data>-<motore>.json`.
-3. `npm run seo:ai -- rapporto content/seo/giri-ai/<data>-*.json --md /tmp/rapporto.md`.
-4. I lettori AI del mese dai log di Vercel: quante righe per famiglia, le 10 pagine più lette.
-5. Il rapporto su Drive in 2 Aree → Sito e SEO («AAAA-MM-GG · Visibilità AI»), i numeri chiave
-   nella sezione «Da dove si parte» della skill, una nota in «0 Bacheca».
-6. Le azioni diventano righe dei cantieri in `docs/piano-seo.md` (o richieste in «0 Richieste»
-   per le parti che possiede un'altra chat). I domini «da guardare» si aprono uno per uno:
-   concorrenti in `domande-ai.json`, siti da contattare nel cantiere 10.
+Decisione di Giorgia del 17/12/2026: «fagli fare la cura ogni settimana». Non basta misurare:
+ogni settimana una misura e **una** azione finita, poi la settimana dopo si vede se ha funzionato.
+
+**Misura**
+1. `npm run seo:ai -- giro` nell'ambiente cloud «Giocamizi» (segreto di rete per api.openai.com).
+   Esce `content/seo/giri-ai/<data>-openai.json`. Se l'API risponde in un formato diverso da quello
+   che lo script si aspetta, si corregge `scripts/seo-visibilita-ai.mjs` e lo si scrive nella nota.
+2. `npm run seo:ai -- rapporto content/seo/giri-ai/<data>-openai.json --md /tmp/rapporto.md`.
+3. I lettori AI dai log di Vercel (connettore Vercel, ricerca «lettoreAI»): quante righe per
+   famiglia, le pagine più lette (è un campione, vedi §6).
+4. Il confronto con la settimana prima: in `content/seo/cure-ai.json` c'è l'ultima riga con i
+   numeri di allora. Il tema curato la settimana scorsa è salito?
+
+**Scelta del tema da curare** (uno solo): il quadrante peggiore vince (assenti → visibili non
+citati → citati non visibili); a pari merito, il tema non curato da più tempo (`cure-ai.json`),
+poi quello che viene prima in `domande-ai.json`. Se tutti i temi sono «visibili e citati», si
+cura quello con la quota di voce più bassa.
+
+**La cura** (le due cose, sullo stesso tema):
+- **A. La nostra pagina, fatta subito.** Sulla pagina del tema (campo `pagine`): risposta in
+  apertura di 40-60 parole che si regge da sola, l'elenco o la tabella che la domanda chiede,
+  FAQ uguali nel JSON-LD, il nome «Giocamizi» scritto nel testo, fatti con data e fonte, link
+  interni verso le pagine sorelle. Con le regole della skill `seo-geo-aeo-manager` (chi possiede
+  cosa: niente `/natale`, niente guide nuove, niente home o barra dell'app, nella directory solo
+  locali veri e verificati). Se la pagina giusta non c'è, si scrive la proposta in «0 Richieste
+  di Giorgia» invece di inventarla. Verifiche di CLAUDE.md, push su `main`, deploy READY,
+  `npm run seo:indexnow -- --solo <percorso>`.
+- **B. Le fonti terze, preparate e non spedite.** I 5 siti più citati nel tema che non sono
+  nostri: pagina citata, di che si tratta, il contatto ufficiale preso dal loro sito (mai
+  indovinato) e una bozza di messaggio breve che propone la nostra pagina. Va in un documento su
+  Drive, 2 Aree → Sito e SEO, «AAAA-MM-GG · Visibilità AI · siti da contattare». **Non si spedisce
+  niente**: queste mail le decide Giorgia (l'invio automatico vale solo per le attività della
+  directory). Email e telefoni mai nel repo.
+- I domini «da guardare» del rapporto si aprono e si classificano in `domande-ai.json`
+  (concorrenti, o categorie_fonti).
+
+**Si chiude**
+- Una riga in `content/seo/cure-ai.json`: data, motore e modello, numeri complessivi (visibilità,
+  presenza, quota di voce, quota di citazioni), tema curato con il suo quadrante e i suoi numeri,
+  cosa è stato fatto (A e B), pagine toccate, commit.
+- Il rapporto su Drive in 2 Aree → Sito e SEO («AAAA-MM-GG · Visibilità AI»), una nota in
+  «0 Bacheca» («AAAA-MM-GG HH:MM · Claude · Visibilità AI»), i numeri nella sezione «Da dove si
+  parte» della skill quando cambiano davvero.
+- Una domanda non si riscrive per far salire i numeri: le domande cambiano solo con «dal» e «tolta».
 
 ## Fonti (lette il 17/12/2026 dalla documentazione pubblica di Profound)
 
