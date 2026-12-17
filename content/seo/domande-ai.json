@@ -1,0 +1,132 @@
+{
+  "_leggimi": "Le domande che si fanno alle AI (ChatGPT, Gemini, Perplexity, Google AI Overviews) per misurare se e come citano Giocamizi. Metodo in docs/metodo-visibilita-ai.md, misura con `npm run seo:ai`. Una domanda è scritta come la scriverebbe una mamma o una maestra, non come una parola chiave. «tipo»: «categoria» = la domanda non nomina Giocamizi (conta per visibilità e quota di voce); «marchio» = la nomina (dice solo cosa sanno di noi, non entra nella visibilità). «persona» è chi la fa (elenco in «persone»). Le domande non si cambiano da un mese all'altro senza motivo: i numeri si confrontano solo sulle stesse domande. Una domanda nuova si aggiunge in fondo al suo tema con «dal»; una che si toglie prende «tolta» con la data e resta qui.",
+  "aggiornato": "2026-12-17",
+  "marchio": {
+    "nome": "Giocamizi",
+    "alias": ["Giocamizi", "Gioca con Mizi", "giocamizi.it", "Gioca Mizi"],
+    "domini": ["giocamizi.it"]
+  },
+  "concorrenti": {
+    "_nota": "Solo nomi e domini verificati. L'elenco vero lo dice il primo giro: i domini citati più spesso che non sono qui escono nel rapporto come «da guardare»; si aggiungono qui dopo averli aperti.",
+    "elenco": [
+      { "nome": "Nostrofiglio", "alias": ["Nostrofiglio", "nostrofiglio.it"], "domini": ["nostrofiglio.it"] },
+      { "nome": "Pianetabambini", "alias": ["Pianetabambini", "Pianeta Bambini", "pianetabambini.it"], "domini": ["pianetabambini.it"] },
+      { "nome": "Portalebambini", "alias": ["Portalebambini", "Portale Bambini", "portalebambini.it"], "domini": ["portalebambini.it"] },
+      { "nome": "Mammafelice", "alias": ["Mammafelice", "Mamma Felice", "mammafelice.it"], "domini": ["mammafelice.it"] },
+      { "nome": "Focus Junior", "alias": ["Focus Junior", "focusjunior.it"], "domini": ["focusjunior.it"] },
+      { "nome": "Wordwall", "alias": ["Wordwall", "wordwall.net"], "domini": ["wordwall.net"] },
+      { "nome": "Khan Academy Kids", "alias": ["Khan Academy Kids", "Khan Academy"], "domini": ["khanacademy.org"] }
+    ]
+  },
+  "categorie_fonti": {
+    "_nota": "Come Profound divide le fonti citate: nostre, concorrenti, istituzioni, social e community, media ed editori, il resto. Un dominio si riconosce se finisce con una delle voci.",
+    "istituzioni": ["gov.it", "istruzione.it", "miur.gov.it", "wikipedia.org", "treccani.it", "salute.gov.it", "comune.", "regione.", "europa.eu", "unicef.it", "who.int"],
+    "social": ["reddit.com", "youtube.com", "facebook.com", "instagram.com", "tiktok.com", "pinterest.com", "pinterest.it", "quora.com", "alfemminile.com", "forum."],
+    "media": ["corriere.it", "repubblica.it", "ilsole24ore.com", "fanpage.it", "vanityfair.it", "donnamoderna.com", "greenme.it", "ilpost.it", "lastampa.it", "ansa.it", "uppa.it", "dilei.it", "tuttogreen.it", "mammaholic.it", "zainoo.com"]
+  },
+  "persone": {
+    "festa": "La mamma che organizza il compleanno: cerca il posto, l'invito, le idee.",
+    "compiti": "Il genitore con un figlio alla primaria: tabelline, doppie, esercizi della classe.",
+    "maestra": "L'insegnante della primaria o dell'infanzia: giochi da usare in classe e con la LIM.",
+    "tempo-libero": "Il genitore del weekend: cosa fare con i bambini, dove andare nella sua città.",
+    "sera": "Il genitore della sera: storie, buonanotte, giochi tranquilli e sicuri.",
+    "genitore": "Il genitore che pensa a sé: stress, pressione, come sta lui."
+  },
+  "temi": [
+    {
+      "id": "giochi-educativi",
+      "titolo": "Giochi educativi online",
+      "pagine": ["/giochi", "/", "/per-insegnanti"],
+      "domande": [
+        { "testo": "Quali sono i migliori siti di giochi educativi gratis per bambini, senza pubblicità?", "persona": "compiti", "tipo": "categoria" },
+        { "testo": "Giochi online gratis per bambini di 5 anni che insegnano qualcosa, in italiano", "persona": "sera", "tipo": "categoria" },
+        { "testo": "C'è un sito sicuro dove mia figlia di 7 anni può giocare online senza pubblicità e senza registrarsi?", "persona": "sera", "tipo": "categoria" },
+        { "testo": "Siti di giochi didattici gratuiti da usare in classe alla scuola primaria con la LIM", "persona": "maestra", "tipo": "categoria" }
+      ]
+    },
+    {
+      "id": "compiti-primaria",
+      "titolo": "Compiti ed esercizi della primaria",
+      "pagine": ["/giochi/tabelline", "/tabelline/tabellina-del-7", "/compiti-vacanze/seconda-elementare", "/giochi/le-doppie"],
+      "domande": [
+        { "testo": "Come aiutare un bambino a imparare le tabelline giocando?", "persona": "compiti", "tipo": "categoria" },
+        { "testo": "Gioco online gratis per imparare le tabelline", "persona": "compiti", "tipo": "categoria" },
+        { "testo": "Esercizi di seconda elementare online di matematica e italiano", "persona": "compiti", "tipo": "categoria" },
+        { "testo": "Esercizi sulle doppie per la seconda elementare da fare online", "persona": "maestra", "tipo": "categoria" }
+      ]
+    },
+    {
+      "id": "stampabili",
+      "titolo": "Disegni e schede da stampare",
+      "pagine": ["/disegni-da-colorare", "/unisci-i-puntini-da-stampare"],
+      "domande": [
+        { "testo": "Disegni da colorare per bambini da stampare gratis in PDF", "persona": "sera", "tipo": "categoria" },
+        { "testo": "Unisci i puntini da stampare per bambini, gratis", "persona": "maestra", "tipo": "categoria" }
+      ]
+    },
+    {
+      "id": "feste-compleanno",
+      "titolo": "Feste di compleanno nelle città",
+      "pagine": ["/feste/milano", "/feste/roma", "/feste/torino", "/sale-feste"],
+      "domande": [
+        { "testo": "Dove fare la festa di compleanno di un bambino a Milano?", "persona": "festa", "tipo": "categoria" },
+        { "testo": "Locali per feste di compleanno per bambini a Roma", "persona": "festa", "tipo": "categoria" },
+        { "testo": "Ludoteche dove fare una festa di compleanno a Torino", "persona": "festa", "tipo": "categoria" },
+        { "testo": "Come organizzare la festa di compleanno di un bambino di 6 anni?", "persona": "festa", "tipo": "categoria" }
+      ]
+    },
+    {
+      "id": "inviti",
+      "titolo": "Inviti e biglietti",
+      "pagine": ["/biglietti", "/biglietti/frasi-inviti-compleanno-bambini"],
+      "domande": [
+        { "testo": "Come fare un invito di compleanno digitale per bambini da mandare su WhatsApp, gratis?", "persona": "festa", "tipo": "categoria" },
+        { "testo": "Frasi per l'invito alla festa di compleanno di un bambino", "persona": "festa", "tipo": "categoria" }
+      ]
+    },
+    {
+      "id": "tempo-libero",
+      "titolo": "Cosa fare con i bambini",
+      "pagine": ["/fattorie-didattiche", "/parchi-avventura", "/feste/napoli"],
+      "domande": [
+        { "testo": "Fattorie didattiche per bambini vicino a Bologna", "persona": "tempo-libero", "tipo": "categoria" },
+        { "testo": "Parchi avventura per bambini in Lombardia", "persona": "tempo-libero", "tipo": "categoria" },
+        { "testo": "Cosa fare con i bambini nel weekend a Napoli?", "persona": "tempo-libero", "tipo": "categoria" }
+      ]
+    },
+    {
+      "id": "storie",
+      "titolo": "Storie e buonanotte",
+      "pagine": ["/storie"],
+      "domande": [
+        { "testo": "Favole della buonanotte brevi da leggere ai bambini", "persona": "sera", "tipo": "categoria" },
+        { "testo": "Storie per bambini da leggere online gratis", "persona": "sera", "tipo": "categoria" }
+      ]
+    },
+    {
+      "id": "natale",
+      "titolo": "Natale",
+      "pagine": ["/natale/letterina-babbo-natale", "/natale/disegni-da-colorare"],
+      "domande": [
+        { "testo": "Come scrivere la letterina a Babbo Natale con un bambino, anche online?", "persona": "sera", "tipo": "categoria" }
+      ]
+    },
+    {
+      "id": "genitori",
+      "titolo": "Genitori sotto pressione",
+      "pagine": ["/genitori/sotto-pressione", "/guide"],
+      "domande": [
+        { "testo": "C'è un test per capire che mamma divento quando sono sotto pressione?", "persona": "genitore", "tipo": "categoria" }
+      ]
+    },
+    {
+      "id": "marchio",
+      "titolo": "Cosa sanno di Giocamizi",
+      "pagine": ["/chi-siamo", "/"],
+      "domande": [
+        { "testo": "Cos'è Giocamizi e chi c'è dietro?", "persona": "genitore", "tipo": "marchio" },
+        { "testo": "Giocamizi è un sito sicuro per i bambini?", "persona": "sera", "tipo": "marchio" }
+      ]
+    }
+  ]
+}

@@ -38,6 +38,9 @@ Partidea SRL (dati in lib/contenuti/legal.ts → SOCIETA). Mascotte: Mizi, una p
   (Ubersuggest, 22/11/2026; pagina «Ricerca SEO Giocamizi», copia su Drive in 2 Aree → Sito e SEO).
 - Misura: `npm run seo:copertura` (dopo la build; `-- --md file` per il rapporto). Una ricerca
   segnata «fatto» che perde le sue parole dal titolo o dall'H1 fa fallire la batteria seo.
+- Visibilità nelle risposte AI (17/12/2026, metodo copiato da Profound): `docs/metodo-visibilita-ai.md`,
+  domande in `content/seo/domande-ai.json`, misura `npm run seo:ai -- giro | rapporto`, giro il primo
+  lunedì del mese; i lettori AI del sito sono le righe `lettoreAI` nei log di Vercel (middleware.ts).
 - Giochi: il `<title>` viene da `titoloSeo` nel frontmatter di `content/games/<slug>.md` (le
   parole cercate); il nome del gioco resta nell'H1, nel catalogo e nell'album.
 

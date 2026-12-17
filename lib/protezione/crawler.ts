@@ -102,3 +102,34 @@ export function parseIp(ip: string): { v6: boolean; valore: bigint } | null {
   if (gruppi.length !== 8 || gruppi.some((g) => !/^[0-9a-f]{1,4}$/i.test(g))) return null;
   return { v6: true, valore: gruppi.reduce((acc, g) => (acc << 16n) + BigInt(parseInt(g, 16)), 0n) };
 }
+
+/**
+ * I lettori delle AI (17/12/2026, metodo «Agent Analytics» di Profound, docs/metodo-visibilita-ai.md).
+ * Tre famiglie: chi raccoglie pagine per addestrare, chi indicizza per la ricerca dentro
+ * l'AI, chi apre una pagina perché una persona l'ha chiesta in chat in quel momento.
+ * Solo dichiarati: lo user-agent si può falsificare, quindi i numeri sono una stima.
+ */
+const LETTORI_AI: [RegExp, string][] = [
+  [/ChatGPT-User/i, "chatgpt-utente"],
+  [/OAI-SearchBot/i, "chatgpt-ricerca"],
+  [/GPTBot/i, "openai-addestramento"],
+  [/Claude-User/i, "claude-utente"],
+  [/Claude-SearchBot/i, "claude-ricerca"],
+  [/ClaudeBot|anthropic-ai/i, "claude-addestramento"],
+  [/Perplexity-User/i, "perplexity-utente"],
+  [/PerplexityBot/i, "perplexity-ricerca"],
+  [/Google-CloudVertexBot|Gemini-Deep-Research/i, "gemini"],
+  [/meta-externalagent|meta-externalfetcher/i, "meta-ai"],
+  [/Applebot/i, "apple"],
+  [/MistralAI-User/i, "mistral-utente"],
+  [/DuckAssistBot/i, "duckduckgo-ai"],
+  [/Amazonbot/i, "amazon"],
+  [/Bytespider/i, "bytedance"],
+  [/CCBot/i, "common-crawl"],
+];
+
+/** Quale lettore AI dichiara di essere lo user-agent (o null). */
+export function lettoreAI(ua: string): string | null {
+  for (const [re, nome] of LETTORI_AI) if (re.test(ua)) return nome;
+  return null;
+}

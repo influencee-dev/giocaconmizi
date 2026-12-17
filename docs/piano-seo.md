@@ -26,7 +26,7 @@ Stati: **fatto** · **in corso** · **da fare** · **da decidere** (serve una ri
 | 10 | Autorità: bollino per i locali e link dalle scuole | tutte (autorità oggi 1/100) | da fare |
 | 11 | Search Console, Bing e IndexNow | tutte | in corso: IndexNow fatto il 29/11/2026; Search Console e Bing Webmaster da Giorgia |
 | 12 | Entità per le AI: chi c'è dietro Giocamizi | tutte le risposte AI | fatto il 29/11/2026 |
-| 13 | Misura mensile della visibilità nelle risposte AI | tutte | da fare (primo giro a dicembre) |
+| 13 | Misura mensile della visibilità nelle risposte AI | tutte | in corso: metodo e strumenti il 17/12/2026 (`docs/metodo-visibilita-ai.md`), primo giro da fare nell'ambiente «Giocamizi» |
 
 ## 1. Titoli per Google dei giochi · fatto il 23/11/2026
 
@@ -179,6 +179,14 @@ Il primo lunedì del mese: le ricerche principali in forma di domanda a ChatGPT,
 Gemini e Google (AI Overviews), e con Ubersuggest (`brand_prompts`, `brand_citation_gaps`).
 Si annota chi viene citato e quale pagina nostra potrebbe esserlo; il riassunto va in
 2 Aree → Sito e SEO su Drive con la data.
+
+17/12/2026: metodo preso da Profound (tryprofound.com) in `docs/metodo-visibilita-ai.md`. 25
+domande in 10 temi e 6 persone (`content/seo/domande-ai.json`); `npm run seo:ai -- giro` le fa
+a ChatGPT (API OpenAI con ricerca web, 3 volte ciascuna) e salva in `content/seo/giri-ai/`;
+`npm run seo:ai -- rapporto` calcola le metriche di Profound (motore per motore, poi media a
+pesi uguali), il quadrante di ogni tema e le fonti terze da conquistare. `middleware.ts` scrive
+`lettoreAI` nei log di Vercel per ogni pagina letta da un'AI (anche llms.txt e sitemap).
+Manca: il primo giro (serve la chiave OpenAI dell'ambiente «Giocamizi»), gli altri motori.
 
 ## 11 e 12 · 29/11/2026
 

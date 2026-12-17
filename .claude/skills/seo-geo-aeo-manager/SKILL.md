@@ -96,9 +96,13 @@ cercate → `npm run seo:copertura` → riga segnata «fatto» → la batteria S
   ci entra da solo; se no, è un difetto da correggere lì.
 - **Nome coerente**: «Giocamizi» ovunque (tagline «Gioca con Mizi»), stessa descrizione in
   sito, social e schede esterne: un'entità con nomi diversi non la riconosce nessuno.
-- **Misura**: una volta al mese le stesse domande (le 81 ricerche in forma di domanda) a
-  ChatGPT, Perplexity, Gemini e Google; si annota chi citano. Con Ubersuggest:
-  `brand_visibility_overview`, `brand_prompts`, `brand_citation_gaps` (progetto giocamizi.it).
+- **Misura** (metodo di Profound, 17/12/2026: `docs/metodo-visibilita-ai.md`): le domande di
+  `content/seo/domande-ai.json` (per tema e per persona, sempre le stesse), fatte 3 volte a
+  ChatGPT con `npm run seo:ai -- giro`; gli altri motori a mano nello stesso formato. Il
+  rapporto (`npm run seo:ai -- rapporto …`) dà visibilità, presenza, quota di voce, posizione,
+  quota di citazioni, calcolate motore per motore e mediate a pesi uguali, il quadrante di
+  ogni tema (visibili/citati) e le fonti terze da conquistare. Quali AI leggono il sito: riga
+  `lettoreAI` nei log di Vercel. Ubersuggest (`brand_*`) solo se Giorgia crea il «brand».
 
 ### 6. Locale: farsi trovare «vicino a me»
 - Le pagine città e categoria della directory sono le nostre pagine locali. Testo che dice
@@ -130,6 +134,7 @@ cercate → `npm run seo:copertura` → riga segnata «fatto» → la batteria S
   ricerche nuove. I numeri nuovi aggiornano `content/seo/parole-chiave.json` (volumi e
   data in `fonte`) e la sezione «Da dove si parte» qui sopra.
 - Search Console (quando c'è la chiave): impressioni e posizione per pagina nel pannello.
+- Visibilità nelle risposte AI, il primo lunedì del mese: il giro di `docs/metodo-visibilita-ai.md` §7.
 
 ## Il giro di un cantiere (in quest'ordine)
 

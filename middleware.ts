@@ -1,5 +1,6 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { aggiornaSessione } from "@/lib/supabase/middleware";
+import { lettoreAI } from "@/lib/protezione/crawler";
 import {
   protetto,
   rispostaBloccato,
@@ -10,6 +11,13 @@ import {
 
 export async function middleware(request: NextRequest) {
   const percorso = request.nextUrl.pathname;
+
+  // Quali AI leggono il sito e quali pagine (docs/metodo-visibilita-ai.md, «I lettori»):
+  // una riga nei log di Vercel, cercabile con «lettoreAI». Niente IP, niente persone:
+  // solo il nome del lettore dichiarato e la pagina.
+  const lettore = lettoreAI(request.headers.get("user-agent") ?? "");
+  if (lettore) console.log(JSON.stringify({ lettoreAI: lettore, percorso }));
+  if (FILE_PER_LE_AI.includes(percorso) || percorso.startsWith("/sitemap/")) return NextResponse.next();
 
   // Dal 15/11/2026 le foto non passano più da /_next/image. Una pagina rimasta
   // aperta da prima (l'app installata la tiene in memoria anche per giorni)
@@ -46,6 +54,9 @@ export async function middleware(request: NextRequest) {
   return aggiornaSessione(request);
 }
 
+/** File che il matcher prende solo per contare i lettori AI: niente sessione, niente limiti. */
+const FILE_PER_LE_AI = ["/llms.txt", "/llms-full.txt", "/robots.txt", "/sitemap.xml"];
+
 export const config = {
   matcher: [
     /*
@@ -56,5 +67,11 @@ export const config = {
     "/((?!_next/static|_next/image|favicon.ico|cards/|mascot/|.*\\.(?:svg|png|jpg|jpeg|gif|webp|txt|xml)$).*)",
     // Solo per rimandare i vecchi indirizzi delle foto al file vero (vedi sopra).
     "/_next/image",
+    // Solo per contare i lettori AI (vedi sopra): sono .txt e .xml, esclusi dalla riga prima.
+    "/llms.txt",
+    "/llms-full.txt",
+    "/robots.txt",
+    "/sitemap.xml",
+    "/sitemap/:percorso*",
   ],
 };
