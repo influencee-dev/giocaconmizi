@@ -1484,8 +1484,8 @@ const GUIDE_BREVI: Guida[] = [
       "La paghetta si può cominciare verso i 6-7 anni, quando il bambino sa contare le monete e capisce che una cosa costa: una piccola somma fissa, data sempre lo stesso giorno, che può spendere da solo, anche sbagliando. Più della cifra contano tre regole: regolarità, libertà di scelta e niente anticipi, così impara ad aspettare e a mettere da parte per qualcosa che desidera.",
     etaMin: 6,
     etaMax: 12,
-    minutiLettura: 6,
-    aggiornata: "2026-11-06",
+    minutiLettura: 7,
+    aggiornata: "2026-12-18",
     skill: "matematica",
     sezioni: [
       {
@@ -1514,6 +1514,14 @@ const GUIDE_BREVI: Guida[] = [
         paragrafi: [
           "Un metodo semplice e molto usato sono tre barattoli o tre buste: uno per le spese di tutti i giorni, uno per risparmiare per qualcosa di più grande, uno per regalare (un pensiero per un amico, la festa della mamma, una raccolta a scuola). Il bambino divide da solo la paghetta appena la riceve.",
           "Per il barattolo del risparmio aiuta molto un obiettivo concreto: una foto del gioco che desidera attaccata sopra, e una tacca per ogni settimana che manca. Vedere il barattolo che si riempie rende l'attesa sopportabile, e il giorno dell'acquisto il bambino conta da solo le monete alla cassa.",
+        ],
+      },
+      {
+        titolo: "I soldi di Natale e della Befana: cosa farne",
+        paragrafi: [
+          "Tra Natale e l'Epifania arrivano spesso le buste dei nonni e degli zii: per un bambino sono somme molto più grandi della paghetta di tutte le settimane. Conviene decidere la regola prima di aprirle, non dopo, quando ha già in mente cosa comprare. Una divisione semplice: una parte si spende come vuole, una parte va nel barattolo del risparmio per l'obiettivo grande, e il resto lo mettete da parte voi, spiegandogli dove va e a cosa servirà. Non esiste una proporzione giusta: conta che sia chiara e che resti la stessa anche l'anno dopo.",
+          "Aprite le buste insieme e contate i soldi con lui: banconote, monete, somme e sottrazioni diventano matematica vera. Intanto scrivete su un foglio chi ha regalato cosa: serve per ringraziare, con una telefonata o con un biglietto fatto da lui, ed è il momento giusto per ricordare che dietro una busta c'è una persona che ha pensato a lui.",
+          "Se vuole spendere tutto e subito per un gioco grande, provate la regola dei tre giorni: si scrive il desiderio su un foglietto e, se dopo tre giorni lo vuole ancora, si va a comprarlo con la parte libera e, se serve, con i risparmi. Spesso il desiderio regge e l'acquisto diventa più suo; a volte cambia idea da solo, senza bisogno di un no.",
         ],
       },
       {
@@ -1546,6 +1554,11 @@ const GUIDE_BREVI: Guida[] = [
         domanda: "La paghetta va legata ai compiti di casa?",
         risposta:
           "Meglio di no per i lavoretti di tutti i giorni, che si fanno perché si vive insieme. Si possono pagare a parte i lavori extra, fuori dalla routine, così il bambino scopre che il lavoro produce soldi.",
+      },
+      {
+        domanda: "Cosa fare con i soldi che i bambini ricevono a Natale?",
+        risposta:
+          "Decidete la regola prima di aprire le buste: una parte da spendere liberamente, una nel barattolo del risparmio per un obiettivo grande e il resto da mettere da parte voi, spiegandogli dove va. Contate i soldi insieme e segnate chi li ha regalati, per ringraziare.",
       },
       {
         domanda: "Come insegno a mio figlio a risparmiare?",
