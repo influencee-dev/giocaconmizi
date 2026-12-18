@@ -124,6 +124,13 @@
 // Teatro all'Annibal Caro) e Aprilia (Mondadori Bookstore). Non aperte: Pescara, Quartu, Empoli, Matera,
 // L'Aquila, Foligno, Chieti, Viareggio; Terni (BCT, CAOS) e Pistoia (Zoo, Pistoia Musei) hanno già il
 // secondo posto: si aprono con un locale feste con l'anno. A Siena Sbirulino (feste senza anno) di riserva.
+// Il 18/12/2026 8 posti nuovi a Faenza (Palazzo Milzetti, piscina Nuoto Sub Faenza), Campi Bisenzio (Museo
+// di Gonfienti), Ercolano (MAV, festa: false: la pagina feste è vecchia e senza data), Rovereto (piscina Leno
+// 2001), Civitanova Marche (Disco Bowling, con le feste), Villafranca di Verona (Museo Nicolis) e Cremona
+// (Museo San Lorenzo). Non aperte, solo posti senza feste: Terni (BCT, CAOS; Le Coccinelle senza anno),
+// Pistoia (Zoo, Pistoia Musei), Monfalcone (Teatro Bonezzi; Kinemax senza anno), Casale Monferrato (Biblioteca
+// Luzzati), Legnago (Teatro Salieri). Scartate: Verbania, Termoli, Chiavari. Di riserva: Villa Campolieto a
+// Ercolano, Cineteatro Agorà a Cernusco (date senza anno), Kids Festival di Lecce (programma 2026/27 annunciato).
 // Il 15/12/2026 aperte Abbiategrasso (I Leprotti, Biblioteca civica Romeo Brambilla) e
 // Civitanova Marche (Youngo Cuore Adriatico, Biblioteca Silvio Zavatti; Disco Bowling non
 // ricontrollato, non inserito); 5 posti nuovi a Lecce, Cremona (Teatro Ponchielli: ora c'è una
