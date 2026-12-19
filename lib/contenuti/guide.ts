@@ -1584,7 +1584,9 @@ const APPROFONDIMENTI = datiApprofondimenti as unknown as Guida[];
  */
 export const GUIDE: Guida[] = [
   ...GUIDE_BREVI.filter((b) => !APPROFONDIMENTI.some((a) => a.slug === b.slug)),
-  ...APPROFONDIMENTI,
+  // L'articolo che sostituisce una guida breve ne tiene gli strumenti gratis
+  // (il riquadro «Gli strumenti gratis per farlo»), se non ne ha di suoi.
+  ...APPROFONDIMENTI.map((a) => ({ ...a, strumenti: a.strumenti ?? GUIDE_BREVI.find((b) => b.slug === a.slug)?.strumenti })),
 ];
 
 export function guida(slug: string): Guida | undefined {

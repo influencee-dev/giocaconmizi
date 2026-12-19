@@ -159,7 +159,7 @@ export default async function GuidaPage({
         ))
       )}
 
-      {!voce.approfondimento && voce.strumenti && voce.strumenti.length > 0 && (
+      {voce.strumenti && voce.strumenti.length > 0 && (
         <section className="mt-12" data-strumenti-guida>
           <TitoloSezione>Gli strumenti gratis per farlo</TitoloSezione>
           <div className="grid gap-3 sm:grid-cols-2">
