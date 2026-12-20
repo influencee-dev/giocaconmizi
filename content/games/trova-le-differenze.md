@@ -11,7 +11,7 @@ description: "Trova le differenze online gratis per bambini da 5 a 8 anni: confr
 
 # Trova le differenze
 
-Due scene quasi identiche, una sopra l'altra: il bambino tocca nella seconda le cose che non ci sono nella prima. Ogni differenza trovata riceve un cerchio verde. Fino ai sei anni le differenze da trovare sono tre, dai sette diventano cinque. Non c'è nessun tempo massimo: si guarda finché serve.
+Due scene quasi identiche, una sopra l'altra: il bambino tocca nella seconda le cose che non ci sono nella prima, oppure che hanno cambiato colore o forma. Ogni differenza trovata riceve un cerchio verde. Le scene sono otto (il prato, il mare, la cameretta, la notte, il parco giochi, la cucina, il fondale e la neve): ogni partita ne mostra quattro e «Ancora» porta le altre. Fino ai sei anni le differenze da trovare sono tre, dai sette diventano cinque. Non c'è nessun tempo massimo: si guarda finché serve.
 
 ## Cosa impara
 - Confronta due immagini in modo sistematico invece di guardare a caso

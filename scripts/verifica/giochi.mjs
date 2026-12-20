@@ -1056,14 +1056,37 @@ ok("og:image di una città", await ogServita("/feste/milano"));
   const campoE = e.locator("[data-differenze]");
   await campoE.waitFor({ timeout: 10000 });
   const treAScena = (await campoE.getAttribute("data-da-trovare")) === "3";
+  const scenePrimaE = [];
   for (let r = 1; r <= sceneD; r++) {
     await e.waitForFunction((n) => { const c = document.querySelector("[data-differenze]"); return c?.getAttribute("data-round") === String(n) && c?.getAttribute("data-partita") === "gioca"; }, r, { timeout: 8000 }).catch(() => {});
+    scenePrimaE.push(await campoE.getAttribute("data-scena"));
     const ids = await e.locator("[data-differenza]").evaluateAll((els) => els.map((x) => x.getAttribute("data-differenza")));
     for (const id of ids) { await e.locator(`[data-differenza="${id}"]`).tap({ force: true }); await e.waitForTimeout(120); }
   }
   const festaE = await e.locator("[data-festa]").waitFor({ timeout: 8000 }).then(() => true, () => false);
   const stelleE = festaE ? await e.locator("[data-festa] [data-stelle]").first().getAttribute("data-stelle") : null;
   ok("differenze: a 5 anni tre differenze per scena, e senza tocchi a vuoto tre stelle", treAScena && stelleE === "3", `stelle ${stelleE}`);
+  // Otto scene, quattro per partita (19/12/2026): «Ancora» porta le altre quattro.
+  const giocaE = async () => {
+    const nomi = [];
+    for (let r = 1; r <= 4; r++) {
+      await e.waitForFunction((n) => { const c = document.querySelector("[data-differenze]"); return c?.getAttribute("data-round") === String(n) && c?.getAttribute("data-partita") === "gioca"; }, r, { timeout: 8000 }).catch(() => {});
+      nomi.push(await campoE.getAttribute("data-scena"));
+      const ids = await e.locator("[data-differenza]").evaluateAll((els) => els.map((x) => x.getAttribute("data-differenza")));
+      for (const id of ids) { await e.locator(`[data-differenza="${id}"]`).tap({ force: true }); await e.waitForTimeout(120); }
+    }
+    return nomi;
+  };
+  let dopoE = [];
+  if (festaE) {
+    await e.locator("[data-ancora]").first().tap();
+    await e.waitForTimeout(500);
+    dopoE = await giocaE();
+  }
+  const sorgenteT = readFileSync("games/trova-le-differenze/Game.tsx", "utf8");
+  const tutteT = [...sorgenteT.matchAll(/nome: "([a-z-]+)"/g)].map((x) => x[1]);
+  const tutteLeOtto = new Set([...scenePrimaE, ...dopoE]);
+  ok("differenze: otto scene, ogni partita ne pesca quattro diverse e «Ancora» porta le altre", tutteT.length === 8 && scenePrimaE.length === 4 && dopoE.length === 4 && tutteLeOtto.size === 8 && [...tutteLeOtto].every((n) => tutteT.includes(n)), `prima: ${scenePrimaE.join(", ")} · dopo: ${dopoE.join(", ")}`);
   await ctxE.close();
 
   // «Il labirinto dei tesori» (17/11/2026): esplorazione a sale. Mizi va dove si

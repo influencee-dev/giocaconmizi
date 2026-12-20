@@ -1,11 +1,12 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { GameShell } from "@/components/game-shell/GameShell";
 import { parla } from "@/lib/giochi/audio";
 import type { GameProps } from "./tipi";
 import { useRound } from "./nucleo";
 import { suona } from "@/lib/giochi/suoni";
+import { mescola } from "./casuale";
 
 /**
  * Trova le differenze fra due scene SVG quasi identiche.
@@ -18,6 +19,9 @@ import { suona } from "@/lib/giochi/suoni";
  * Dopo tre tocchi a vuoto dall'ultima trovata, un cerchio viola tratteggiato
  * indica una differenza che manca (viola con un bordo bianco sotto: si vede su
  * ogni sfondo; giallo, intorno al sole giallo, sembravano raggi).
+ *
+ * Dal 19/12/2026, con `perPartita`, ogni partita pesca quelle scene dal mazzo;
+ * «Ancora» prende prima quelle che non sono uscite nella partita di prima.
  */
 
 /** Le frasi del motore: identiche in content/voce-mizi.json («trova-le-differenze»). */
@@ -43,6 +47,8 @@ export interface Differenza {
 }
 
 export interface Scena {
+  /** Nome breve della scena (finisce in data-scena, per le prove). */
+  nome?: string;
   sfondo: ReactNode;
   differenze: Differenza[];
 }
@@ -50,9 +56,28 @@ export interface Scena {
 export interface DifferenzeProps extends GameProps {
   titolo: string;
   scene: Scena[];
+  /** Quante scene per partita, pescate dal mazzo. Senza: tutte, nell'ordine dato. */
+  perPartita?: number;
 }
 
-export function Differenze({ titolo, scene, age, onProgress, onComplete, demo = false }: DifferenzeProps) {
+/** Le scene della partita: prima quelle che non sono uscite l'ultima volta. */
+function pescaScene(mazzo: Scena[], quante: number | undefined, uscite: Set<Scena>): Scena[] {
+  if (!quante || quante >= mazzo.length) return mazzo;
+  const nuove = mescola(mazzo.filter((s) => !uscite.has(s)));
+  const gia = mescola(mazzo.filter((s) => uscite.has(s)));
+  return [...nuove, ...gia].slice(0, quante);
+}
+
+export function Differenze({ titolo, scene: mazzo, perPartita, age, onProgress, onComplete, demo = false }: DifferenzeProps) {
+  // «Ancora» incrementa giro: scene nuove a ogni partita.
+  const [giro, setGiro] = useState(0);
+  const uscite = useRef<Set<Scena>>(new Set());
+  const scene = useMemo(() => {
+    const scelte = pescaScene(mazzo, perPartita, uscite.current);
+    uscite.current = new Set(scelte);
+    return scelte;
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [mazzo, perPartita, giro]);
   const totale = scene.length;
   const partita = useRound({
     totale,
@@ -121,6 +146,7 @@ export function Differenze({ titolo, scene, age, onProgress, onComplete, demo = 
     giaTrovate.current = new Set();
     setTrovateDi({ scena: 0, ids: [] });
     setVuoti(0);
+    setGiro((g) => g + 1);
     partita.ricomincia();
   }, [partita]);
 
@@ -141,6 +167,7 @@ export function Differenze({ titolo, scene, age, onProgress, onComplete, demo = 
         {...partita.attributi}
         data-trovate={trovate.length}
         data-da-trovare={daTrovare}
+        data-scena={scena.nome}
         className="flex h-full w-full max-w-md flex-col items-center justify-center gap-3"
       >
         <p className="text-lg font-bold text-viola" role="status">
