@@ -131,6 +131,14 @@
 // Pistoia (Zoo, Pistoia Musei), Monfalcone (Teatro Bonezzi; Kinemax senza anno), Casale Monferrato (Biblioteca
 // Luzzati), Legnago (Teatro Salieri). Scartate: Verbania, Termoli, Chiavari. Di riserva: Villa Campolieto a
 // Ercolano, Cineteatro Agorà a Cernusco (date senza anno), Kids Festival di Lecce (programma 2026/27 annunciato).
+// Il 19/12/2026 aperta Valsamoggia (museo della Rocca dei Bentivoglio, con i compleanni; L'Oasi dell'Infanzia,
+// festa: false: festeggia solo i bambini iscritti); 9 posti nuovi a Genova (Galata, Acquario), Prato (MetRagazzi),
+// Padova (Planetario, con i compleanni), Verona (Fondazione Aida), Taranto (MArTA), Bari (Petruzzelli), Trieste
+// (Museo di Storia Naturale), Cagliari (Tuttestorie). Non aperte: Fonte Nuova (Bubble Park con listino 2026, manca
+// il secondo posto), Camaiore (Jump Around senza anno), Aosta, Venaria Reale, San Donato Milanese, Cisterna di
+// Latina, Marcianise, Piombino, Massafra, Milazzo, Mascalucia, Augusta, Avola, Comiso. Piste: Segrate (Happy Day
+// Ludoteca, listino 2026/27, manca il secondo posto), Guidonia (piscina comunale senza anno), Nichelino (Higher
+// Parks senza anno). Parma e Foggia: niente di nuovo (Pilotta di riserva, date mancanti).
 // Il 15/12/2026 aperte Abbiategrasso (I Leprotti, Biblioteca civica Romeo Brambilla) e
 // Civitanova Marche (Youngo Cuore Adriatico, Biblioteca Silvio Zavatti; Disco Bowling non
 // ricontrollato, non inserito); 5 posti nuovi a Lecce, Cremona (Teatro Ponchielli: ora c'è una
@@ -731,7 +739,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "genova",
     citta: "Genova",
-    aggiornata: "2026-12-08",
+    aggiornata: "2026-12-19",
     rispostaBreve:
       "A Genova il compleanno dei bambini si festeggia in ludoteca \u2014 dal centro a Sampierdarena \u2014 o nelle sale di quartiere e parrocchiali, molto usate e pi\u00f9 economiche: la sala di via Donghi a San Fruttuoso \u00e8 tra le pi\u00f9 richieste. I pacchetti delle strutture attrezzate partono da circa 220 euro nei giorni feriali (260 nel weekend) per la fascia 15:30\u201318:30, spesso con addobbi e pulizie inclusi.",
     intro:
@@ -763,6 +771,8 @@ export const CITTA_FESTE: CittaFeste[] = [
       { nome: "Parco Avventura Righi", zona: "Genova, Righi (sulle alture della città)", tipo: "parco avventura con percorsi sugli alberi", descrizione: "Parco avventura in via Carso, sulle colline del Righi, a 10 minuti di funicolare dal centro di Genova. Ha undici percorsi tra gli alberi con ponti tibetani, carrucole e reti; il percorso Cip e Ciop, con 7 piattaforme, è per i bambini dai 3 ai 6 anni. I minorenni vengono con un adulto e la prenotazione è sempre obbligatoria. Organizza feste di compleanno da 10 bambini in su, tutti i giorni, con tavoli, panche e gazebo riservati; ci sono anche barbecue per gruppi e famiglie e un centro estivo.", sito: "https://parcoavventuragenova.it/", },
       { nome: "La Città dei Bambini e dei Ragazzi", zona: "Genova, Porto Antico (Ponte Spinola)", tipo: "museo interattivo per bambini", descrizione: "Museo interattivo per bambini dai 2 ai 12 anni a Ponte Spinola, nel Porto Antico di Genova, gestito insieme all'Acquario. Ha oltre quaranta installazioni da toccare e provare dedicate ai cinque sensi e alla scienza; nei fine settimana e nei festivi lo staff propone i Science Snack, brevi attività di 15-20 minuti comprese nel biglietto. La prenotazione della data e della fascia oraria è obbligatoria e i biglietti si comprano online o alla biglietteria dell'Acquario. Organizza feste di compleanno per le fasce 2-4 e 5-12 anni, con un operatore dedicato, accesso ai giochi e uno spazio riservato per la torta; il cibo non è compreso.", sito: "https://www.cittadeibambini.net/" },
       { nome: "Teatro della Tosse", zona: "Genova, centro storico (piazza Renato Negri 6)", tipo: "teatro con rassegna per famiglie", descrizione: "Teatro storico del centro di Genova, in piazza Renato Negri 6. Nella stagione 2026/27 ha la rassegna «La Tosse in Famiglia»: spettacoli per bambini e famiglie la domenica pomeriggio, ognuno preceduto da un laboratorio diverso. Alcune date si tengono al Teatro del Ponente, a Voltri. Per la stagione famiglie c'è un carnet da dieci ingressi, valido fino a maggio 2027.", sito: "https://teatrodellatosse.it/", festa: false },
+      { nome: "Galata Museo del Mare", zona: "Genova, Darsena, Calata Ansaldo De Mari 1", tipo: "museo con laboratori e feste di compleanno", descrizione: "Il museo del mare nella Darsena di Genova, con sale dedicate alla navigazione e alle navi, dai velieri ai transatlantici. Per le famiglie propone laboratori con visita: il sabato e la domenica pomeriggio, da settembre a febbraio, un gioco-laboratorio in famiglia, e nelle vacanze di Natale un laboratorio dove si costruisce una pallina per l'albero con dentro una piccola nave. Organizza compleanni a tema marinaro: una caccia al tesoro travestiti da pirati per i 4-10 anni e una battaglia navale per gli 11-13 anni. Fino al 28 febbraio 2027 c'è la mostra «On the Move».", sito: "https://www.galatamuseodelmare.it/" },
+      { nome: "Acquario di Genova", zona: "Genova, Porto Antico, Ponte Spinola", tipo: "acquario, museo della vita marina", descrizione: "L'acquario del Porto Antico di Genova, aperto tutto l'anno, con orari che cambiano secondo il giorno e la stagione. L'ingresso è a numero limitato: conviene comprare il biglietto online e prenotare l'orario. Su prenotazione, con un biglietto a parte, ci sono esperienze in più, come l'incontro con i pinguini dai 6 anni e il percorso dietro le quinte. I bambini da 0 a 3 anni entrano gratis.", sito: "https://www.acquariodigenova.it/", festa: false },
     ],
     faq: [
       {
@@ -937,7 +947,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "bari",
     citta: "Bari",
-    aggiornata: "2026-12-08",
+    aggiornata: "2026-12-19",
     rispostaBreve:
       "A Bari le feste di compleanno per bambini si fanno nelle ludoteche e sale feste della citt\u00e0 \u2014 da Poggiofranco a via Amendola \u2014 e nei comuni alle porte, come Valenzano: i pacchetti comprendono in genere animazione, buffet a fasce di prezzo e spesso anche addobbi e pulizie. Molte strutture seguono anche battesimi e feste a tema: chiedete un preventivo scritto con l'elenco di cosa \u00e8 incluso.",
     intro:
@@ -974,6 +984,7 @@ export const CITTA_FESTE: CittaFeste[] = [
       },
       { nome: "Teatro Casa di Pulcinella", zona: "Bari, Arena della Vittoria", tipo: "teatro di burattini per bambini", descrizione: "Teatro stabile di burattini e marionette fondato nel 1988 dalla compagnia Granteatrino, dentro l'Arena della Vittoria, a Bari. Ha una stagione per famiglie con spettacoli il sabato e la domenica, in genere alle 18, divisi per età dai 3 ai 10 anni: in cartellone per l'autunno 2026 ci sono «Il brutto anatroccolo», «Melina» e spettacoli di Natale fino al 20 dicembre 2026. Nella stagione 2026/27 il biglietto della maggior parte degli spettacoli costa 8 euro. Fa anche spettacoli per le scuole e, su richiesta, uno spettacolo dedicato al festeggiato per i compleanni.", sito: "https://casadipulcinella.it/" },
       { nome: "Teatro Kismet", zona: "Bari, strada San Giorgio Martire 22/F", tipo: "teatro con rassegna per famiglie", descrizione: "Teatro dei Teatri di Bari in strada San Giorgio Martire 22/F. La stagione 2026/27 ha un filone pomeridiano, «Famiglie a teatro», con dieci spettacoli da novembre ad aprile, ognuno con l'età consigliata (dai 3 agli 8 anni); tra questi «Ninì e la balena» il 13 dicembre 2026 e «Grammatica della fantasia» il 24 gennaio 2027. I biglietti si comprano al botteghino o online.", sito: "https://www.teatridibari.it/", festa: false },
+      { nome: "Teatro Petruzzelli – Concerti per famiglie", zona: "Bari, centro, Teatro Petruzzelli", tipo: "teatro con concerti per famiglie", descrizione: "Il teatro d'opera di Bari ha una rassegna di concerti per famiglie, di circa un'ora alle 18, con musica classica e colonne sonore di film per ragazzi: nel 2026 sono stati otto, sei con l'orchestra e due con il coro, e il biglietto costava 1 euro fino ai 13 anni e 5 euro per gli altri. Per il 2027 è annunciata una data il 10 gennaio. Nel 2026 ha messo in scena anche un'opera per ragazzi.", sito: "https://www.fondazionepetruzzelli.it/", festa: false },
     ],
     faq: [
       {
@@ -1082,7 +1093,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "verona",
     citta: "Verona",
-    aggiornata: "2026-11-15",
+    aggiornata: "2026-12-19",
     rispostaBreve:
       "A Verona si pu\u00f2 scegliere tra la sala feste privata per i pi\u00f9 piccoli, il bowling in zona Fiera con pacchetti da circa 25 \u20ac a bambino e perfino il compleanno al museo: il Children's Museum e il Museo Archeologico Nazionale organizzano feste su prenotazione (al museo archeologico 190 \u20ac fino a 20 bambini). Verso il lago di Garda ci sono trattorie con ludoteca dove i grandi mangiano e i bimbi giocano.",
     intro:
@@ -1129,6 +1140,7 @@ export const CITTA_FESTE: CittaFeste[] = [
         sito: "https://www.trattoriadamaick.it",
       },
       { nome: "Caneva Aquapark", zona: "Lazise, sul lago di Garda (a circa 25 km da Verona)", tipo: "parco acquatico", descrizione: "Parco acquatico a Lazise, sul lago di Garda, aperto d'estate: nel 2026 dal 23 maggio al 13 settembre, in genere dalle 10 alle 18 e fino alle 19 nei fine settimana e in piena estate. I bambini sotto i 100 cm entrano gratis e non hanno bisogno del biglietto; da 100 a 140 cm c'è il ridotto. Prezzi e orari cambiano secondo il periodo: controllateli prima di partire.", festa: false },
+      { nome: "Fondazione Aida – Teatro Stimate", zona: "Verona, Teatro Stimate, via C. Montanari 1", tipo: "teatro per bambini", descrizione: "La compagnia di teatro ragazzi di Verona ha una stagione per famiglie la domenica alle 16.30 al Teatro Stimate. Nella stagione 2026/27 ci sono, tra gli altri, «La Regina delle Nevi» (dai 4 anni) il 20 dicembre 2026 e spettacoli di burattini a marzo e aprile 2027. C'è una tessera famiglia con 6 o 12 ingressi; i posti vanno prenotati in anticipo, per email o per telefono.", sito: "https://www.fondazioneaida.it/", festa: false },
     ],
     faq: [
       {
@@ -1296,7 +1308,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "padova",
     citta: "Padova",
-    aggiornata: "2026-12-08",
+    aggiornata: "2026-12-19",
     rispostaBreve:
       "A Padova si festeggia in playroom in citt\u00e0 \u2014 con l'area giochi riservata e la sala buffet separata \u2014 ma il grosso delle feste si fa nella cintura: Legnaro, Albignasego, Maser\u00e0, Limena e Curtarolo hanno ludoteche e parchi con gonfiabili, sale fino a 50 invitati e perfino un castello a tema medievale. Molte strutture offrono anche catering e feste a domicilio: fatevi mettere tutto nel preventivo.",
     intro:
@@ -1336,6 +1348,7 @@ export const CITTA_FESTE: CittaFeste[] = [
       },
       { nome: "Teatro ai Colli", zona: "Padova, via Monte Lozzo 16", tipo: "teatro per bambini", descrizione: "Teatro in via Monte Lozzo, a Padova, che accanto alla stagione di prosa ha una rassegna per bambini e famiglie, «Famiglie a Teatro». La stagione 2026/2027 ha 15 spettacoli la domenica alle 16.30, dal 29 novembre 2026 al 4 aprile 2027, con compagnie di teatro ragazzi di tutta Italia. Nella stagione 2026/2027 il biglietto costa 8 euro e l'abbonamento ai 15 spettacoli 100 euro. I biglietti si comprano online sul sito del teatro o in biglietteria; per le scuole c'è anche una programmazione al mattino.", sito: "https://www.teatroaicolli.it/", festa: false },
       { nome: "MUSME - Museo di Storia della Medicina", zona: "Padova, centro (via San Francesco 94)", tipo: "museo con laboratori per bambini", descrizione: "Museo interattivo di storia della medicina in via San Francesco 94, nel centro di Padova. Il sabato pomeriggio propone i laboratori EsperiMUSME per i bambini dai 6 agli 11 anni, oltre a visite guidate e attività per famiglie (a dicembre 2026, per esempio, il laboratorio «TEXERE»). Organizza compleanni: un'ora di laboratorio o di visita guidata, poi un'ora per torta e regali nel chiostro.", sito: "https://www.musme.it/" },
+      { nome: "Planetario di Padova", zona: "Padova, via Alvise Cornaro 1", tipo: "planetario (museo della scienza) con feste di compleanno", descrizione: "Un planetario con spettacoli sotto la cupola per il pubblico, le scuole e le famiglie: a dicembre 2026, per esempio, uno spettacolo di favole del cielo di circa mezz'ora, adatto ai bambini della primaria, e film sul Sistema Solare in versione per famiglie. Per i compleanni c'è un saluto a sorpresa alla fine di uno spettacolo, oppure una presentazione riservata fino a 75 minuti, con l'atrio per buffet e torta. La prenotazione si conferma pagando in anticipo.", sito: "https://www.planetariopadova.it/" },
     ],
     faq: [
       {
@@ -1363,7 +1376,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "trieste",
     citta: "Trieste",
-    aggiornata: "2026-12-09",
+    aggiornata: "2026-12-19",
     rispostaBreve:
       "A Trieste per la festa di compleanno si affitta la sala: la citt\u00e0 funziona pi\u00f9 a sale per feste \u2014 da 50 a 200 mq, spesso con animazione da aggiungere \u2014 che a ludoteche col pacchetto tutto compreso. Le eccezioni ci sono: una ludoteca da circa mille metri quadri in via Capodistria e la sala della parrocchia con l'area esterna, che resta l'opzione pi\u00f9 economica. Prenotate presto: le sale buone nel weekend vanno via settimane prima.",
     intro:
@@ -1387,6 +1400,7 @@ export const CITTA_FESTE: CittaFeste[] = [
       { nome: "Hangar Teatri", zona: "Trieste, via Luigi Pecenco 10", tipo: "teatro per bambini", descrizione: "Teatro di via Pecenco, a Trieste, con spettacoli per bambini e famiglie la domenica mattina, divisi per età: percorsi per i più piccoli dai 2 ai 6 anni e spettacoli consigliati dai 6 anni in su. Per l'appuntamento dedicato alla fascia 2-6 anni di domenica 6 dicembre 2026 il biglietto costa 6 euro. Organizza anche corsi di teatro per bambini e ragazzi per l'anno 2026/2027 e, nell'estate 2026, il festival TACT ha avuto una domenica dedicata alle famiglie.", sito: "https://www.hangarteatri.com/", festa: false },
       { nome: "Immaginario Scientifico (TS)", zona: "Trieste, Porto Vecchio (Magazzino 26)", tipo: "museo della scienza con feste di compleanno", descrizione: "Museo della scienza dell'Immaginario Scientifico al Magazzino 26 del Porto Vecchio di Trieste, con exhibit che si possono toccare e provare. Organizza compleanni per bambini dai 7 agli 11 anni, solo su prenotazione: prima un'attività dedicata al festeggiato e agli invitati, poi tempo libero per esplorare il museo e sperimentare con gli exhibit. Dal 1° maggio 2026 il museo è aperto dal martedì alla domenica dalle 10 alle 18, chiuso il lunedì. Nell'estate 2026 ha proposto le «Piccole serate al museo» per bambini dagli 8 ai 12 anni senza genitori, il 7 agosto e il 4 settembre, a 22 euro a bambino.", sito: "https://www.immaginarioscientifico.it/sedi/trieste" },
       { nome: "Teatro La Contrada", zona: "Trieste, Teatro Bobbio (via del Ghirlandaio 12) e Teatro dei Fabbri", tipo: "teatro con rassegna per famiglie", descrizione: "Il teatro stabile di Trieste ha una stagione per l'infanzia e la gioventù, con produzioni proprie e compagnie ospiti. La rassegna per famiglie «Ti racconto una fiaba» va in scena la domenica alle 11, tra il Teatro Bobbio di via del Ghirlandaio e il Teatro dei Fabbri; la stagione 2026/27 è partita l'8 novembre con «I musicanti di Brema». Per le scuole c'è la rassegna «A teatro in compagnia».", sito: "https://www.contrada.it/", festa: false },
+      { nome: "Museo Civico di Storia Naturale di Trieste", zona: "Trieste, via dei Tominz 4", tipo: "museo con laboratori per bambini", descrizione: "Il museo di storia naturale del Comune di Trieste, dove sono esposti due dinosauri trovati al Villaggio del Pescatore. Per bambini e famiglie propone laboratori e visite: il 3 novembre 2026, per esempio, un laboratorio per i 6-10 anni in cui ogni bambino ha dipinto e modellato un dinosauro di ceramica, e nel 2026 una serie di visite gratuite. Fino al 31 dicembre è aperto dal mercoledì alla domenica, dalle 10 alle 17.", sito: "https://museostorianaturaletrieste.it/", festa: false },
     ],
     faq: [
       {
@@ -1481,7 +1495,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "taranto",
     citta: "Taranto",
-    aggiornata: "2026-12-08",
+    aggiornata: "2026-12-19",
     rispostaBreve:
       "A Taranto la festa di compleanno per bambini si fa in sala feste: tra viale Jonio, il Rinascimento e la zona Lama ci sono sale con gonfiabili, playground e animatori, quasi sempre con buffet su ordinazione e formule da concordare di persona. Molte lavorano solo su appuntamento e i prezzi non sono pubblicati: telefonate presto e fatevi scrivere il preventivo.",
     intro:
@@ -1523,6 +1537,7 @@ export const CITTA_FESTE: CittaFeste[] = [
         sito: "https://mamainfanzia.it/sala-eventi",
       },
       { nome: "Teatro Crest - Auditorium TaTÀ", zona: "Taranto, Tamburi (via Grazia Deledda)", tipo: "teatro con rassegna per famiglie", descrizione: "Compagnia teatrale che gestisce l'Auditorium TaTÀ, in via Grazia Deledda, ai Tamburi. La rassegna per famiglie «favole&TAmburi» ha spettacoli la domenica alle 18 da ottobre a marzo; nella stagione 2026/27 ci sono, tra gli altri, «La fabbrica del tempo» il 6 dicembre e «Il più piccolo di tutti» il 14 febbraio 2027. Per un compleanno si possono prenotare i posti per uno spettacolo e il taglio della torta nel foyer.", sito: "https://www.teatrocrest.it/" },
+      { nome: "MArTA – Museo Archeologico Nazionale di Taranto", zona: "Taranto, via Cavour 10", tipo: "museo con laboratori per bambini", descrizione: "Il museo archeologico nazionale di Taranto, a pochi passi dalla stazione. Fino al 10 gennaio 2027 c'è la mostra «L'arte della vittoria», su atleti e gare nel Mediterraneo antico, con un percorso per i 6-14 anni accompagnati da un adulto: storie raccontate col kamishibai, copie di attrezzi sportivi antichi da toccare e giochi ispirati al salto in lungo e al lancio del disco. I minori di 18 anni entrano gratis.", sito: "https://museotaranto.cultura.gov.it/", festa: false },
     ],
     faq: [
       {
@@ -1550,7 +1565,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "prato",
     citta: "Prato",
-    aggiornata: "2026-12-09",
+    aggiornata: "2026-12-19",
     rispostaBreve:
       "A Prato la festa di compleanno per bambini si fa nel grande parco al coperto dell'Omnia Center \u2014 oltre 1000 mq climatizzati e cinque salette, col prezzo della sala che include l'ingresso per 10 bambini \u2014 oppure in una sala in centro: ce n'\u00e8 una da 100 mq da 150 \u20ac per 5 ore e una associativa in autogestione con un contributo. Prenotate il weekend con anticipo.",
     intro:
@@ -1588,6 +1603,7 @@ export const CITTA_FESTE: CittaFeste[] = [
       },
       { nome: "Museo del Tessuto – laboratori", zona: "Prato, via Puccetti 3", tipo: "museo con laboratori per famiglie", descrizione: "Il Museo del Tessuto di Prato, in via Puccetti 3, propone laboratori per bambini con un adulto e campi durante le vacanze, prenotabili sullo shop online del museo. A dicembre 2026, legati alla mostra «Sneaker Revolution», ci sono «Sneaker Birichine», laboratorio di musica e movimento per i 3-6 anni sabato 12 dicembre dalle 16.30 alle 18.30, e «Impronta che lasci!», laboratorio di stampa per i 6-10 anni il 19 dicembre, a 10 euro per un bambino con un adulto. Dal 28 al 30 dicembre 2026 c'è il Campus Kids Art per i 7-10 anni, dalle 8.30 alle 16.30, a 80 euro per i tre giorni, pasti esclusi, con al massimo 20 bambini.", sito: "https://www.museodeltessuto.it/", festa: false },
       { nome: "Centro Pecci", zona: "Prato, viale della Repubblica 277", tipo: "museo con laboratori per bambini", descrizione: "Il Centro per l'arte contemporanea Luigi Pecci propone «Centro Pecci Family»: laboratori del sabato pomeriggio, dalle 16 alle 18, per famiglie con bambini dai 3 ai 6 e dai 7 agli 11 anni, guidati dagli educatori del museo, nella stagione 2026/27. Si prenota con il modulo sul sito e si paga in biglietteria. Ci sono anche incontri per famiglie con bambini da 0 a 3 anni e un campus estivo per i 6-11 anni.", sito: "https://www.centropecci.it/", festa: false },
+      { nome: "Teatro Metastasio – MetRagazzi", zona: "Prato, Teatro Metastasio e Teatro Magnolfi", tipo: "teatro con rassegna per famiglie", descrizione: "Il teatro stabile di Prato ha una stagione per bambini e ragazzi, MetRagazzi, con spettacoli per le famiglie nel fine settimana alle 17 e repliche per le scuole al mattino. Nella stagione 2026/27 ci sono, tra gli altri, «Pop» (5-10 anni) sabato 19 dicembre 2026, «Il giardino dipinto» (4-8 anni) domenica 4 aprile 2027 e «Tana» (1-5 anni) domenica 18 aprile 2027.", sito: "https://www.metastasio.it/", festa: false },
     ],
     faq: [
       {
@@ -1957,7 +1973,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "cagliari",
     citta: "Cagliari",
-    aggiornata: "2026-12-04",
+    aggiornata: "2026-12-19",
     rispostaBreve: "A Cagliari la festa di compleanno per bambini si fa soprattutto nelle sale feste con playground e gonfiabili, in città e nell'hinterland: a Sestu c'è una sala di circa 200 mq con uno scivolo gonfiabile alto 6 metri, a Monserrato una sala di 160 mq con un giardino di 200 mq. Le sale lavorano spesso a turni pomeridiani: fissate la data con qualche settimana d'anticipo, soprattutto per il weekend.",
     intro: "Cagliari e i comuni vicini hanno diverse sale feste pensate per i più piccoli, con playground, gonfiabili e spazi per il buffet, e alcune hanno anche un giardino per le giornate di sole. Ecco qualche indirizzo da cui partire per organizzare una festa serena, dentro la città o a pochi minuti di strada.",
     locali: [
@@ -1966,6 +1982,7 @@ export const CITTA_FESTE: CittaFeste[] = [
       { nome: "Happy", zona: "Sestu", tipo: "sala feste con playground", descrizione: "Sala feste di circa 200 mq con playground, salterello, piscina di palline e scivolo gonfiabile alto 6 metri. È attrezzata per il catering con due frigoriferi e un forno a microonde.", sito: "https://www.happysalafestesestu.com/" },
       { nome: "Teatro delle Saline", zona: "Cagliari, piazzetta Billy Sechi", tipo: "teatro per bambini", descrizione: "Teatro in piazzetta Billy Sechi 3-4, a Cagliari, gestito dalla compagnia Akròama, che da anni propone la rassegna domenicale Famiglie a Teatro. Nella primavera 2026 gli spettacoli erano la domenica alle 17, preceduti da un breve momento di racconto, con biglietti da 9,50 € intero e 7,50 € ridotto. Per l'autunno 2026 il sito ha pubblicato il programma da ottobre a dicembre: alle 17 un pre-spettacolo di circa 15 minuti, alle 17.30 lo spettacolo. Il teatro ospita anche le matinée di teatro ragazzi per le scuole.", sito: "https://www.teatrodellesaline.it/", festa: false },
       { nome: "Museo Archeologico Nazionale di Cagliari", zona: "Cagliari, piazza Arsenale 1", tipo: "museo con laboratori per famiglie", descrizione: "Museo archeologico statale in piazza Arsenale 1 a Cagliari, parte dei Musei Nazionali di Cagliari. Nell'offerta educativa 2026 ci sono laboratori pensati per la scuola primaria e per le famiglie: in uno si scopre il mosaico di età romana e ogni partecipante realizza un piccolo mosaico su legno, in un altro si cercano i reperti del museo e si chiude con un cruciverba. Nel 2026 laboratori e visite guidate sono gratuiti su prenotazione, da chiedere per email. Nel museo c'è anche un Baby Pit Stop UNICEF, uno spazio tranquillo per allattare e cambiare i più piccoli.", sito: "https://museinazionalicagliari.cultura.gov.it/", festa: false },
+      { nome: "Tuttestorie – libreria per ragazzi", zona: "Cagliari, via Orlando 4", tipo: "libreria per ragazzi con laboratori", descrizione: "Una libreria per bambini e ragazzi nel centro di Cagliari che durante l'anno scolastico organizza laboratori per età, dagli 0-2 ai 6-12 anni, alcuni gratuiti. Organizza anche il festival di letteratura per ragazzi Tuttestorie: l'edizione 2026 si è tenuta dal 7 all'11 ottobre.", sito: "https://www.tuttestorie.it/", festa: false },
     ],
     faq: [
       { domanda: "Meglio una sala in città o nell'hinterland?", risposta: "Dipende da dove abitano gli invitati: in città c'è per esempio Edoland, mentre a Monserrato e Sestu si trovano spazi ampi con playground e gonfiabili. Guardate soprattutto il parcheggio e i tempi di strada per le famiglie." },

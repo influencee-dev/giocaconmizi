@@ -1093,4 +1093,21 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
+  {
+    slug: "valsamoggia",
+    citta: "Valsamoggia",
+    aggiornata: "2026-12-19",
+    rispostaBreve: "A Valsamoggia una festa di compleanno per bambini diversa dal solito si fa al castello: il museo della Rocca dei Bentivoglio, a Bazzano, organizza compleanni con un laboratorio scelto dal festeggiato e una saletta per la merenda. Per i più piccoli, fino a tre anni, a Crespellano c'è la ludoteca L'Oasi dell'Infanzia.",
+    intro: "Valsamoggia, tra Bologna e Modena, ha un museo in un castello che fa laboratori e compleanni per bambini e una ludoteca per i più piccoli.",
+    locali: [
+      { nome: "Musei della Valsamoggia – Rocca dei Bentivoglio", zona: "Bazzano (Valsamoggia), via Contessa Matilde 10", tipo: "museo in un castello con laboratori e compleanni", descrizione: "Il museo archeologico sta dentro la Rocca dei Bentivoglio, a Bazzano. Per i compleanni il festeggiato sceglie un laboratorio didattico guidato dagli operatori del museo, e c'è una saletta con i tavoli per la merenda. D'estate propone laboratori serali gratuiti per i 6-12 anni: nel 2026, per esempio, l'8 luglio. Costi e date dei compleanni si chiedono al museo.", sito: "https://www.frb.valsamoggia.bo.it/musei/" },
+      { nome: "L'Oasi dell'Infanzia", zona: "Crespellano (Valsamoggia), via Paolo Borsellino 18/A", tipo: "ludoteca per bambini da 0 a 3 anni", descrizione: "Ludoteca e baby parking per i bambini fino a tre anni, dove il gioco serve a stare con gli altri e a imparare. Propone laboratori sensoriali, musica e feste di stagione: nel 2026, per esempio, quella di Carnevale.", sito: "https://loasidellinfanzia.it/", festa: false },
+    ],
+    faq: [
+      { domanda: "Dove si fa una festa di compleanno per bambini a Valsamoggia?", risposta: "Al museo della Rocca dei Bentivoglio, a Bazzano: il festeggiato sceglie un laboratorio guidato dagli operatori del museo e c'è una saletta per la merenda." },
+      { domanda: "Quanto costa la festa al museo?", risposta: "Il museo non pubblica un listino con l'anno: costi e date si chiedono quando prenotate, con il numero dei bambini." },
+      { domanda: "C'è qualcosa per i bambini sotto i tre anni?", risposta: "Sì: a Crespellano la ludoteca L'Oasi dell'Infanzia accoglie i bambini fino a tre anni, con laboratori sensoriali, musica e feste di stagione." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+    ],
+  },
 ];
