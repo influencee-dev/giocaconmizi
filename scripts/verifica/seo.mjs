@@ -324,6 +324,25 @@ ok(
     mappa.includes("/unisci-i-puntini-da-stampare</loc>") && gioco.includes('href="/unisci-i-puntini-da-stampare"') && disegni.includes('href="/unisci-i-puntini-da-stampare"'));
 }
 
+// 3-octies. Foglie da colorare (20/12/2026, cantiere 9): sei PDF veri più quello con tutte e
+// il foglio delle forme, sette anteprime, FAQ, nella sitemap; ci portano la scheda del gioco
+// «Le foglie» e la pagina dei disegni da colorare.
+{
+  const html = await testo("/foglie-da-colorare");
+  const pdf = [...html.matchAll(/href="(\/stampabili\/foglie-[a-z-]+\.pdf)"/g)].map((m) => m[1]);
+  const veri = await Promise.all(pdf.map(async (u) => { const r = await fetch(`${BASE}${u}`); const b = Buffer.from(await r.arrayBuffer()); return r.ok && b.subarray(0, 5).toString() === "%PDF-"; }));
+  const anteprime = [...html.matchAll(/src="(\/stampabili\/foglie-[a-z-]+\.webp)"/g)].map((m) => m[1]);
+  const viste = await Promise.all(anteprime.map(async (u) => (await fetch(`${BASE}${u}`)).ok));
+  ok("foglie da colorare: titolo, sei PDF veri più tutte e le forme, sette anteprime, FAQ",
+    /<title>Foglie da colorare/.test(html) && pdf.length === 8 && pdf.includes("/stampabili/foglie-tutte.pdf") && pdf.includes("/stampabili/foglie-forme.pdf") && veri.every(Boolean) && anteprime.length === 7 && viste.every(Boolean) && html.includes('"FAQPage"'),
+    `${pdf.length} PDF (${veri.filter((v) => !v).length} rotti), ${anteprime.length} anteprime`);
+  const mappa = await sitemapIntera();
+  const gioco = await testo("/giochi/le-foglie");
+  const disegni = await testo("/disegni-da-colorare");
+  ok("foglie da colorare: nella sitemap, ci portano il gioco «Le foglie» e i disegni da colorare",
+    mappa.includes("/foglie-da-colorare</loc>") && gioco.includes('href="/foglie-da-colorare"') && disegni.includes('href="/foglie-da-colorare"'));
+}
+
 // Battesimi, comunioni e cresime (12/12/2026): le schede il cui sito ne parla lo dicono, col link
 // alla pagina del sito; la pagina feste della città le raccoglie. Le escluse a mano non compaiono.
 {

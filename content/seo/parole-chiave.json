@@ -479,9 +479,13 @@
       "volume": 2400,
       "difficolta": 17,
       "sezione": "scienze",
-      "pagina": null,
-      "stato": "manca",
-      "cosa_fare": "Idea: le forme delle foglie anche da colorare."
+      "pagina": "/foglie-da-colorare",
+      "stato": "fatto",
+      "cosa_fare": "Idea: le forme delle foglie anche da colorare.",
+      "fatto": {
+        "data": "2026-12-20",
+        "come": "pagina /foglie-da-colorare con sei PDF A4 (scripts/foglie-da-colorare.ts), il PDF con tutte e il foglio «Le forme delle foglie»"
+      }
     },
     {
       "ricerca": "parti della pianta",

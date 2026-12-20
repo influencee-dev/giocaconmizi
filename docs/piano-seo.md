@@ -22,7 +22,7 @@ Stati: **fatto** · **in corso** · **da fare** · **da decidere** (serve una ri
 | 6 | «Vicino a me» negli hub della directory | parco avventura vicino a me 5.400, ludoteca 4.400, parco acquatico 3.600… | fatto il 26/11/2026 |
 | 7 | Inviti e biglietti: le parole che mancano | inviti digitali 1.900, frasi per inviti 880, cosa scrivere 390 | fatto il 27/11/2026 |
 | 8 | Storie: «favole della buonanotte» | 12.100 + 720 | fatto il 27/11/2026 |
-| 9 | Stampabili veri (PDF) | disegni da colorare da stampare 40.500, puntini 880 | in corso: /disegni-da-colorare il 4/12/2026 (i sei disegni di Colora con Mizi in PDF e i dieci di Natale); /unisci-i-puntini-da-stampare il 16/12/2026 (sette figure); restano le foglie |
+| 9 | Stampabili veri (PDF) | disegni da colorare da stampare 40.500, foglie 2.400, puntini 880 | fatto il 20/12/2026: /disegni-da-colorare il 4/12 (i sei disegni di Colora con Mizi in PDF e i dieci di Natale); /unisci-i-puntini-da-stampare il 16/12 (sette figure); /foglie-da-colorare il 20/12 (sei foglie e il foglio delle forme) |
 | 10 | Autorità: bollino per i locali e link dalle scuole | tutte (autorità oggi 1/100) | da fare |
 | 11 | Search Console, Bing e IndexNow | tutte | in corso: IndexNow fatto il 29/11/2026; Search Console e Bing Webmaster da Giorgia |
 | 12 | Entità per le AI: chi c'è dietro Giocamizi | tutte le risposte AI | fatto il 29/11/2026 |
@@ -152,6 +152,13 @@ Fatto il 16/12/2026 (co-work): pagina `/unisci-i-puntini-da-stampare` con sette 
 usano gioco e script) più il cuore (12 puntini) e l'albero di Natale (15). Il numero sta fuori dall'angolo che il
 puntino fa con i vicini; il primo puntino è cerchiato. Collegata dalla scheda del gioco e da /disegni-da-colorare,
 nella sitemap e in llms.txt; «unisci i puntini da stampare pdf» (880) segnata fatta. Restano le foglie.
+
+Fatto il 20/12/2026 (co-work): pagina `/foglie-da-colorare` con sei foglie a contorni neri (`npx tsx
+scripts/foglie-da-colorare.ts` → `public/stampabili/foglie-*`: anteprima WebP, PDF A4 per foglia, `foglie-tutte.pdf` e
+`foglie-forme.pdf`, un foglio con le sei forme e il nome sotto). Le cinque forme del gioco «Le foglie» (ovale, palmata,
+cuoriforme, lanceolata, aghiforme) più la quercia (lobata); picciolo e aghi «a tubo», così si colorano anche loro.
+Collegata dalla scheda del gioco e da /disegni-da-colorare, nella sitemap e in llms.txt; «foglie da colorare» (2.400)
+segnata fatta. Cantiere 9 chiuso.
 
 ## 10. Autorità
 

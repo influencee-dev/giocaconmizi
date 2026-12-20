@@ -125,6 +125,7 @@ async function vociPerRamo(): Promise<Record<RamoSitemap, MetadataRoute.Sitemap>
     "/natale/biglietti-di-natale-da-colorare",
     "/disegni-da-colorare",
     "/unisci-i-puntini-da-stampare",
+    "/foglie-da-colorare",
   ];
 
   const competenze = [

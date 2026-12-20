@@ -151,8 +151,12 @@ export default function DisegniDaColorarePage() {
             <strong>Un pomeriggio in classe.</strong> Il PDF con tutti e sei si stampa una volta e basta per un gruppo: ognuno sceglie il suo. Per chi conta già, ci sono anche gli{" "}
             <Link href="/unisci-i-puntini-da-stampare" className="font-bold text-viola underline">
               unisci i puntini da stampare
-            </Link>
-            .
+            </Link>{" "}
+            e, per scienze, le{" "}
+            <Link href="/foglie-da-colorare" className="font-bold text-viola underline">
+              foglie da colorare
+            </Link>{" "}
+            con le loro forme.
           </li>
         </ul>
       </section>

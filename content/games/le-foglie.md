@@ -35,3 +35,6 @@ Perché ricordano un oggetto: la lancia per la lanceolata, il cuore per la cuori
 
 **In che classe si studia?**
 In seconda elementare, nel programma di scienze sulle piante.
+
+**Ci sono le foglie da colorare da stampare?**
+Sì: le cinque forme del gioco, più la foglia di quercia, sono in PDF A4 nella pagina [Foglie da colorare](/foglie-da-colorare), una per pagina o tutte insieme su un foglio con il nome sotto.
