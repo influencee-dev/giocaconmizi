@@ -139,6 +139,12 @@
 // Latina, Marcianise, Piombino, Massafra, Milazzo, Mascalucia, Augusta, Avola, Comiso. Piste: Segrate (Happy Day
 // Ludoteca, listino 2026/27, manca il secondo posto), Guidonia (piscina comunale senza anno), Nichelino (Higher
 // Parks senza anno). Parma e Foggia: niente di nuovo (Pilotta di riserva, date mancanti).
+// Il 20/12/2026 9 posti nuovi: Ravenna e Modena (planetari), Venezia (Museo di Storia Naturale), Brescia (Teatro
+// Grande), Livorno (laboratori del Goldoni 2026/27; la rassegna famiglie resta senza), Reggio Emilia (Palazzo dei
+// Musei), Messina (Teatro dei 3 Mestieri, festa: false: le feste sul sito senza pagina né anno), Parma (Museo d'Arte
+// Cinese), Perugia (Morlacchi, laboratori durante gli spettacoli). Città nuove: nessuna cercata oggi. Di riserva:
+// Museo della Città di Rimini (festival senza date ed età), MEIS di Ferrara (offerta solo scuole). Scartati: POST di
+// Perugia (fermo a dicembre 2025), Museo di Storia Naturale di Ferrara (chiuso per lavori), Centro Teatrale Bresciano.
 // Il 15/12/2026 aperte Abbiategrasso (I Leprotti, Biblioteca civica Romeo Brambilla) e
 // Civitanova Marche (Youngo Cuore Adriatico, Biblioteca Silvio Zavatti; Disco Bowling non
 // ricontrollato, non inserito); 5 posti nuovi a Lecce, Cremona (Teatro Ponchielli: ora c'è una
@@ -1168,7 +1174,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "venezia",
     citta: "Venezia",
-    aggiornata: "2026-12-08",
+    aggiornata: "2026-12-20",
     rispostaBreve:
       "A Venezia la maggior parte delle feste di compleanno per bambini si fa in terraferma, tra Mestre e dintorni: trampoline park con sala privata (pacchetto base 120 \u20ac nei feriali, 150 \u20ac nel weekend), ristoranti per eventi con area giochi e perfino il compleanno in fattoria. In centro storico gli spazi sono pochissimi (la ludoteca comunale di Castello \u00e8 chiusa dal 2022), quindi chi abita in laguna di solito festeggia oltre il ponte.",
     intro:
@@ -1208,6 +1214,7 @@ export const CITTA_FESTE: CittaFeste[] = [
       },
       { nome: "Caribe Bay", zona: "Jesolo, sul litorale veneziano", tipo: "parco acquatico", descrizione: "Parco acquatico a tema caraibico a Jesolo, aperto d'estate: nel 2026 tutti i giorni dal 30 maggio al 13 settembre. Per le famiglie con bambini piccoli c'è Pirates' Bay, una baia con la spiaggia di sabbia bianca e le attrazioni per i bambini. I bambini fino a 100 cm entrano gratis e tra 100 e 140 cm pagano il ridotto. Dal 2026 dal parco si arriva anche al minigolf a tema, con 24 buche, su prenotazione.", sito: "https://www.caribebay.it/", festa: false },
       { nome: "M9 - Museo del '900", zona: "Mestre, via Giovanni Pascoli 11", tipo: "museo con laboratori per bambini", descrizione: "Museo del Novecento nel centro di Mestre, in via Giovanni Pascoli 11. Per scuole e famiglie propone laboratori divisi per età (tinkering, robotica, arte), camp nelle vacanze e giornate a tema. Organizza compleanni: un laboratorio di un'ora e mezza, oppure laboratorio e taglio della torta in uno spazio riservato, con almeno 10 bambini. Il catalogo delle attività educative 2026/27 è sul sito.", sito: "https://www.m9museum.it/" },
+      { nome: "Museo di Storia Naturale Giancarlo Ligabue", zona: "Venezia, Santa Croce 1730, Fontego dei Turchi", tipo: "museo con laboratori per bambini", descrizione: "Il museo di scienze naturali sul Canal Grande, alla fermata San Stae del vaporetto, con collezioni che vanno dai dinosauri alla laguna. Le attività per famiglie si prenotano online tutto l'anno, per gruppi da 1 a 4 adulti con bambini e ragazzi fino a 14 anni, con il biglietto del museo compreso. D'estate c'è un camp per i 7-11 anni: nel 2026 c'è stato.", sito: "https://msn.visitmuve.it/", festa: false },
     ],
     faq: [
       {
@@ -1235,7 +1242,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "messina",
     citta: "Messina",
-    aggiornata: "2026-12-08",
+    aggiornata: "2026-12-20",
     rispostaBreve:
       "A Messina la festa di compleanno per bambini si fa nei parchi giochi con gonfiabili e playground \u2014 i pi\u00f9 grandi sono lungo la costa, da Galati Marina a Torre Faro \u2014 oppure in ludoteca in centro citt\u00e0. Per i pi\u00f9 grandi c'\u00e8 anche il lasergame con la caccia al tesoro. Quasi tutti propongono pacchetti con animazione e sale a tema: fatevi elencare per iscritto cosa \u00e8 compreso.",
     intro:
@@ -1281,6 +1288,7 @@ export const CITTA_FESTE: CittaFeste[] = [
         sito: "https://www.lasergamemessina.it",
       },
       { nome: "Parco Avventura dei Peloritani", zona: "Messina, Monti Peloritani (SP 50 bis)", tipo: "parco avventura con percorsi sugli alberi", descrizione: "Parco avventura in una pineta dei Monti Peloritani, lungo la strada provinciale 50 bis, a circa mille metri di quota. Ha percorsi sospesi divisi per età e altezza: il più facile è per i 4-6 anni, e fino a 10 anni i bambini usano una linea di vita continua. Organizza compleanni nel parco e affitta tavoli da picnic. La stagione 2026 è partita il 12 aprile; nei mesi freddi apre su prenotazione.", sito: "https://www.parcoavventuradeipeloritani.com/" },
+      { nome: "Teatro dei 3 Mestieri", zona: "Messina, Tremestieri, S.S. 114 km 5,600", tipo: "teatro per famiglie", descrizione: "Una piccola sala teatrale di 69 posti nella zona sud di Messina. Ha una rassegna per famiglie con spettacoli di figura e laboratori, come quello per costruire pupazzi, e tiene corsi di teatro divisi per età, dai 4-7 anni in su, e corsi di musica per bambini: quelli del 2026/27 sono cominciati a fine settembre.", sito: "https://www.teatrodei3mestieri.it/", festa: false },
     ],
     faq: [
       {
@@ -1428,7 +1436,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "brescia",
     citta: "Brescia",
-    aggiornata: "2026-12-08",
+    aggiornata: "2026-12-20",
     rispostaBreve:
       "A Brescia la festa di compleanno per bambini si fa in ludoteca o in una sala affittata: in centro c'\u00e8 perfino il parco scientifico con la sala da 100 \u20ac per la mezza giornata (animazione esclusa, fino a una trentina di bambini), e per i pi\u00f9 grandi il lasergame da 17 \u20ac a partecipante. In Valtrompia, a Concesio, la ludoteca col ristorante fa stare comodi anche i genitori.",
     intro:
@@ -1468,6 +1476,7 @@ export const CITTA_FESTE: CittaFeste[] = [
       },
       { nome: "Museo di Santa Giulia – famiglie", zona: "Brescia, centro storico (Museo di Santa Giulia)", tipo: "museo con laboratori per famiglie", descrizione: "La Fondazione Brescia Musei organizza laboratori per bambini e famiglie al Museo di Santa Giulia, nel centro storico di Brescia, e negli altri musei civici della città. Per le feste di Natale 2026 c'è il programma «Il Museo per il tuo Natale»: sabato 12 dicembre 2026 alle 15.30, per esempio, «Aspettando Santa Lucia» propone due laboratori in parallelo, uno per i bambini dai 3 ai 5 anni e uno dai 6 agli 11, a 8 euro per i bambini e 8 euro per gli adulti. Durante le vacanze c'è il Winter Camp «Avventure di Natale» per i 6-11 anni, dalle 8.30 alle 15.30: nel 2026 costa 50 euro per il 23 e 24 dicembre e 85 euro dal 28 al 31 dicembre, con sconti per il secondo figlio. Le attività si prenotano al Centro Unico Prenotazioni della Fondazione.", sito: "https://www.bresciamusei.com/", festa: false },
       { nome: "Teatro Telaio", zona: "Brescia (Teatro Borsoni e Teatro Colonna; sede in via Villa Glori 10/B)", tipo: "teatro con rassegna per famiglie", descrizione: "Compagnia di teatro per ragazzi di Brescia che da quasi trent'anni cura la rassegna «Storie Storie Storie»: spettacoli per famiglie la domenica alle 16, soprattutto al Teatro Borsoni e al Teatro Colonna, con uno «Speciale Piccolissimi» per gli 0-3 anni. Tiene anche corsi di teatro per bambini e, dal 18 al 28 febbraio 2027, il festival TRAME per le nuove generazioni.", sito: "https://www.teatrotelaio.it/", festa: false },
+      { nome: "Teatro Grande", zona: "Brescia, corso Zanardelli 9", tipo: "teatro con attività per famiglie", descrizione: "Il teatro d'opera storico di Brescia. Con «Il Grande per i Piccoli» (nel 2026 il 14 novembre) il teatro si riempie di laboratori, angoli gioco e letture per i più piccoli, e il pomeriggio si chiude con uno spettacolo in Sala Grande, con un biglietto ridotto sotto gli 11 anni. Propone anche una visita-gioco a caccia di tesori nel teatro e un progetto d'opera per i ragazzi dai 6 ai 14 anni.", sito: "https://teatrogrande.it/", festa: false },
     ],
     faq: [
       {
@@ -1695,7 +1704,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: 'modena',
     citta: 'Modena',
-    aggiornata: "2026-12-09",
+    aggiornata: "2026-12-20",
     rispostaBreve:
       "A Modena la festa di compleanno per bambini si fa nella grande ludoteca al coperto di Modena Est — 1.300 mq di gonfiabili e playground per i bambini fino a 10 anni — oppure in posti diversi dal solito: l'ippodromo ha una sala compleanni con gonfiabili e spazio all'aperto, e a Campogalliano il Museo della Bilancia organizza le feste per i bambini dai 6 ai 10 anni.",
     intro:
@@ -1734,6 +1743,7 @@ export const CITTA_FESTE: CittaFeste[] = [
       },
       { nome: "Teatro Pavarotti-Freni", zona: "Modena, centro (corso Canalgrande 85)", tipo: "teatro per bambini", descrizione: "Il Teatro Comunale Pavarotti-Freni, il teatro dell'opera di Modena in corso Canalgrande, ha una rassegna per ragazzi e famiglie chiamata «Musica su Misura», con musica, teatro, opera e danza. La stagione 2026/2027 va dal 13 dicembre 2026 a maggio 2027 e ogni spettacolo ha un'età consigliata, per esempio dai 3 ai 7 anni per «Il più furbo» e dai 5 anni per «Pierino e il lupo». Si apre domenica 13 dicembre 2026 alle 17.30 con «I salvatori della mezzanotte», opera per bambini dai 7 anni, e si chiude domenica 16 maggio 2027 alle 17.30 con «Jack e il fagiolo magico», per i 7-12 anni; nei giorni dopo ci sono le repliche per le scuole. Per «I salvatori della mezzanotte» il biglietto costa 5 euro per i ragazzi (8 euro con l'itinerario didattico) e 15 euro intero per gli adulti. I biglietti si comprano in biglietteria o online.", sito: "https://www.teatrocomunalemodena.it/", festa: false },
       { nome: "Teatro Storchi", zona: "Modena, centro (largo Garibaldi 15)", tipo: "teatro con rassegna per famiglie", descrizione: "Al Teatro Storchi, Emilia Romagna Teatro ha da molte stagioni la rassegna per famiglie «La domenica non si va a scuola», con spettacoli la domenica pomeriggio alle 16.30; nella stagione 2026/27 c'è, tra gli altri, «AiAiAi Pinocchio!» della Compagnia Artemis Danza, il 29 novembre 2026. Il teatro ha anche un cartellone di spettacoli al mattino per le scuole.", sito: "https://modena.emiliaromagnateatro.com/", festa: false },
+      { nome: "Civico Planetario «F. Martino»", zona: "Modena, viale Jacopo Barozzi 31", tipo: "planetario (museo della scienza) con spettacoli per bambini", descrizione: "Il planetario comunale di Modena, dove si entra solo durante le attività guidate dal personale, senza visite libere. In calendario ci sono incontri sotto la cupola, alcuni per famiglie con bambini dai 7 anni, laboratori per le scuole e corsi di astronomia: l'ultimo del 2026 è andato dal 27 ottobre al 15 dicembre.", sito: "https://www.planetariodimodena.it/", festa: false },
     ],
     faq: [
       {
@@ -1761,7 +1771,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: 'parma',
     citta: 'Parma',
-    aggiornata: "2026-12-12",
+    aggiornata: "2026-12-20",
     rispostaBreve:
       'A Parma la festa di compleanno per bambini si fa nei parchi giochi al coperto — il più grande supera i 1.600 mq, con pacchetti tutto compreso o sale da noleggiare — o nelle ludoteche con playground e laboratori creativi, dove si può personalizzare il pacchetto. Ci sono anche sale più raccolte per le feste a tema: chiedete un preventivo scritto con tutto incluso.',
     intro:
@@ -1792,6 +1802,7 @@ export const CITTA_FESTE: CittaFeste[] = [
       },
       { nome: "Teatro Regio – Regio Young", zona: "Parma, centro (strada Garibaldi)", tipo: "teatro per bambini", descrizione: "Il Teatro Regio di Parma, il teatro d'opera della città in strada Garibaldi, ha una stagione per bambini e ragazzi chiamata Regio Young, con spettacoli musicali e d'opera e repliche per le famiglie e per le scuole. Nella stagione 2026/2027 c'è, tra gli altri, «Piccolo Orso e la montagna di ghiaccio», fiaba musicale sullo scioglimento dei ghiacciai per i 6-14 anni, con due repliche per le famiglie sabato 5 dicembre 2026 alle 15 e alle 18; a febbraio 2027 c'è «Opera meno 9», viaggio musicale per famiglie in attesa. Nel listino della stagione il biglietto di «Piccolo Orso» costa 10 euro intero e 8 euro ridotto fino a 15 anni. I biglietti per gli spettacoli famiglie sono in vendita dall'8 settembre 2026 in biglietteria e dal 9 settembre online.", sito: "https://teatroregioparma.it/", festa: false },
       { nome: "Teatro delle Briciole", zona: "Parma, Teatro al Parco (Parco Ducale 1)", tipo: "teatro con rassegna per famiglie", descrizione: "Il teatro per ragazzi di Solares Fondazione delle Arti, al Teatro al Parco nel Parco Ducale, con tre sale, un'area cinema all'aperto e un grande foyer. Oltre alle rassegne per le scuole propone spettacoli e laboratori per bambini e famiglie: dal 9 al 19 dicembre 2026 c'è «Conta che ti racconto…», con narrazioni teatrali e laboratori creativi.", sito: "https://www.solaresdellearti.it/", festa: false },
+      { nome: "Museo d'Arte Cinese ed Etnografico", zona: "Parma, viale San Martino 8", tipo: "museo con laboratori per bambini", descrizione: "Un museo di arte e oggetti dalla Cina e da altri paesi del mondo. Propone laboratori di ceramica per bambini e genitori e attività per le scuole: nella primavera 2026, per esempio, un corso di ceramica per i 6-14 anni, da aprile a giugno.", sito: "https://museocineseparma.org/", festa: false },
     ],
     faq: [
       {
@@ -1819,7 +1830,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "reggio-emilia",
     citta: "Reggio Emilia",
-    aggiornata: "2026-12-12",
+    aggiornata: "2026-12-20",
     rispostaBreve: "A Reggio Emilia una festa di compleanno per bambini si fa al Bowling 2000 di Cella, che organizza feste con bowling e laser game per bambini e ragazzi dai 4 ai 18 anni, oppure in fattoria: con gli asini dell'Asineria al Mauriziano o tra gli animali di Fattoria Alex a Quattro Castella. Se scegliete una festa all'aperto, chiedete sempre qual è il piano B in caso di pioggia: all'Asineria, per esempio, con il maltempo l'attività con gli asini viene annullata.",
     intro: "Reggio Emilia è una città a misura di bambino, con una lunga tradizione educativa e una campagna che comincia a pochi minuti dal centro. Per il compleanno si può scegliere tra una sfida al laser game o un pomeriggio in fattoria con gli animali.",
     locali: [
@@ -1828,6 +1839,7 @@ export const CITTA_FESTE: CittaFeste[] = [
       { nome: "Fattoria Alex", zona: "Quattro Castella", tipo: "fattoria didattica, spazi all'aperto", descrizione: "Fattoria sulle colline reggiane che organizza compleanni all'aperto con animazione, contatto con gli animali e laboratori a scelta, come le erbe aromatiche o la caccia al tesoro. Per i mesi freddi c'è un salone riscaldato da circa 35 persone.", sito: "https://fattoriaalex.it/" },
       { nome: "I Teatri di Reggio Emilia – Famiglie", zona: "Reggio Emilia, Teatro Ariosto e Teatro Cavallerizza (viale Allegri)", tipo: "teatro per bambini", descrizione: "La Fondazione I Teatri di Reggio Emilia ha una Stagione Famiglie con spettacoli la domenica al Teatro Cavallerizza e al Teatro Ariosto, ciascuno con l'età consigliata (per esempio 3-8 o 6-10 anni). Per la stagione 2026/2027 l'abbonamento a cinque spettacoli costa 35 euro per gli adulti e 30 euro sotto i 12 anni; abbonamenti e biglietti si comprano su Vivaticket e in biglietteria. Accanto alla stagione c'è la rassegna «1,2,3 stella» per bambini e ragazzi dai 2 ai 14 anni, e al Teatro Municipale Valli ci sono visite guidate dietro le quinte per bambini dagli 8 anni.", sito: "https://www.iteatri.re.it/", festa: false },
       { nome: "Centro Internazionale Loris Malaguzzi", zona: "Reggio Emilia, viale Ramazzini 72/A", tipo: "centro con laboratori e atelier per bambini e famiglie", descrizione: "Il centro di Reggio Children, con atelier stabili aperti a famiglie, bambini e scuole: la creta, i segreti della carta, l'atelier Raggio di Luce, gli ingranaggi e i paesaggi digitali. Una domenica al mese, da settembre a maggio, apre a bambini e famiglie con «Bambini al Centro». Il sito indica la chiusura invernale dal 24 dicembre 2026 al 6 gennaio 2027.", sito: "https://www.reggiochildren.it/centro-internazionale-loris-malaguzzi/", festa: false },
+      { nome: "Palazzo dei Musei", zona: "Reggio Emilia, via Spallanzani 1", tipo: "museo con laboratori per bambini", descrizione: "La sede principale dei Musei Civici, in centro, con collezioni di storia naturale, archeologia e arte. Con «Il Museo dei ragazzi» propone laboratori per bambini tra le collezioni, in cicli di sabati pomeriggio: l'ultimo del 2026 dal 15 novembre al 19 dicembre.", sito: "https://musei.comune.re.it/", festa: false },
     ],
     faq: [
       { domanda: "Dove festeggiare a Reggio Emilia con bambini piccoli?", risposta: "Per i più piccoli la fattoria è la scelta più tranquilla: l'Asineria al Mauriziano e Fattoria Alex a Quattro Castella propongono compleanni con il contatto diretto con gli animali, in spazi verdi e con una sala per quando fa freddo o piove." },
@@ -1839,7 +1851,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "perugia",
     citta: "Perugia",
-    aggiornata: "2026-12-09",
+    aggiornata: "2026-12-20",
     rispostaBreve: "A Perugia la festa di compleanno per bambini si fa nei parchi giochi al coperto e nelle sale feste, come Partyland a Balanzano (330 mq, feste di quattro ore) o la sala a tema sport di FestePerugia (450 mq, dai 3 ai 12 anni); nella bella stagione c'è la Città della Domenica, con pacchetti compleanno all'aperto. Alcune sale lavorano a turni fissi e il weekend si riempie presto: bloccate la data qualche settimana prima e chiedete subito se pulizie, buffet e uso esclusivo sono inclusi.",
     intro: "Perugia è una città a misura di famiglia, con sale feste e parchi giochi al coperto sparsi tra i quartieri e le frazioni lungo la E45. Per i mesi caldi c'è poi la Città della Domenica, uno dei parchi divertimenti per famiglie più antichi d'Italia, aperto negli anni Cinquanta.",
     locali: [
@@ -1873,6 +1885,7 @@ export const CITTA_FESTE: CittaFeste[] = [
       },
       { nome: "Fontemaggiore – Teatro Brecht", zona: "Perugia, San Sisto (Teatro Brecht, viale San Sisto 93)", tipo: "teatro per bambini", descrizione: "Fontemaggiore, centro di produzione teatrale di Perugia, cura la rassegna «Teatro di Domenica» per bambini e famiglie al Teatro Brecht, in viale San Sisto 93. Nella stagione 2026/2027 gli spettacoli della domenica iniziano alle 17: a dicembre 2026, per esempio, c'è «A Christmas Carol» (13 dicembre), recitato in inglese ma pensato per un pubblico di tutte le età. Nella stagione 2026/2027 il biglietto unico costa 7,50 euro in biglietteria, più 1 euro di prevendita se si compra online; nei giorni di spettacolo la biglietteria apre alle 16. Fontemaggiore organizza anche spettacoli al mattino per le scuole.", sito: "https://fontemaggiore.it/", festa: false },
       { nome: "Galleria Nazionale dell'Umbria", zona: "Perugia, Palazzo dei Priori (corso Vannucci 19)", tipo: "museo con laboratori per bambini", descrizione: "La pinacoteca nazionale dell'Umbria, dentro Palazzo dei Priori, propone attività per famiglie con una visita tematica e un laboratorio creativo, su prenotazione. Per le Giornate Europee del Patrimonio, il 26 e 27 settembre 2026, ha organizzato una visita con laboratorio di pittura per i 5-12 anni, in cui ogni bambino dipinge il proprio ritratto. Nel museo c'è un Baby Pit Stop UNICEF.", sito: "https://gallerianazionaledellumbria.it/", festa: false },
+      { nome: "Teatro Morlacchi – Mentre i grandi sono a teatro", zona: "Perugia, piazza Morlacchi 13", tipo: "teatro per famiglie", descrizione: "Il teatro del Teatro Stabile dell'Umbria, nel centro di Perugia. Nella stagione 2026/27, in quattro serate, mentre i genitori guardano lo spettacolo i bambini dai 6 ai 12 anni fanno un laboratorio nel teatro.", sito: "https://teatrostabile.umbria.it/", festa: false },
     ],
     faq: [
       {
@@ -1896,7 +1909,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "livorno",
     citta: "Livorno",
-    aggiornata: "2026-12-12",
+    aggiornata: "2026-12-20",
     rispostaBreve: "A Livorno una festa di compleanno per bambini si fa volentieri all'Acquario, con formule per 4-6 e 7-12 anni e un'attività guidata di un'ora e mezza, o al Museo di Storia Naturale del Mediterraneo, con un laboratorio scientifico per gruppi fino a 30 persone. Per giocare e muoversi c'è il fun center di Porta a Mare con sale feste e playground, e sulle colline una fattoria didattica affitta aula, giardino e parco giochi. Al museo le feste si fanno solo il giovedì e la domenica da settembre a maggio: fissate la data con anticipo.",
     intro: "Livorno offre alle famiglie un mix raro: feste educative tra acquario e museo di scienze naturali, un grande centro di divertimento al porto e spazi verdi in collina. Che il festeggiato ami il mare, gli esperimenti o correre all'aria aperta, c'è un posto adatto a ogni età e a ogni stagione.",
     locali: [
@@ -1929,6 +1942,7 @@ export const CITTA_FESTE: CittaFeste[] = [
         sito: "https://limonenelverde.it"
       },
       { nome: "Ludoteca La Ruzzeria", zona: "Livorno, via Stenone 14", tipo: "ludoteca", descrizione: "Una delle tre ludoteche del servizio ludotecario del Comune di Livorno, per i bambini dai 3 ai 14 anni (sotto gli 8 anni con un adulto), con la tessera del servizio. Ogni mese pubblica un programma di laboratori creativi, giochi da tavolo e giochi tra genitori e bambini, come il programma di marzo 2026.", sito: "https://comune.livorno.it/it/vivere/la-ruzzeria", festa: false },
+      { nome: "Teatro Goldoni – laboratori per bambini e ragazzi", zona: "Livorno, via Goldoni 83", tipo: "teatro con laboratori per bambini e ragazzi", descrizione: "Il teatro storico di Livorno, con la stagione di opera, prosa e concerti. Ogni anno organizza laboratori di teatro per i 6-10 anni e per i ragazzi dagli 11 ai 14, il lunedì e il giovedì pomeriggio: quelli del 2026/27 sono partiti il 28 settembre 2026. Ha anche un coro di voci bianche.", sito: "https://www.goldoniteatro.it/", festa: false },
     ],
     faq: [
       {
@@ -1952,7 +1966,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "ravenna",
     citta: "Ravenna",
-    aggiornata: "2026-12-09",
+    aggiornata: "2026-12-20",
     rispostaBreve: "A Ravenna la festa di compleanno per bambini si fa nei parchi giochi al coperto con gonfiabili, come Neverland Park alle Bassette (700 mq, con un'area per i bimbi da 0 a 3 anni), nelle sale feste con playground in città e a Marina Romea, oppure per i più grandi con il pacchetto compleanno di Mirabilandia. Molti pacchetti arrivano a circa 20 bambini fratelli compresi: fate la lista degli invitati prima di prenotare.",
     intro: "Ravenna unisce una città raccolta e i lidi a pochi minuti, e questo si vede anche nelle feste: si sceglie tra i parchi gioco coperti della periferia, le sale feste vicino al mare e il grande parco divertimenti a Savio.",
     locali: [
@@ -1962,6 +1976,7 @@ export const CITTA_FESTE: CittaFeste[] = [
       { nome: "Mirabilandia", zona: "Savio di Ravenna", tipo: "parco divertimenti", descrizione: "Grande parco divertimenti a Savio di Ravenna. Per gruppi di almeno 10 persone c'è il pacchetto compleanno: ingresso gratuito per il festeggiato, ingresso scontato per gli invitati e pranzo al ristorante New York Deli con primo, secondo, contorno, bibita e torta di compleanno, più attrazioni e spettacoli del parco. Per gruppi fino a 9 persone si può avere la torta al ristorante, con consumazione. La festa va prenotata con almeno 4 giorni di anticipo con il modulo sul sito.", sito: "https://www.mirabilandia.it/" },
       { nome: "CerviAvventura", zona: "Cervia, via Forlanini (a circa 25 km da Ravenna)", tipo: "parco avventura con percorsi sugli alberi", descrizione: "Parco avventura dentro il Parco Naturale di Cervia, in via Forlanini a Milano Marittima, gestito dalla cooperativa Atlantide. Ha percorsi sospesi tra gli alberi per tutte le età: prima di partire un istruttore spiega come muoversi e dà imbragatura e caschetto. Si entra dai 4 anni e da un metro di altezza; servono scarpe chiuse e abiti sportivi. Apre a stagione, dalla primavera a settembre: date, orari e biglietti si controllano sulla pagina del parco.", sito: "https://shop.atlantide.net/circuito-amaparco/cerviavventura/", festa: false },
       { nome: "Ravenna Teatro - Teatro Rasi", zona: "Ravenna, Teatro Rasi (via di Roma 39)", tipo: "teatro con rassegna per famiglie", descrizione: "Ravenna Teatro ha nella Stagione dei Teatri 2026/27 un cartellone per famiglie e scuole, al Teatro Rasi di via di Roma e in altre sale della città: spettacoli la domenica pomeriggio con l'età consigliata, fino a «Flowers» per i 3-8 anni il 16 maggio 2027. Per chi ha dagli 8 anni c'è la lettura a puntate di «Pinocchio» al Ridotto del Rasi, una domenica sera al mese da novembre a marzo.", sito: "https://ravennateatro.com/", festa: false },
+      { nome: "Planetario di Ravenna", zona: "Ravenna, viale Santi Baldini 4", tipo: "planetario (museo della scienza) con spettacoli per bambini", descrizione: "Il planetario comunale vicino ai Giardini Pubblici, con spettacoli sotto la cupola e serate di osservazione del cielo. Per i bambini propone appuntamenti a tema, come i piccoli laboratori di scienza dai 5 anni e le favole del cielo dai 6 anni; nel 2026 ha seguito anche l'eclissi di sole del 12 agosto. Si prenota per telefono o per email.", sito: "https://www.planetarioravenna.it/", festa: false },
     ],
     faq: [
       { domanda: "Quanti bambini posso invitare in un parco giochi al coperto?", risposta: "Dipende dal locale, ma a Ravenna è frequente un pacchetto fino a circa 20 bambini: a Neverland Park, per esempio, il conteggio comprende anche i fratelli. Fai la lista completa prima di prenotare e chiedi come vengono contati i più piccoli." },
