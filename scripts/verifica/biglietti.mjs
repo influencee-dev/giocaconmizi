@@ -182,6 +182,11 @@ ok("capodanno: creatore «di buon anno», biglietto «BUON ANNO» e frasi di buo
     /<title>Auguri di buon anno/.test(html) && html.includes("data-frasi-brevi") && html.includes('"FAQPage"') &&
     scelte === 4 && html.includes("tema=capodanno") && !html.includes("{nome}"), `${scelte} biglietti`);
   // Stampa in 4 copie e biglietto dei buoni propositi (17/12/2026).
+  // Dopo Natale: il biglietto per dire grazie del regalo (21/12/2026).
+  const natalePag = (await (await fetch(`${BASE}/natale/biglietti-di-natale`)).text()).replace(/&#x27;|&#39;/g, "'").replace(/&amp;/g, "&");
+  ok("natale: la pagina dei biglietti ha il biglietto per dire grazie del regalo, con frasi, FAQ e link al creatore",
+    natalePag.includes("data-grazie-regalo") && natalePag.includes("tipo=ringraziamento&tema=natale") &&
+    natalePag.includes("Come si scrive un biglietto per ringraziare di un regalo di Natale?"));
   ok("capodanno: la pagina dice come stampare in 4 copie e propone il biglietto dei buoni propositi",
     html.includes("data-da-stampare") && html.includes("Foglio A4 (4 copie)") && html.includes("data-buoni-propositi") &&
     html.includes("Come si fa un biglietto dei buoni propositi con i bambini?"));

@@ -49,6 +49,11 @@ const FAQ = [
       "Sì, sono gratis e senza registrazione. Quelli che personalizzi nel creatore si scaricano come immagine (PNG), anche già impaginati in quattro copie su un foglio A4. I quattro biglietti di Natale da colorare già pronti si scaricano invece in PDF A4, da stampare e tagliare.",
   },
   {
+    domanda: "Come si scrive un biglietto per ringraziare di un regalo di Natale?",
+    risposta:
+      "Si nomina il regalo e si dice cosa ci si farà: «Grazie per il puzzle dei dinosauri: lo facciamo domenica con papà». Due righe bastano, poi il nome e un disegno. Meglio scriverlo nei giorni dopo Natale, entro l'Epifania. Nel creatore c'è il biglietto «Grazie del regalo» con lo sfondo di Natale.",
+  },
+  {
     domanda: "In che formato si stampa?",
     risposta:
       "A6 per il biglietto di carta classico (ne entrano quattro in un foglio A4, con i segni di taglio), A5 se lo vuoi più grande, verticale per WhatsApp e le storie.",
@@ -91,6 +96,32 @@ const FAI_DA_TE = [
     titolo: "Il pop-up più facile",
     come: "Dentro il biglietto piegato si fanno due tagli paralleli di 2 centimetri sulla piega, si spinge in dentro la linguetta e ci si incolla sopra un alberello di cartoncino: aprendo il biglietto, l'albero si alza.",
   },
+];
+
+/**
+ * Dopo Natale: il biglietto per dire grazie del regalo (21/12/2026, co-work, giro biglietti).
+ * Frasi nostre, senza genere; il nome del regalo lo scrive il bambino.
+ */
+const GRAZIE_REGALO = [
+  {
+    chi: "Ai nonni",
+    frasi: ["Grazie, nonni: lo uso tutti i giorni!", "Grazie per il regalo, vi aspetto per giocarci insieme.", "Il vostro regalo mi è piaciuto tantissimo. Grazie!"],
+  },
+  {
+    chi: "A zii, padrini e madrine",
+    frasi: ["Grazie per il pensiero sotto l'albero!", "Grazie del regalo: avete indovinato!", "Grazie! Quando venite ve lo faccio vedere."],
+  },
+  {
+    chi: "Ad amici e compagni",
+    frasi: ["Grazie per il regalo, mi è piaciuto un sacco!", "Grazie! Ci giochiamo insieme dopo le vacanze?"],
+  },
+];
+
+const COME_GRAZIE = [
+  "Si nomina il regalo: «Grazie per il libro dei pirati» vale più di «grazie per il regalo».",
+  "Si dice cosa ci si farà: «lo leggo con la mamma la sera», «lo porto al parco».",
+  "Chi non scrive ancora disegna il regalo e firma con il suo nome; la frase la scrive un grande sotto dettatura.",
+  "Meglio nei giorni dopo Natale, entro l'Epifania, finché il regalo è nuovo.",
 ];
 
 /** Frasi di auguri di Natale brevi, per chi le riceve (24/11/2026, ricerche «auguri di Natale brevi»). */
@@ -213,6 +244,41 @@ export default function BigliettiNatalePage() {
             </li>
           ))}
         </ol>
+      </section>
+
+      <section className="mt-12" data-grazie-regalo>
+        <h2 className="text-2xl font-extrabold text-notte sm:text-3xl">Dopo Natale: il biglietto per dire grazie del regalo</h2>
+        <p className="mt-2 max-w-2xl text-notte-tenue">
+          Nei giorni dopo Natale un biglietto di ringraziamento per i nonni o gli zii è un modo semplice per far pensare i bambini a chi ha scelto il regalo per loro. Due righe bastano.
+        </p>
+        <ul className="mt-4 grid max-w-3xl gap-3">
+          {COME_GRAZIE.map((c) => (
+            <li key={c} className="rounded-xl bg-crema px-4 py-3 text-notte">
+              {c}
+            </li>
+          ))}
+        </ul>
+        <div className="mt-6 grid gap-4 sm:grid-cols-3">
+          {GRAZIE_REGALO.map((g) => (
+            <div key={g.chi} className="rounded-[1.2rem] border border-notte/10 bg-white p-4">
+              <h3 className="font-extrabold text-viola">{g.chi}</h3>
+              <ul className="mt-2 flex flex-col gap-2">
+                {g.frasi.map((f) => (
+                  <li key={f} className="text-notte">
+                    «{f}»
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+        <Link
+          href={linkAlTool({ tipo: "ringraziamento", tema: "natale", variante: "colorato", formato: "a6" })}
+          className="mt-6 inline-flex items-center justify-center rounded-2xl bg-viola px-6 py-4 text-lg font-extrabold text-white"
+          data-crea-grazie-natale
+        >
+          Crea il biglietto «Grazie del regalo»
+        </Link>
       </section>
 
       <section className="mt-12">
