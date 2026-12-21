@@ -1,7 +1,7 @@
 {
   "$schema": "Piano editoriale Giocamizi: un articolo al giorno. Regole in docs/routine-articoli.md; tipi in lib/piano-editoriale.ts.",
   "modalita": "pubblica-se-supera-i-controlli",
-  "aggiornato": "2026-12-20",
+  "aggiornato": "2026-12-21",
   "argomenti": [
     {
       "id": 1,
@@ -2351,7 +2351,7 @@
     },
     {
       "id": 108,
-      "slug": "lavarsi-i-denti-senza-capricci-idee-per-bambini",
+      "slug": "lavarsi-i-denti-bambini",
       "titolo": "Lavarsi i denti senza capricci: idee per bambini",
       "keyword": "bambini lavarsi i denti",
       "keywordSecondarie": [],
