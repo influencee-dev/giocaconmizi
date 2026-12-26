@@ -523,25 +523,31 @@ guardare gli ultimi commit (`git log --oneline -10`) per non ripetersi.
   i filtri più usati come pillole rapide. Niente più tendine con caselline:
   su telefono si aprivano sotto il bordo dello schermo.
 - RicercaCosaDove `compatta`: nei risultati, su telefono, è una riga sola.
-- Routine «Giocamizi · Un gioco a settimana» (lunedì 11:23, sessione nuova,
-  ambiente «Giocamizi»): segue la coda della skill game-designer-mizi. Voce «sage».
+- Routine «Giocamizi · Due giochi a settimana» (lunedì e giovedì 11:23, un gioco
+  per giro, sessione nuova, ambiente «Giocamizi»): segue la coda della skill game-designer-mizi. Voce «sage».
   Fino al 20/12/2026 erano due giochi al giorno (vedi «Routine e traffico» sotto).
 - Proposta dei tipi di attività nuovi: Drive, 1 Progetti, «Mappa dei tipi di
   attività da inserire» (da decidere con Giorgia, niente è stato creato).
 
-## Routine e traffico (decisione di Giorgia del 21/12/2026)
-- «Ottimizzare quello che c'è ed eliminare le routine che non portano traffico».
-  Dati del 21/12 (Ubersuggest, Italia): 54 ricerche, circa 19 visite al mese da Google,
-  quasi tutte su schede della directory cercate per nome del locale; articoli lunghi in
-  3 ricerche tra la 45ª e la 94ª posizione, giochi assenti. Statistiche di Vercel spente.
-- Restano: il co-work delle 7:00 (attività nuove: è da lì che arriva il traffico) e la
-  «Visibilità AI» del mercoledì. I giochi passano a UNO a settimana, il lunedì.
-- Da spegnere (lo fa Giorgia da claude.ai/code/routines: create fuori da questa chat, un
-  agente non può modificarle): «Articolo approfondito del giorno (9:00)» e «Foto della
-  sera (21:00)», che lavorano in coppia. Spente, non cancellate: si riaccendono quando
-  Google comincia a premiare gli articoli.
-- «Mail alle attività» (12:58) non ha i connettori Zoho e Drive: senza, dura pochi secondi
-  e non spedisce niente. O Giorgia li aggiunge, o si spegne.
+## Routine e traffico (decisione di Giorgia del 26/12/2026, sostituisce quella del 21/12)
+- «2 a settimana, riaccendi»: meno produzione, più spinta su ciò che porta visite.
+  Dati del 21/12 (Ubersuggest, stime per l'Italia): 54 ricerche, circa 19 visite al mese
+  da Google, quasi tutte su schede della directory; articoli tra la 45ª e la 94ª
+  posizione, giochi quasi assenti.
+- Calendario (ora italiana):
+  · ogni giorno 6:53 co-work: 8 attività nuove, contatti, un miglioramento (un giorno sì
+    e uno no su una pagina città o categoria della directory);
+  · ogni giorno 12:58 «Mail alle attività» (Zoho, massimo 40);
+  · martedì e venerdì 9:00 articolo approfondito: prima feste-compleanni e fuori-casa,
+    foto generata nello stesso giro, registro del prodotto aggiornato alla fine;
+  · lunedì e giovedì 11:23 un gioco;
+  · mercoledì 14:37 Visibilità AI; lunedì mappa di Giocamizi.
+- SPENTE: «Foto della sera (21:00)» (la foto la fa la routine degli articoli; ChatGPT ha
+  messo in pausa la sua) e le versioni vecchie di co-work e mail. NON riaccendere le
+  vecchie: le mail partirebbero doppie.
+- Una routine nuova deve avere il repo influencee-dev/giocaconmizi tra le SORGENTI e i
+  connettori che usa (Google Drive, Vercel; Zoho per le mail). Senza, il push è rifiutato
+  (403) e il lavoro resta fermo: è successo dal 22 al 26/12/2026.
 - Le statistiche di Vercel (Web Analytics, gratuite, senza cookie) le accende Giorgia dal
   pannello del progetto: all'agente il permesso è negato. Da lì in poi le decisioni sulle
   routine si prendono con le visite vere per pagina, non con le stime.

@@ -42,6 +42,13 @@ ragionamenti («una delle prime verifiche che consiglio è…»), mai per fatti 
 Se un'esperienza c'è, va registrata in `esperienzeAutentiche` (fonte + data).
 Il controllo automatico blocca ogni segno di vissuto senza quella voce.
 
+## Dal 26/12/2026: due articoli a settimana (martedì e venerdì, 9:00)
+Decisione di Giorgia. La foto di testata si prenota e si genera NELLO STESSO GIRO
+(`npm run foto:prenota … --per <oggi>`, poi `npm run foto:genera -- --data <oggi> --quante 1`):
+niente «foto di domani», «Prompt del giorno» né giro della sera, spento. Prima gli
+argomenti feste-compleanni e fuori-casa, con link alle pagine della directory. Alla fine
+si aggiorna il registro del prodotto. Dove le sezioni qui sotto dicono altro, vale questa.
+
 ## Il giro quotidiano (fuso Europe/Rome, alle 9:00)
 0. **Bacheca e foto di domani, SUBITO** (ChatGPT parte alle 9:30, docs/bacheca.md):
    leggi le note degli ultimi 2 giorni in Drive «Giocamizi / 0 Bacheca».
