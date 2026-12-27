@@ -1,0 +1,111 @@
+{
+  "clip": {
+    "catalogo": {
+      "url": "/giochi",
+      "attesaIniziale": 800,
+      "azioni": [
+        {
+          "scorri": 500,
+          "attendi": 1500
+        },
+        {
+          "scorri": 1200,
+          "attendi": 1500
+        },
+        {
+          "scorri": 2000,
+          "attendi": 1500
+        }
+      ],
+      "secondi": 1
+    },
+    "memory": {
+      "url": "/giochi/memory-animali/gioca?eta=5&demo=1",
+      "attesaIniziale": 300,
+      "secondi": 16
+    },
+    "corsa": {
+      "url": "/giochi/corsa-nella-piramide/gioca?eta=7&demo=1",
+      "secondi": 30,
+      "attesaIniziale": 300
+    }
+  },
+  "slug": "fine-anno",
+  "scene": [
+    {
+      "tipo": "gancio",
+      "sopra": "Ultimo dell'anno",
+      "testo": "Stasera il gioco *lo scegliete insieme*",
+      "clip": "catalogo",
+      "da": 3.4,
+      "velocita": 0.05,
+      "ritaglio": {
+        "x": 8,
+        "y": 215,
+        "w": 374,
+        "h": 470
+      },
+      "sottotitoli": false,
+      "voce": "Ciao, sono Mizi! L'anno sta per finire: lo salutiamo con un gioco?"
+    },
+    {
+      "tipo": "clip",
+      "testo": "Un *memory*, grandi e piccoli",
+      "clip": "memory",
+      "da": 1.0,
+      "velocita": 1.4,
+      "ritaglio": {
+        "x": 8,
+        "y": 335,
+        "w": 374,
+        "h": 300
+      },
+      "voce": "Sceglietene uno da fare tutti insieme, sul divano, prima della mezzanotte."
+    },
+    {
+      "tipo": "clip",
+      "testo": "O una *corsa* nella piramide",
+      "clip": "corsa",
+      "da": 14,
+      "velocita": 1.5,
+      "ritaglio": {
+        "x": 12,
+        "y": 232,
+        "w": 366,
+        "h": 440
+      },
+      "voce": "Un turno per uno: chi sbaglia passa il telefono, e si ride lo stesso."
+    },
+    {
+      "tipo": "domanda",
+      "testo": "Con quale gioco *salutate l'anno*?",
+      "scelte": [
+        "Memory degli animali",
+        "La corsa nella piramide",
+        "Il labirinto dei tesori"
+      ],
+      "sotto": "Rispondi A, B o C 👇",
+      "sottotitoli": false,
+      "voce": "E voi, con quale gioco salutate l'anno? Rispondete qui sotto!"
+    },
+    {
+      "tipo": "finale",
+      "sopra": "Buon anno da Mizi!",
+      "url": "giocamizi.it/giochi",
+      "sottotitoli": false,
+      "minimo": 1.6,
+      "voce": "Buon anno! Vi aspetto su giocamizi punto it!"
+    }
+  ],
+  "titolo": "Buon anno da Mizi: stasera il gioco lo scegliete insieme",
+  "formato": "Mizi parla",
+  "tempoVoce": 1.08,
+  "didascalia": "Buon anno da Mizi 🐧✨ Stasera, mentre aspettate la mezzanotte, scegliete un gioco da fare tutti insieme: un memory, una corsa nella piramide, un labirinto con i tesori. Un turno per uno, grandi e piccoli. Su Giocamizi i giochi sono gratis, senza pubblicità e senza registrazione.\n\nCon quale gioco salutate l'anno? Rispondete A, B o C 👇\n\n🔗 giocamizi.it/giochi\n\n#buonanno #capodannoconibambini #giochiperbambini #giochieducativi #mammeitaliane #giocamizi",
+  "primoCommento": "I giochi sono qui 👉 https://giocamizi.it/giochi?utm_source=instagram&utm_medium=social&utm_campaign=reel-fine-anno",
+  "storia": "Sfondo: un fotogramma del reel (la domanda con A, B, C). Sticker «Sondaggio»: «Stasera si gioca insieme?» Sì 🎉 / Dopo il panettone 😄. Sticker «Link» su https://giocamizi.it/giochi?utm_source=instagram&utm_medium=storia&utm_campaign=reel-fine-anno con la scritta «Scegli il gioco».",
+  "aperture": [
+    "Stasera il gioco *lo scegliete insieme*",
+    "L'ultimo gioco dell'anno *si fa tutti insieme*",
+    "Aspettando la mezzanotte: *un turno per uno*"
+  ]
+}
