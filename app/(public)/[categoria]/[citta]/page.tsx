@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { CATEGORIE_ATTIVE, LISTING, categoria, datiCard, haListing, percorsoScheda, rispostaListing, schedeDi, vociRicerca } from "@/lib/directory/directory";
+import { CATEGORIE_ATTIVE, LISTING, categoria, datiCard, faqFesteListing, haListing, listingVicini, percorsoScheda, rispostaListing, schedeDi, vociRicerca } from "@/lib/directory/directory";
 import { RicercaCosaDove } from "@/components/directory/RicercaCosaDove";
 import { cittaFeste } from "@/lib/directory/feste";
 import { conModifiche, pubblicate } from "@/lib/directory/directory-db";
@@ -46,14 +46,23 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
           `${d.cat.nome} a ${d.nomeCitta} e dintorni: cosa c'è per i bambini`,
           `${d.cat.nome} a ${d.nomeCitta} e dintorni`,
         )
-      : titoloCheSta(
-          `${d.cat.nome} a ${d.nomeCitta}: dove portare i bambini e fare la festa`,
-          `${d.cat.nome} a ${d.nomeCitta}: dove fare la festa`,
-          `${d.cat.nome} a ${d.nomeCitta}`,
-        ),
+      : d.schede.some((s) => s.festa)
+        ? titoloCheSta(
+            `${d.cat.nome} a ${d.nomeCitta}: dove portare i bambini e fare la festa`,
+            `${d.cat.nome} a ${d.nomeCitta}: dove fare la festa`,
+            `${d.cat.nome} a ${d.nomeCitta}`,
+          )
+        : // Nessuna scheda della pagina risulta fare feste: il titolo non le promette.
+          titoloCheSta(
+            `${d.cat.nome} a ${d.nomeCitta}: dove portare i bambini`,
+            `${d.cat.nome} a ${d.nomeCitta}: cosa c'è per i bambini`,
+            `${d.cat.nome} a ${d.nomeCitta}`,
+          ),
     description: d.cat.giornata
       ? `${d.schede.length} ${d.cat.nome.toLowerCase()} a ${d.nomeCitta} e dintorni: cosa c'è per i bambini, quando aprono e cosa controllare prima di partire.`
-      : `${d.schede.length} ${d.cat.nome.toLowerCase()} a ${d.nomeCitta}, zona per zona: tipo di spazio, feste di compleanno e consigli prima di prenotare.`,
+      : d.schede.some((s) => s.festa)
+        ? `${d.schede.length} ${d.cat.nome.toLowerCase()} a ${d.nomeCitta}, zona per zona: tipo di spazio, feste di compleanno e consigli prima di prenotare.`
+        : `${d.schede.length} ${d.cat.nome.toLowerCase()} a ${d.nomeCitta}: cosa si fa con i bambini, per quali età e cosa controllare prima di andare.`,
     alternates: { canonical: `/${d.cat.slug}/${d.citta}` },
   };
 }
@@ -65,15 +74,17 @@ export default async function ListingPage({ params }: P) {
   const [p, pos] = await Promise.all([pubblicate(), leggiPosizioni()]);
   const schede = d.schede.map((s) => conModifiche(s, p)).filter((s): s is NonNullable<typeof s> => s !== null);
   const altre = CATEGORIE_ATTIVE.filter((c) => c.slug !== cat.slug && haListing(c.slug, citta));
-  const vicine = LISTING.filter((l) => l.categoria.slug === cat.slug && l.cittaSlug !== citta).slice(0, 6);
+  const vicine = listingVicini(cat.slug, citta);
   const faq = [
     ...cat.faq.slice(1, 3),
     {
       domanda: `Dove si festeggia un compleanno per bambini a ${nomeCitta}?`,
       risposta: cat.giornata
         ? `Per la festa di compleanno a ${nomeCitta} abbiamo una pagina a parte, con le location zona per zona: ludoteche, sale feste e parchi giochi al coperto. I ${cat.nome.toLowerCase()} di questa pagina sono soprattutto posti da giornata fuori.`
-        : `Oltre alle ${cat.nome.toLowerCase()} di questa pagina, a ${nomeCitta} ci sono altre location per le feste: le trovi tutte, zona per zona, nella pagina dedicata alle feste di compleanno in città.`,
+        : `Oltre ai posti di questa pagina, a ${nomeCitta} ci sono altre location per le feste: le trovi tutte, zona per zona, nella pagina dedicata alle feste di compleanno in città.`,
     },
+    // Nelle categorie «da giornata fuori» la domanda sulle feste ha già la sua risposta qui sopra.
+    ...(cat.giornata ? [] : [faqFesteListing(cat, nomeCitta, schede)]),
   ];
 
   return (
@@ -142,7 +153,7 @@ export default async function ListingPage({ params }: P) {
           ))}
         </div>
         {vicine.length > 0 && (
-          <div className="mt-3 flex flex-wrap gap-2">
+          <div className="mt-3 flex flex-wrap gap-2" data-citta-vicine>
             {vicine.map((l) => (
               <Link key={l.cittaSlug} href={`/${cat.slug}/${l.cittaSlug}`} className="rounded-bolla border-2 border-crema-scuro bg-white px-4 py-2 font-bold text-notte hover:border-viola">
                 {cat.nome} a {l.citta}

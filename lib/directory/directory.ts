@@ -1,6 +1,7 @@
 import { etichettaDi, type Etichetta } from "./etichette";
 import { esperienzeDi, etaDi, type IdEsperienza } from "./esperienze";
 import { CITTA_FESTE, type LocaleFesta } from "@/lib/directory/feste";
+import { distanzaKm } from "./coordinate-citta";
 
 /**
  * La directory delle attività per bambini (docs/piano-directory.md, fase 1).
@@ -537,23 +538,69 @@ export const haListing = (cat: string, citta: string) =>
 /** Le categorie con almeno una scheda: le sole che diventano pagina. */
 export const CATEGORIE_ATTIVE = CATEGORIE.filter((c) => schedeDi(c.slug).length > 0);
 
-/** La risposta breve del listing, costruita dai dati veri della città. */
+/** «A, B e C»: un elenco scritto come si dice. */
+const elencoNomi = (nomi: string[]) => (nomi.length > 1 ? `${nomi.slice(0, -1).join(", ")} e ${nomi.at(-1)}` : (nomi[0] ?? ""));
+
+/** «4 ludoteche», ma «3 posti della categoria «Teatro e cinema per bambini»»: i nomi doppi non si contano. */
+const quanti = (cat: Categoria, n: number) =>
+  / e /.test(cat.nome) ? `${n} posti della categoria «${cat.nome}»` : `${n} ${cat.nome.toLowerCase()}`;
+
+/**
+ * La risposta breve del listing, costruita dai dati veri della città: i nomi dei
+ * posti e, per ognuno, se dalle fonti risulta che fa feste (campo `festa`).
+ * Tre casi: categoria «da giornata fuori» (parchi), tutti fanno feste, oppure
+ * solo alcuni o nessuno (musei, teatri, biblioteche, piscine).
+ */
 export function rispostaListing(cat: Categoria, citta: string, schede: Scheda[]) {
-  const zone = [...new Set(schede.map((s) => s.zona))].slice(0, 4);
-  const elenco = zone.length > 1 ? `${zone.slice(0, -1).join(", ")} e ${zone.at(-1)}` : zone[0];
-  // «Tutte fanno feste» si scrive solo se è vero per ogni scheda della pagina.
-  if (schede.some((s) => !s.festa)) {
+  const nomi = schede.map((s) => s.nome);
+  const chi = nomi.length <= 4 ? `: ${elencoNomi(nomi)}` : `, tra cui ${elencoNomi(nomi.slice(0, 4))}`;
+  const conFesta = schede.filter((s) => s.festa);
+  if (cat.giornata) {
     return (
-      `Intorno a ${citta} abbiamo raccolto ${schede.length} ${cat.nome.toLowerCase()} dove portare i bambini, ` +
-      `tra ${elenco}. Sono posti da giornata fuori e quasi tutti lavorano a stagione: ` +
+      `Intorno a ${citta} abbiamo raccolto ${quanti(cat, schede.length)} dove portare i bambini${chi}. ` +
+      `Sono posti da giornata fuori e quasi tutti lavorano a stagione: ` +
       `prima di partire controllate giorni, orari e prezzi sul sito del parco.`
     );
   }
+  if (conFesta.length === schede.length) {
+    return (
+      `A ${citta} abbiamo raccolto ${quanti(cat, schede.length)}${chi}. ` +
+      `In ognuno di questi posti si può organizzare anche la festa di compleanno. ` +
+      `Prima di prenotare chiedete un preventivo scritto con cosa è incluso: animazione, buffet, torta e pulizie.`
+    );
+  }
+  const feste =
+    conFesta.length === 0
+      ? `Dalle fonti non risulta che organizzino feste di compleanno: sono posti per un'uscita con i bambini.`
+      : conFesta.length <= 3
+        ? `La festa di compleanno si può fare ${conFesta.length === 1 ? "in un posto solo" : `in ${conFesta.length} posti`}: ${elencoNomi(conFesta.map((s) => s.nome))}. Gli altri sono posti per un'uscita con i bambini.`
+        : `In ${conFesta.length} di questi si può fare anche la festa di compleanno; gli altri sono posti per un'uscita con i bambini.`;
   return (
-    `A ${citta} abbiamo raccolto ${schede.length} ${cat.nome.toLowerCase()} di cui parlano le famiglie, ` +
-    `tra ${elenco}: tutte organizzano anche feste di compleanno per bambini. ` +
-    `Prima di prenotare chiedete un preventivo scritto con cosa è incluso — animazione, buffet, torta e pulizie.`
+    `A ${citta} abbiamo raccolto ${quanti(cat, schede.length)}${chi}. ${feste} ` +
+    `Prima di andare controllate giorni, orari e se serve prenotare sul sito di ognuno.`
   );
+}
+
+/** La domanda sulle feste del listing: risponde con i nomi veri, o dice che non risulta. */
+export function faqFesteListing(cat: Categoria, citta: string, schede: Scheda[]) {
+  const conFesta = schede.filter((s) => s.festa).map((s) => s.nome);
+  return {
+    domanda: `In quali di questi posti si può fare la festa di compleanno a ${citta}?`,
+    risposta:
+      conFesta.length === 0
+        ? `Dalle fonti che abbiamo letto, in nessuno dei posti di questa pagina. Le location per la festa a ${citta} sono nella pagina delle feste di compleanno in città.`
+        : conFesta.length === schede.length
+          ? `In tutti: ${elencoNomi(conFesta)}. Chiedete a ognuno date libere, numero minimo di bambini e un preventivo scritto.`
+          : `Dalle fonti che abbiamo letto: ${elencoNomi(conFesta)}. Per gli altri non risulta. Chiedete sempre date libere e un preventivo scritto.`,
+  };
+}
+
+/** Gli altri listing della stessa categoria, dalla città più vicina alla più lontana. */
+export function listingVicini(cat: string, citta: string, quante = 6) {
+  const lontano = (slug: string) => distanzaKm(citta, slug) ?? Infinity;
+  return LISTING.filter((l) => l.categoria.slug === cat && l.cittaSlug !== citta)
+    .sort((a, b) => lontano(a.cittaSlug) - lontano(b.cittaSlug))
+    .slice(0, quante);
 }
 
 /** Le voci della barra «Cosa cerchi · Dove» (components/directory/RicercaCosaDove). */

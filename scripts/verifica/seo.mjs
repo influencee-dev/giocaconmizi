@@ -134,6 +134,20 @@ ok("città vicine: Carpi linka 6 città vicine, tra cui Modena e Reggio Emilia",
   vicineCarpi.length === 6 && vicineCarpi.includes("modena") && vicineCarpi.includes("reggio-emilia") && !vicineCarpi.includes("carpi"),
   vicineCarpi.join(" "));
 
+// 2-quinquies-bis. Listing categoria + città (dal 28/12/2026): un listing di musei
+// non è un «parco che lavora a stagione», non promette feste che non risultano
+// (Bolzano: nessun museo le fa; Trento: MUSE e Mart sì) e linka le città vicine.
+const htmlMuseiBolzano = await testo("/musei-per-bambini/bolzano");
+ok("listing: i musei di Bolzano non sono «parchi a stagione» e il titolo non promette feste",
+  htmlMuseiBolzano.includes("Dalle fonti non risulta che organizzino feste") &&
+    !htmlMuseiBolzano.includes("sul sito del parco") &&
+    !/<title>[^<]*fare la festa/.test(htmlMuseiBolzano));
+const htmlMuseiTrento = await testo("/musei-per-bambini/trento");
+ok("listing: i musei di Trento dicono chi fa le feste, con la domanda nelle FAQ",
+  htmlMuseiTrento.includes("La festa di compleanno si può fare in") && htmlMuseiTrento.includes("In quali di questi posti si può fare la festa di compleanno a Trento?"));
+const vicineMuseiBolzano = [...(htmlMuseiBolzano.match(/data-citta-vicine[\s\S]*?<\/div>/)?.[0] ?? "").matchAll(/href="\/musei-per-bambini\/([a-z-]+)"/g)].map((m) => m[1]);
+ok("listing: i musei di Bolzano linkano prima quelli di Trento", vicineMuseiBolzano[0] === "trento" && !vicineMuseiBolzano.includes("bolzano"), vicineMuseiBolzano.join(" "));
+
 // 2-ter. Sitemap delle immagini (dal 08/11/2026): le foto vere legate alla
 // loro pagina. Ogni immagine sul dominio, risponde come immagine e compare
 // davvero nella pagina che la dichiara (anche dentro /_next/image).

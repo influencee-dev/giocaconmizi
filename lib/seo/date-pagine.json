@@ -1,6 +1,6 @@
 {
   "app/(public)/[categoria]/[citta]/[attivita]/page.tsx": "2026-12-12",
-  "app/(public)/[categoria]/[citta]/page.tsx": "2026-11-28",
+  "app/(public)/[categoria]/[citta]/page.tsx": "2026-12-28",
   "app/(public)/[categoria]/page.tsx": "2026-11-28",
   "app/(public)/admin/[codice]/candidature/page.tsx": "2026-11-08",
   "app/(public)/admin/[codice]/immagini/page.tsx": "2026-11-02",
