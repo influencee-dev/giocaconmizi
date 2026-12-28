@@ -163,6 +163,20 @@
 // Sacro Bosco di Bomarzo, Teatro Cagnoni di Vigevano, fattorie di Abbiategrasso e di Salerno (solo elenchi). Nomi
 // non ancora verificati: Infini.to e Museo Egizio (Torino), Pietrarsa (Napoli), Bioparco e Mongiovino (Roma), Teatro
 // del Piccione (Genova), Ditirammu (Palermo), WOW Spazio Fumetto e Teatro Colla (Milano), MAMbo e Antoniano (Bologna).
+// Il 28/12/2026 12 posti nuovi, nessuna città nuova cercata: Roma (Bioparco e Teatro Mongiovino, tutti e due con
+// le feste), Milano (Teatro Colla al Silvestrianum; Carlo Colla e Figli in via Montegani: due compagnie diverse),
+// Napoli (Museo di Pietrarsa), Torino (Infini.to a Pino Torinese: il sito scrive che NON fa compleanni), Palermo
+// (Orto Botanico), Verona (Teatro Ristori: per ora un solo spettacolo per bambini con la data), Venezia (Kids Day
+// della Guggenheim), Perugia (Tieffeu: date 2027 non ancora uscite), Trieste (BioMa del WWF a Miramare), Padova
+// (Teatro Verdi, «A teatro insieme»). Di riserva: Planetario di Bari (compleanni sì, ma nessun anno scritto), Grotta
+// Gigante a Sgonico (solo la Befana 2027; non entra in nessuna categoria), Castello D'Albertis a Genova (attività
+// per bambini ferme a maggio 2026), Museo Egizio (date solo in biglietteria), Compagnia dell'Arte a Salerno (titoli
+// con personaggi protetti, mancano età e indirizzo). Siti che non si aprivano: MAMbo, Teatro del Piccione, MiraLAB
+// di Miramare, Orto Botanico di Padova. Scartati: WOW Spazio Fumetto (chiuso: concessione scaduta), Antoniano
+// (lavori), Ditirammu (cartellone vuoto), Cittadella della Scienza di Bari (solo scuole), Museo di Scienze Naturali
+// di Brescia (chiuso fino al 31/12/2026), Musei Civici di Padova, MUVE, Jonian Kids di Taranto, Teatro Vittorio
+// Emanuele di Messina, Teatro della Brigata di Livorno (nessuna attività per famiglie con l'anno). Brescia, Messina,
+// Taranto e Livorno restano senza posti nuovi.
 // Il 15/12/2026 aperte Abbiategrasso (I Leprotti, Biblioteca civica Romeo Brambilla) e
 // Civitanova Marche (Youngo Cuore Adriatico, Biblioteca Silvio Zavatti; Disco Bowling non
 // ricontrollato, non inserito); 5 posti nuovi a Lecce, Cremona (Teatro Ponchielli: ora c'è una
@@ -330,7 +344,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "milano",
     citta: "Milano",
-    aggiornata: "2026-11-24",
+    aggiornata: "2026-12-28",
     rispostaBreve:
       "A Milano una festa di compleanno per bambini si organizza in ludoteca o in una sala feste di zona: ce ne sono in quasi ogni quartiere, da Lambrate al Sempione alla zona Ripamonti, con formule da circa due ore e mezza che spesso comprendono spazio giochi, buffet e animazione. Conviene prenotare con qualche settimana di anticipo, chiedere un preventivo scritto e verificare cosa è incluso: torta, allestimento e pulizie fanno la differenza sul prezzo finale.",
     intro:
@@ -406,6 +420,8 @@ export const CITTA_FESTE: CittaFeste[] = [
       { nome: "Cascina Battivacco", zona: "Milano, Barona (via Barona 111)", tipo: "fattoria didattica", descrizione: "Cascina agricola dentro la città, in via Barona 111, fattoria didattica accreditata da Regione Lombardia dal 2008. Propone attività diverse in base all'età, da quelle di gioco e scoperta a quelle più formative, con laboratori sensoriali pensati per i più piccoli. D'estate organizza gli «Agri Campus» per bambini dai 4 ai 10 anni: nel 2026 le settimane andavano da metà giugno a metà settembre. Il sito non parla di feste di compleanno.", sito: "https://cascinabattivacco.it/", festa: false },
       { nome: "ADI Design Museum", zona: "Milano, Porta Volta (piazza Compasso d'Oro 1)", tipo: "museo con laboratori per bambini", descrizione: "Museo del design in piazza Compasso d'Oro 1, zona Porta Volta. Con il Junior Design Lab propone laboratori per bambini e ragazzi (il sito indica fasce 3-5 e 6-13 anni); nel weekend le attività sono per le famiglie: i bambini scoprono il rapporto tra uso, forma e funzione, usano il disegno per progettare, costruiscono un piccolo prototipo e lavorano in squadra. Prenotazione obbligatoria. Il sito descrive anche un laboratorio di compleanno di 90 minuti, con visita e laboratorio o solo laboratorio, su temi come «Un robot per ogni occasione» e «Missione Futuro»: la pagina non è datata, quindi conviene chiedere al museo se è attivo.", sito: "https://www.adidesignmuseum.org/" },
       { nome: "Museo Nazionale Scienza e Tecnologia Leonardo da Vinci", zona: "Milano, Sant'Ambrogio (via San Vittore 21)", tipo: "museo della scienza", descrizione: "Museo della scienza e della tecnologia in via San Vittore 21, vicino a Sant'Ambrogio, con laboratori interattivi per bambini e ragazzi. Il Playlab è un'area per bambini dai 3 ai 6 anni, che giocano, inventano e raccontano storie; gli iLAB Leonardo fanno provare il metodo di Leonardo (per esempio «Le macchine di Leonardo», dai 9 anni, un'ora) e gli iLAB Digital STEAM sono per ragazzi dagli 11 ai 13 anni. Dal 15 settembre 2026 è aperto dal martedì al venerdì 9.30-17 e nel weekend 9.30-18.30. Il «Compleanno al Museo» risulta sospeso fino a maggio 2027.", sito: "https://www.museoscienza.org/", festa: false },
+      { nome: "Teatro Colla", zona: "Milano, Porta Romana (Teatro Silvestrianum, via Andrea Maffei 19)", tipo: "teatro di marionette per bambini", descrizione: "La compagnia di Gianni e Cosetta Colla recita con marionette, attrici e attori al Teatro Silvestrianum. La stagione 2026/2027 ha dieci spettacoli tratti da fiabe e romanzi classici, fino al 18 aprile 2027: per esempio «La Regina della neve» dal 2 al 17 gennaio e «Biancaneve» dal 12 al 28 febbraio 2027. Si va in scena il venerdì alle 17.30 e il sabato e la domenica alle 15 e alle 17.30; gli spettacoli durano circa un'ora e sono adatti dai 3 ai 10 anni. Nel 2026/27 il biglietto costa 16 euro, 13 fino a 18 anni, e 10 euro per tutti il venerdì. Serve prenotare.", sito: "https://www.teatrocolla.org/", festa: false },
+      { nome: "Carlo Colla e Figli – Atelier delle marionette", zona: "Milano, via Montegani 35/1", tipo: "teatro di marionette con spettacoli per famiglie", descrizione: "Una delle compagnie di marionette più antiche d'Italia, con la sua sala in via Montegani. Nella stagione 2026/27 porta all'Atelier «Il gatto con gli stivali», dal 23 gennaio al 28 febbraio 2027: una fiaba in due tempi di 75 minuti, consigliata dai 4 anni. Molte repliche sono la sera alle 20: per i bambini c'è quella della domenica alle 16. Per questo spettacolo, nel 2027, il biglietto per i minori di 18 anni costa 8 euro il giovedì e il venerdì e 10 il sabato e la domenica. Dal 6 al 21 marzo 2027 c'è «C'era una volta... le quattro stagioni».", sito: "https://marionettecolla.org/", festa: false },
     ],
     faq: [
       {
@@ -433,7 +449,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "roma",
     citta: "Roma",
-    aggiornata: "2026-11-24",
+    aggiornata: "2026-12-28",
     rispostaBreve:
       "A Roma le feste di compleanno per bambini si fanno in ludoteca, nei parchi giochi al chiuso o — nella bella stagione — negli spazi con giardino: l'offerta è distribuita per quadranti, da Roma Nord alla Portuense a Roma Sud, quindi conviene cercare prima per zona e poi per formula. Le strutture propongono in genere sala, merenda e animazione su prenotazione, spesso con un acconto: chiedete cosa è incluso e fissate una scadenza per le conferme degli invitati.",
     intro:
@@ -494,6 +510,8 @@ export const CITTA_FESTE: CittaFeste[] = [
       { nome: "Teatro Verde", zona: "Roma, Trastevere-Monteverde (Circonvallazione Gianicolense 10)", tipo: "teatro per bambini", descrizione: "Teatro per bambini e ragazzi in Circonvallazione Gianicolense 10, con spettacoli da ottobre a maggio: in settimana per le scuole, il sabato, la domenica e i festivi per le famiglie alle 17 (a volte con replica alle 15). Nel cartellone della stagione 2025/2026, la quarantunesima, ci sono titoli come «Alice, che meraviglia!», «Il Mago di Oz» e «Hansel & Gretel»; ci sono anche corsi di teatro. Per i compleanni propone più formule: «Tanti Auguri a Te» (4-10 anni, circa due ore: il festeggiato vede lo spettacolo con gli amici, fa da presentatore e spegne le candeline sul palco), «Gioca e Crea» (5-8 anni), «Un libro per amico» (3-6 anni) e «Sing-A-Long» (0-48 mesi, con i genitori). Dettagli e prezzi vanno confermati con il teatro.", sito: "https://www.teatroverde.it/" },
       { nome: "Casina di Raffaello", zona: "Roma, Villa Borghese (piazza di Siena)", tipo: "ludoteca", descrizione: "Ludoteca dentro Villa Borghese, con laboratori creativi e letture animate. Ogni sabato e domenica dal 3 ottobre al 29 novembre 2026 propone laboratori per famiglie con bambini dai 2 agli 11 anni; d'estate c'è il centro estivo «Viaggio d'Estate» (5-11 anni). Nella primavera 2026 i laboratori costavano 8 euro a bambino e le letture 3,50 euro. Organizza feste di compleanno per bambini dai 4 agli 11 anni, con un laboratorio creativo di circa un'ora e al massimo 25 partecipanti: data e attività si concordano via email con lo staff, la prenotazione si conferma al contact center 060608.", sito: "https://www.casinadiraffaello.it/" },
       { nome: "Teatro San Carlino", zona: "Roma, Pincio (viale dei Bambini)", tipo: "teatro di burattini", descrizione: "Teatro di burattini a Villa Borghese, in viale dei Bambini al Pincio, con spettacoli per bambini dai 3 ai 10 anni il pomeriggio e la domenica, più spettacoli per le scuole. Nella stagione 2026/2027 sono in cartellone «Pulcinella al servizio di Frankenstein» (dai 5 anni) e «Cenerentola» (dai 4 anni, dal 28 novembre al 19 dicembre 2026). Per i compleanni affitta la sala per feste private, con un'ora in teatro guidati dallo staff; la «Festa TOP» è un'esclusiva per un sabato mattina o un pomeriggio in settimana. Dettagli e prezzi vanno confermati con il teatro.", sito: "https://www.sancarlino.it/" },
+      { nome: "Bioparco di Roma", zona: "Roma, Villa Borghese (viale del Giardino Zoologico 20)", tipo: "giardino zoologico con spazi all'aperto, attività per famiglie e feste di compleanno", descrizione: "Il giardino zoologico di Roma, dentro Villa Borghese. Organizza feste di compleanno per bambini dai 4 ai 12 anni, tutti i giorni tranne ad agosto: durano due o tre ore, con due animatori, e hanno un tema a scelta, per esempio la caccia al tesoro, l'orienteering o le olimpiadi degli animali. Merenda e torta non sono comprese: si portano da casa o si concordano con il ristoro del parco; se piove la festa si fa al coperto. Per le feste 2026-2027, dal 26 dicembre al 6 gennaio, ogni giorno si assiste ai pasti degli animali con lo staff, e il 3 gennaio 2027 i bambini preparano con i guardiani una calza per i lemuri.", sito: "https://www.bioparco.it/" },
+      { nome: "Teatro Mongiovino", zona: "Roma, Garbatella (via Giovanni Genocchi 15)", tipo: "teatro di marionette per bambini con feste di compleanno", descrizione: "Il teatro della compagnia delle Marionette degli Accettella, vicino alla metro Garbatella. Nella stagione per le famiglie 2026-2027 gli spettacoli sono alle 16.30 nei fine settimana e nei festivi, con l'età scritta per ogni titolo (dai 3 o dai 4 anni); nel 2026-27 il biglietto costa 12 euro per gli adulti e 10 per i bambini da 2 a 10 anni. Il compleanno si fa in due modi: si viene a vedere uno spettacolo e poi si usa per circa due ore il gazebo accanto al teatro, oppure si prenota la festa in esclusiva per bambini dai 4 agli 8 anni, due ore e mezza con un racconto di attori e marionette, un gioco teatrale e la torta.", sito: "https://www.accettellateatro.it/" },
     ],
     faq: [
       {
@@ -521,7 +539,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "napoli",
     citta: "Napoli",
-    aggiornata: "2026-11-24",
+    aggiornata: "2026-12-28",
     rispostaBreve:
       "A Napoli e nell'hinterland le feste di compleanno per bambini si organizzano nelle ludoteche e nelle sale feste con playground: dall'area del Vomero a Salvator Rosa fino a Mugnano, Casoria e Quarto, le strutture propongono pacchetti con sala, giochi, animazione e spesso mascotte. Il passaparola tra mamme conta molto: prima di prenotare chiedete un preventivo scritto e verificate cosa comprende davvero il pacchetto.",
     intro:
@@ -561,6 +579,7 @@ export const CITTA_FESTE: CittaFeste[] = [
       { nome: "Città della Scienza", zona: "Napoli, Bagnoli (via Coroglio)", tipo: "museo della scienza", descrizione: "Science centre a Bagnoli, in via Coroglio, con il museo interattivo Corporea e il Planetario, che ha spettacoli anche per i più piccoli. Nei weekend organizza laboratori per fasce d'età 3-6, 7-10 e 10-13 anni (nel 2026, per esempio, il weekend sullo spazio dell'11-12 aprile e la caccia alle uova scientifica di Pasquetta) e d'estate campi per bambini di 5-11 anni. Per i compleanni c'è lo «Science Party», per bambini dai 6 ai 12 anni: visita a Corporea, spettacolo al Planetario di circa 20 minuti e animatori. Il prezzo pubblicato non riporta l'anno: va chiesto.", sito: "https://www.cittadellascienza.it/" },
       { nome: "Teatro dei Piccoli - Le Nuvole", zona: "Napoli, Fuorigrotta (Mostra d'Oltremare, viale Usodimare)", tipo: "teatro per bambini", descrizione: "Teatro per l'infanzia dentro la Mostra d'Oltremare, gestito da Le Nuvole - Casa del Contemporaneo, con stagioni per famiglie e scuole; l'ingresso pedonale è da viale Usodimare. In pineta propone una rassegna all'aperto con laboratori scientifici, tenuti dagli animatori de Le Nuvole un'ora prima dello spettacolo e compresi nel biglietto. A maggio 2026 ha ospitato la rassegna «Maggio all'Infanzia», con biglietto a 3 € e prenotazione obbligatoria. Il sito non parla di feste di compleanno.", sito: "https://www.lenuvole.it/", festa: false },
       { nome: "Edenlandia", zona: "Napoli, Fuorigrotta (viale Kennedy 76)", tipo: "parco divertimenti", descrizione: "Parco divertimenti di Fuorigrotta, in viale Kennedy 76, aperto nel 1965, con più di 20 attrazioni soprattutto per i bambini piccoli e le famiglie: autoscontro per piccoli, tazze, mini avion, il Castello di Lord Sheidon, la giostra a cavalli e il trenino. Durante l'anno ospita eventi a tema: nel 2026 il gioco-festival «Wonka incontra il Cappellaio» (3-26 aprile) e l'Oktober Festival di settembre, con un'«Area Baby» con animazione e laboratorio. Il sito non parla di feste di compleanno.", sito: "https://www.edenlandia.it/", festa: false },
+      { nome: "Museo Nazionale Ferroviario di Pietrarsa", zona: "Napoli, via Pietrarsa 15A (al confine con Portici)", tipo: "museo dei treni con laboratori per bambini", descrizione: "Il museo della Fondazione FS, sul mare, nel luogo dove nel 1839 è nata la prima ferrovia italiana, la Napoli-Portici: dentro ci sono locomotive e treni storici. Si arriva in treno, alla fermata Pietrarsa-San Giorgio a Cremano, a pochi passi dall'ingresso. Nell'estate 2026, da luglio a settembre, la domenica ci sono stati laboratori per bambini; dal 28 novembre 2026 al 6 gennaio 2027 i viali del museo ospitano i Mercatini di Natale. Orari e biglietti cambiano con la stagione: sono sul sito.", sito: "https://www.fondazionefs.it/it/esplora-il-museo/visita-pietrarsa.html", festa: false },
     ],
     faq: [
       {
@@ -588,7 +607,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "torino",
     citta: "Torino",
-    aggiornata: "2026-12-27",
+    aggiornata: "2026-12-28",
     rispostaBreve:
       "A Torino le feste di compleanno per bambini si fanno nelle ludoteche e sale giochi della citt\u00e0 e della prima cintura \u2014 da via Bardonecchia a Nichelino, Collegno e Beinasco \u2014 con pacchetti che spesso comprendono sala riservata, gonfiabili, cibo e allestimento. Le formule con animazione durano in genere due ore e mezza; i prezzi partono da circa 150 euro nei giorni feriali e l'affitto di una sala attrezzata si aggira tra i 200 e i 300 euro.",
     intro:
@@ -646,6 +665,7 @@ export const CITTA_FESTE: CittaFeste[] = [
       { nome: "MAcA - Museo A come Ambiente", zona: "Torino, Borgo Dora-Aurora (corso Umbria 90)", tipo: "museo dell'ambiente", descrizione: "Museo interattivo sull'educazione ambientale in corso Umbria 90, con percorsi su energia, rifiuti e acqua pensati per sperimentare, giocare e scoprire. Nel fine settimana organizza i laboratori «MAcA Kids» per bambini (per esempio «Missione Bombe di Semi!» per i 3-5 anni, il 22 novembre 2026) e laboratori per ragazzi dai 12 anni (come «Perché lo butti?», il 29 novembre 2026, a 7 € a partecipante). Posti limitati, prenotazione richiesta. Il sito non parla di feste di compleanno.", sito: "https://www.acomeambiente.org/", festa: false },
       { nome: "Cascina Falchera", zona: "Torino, Falchera (strada Cuorgnè 109)", tipo: "fattoria didattica", descrizione: "Cascina didattica nella periferia nord di Torino, in strada Cuorgnè 109, con attività stagionali per famiglie: laboratori creativi e di educazione all'aperto per bambini dai 12 mesi ai 10 anni e un laboratorio sulle api per famiglie con bambini di 3-8 anni. D'estate c'è il centro estivo per bambini dai 4 agli 11 anni (nel 2026, 120 € a settimana con il pasto). Per i compleanni affitta una sala interna o un posto all'aperto nel Bosco, con buffet merenda; informazioni e prenotazioni dal lunedì al venerdì, 9-17.", sito: "https://cascinafalchera.it/" },
       { nome: "Munlab Ecomuseo dell'Argilla", zona: "Cambiano (Torino), via Camporelle 50", tipo: "ecomuseo dell'argilla con laboratori per bambini e famiglie", descrizione: "Un ecomuseo dedicato all'argilla dentro una fornace, a Cambiano, dove i laboratori sono guidati dai ceramisti. Nell'autunno 2026 ha proposto «Mun-XMas» per le famiglie, la domenica pomeriggio (8, 15 e 29 novembre): la lettura di una fiaba di Natale e poi un laboratorio, a 22 euro per un bambino con un accompagnatore. Ogni lunedì dalle 17 alle 18 ci sono i laboratori creativi per i bambini della scuola primaria, nel 2026 a 50 euro al mese.", sito: "https://www.munlabtorino.it/", festa: false },
+      { nome: "Infini.to – Planetario di Torino", zona: "Pino Torinese (Torino), via Osservatorio 30", tipo: "planetario e museo dello spazio con laboratori per bambini", descrizione: "Il museo dell'astronomia e dello spazio sulla collina di Pino Torinese, con un museo interattivo e il planetario digitale. Ogni primo fine settimana del mese c'è «Lo Spazio ai Bambini»: visita del museo, un cartone animato scientifico nel planetario e il FunLab, un laboratorio di un'ora per i 6-11 anni. Le prossime date sono il 2 e 3 gennaio, il 6 e 7 febbraio e il 6 e 7 marzo 2027. I bambini dai 3 ai 6 anni girano il museo con una guida fatta per loro, il cagnolino Sirio. Il sito scrive che al planetario non si fanno feste di compleanno.", sito: "https://www.planetarioditorino.it/", festa: false },
     ],
     faq: [
       {
@@ -673,7 +693,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "palermo",
     citta: "Palermo",
-    aggiornata: "2026-11-25",
+    aggiornata: "2026-12-28",
     rispostaBreve:
       "A Palermo le feste di compleanno per bambini si organizzano nelle ludoteche e sale feste della citt\u00e0 \u2014 da via Resuttana a via Di Marzo fino alla Favorita \u2014 con pacchetti che spesso comprendono animazione, gonfiabili, feste a tema con scenografia e perfino la torta personalizzata. Molte strutture lavorano su prenotazione con preventivo gratuito: chiedetelo scritto, con l'elenco di cosa comprende davvero.",
     intro:
@@ -737,6 +757,7 @@ export const CITTA_FESTE: CittaFeste[] = [
       },
       { nome: "Museo delle Marionette Antonio Pasqualino", zona: "Palermo, Kalsa (piazzetta Antonio Pasqualino 5)", tipo: "museo delle marionette con teatro per bambini", descrizione: "Museo delle marionette e dell'opera dei pupi in piazzetta Antonio Pasqualino 5, una traversa di via Butera, a Palermo. Oltre alle collezioni e agli spettacoli di opera dei pupi, propone attività per le scuole, letture e laboratori per bambini sulle sue collezioni. La domenica pomeriggio c'è la rassegna «Teatro al Museo», teatro d'immagine e di figura per bambini e famiglie: la stagione 2025/26 è andata dal 12 ottobre 2025 al 19 aprile 2026, con spettacoli come «Pinocchio» con la sabbia e «Un'Odissea». Nella stagione 2025/26 il biglietto costava 10 euro intero e 8 euro ridotto per bambini e studenti, l'abbonamento a 7 spettacoli 35 euro.", sito: "https://www.museodellemarionette.it/", festa: false },
       { nome: "Piccolo Teatro Patafisico", zona: "Palermo, Complesso Pietro Pisani (via Gaetano La Loggia 5)", tipo: "teatro e corsi per bambini", descrizione: "Teatro per le nuove generazioni con sede operativa nel Complesso Pietro Pisani, in via Gaetano La Loggia 5, a Palermo. Durante l'anno tiene corsi per bambini e ragazzi divisi per età: laboratori teatrali dai 4 anni (4-6, 6-8 e 8-11 anni), circo per i più piccoli, inglese, taekwondo e canto. Ogni autunno organizza PataPùm, festival di teatro per bambini dai 2 anni, famiglie e scuole, con spettacoli e laboratori: l'edizione 2025 si è tenuta dal 2 al 5 ottobre 2025. Orari e quote dei corsi vanno confermati con il teatro, perché sulle pagine del sito non coincidono.", sito: "https://www.piccoloteatropatafisico.it/", festa: false },
+      { nome: "Orto Botanico dell'Università di Palermo", zona: "Palermo, via Lincoln 2", tipo: "orto botanico con laboratori per bambini", descrizione: "L'orto botanico storico dell'Università, accanto a Villa Giulia e a pochi minuti a piedi dalla stazione Centrale, con alberi monumentali come il grande ficus e il bambù gigante. I bambini sotto i 6 anni entrano gratis e c'è un biglietto per le famiglie. Visite guidate e laboratori, come la caccia al tesoro tra le piante, si prenotano con CoopCulture e sono pensati soprattutto per le classi della primaria. Alla Zagara d'autunno, dal 23 al 25 ottobre 2026, c'era uno spazio per i più piccoli con laboratori sulla germinazione e la cura delle piante.", sito: "https://ortobotanico.unipa.it/it", festa: false },
     ],
     faq: [
       {
@@ -1121,7 +1142,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "verona",
     citta: "Verona",
-    aggiornata: "2026-12-19",
+    aggiornata: "2026-12-28",
     rispostaBreve:
       "A Verona si pu\u00f2 scegliere tra la sala feste privata per i pi\u00f9 piccoli, il bowling in zona Fiera con pacchetti da circa 25 \u20ac a bambino e perfino il compleanno al museo: il Children's Museum e il Museo Archeologico Nazionale organizzano feste su prenotazione (al museo archeologico 190 \u20ac fino a 20 bambini). Verso il lago di Garda ci sono trattorie con ludoteca dove i grandi mangiano e i bimbi giocano.",
     intro:
@@ -1169,6 +1190,7 @@ export const CITTA_FESTE: CittaFeste[] = [
       },
       { nome: "Caneva Aquapark", zona: "Lazise, sul lago di Garda (a circa 25 km da Verona)", tipo: "parco acquatico", descrizione: "Parco acquatico a Lazise, sul lago di Garda, aperto d'estate: nel 2026 dal 23 maggio al 13 settembre, in genere dalle 10 alle 18 e fino alle 19 nei fine settimana e in piena estate. I bambini sotto i 100 cm entrano gratis e non hanno bisogno del biglietto; da 100 a 140 cm c'è il ridotto. Prezzi e orari cambiano secondo il periodo: controllateli prima di partire.", festa: false },
       { nome: "Fondazione Aida – Teatro Stimate", zona: "Verona, Teatro Stimate, via C. Montanari 1", tipo: "teatro per bambini", descrizione: "La compagnia di teatro ragazzi di Verona ha una stagione per famiglie la domenica alle 16.30 al Teatro Stimate. Nella stagione 2026/27 ci sono, tra gli altri, «La Regina delle Nevi» (dai 4 anni) il 20 dicembre 2026 e spettacoli di burattini a marzo e aprile 2027. C'è una tessera famiglia con 6 o 12 ingressi; i posti vanno prenotati in anticipo, per email o per telefono.", sito: "https://www.fondazioneaida.it/", festa: false },
+      { nome: "Teatro Ristori", zona: "Verona, via Teatro Ristori 7", tipo: "teatro con spettacoli per bambini e ragazzi", descrizione: "Un teatro nel centro di Verona che dalla stagione 2026/27 ha «Ristori Young», un percorso di spettacoli per i più giovani. Il primo per i bambini è «Viaggio al centro della Terra», dal romanzo di Jules Verne, con la musica suonata dal vivo: domenica 21 febbraio 2027 alle 17, consigliato dai 6 anni. La biglietteria è aperta il mercoledì e il venerdì dalle 17 alle 19.30 e nelle due ore prima degli spettacoli.", sito: "https://www.teatroristori.org/", festa: false },
     ],
     faq: [
       {
@@ -1196,7 +1218,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "venezia",
     citta: "Venezia",
-    aggiornata: "2026-12-20",
+    aggiornata: "2026-12-28",
     rispostaBreve:
       "A Venezia la maggior parte delle feste di compleanno per bambini si fa in terraferma, tra Mestre e dintorni: trampoline park con sala privata (pacchetto base 120 \u20ac nei feriali, 150 \u20ac nel weekend), ristoranti per eventi con area giochi e perfino il compleanno in fattoria. In centro storico gli spazi sono pochissimi (la ludoteca comunale di Castello \u00e8 chiusa dal 2022), quindi chi abita in laguna di solito festeggia oltre il ponte.",
     intro:
@@ -1237,6 +1259,7 @@ export const CITTA_FESTE: CittaFeste[] = [
       { nome: "Caribe Bay", zona: "Jesolo, sul litorale veneziano", tipo: "parco acquatico", descrizione: "Parco acquatico a tema caraibico a Jesolo, aperto d'estate: nel 2026 tutti i giorni dal 30 maggio al 13 settembre. Per le famiglie con bambini piccoli c'è Pirates' Bay, una baia con la spiaggia di sabbia bianca e le attrazioni per i bambini. I bambini fino a 100 cm entrano gratis e tra 100 e 140 cm pagano il ridotto. Dal 2026 dal parco si arriva anche al minigolf a tema, con 24 buche, su prenotazione.", sito: "https://www.caribebay.it/", festa: false },
       { nome: "M9 - Museo del '900", zona: "Mestre, via Giovanni Pascoli 11", tipo: "museo con laboratori per bambini", descrizione: "Museo del Novecento nel centro di Mestre, in via Giovanni Pascoli 11. Per scuole e famiglie propone laboratori divisi per età (tinkering, robotica, arte), camp nelle vacanze e giornate a tema. Organizza compleanni: un laboratorio di un'ora e mezza, oppure laboratorio e taglio della torta in uno spazio riservato, con almeno 10 bambini. Il catalogo delle attività educative 2026/27 è sul sito.", sito: "https://www.m9museum.it/" },
       { nome: "Museo di Storia Naturale Giancarlo Ligabue", zona: "Venezia, Santa Croce 1730, Fontego dei Turchi", tipo: "museo con laboratori per bambini", descrizione: "Il museo di scienze naturali sul Canal Grande, alla fermata San Stae del vaporetto, con collezioni che vanno dai dinosauri alla laguna. Le attività per famiglie si prenotano online tutto l'anno, per gruppi da 1 a 4 adulti con bambini e ragazzi fino a 14 anni, con il biglietto del museo compreso. D'estate c'è un camp per i 7-11 anni: nel 2026 c'è stato.", sito: "https://msn.visitmuve.it/", festa: false },
+      { nome: "Collezione Peggy Guggenheim – Kids Day", zona: "Venezia, Dorsoduro 701 (Palazzo Venier dei Leoni)", tipo: "museo con laboratori per bambini", descrizione: "Il museo di arte moderna sul Canal Grande. Ogni domenica alle 15 c'è il Kids Day, per bambini dai 4 ai 10 anni: una breve visita guidata e poi un laboratorio d'arte, in italiano, per un'ora e mezza. Per i bambini è gratuito, ma bisogna prenotare online; i genitori intanto visitano il museo con il loro biglietto. Tra le date già sul sito ci sono il 3 e il 10 gennaio 2027.", sito: "https://www.guggenheim-venice.it/it/", festa: false },
     ],
     faq: [
       {
@@ -1338,7 +1361,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "padova",
     citta: "Padova",
-    aggiornata: "2026-12-19",
+    aggiornata: "2026-12-28",
     rispostaBreve:
       "A Padova si festeggia in playroom in citt\u00e0 \u2014 con l'area giochi riservata e la sala buffet separata \u2014 ma il grosso delle feste si fa nella cintura: Legnaro, Albignasego, Maser\u00e0, Limena e Curtarolo hanno ludoteche e parchi con gonfiabili, sale fino a 50 invitati e perfino un castello a tema medievale. Molte strutture offrono anche catering e feste a domicilio: fatevi mettere tutto nel preventivo.",
     intro:
@@ -1379,6 +1402,7 @@ export const CITTA_FESTE: CittaFeste[] = [
       { nome: "Teatro ai Colli", zona: "Padova, via Monte Lozzo 16", tipo: "teatro per bambini", descrizione: "Teatro in via Monte Lozzo, a Padova, che accanto alla stagione di prosa ha una rassegna per bambini e famiglie, «Famiglie a Teatro». La stagione 2026/2027 ha 15 spettacoli la domenica alle 16.30, dal 29 novembre 2026 al 4 aprile 2027, con compagnie di teatro ragazzi di tutta Italia. Nella stagione 2026/2027 il biglietto costa 8 euro e l'abbonamento ai 15 spettacoli 100 euro. I biglietti si comprano online sul sito del teatro o in biglietteria; per le scuole c'è anche una programmazione al mattino.", sito: "https://www.teatroaicolli.it/", festa: false },
       { nome: "MUSME - Museo di Storia della Medicina", zona: "Padova, centro (via San Francesco 94)", tipo: "museo con laboratori per bambini", descrizione: "Museo interattivo di storia della medicina in via San Francesco 94, nel centro di Padova. Il sabato pomeriggio propone i laboratori EsperiMUSME per i bambini dai 6 agli 11 anni, oltre a visite guidate e attività per famiglie (a dicembre 2026, per esempio, il laboratorio «TEXERE»). Organizza compleanni: un'ora di laboratorio o di visita guidata, poi un'ora per torta e regali nel chiostro.", sito: "https://www.musme.it/" },
       { nome: "Planetario di Padova", zona: "Padova, via Alvise Cornaro 1", tipo: "planetario (museo della scienza) con feste di compleanno", descrizione: "Un planetario con spettacoli sotto la cupola per il pubblico, le scuole e le famiglie: a dicembre 2026, per esempio, uno spettacolo di favole del cielo di circa mezz'ora, adatto ai bambini della primaria, e film sul Sistema Solare in versione per famiglie. Per i compleanni c'è un saluto a sorpresa alla fine di uno spettacolo, oppure una presentazione riservata fino a 75 minuti, con l'atrio per buffet e torta. La prenotazione si conferma pagando in anticipo.", sito: "https://www.planetariopadova.it/" },
+      { nome: "Teatro Verdi – A teatro insieme", zona: "Padova, via dei Livello 32", tipo: "teatro con attività per bambini durante gli spettacoli", descrizione: "Il teatro storico di Padova, del Teatro Stabile del Veneto. Con «A teatro insieme», mentre i genitori guardano lo spettacolo in sala, i bambini dai 3 ai 10 anni fanno un laboratorio teatrale e creativo nella sala prove, con la merenda. Nella stagione 2026/2027 succede di domenica alle 16: il 24 gennaio, il 28 febbraio, il 14 marzo e il 18 aprile 2027. Il laboratorio è gratuito per i figli di chi ha il biglietto dello spettacolo e va prenotato.", sito: "https://www.teatrostabileveneto.it/teatro-verdi-padova", festa: false },
     ],
     faq: [
       {
@@ -1406,7 +1430,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "trieste",
     citta: "Trieste",
-    aggiornata: "2026-12-19",
+    aggiornata: "2026-12-28",
     rispostaBreve:
       "A Trieste per la festa di compleanno si affitta la sala: la citt\u00e0 funziona pi\u00f9 a sale per feste \u2014 da 50 a 200 mq, spesso con animazione da aggiungere \u2014 che a ludoteche col pacchetto tutto compreso. Le eccezioni ci sono: una ludoteca da circa mille metri quadri in via Capodistria e la sala della parrocchia con l'area esterna, che resta l'opzione pi\u00f9 economica. Prenotate presto: le sale buone nel weekend vanno via settimane prima.",
     intro:
@@ -1431,6 +1455,7 @@ export const CITTA_FESTE: CittaFeste[] = [
       { nome: "Immaginario Scientifico (TS)", zona: "Trieste, Porto Vecchio (Magazzino 26)", tipo: "museo della scienza con feste di compleanno", descrizione: "Museo della scienza dell'Immaginario Scientifico al Magazzino 26 del Porto Vecchio di Trieste, con exhibit che si possono toccare e provare. Organizza compleanni per bambini dai 7 agli 11 anni, solo su prenotazione: prima un'attività dedicata al festeggiato e agli invitati, poi tempo libero per esplorare il museo e sperimentare con gli exhibit. Dal 1° maggio 2026 il museo è aperto dal martedì alla domenica dalle 10 alle 18, chiuso il lunedì. Nell'estate 2026 ha proposto le «Piccole serate al museo» per bambini dagli 8 ai 12 anni senza genitori, il 7 agosto e il 4 settembre, a 22 euro a bambino.", sito: "https://www.immaginarioscientifico.it/sedi/trieste" },
       { nome: "Teatro La Contrada", zona: "Trieste, Teatro Bobbio (via del Ghirlandaio 12) e Teatro dei Fabbri", tipo: "teatro con rassegna per famiglie", descrizione: "Il teatro stabile di Trieste ha una stagione per l'infanzia e la gioventù, con produzioni proprie e compagnie ospiti. La rassegna per famiglie «Ti racconto una fiaba» va in scena la domenica alle 11, tra il Teatro Bobbio di via del Ghirlandaio e il Teatro dei Fabbri; la stagione 2026/27 è partita l'8 novembre con «I musicanti di Brema». Per le scuole c'è la rassegna «A teatro in compagnia».", sito: "https://www.contrada.it/", festa: false },
       { nome: "Museo Civico di Storia Naturale di Trieste", zona: "Trieste, via dei Tominz 4", tipo: "museo con laboratori per bambini", descrizione: "Il museo di storia naturale del Comune di Trieste, dove sono esposti due dinosauri trovati al Villaggio del Pescatore. Per bambini e famiglie propone laboratori e visite: il 3 novembre 2026, per esempio, un laboratorio per i 6-10 anni in cui ogni bambino ha dipinto e modellato un dinosauro di ceramica, e nel 2026 una serie di visite gratuite. Fino al 31 dicembre è aperto dal mercoledì alla domenica, dalle 10 alle 17.", sito: "https://museostorianaturaletrieste.it/", festa: false },
+      { nome: "BioMa – Biodiversitario Marino di Miramare", zona: "Trieste, viale Miramare 345 (ex Scuderie del Castello di Miramare)", tipo: "museo del mare con attività per bambini", descrizione: "Il museo dell'Area Marina Protetta di Miramare, gestita dal WWF, nelle ex Scuderie del castello: un percorso tra gli ambienti della riserva, con più di 150 specie. Si visita senza prenotare, con l'audioguida. Lungo il percorso c'è una caccia al tesoro per i bambini dai 7 ai 13 anni; i più piccoli la fanno con i genitori. Nelle vacanze organizza giornate per i bambini dai 6 ai 10 anni con biologi e naturalisti: nel 2026 il 28, 29 e 30 dicembre, a 50 euro al giorno.", sito: "https://www.ampmiramare.it/", festa: false },
     ],
     faq: [
       {
@@ -1875,7 +1900,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "perugia",
     citta: "Perugia",
-    aggiornata: "2026-12-20",
+    aggiornata: "2026-12-28",
     rispostaBreve: "A Perugia la festa di compleanno per bambini si fa nei parchi giochi al coperto e nelle sale feste, come Partyland a Balanzano (330 mq, feste di quattro ore) o la sala a tema sport di FestePerugia (450 mq, dai 3 ai 12 anni); nella bella stagione c'è la Città della Domenica, con pacchetti compleanno all'aperto. Alcune sale lavorano a turni fissi e il weekend si riempie presto: bloccate la data qualche settimana prima e chiedete subito se pulizie, buffet e uso esclusivo sono inclusi.",
     intro: "Perugia è una città a misura di famiglia, con sale feste e parchi giochi al coperto sparsi tra i quartieri e le frazioni lungo la E45. Per i mesi caldi c'è poi la Città della Domenica, uno dei parchi divertimenti per famiglie più antichi d'Italia, aperto negli anni Cinquanta.",
     locali: [
@@ -1910,6 +1935,7 @@ export const CITTA_FESTE: CittaFeste[] = [
       { nome: "Fontemaggiore – Teatro Brecht", zona: "Perugia, San Sisto (Teatro Brecht, viale San Sisto 93)", tipo: "teatro per bambini", descrizione: "Fontemaggiore, centro di produzione teatrale di Perugia, cura la rassegna «Teatro di Domenica» per bambini e famiglie al Teatro Brecht, in viale San Sisto 93. Nella stagione 2026/2027 gli spettacoli della domenica iniziano alle 17: a dicembre 2026, per esempio, c'è «A Christmas Carol» (13 dicembre), recitato in inglese ma pensato per un pubblico di tutte le età. Nella stagione 2026/2027 il biglietto unico costa 7,50 euro in biglietteria, più 1 euro di prevendita se si compra online; nei giorni di spettacolo la biglietteria apre alle 16. Fontemaggiore organizza anche spettacoli al mattino per le scuole.", sito: "https://fontemaggiore.it/", festa: false },
       { nome: "Galleria Nazionale dell'Umbria", zona: "Perugia, Palazzo dei Priori (corso Vannucci 19)", tipo: "museo con laboratori per bambini", descrizione: "La pinacoteca nazionale dell'Umbria, dentro Palazzo dei Priori, propone attività per famiglie con una visita tematica e un laboratorio creativo, su prenotazione. Per le Giornate Europee del Patrimonio, il 26 e 27 settembre 2026, ha organizzato una visita con laboratorio di pittura per i 5-12 anni, in cui ogni bambino dipinge il proprio ritratto. Nel museo c'è un Baby Pit Stop UNICEF.", sito: "https://gallerianazionaledellumbria.it/", festa: false },
       { nome: "Teatro Morlacchi – Mentre i grandi sono a teatro", zona: "Perugia, piazza Morlacchi 13", tipo: "teatro per famiglie", descrizione: "Il teatro del Teatro Stabile dell'Umbria, nel centro di Perugia. Nella stagione 2026/27, in quattro serate, mentre i genitori guardano lo spettacolo i bambini dai 6 ai 12 anni fanno un laboratorio nel teatro.", sito: "https://teatrostabile.umbria.it/", festa: false },
+      { nome: "Tieffeu – Teatro di Figura", zona: "Perugia, via del Castellano 2/a", tipo: "teatro di burattini e di figura per bambini", descrizione: "Il teatro di figura di Perugia, con burattini, pupazzi e attori. Organizza una rassegna nazionale di teatro per ragazzi: nella prima parte della stagione 2026/2027 gli spettacoli sono stati la domenica alle 17.30, dall'11 ottobre al 13 dicembre 2026, con l'età consigliata scritta per ogni titolo, dai 3 o dai 4 anni. Nel 2026/27 il biglietto costa 7 euro per tutti. Si prenota per telefono. Le date del 2027 non erano ancora sul sito a fine dicembre 2026.", sito: "https://www.tieffeu.com/", festa: false },
     ],
     faq: [
       {
