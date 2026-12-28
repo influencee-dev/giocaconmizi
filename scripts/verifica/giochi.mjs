@@ -1583,6 +1583,169 @@ ok("og:image di una città", await ogServita("/feste/milano"));
   await ctx.close();
 }
 
+// ── Pixel art (28/12/2026, skill game-designer-mizi) ──
+// Il codice della riga sta sopra il foglio e cresce con l'età: riga da copiare
+// (4-5 anni, foglio 6×6), quanti quadretti di fila (6), coordinate (dai 7). Un
+// quadretto prende solo il colore del codice; dopo tre tocchi sbagliati di fila
+// Mizi illumina il prossimo e lo colora lei; «Ancora» porta disegni nuovi.
+{
+  const { readFileSync } = await import("node:fs");
+  const copioneP = JSON.parse(readFileSync("content/voce-mizi.json", "utf8"));
+  const frasiP = new Set(copioneP.frasi["pixel-art"] ?? []);
+  const apriPixel = async (vp, eta) => {
+    const ctx = await b.newContext({ viewport: vp, isMobile: true, hasTouch: true });
+    await ctx.addInitScript(() => { window.__voceMizi = []; try { localStorage.setItem("mizi.form-proposto-2", "1"); } catch {} });
+    const pg = await ctx.newPage();
+    let rotto = 0;
+    pg.on("pageerror", () => rotto++);
+    await pg.goto(`${BASE}/giochi/pixel-art/gioca?eta=${eta}`, { waitUntil: "networkidle" });
+    await pg.locator("[data-pixel-art]").waitFor({ timeout: 10000 });
+    return { ctx, pg, errori: () => rotto };
+  };
+  const stato = (pg) => pg.evaluate(() => {
+    const g = document.querySelector("[data-pixel-art]");
+    return {
+      festa: !!document.querySelector("[data-festa]"),
+      partita: g?.getAttribute("data-partita"), round: Number(g?.getAttribute("data-round")), quadro: g?.getAttribute("data-quadro"),
+      dipinte: document.querySelectorAll('[data-cella][data-stato="dipinta"]').length,
+    };
+  });
+  const sottoIlBordo = (pg) => pg.evaluate(() => [...document.querySelectorAll("[data-campo-di-gioco] button")].filter((e) => e.offsetWidth > 0 && e.getBoundingClientRect().bottom > innerHeight + 1).length);
+
+  // 1) Otto anni, telefono vero (390×664): si gioca LEGGENDO le coordinate scritte
+  //    nel codice («C1 D1»), non la soluzione: se il codice dimenticasse una cella
+  //    il disegno non si chiuderebbe. Zero errori = tre stelle.
+  {
+    const { ctx, pg, errori } = await apriPixel({ width: 390, height: 664 }, 8);
+    const modo = await pg.locator("[data-pixel-art]").getAttribute("data-modo");
+    const fuori = await sottoIlBordo(pg);
+    const quadri = [];
+    let sbagli = 0;
+    for (let passi = 0; passi < 400; passi++) {
+      const s = await stato(pg);
+      if (s.festa) break;
+      if (s.partita !== "gioca") { await pg.waitForTimeout(150); continue; }
+      if (quadri[quadri.length - 1] !== s.quadro) quadri.push(s.quadro);
+      // Una riga intera: per ogni colore del codice, si prende il colore e si toccano le sue celle.
+      sbagli += await pg.evaluate(() => {
+        const gruppi = [...document.querySelectorAll("[data-codice] [data-codice-colore]")].map((g) => ({ colore: g.getAttribute("data-codice-colore"), celle: g.getAttribute("data-codice-celle").split(" ") }));
+        for (const g of gruppi) {
+          document.querySelector(`[data-colore="${g.colore}"]`).click();
+          for (const c of g.celle) document.querySelector(`[data-cella="${c}"]`).click();
+        }
+        return Number(document.querySelector("[data-pixel-art]").getAttribute("data-errori-round"));
+      });
+      await pg.waitForTimeout(40);
+    }
+    const festa = await pg.locator("[data-festa]").waitFor({ timeout: 8000 }).then(() => true, () => false);
+    const stelle = await pg.locator("[data-stelle]").getAttribute("data-stelle").catch(() => null);
+    const detto = await pg.evaluate(() => window.__voceMizi);
+    ok("pixel art a 8 anni: seguendo le coordinate del codice si finiscono cinque disegni diversi, senza errori, con tre stelle", modo === "coordinate" && festa && quadri.length === 5 && new Set(quadri).size === 5 && sbagli === 0 && stelle === "3" && errori() === 0, `modo ${modo}, festa ${festa}, disegni ${quadri.join(", ")}, errori ${sbagli}, stelle ${stelle}`);
+    ok("pixel art: tutto quello che Mizi dice è nel copione ed è registrato (colori e nome del disegno compresi)", detto.length > 8 && detto.every((v) => frasiP.has(v.testo) && v.registrata) && detto.some((v) => /^Evviva! È /.test(v.testo)) && detto.some((v) => /^[A-Z][a-z]+!$/.test(v.testo)), detto.filter((v) => !frasiP.has(v.testo) || !v.registrata).map((v) => v.testo).join(" | "));
+    ok("pixel art sul telefono 390×664: tavolozza, codice e foglio stanno in vista senza scorrere", fuori === 0, `${fuori} tasti sotto il bordo`);
+    await ctx.close();
+  }
+
+  // 2) Quattro anni, schermo piccolo (320×568): lo sbadato. Tocca tre volte un
+  //    quadretto sbagliato (non si colora niente), poi segue il quadretto che si
+  //    illumina, anche con il colore sbagliato in mano. Ogni disegno si chiude con
+  //    tre tocchi nello stesso istante sull'ultimo quadretto. Poi «Ancora».
+  {
+    const { ctx, pg, errori } = await apriPixel({ width: 320, height: 568 }, 4);
+    const modo = await pg.locator("[data-pixel-art]").getAttribute("data-modo");
+    const colonne = await pg.evaluate(() => new Set([...document.querySelectorAll("[data-cella]")].map((c) => c.getAttribute("data-cella")[0])).size);
+    const fuori = await sottoIlBordo(pg);
+    const lato = await pg.locator("[data-cella]").first().evaluate((e) => e.offsetWidth);
+    const prima = [];
+    let sporcato = false, aiutoGiusto = true, aiuti = 0, unoSolo = true;
+    for (let passi = 0; passi < 1500; passi++) {
+      const s = await stato(pg);
+      if (s.festa) break;
+      if (s.partita !== "gioca") { await pg.waitForTimeout(150); continue; }
+      if (prima[prima.length - 1] !== s.quadro) prima.push(s.quadro);
+      const esito = await pg.evaluate(() => {
+        const prossimo = document.querySelector("[data-prossimo]");
+        if (!prossimo) return { niente: true };
+        const aiuto = document.querySelector("[data-aiuto-cella]");
+        if (aiuto) {
+          // Il colore in mano è un altro apposta: il quadretto illuminato prende comunque quello giusto.
+          const altri = [...document.querySelectorAll("[data-colore]")].filter((c) => c.getAttribute("data-colore") !== prossimo.getAttribute("data-prossimo"));
+          if (altri[0]) altri[0].click();
+          const giusto = aiuto === prossimo;
+          aiuto.click();
+          return { aiuto: true, giusto };
+        }
+        // Un quadretto che deve restare vuoto: lo dice la riga piccola del codice
+        // (o, se la riga è tutta colorata, una riga già finita più in alto).
+        const riga = Number(document.querySelector("[data-codice]").getAttribute("data-riga"));
+        const x = [...document.querySelectorAll("[data-codice] [data-quadretto]")].findIndex((q) => q.getAttribute("data-quadretto") === "vuoto");
+        const sbagliato = x >= 0
+          ? document.querySelector(`[data-cella="${"ABCDEFGHIJ"[x]}${riga}"]`)
+          : [...document.querySelectorAll('[data-cella][data-stato="vuota"]')].find((c) => Number(c.getAttribute("data-cella").slice(1)) < riga);
+        if (!sbagliato) { prossimo.click(); return { niente: true }; }
+        sbagliato.click();
+        return { sbaglio: true };
+      });
+      await pg.waitForTimeout(25);
+      // Si riguarda il foglio dopo il tocco: lo sbaglio non lascia segni, l'aiuto colora un quadretto.
+      const poi = await stato(pg);
+      if (esito.sbaglio && (poi.dipinte !== s.dipinte || poi.quadro !== s.quadro)) sporcato = true;
+      if (esito.aiuto) { aiuti++; if (!esito.giusto || (poi.partita === "gioca" && poi.quadro === s.quadro && poi.dipinte !== s.dipinte + 1)) aiutoGiusto = false; }
+    }
+    const festa = await pg.locator("[data-festa]").waitFor({ timeout: 8000 }).then(() => true, () => false);
+    const stelle = await pg.locator("[data-stelle]").getAttribute("data-stelle").catch(() => null);
+    const detto = (await pg.evaluate(() => window.__voceMizi)).map((v) => v.testo);
+    ok("pixel art a 4 anni: foglio 6×6 con la riga da copiare, quadretti da almeno 40 px anche a 320×568 e tutto in vista", modo === "modello" && colonne === 6 && lato >= 40 && fuori === 0, `modo ${modo}, ${colonne} colonne, quadretto ${lato} px, ${fuori} sotto il bordo`);
+    ok("pixel art, lo sbadato: un tocco sbagliato non colora niente, dopo tre si illumina proprio il prossimo quadretto, e seguendo l'aiuto si arriva alla festa con una stella", festa && !sporcato && aiutoGiusto && aiuti > 20 && stelle === "1" && prima.length === 4 && errori() === 0, `festa ${festa}, sporcato ${sporcato}, aiuto giusto ${aiutoGiusto}, aiuti ${aiuti}, stelle ${stelle}, disegni ${prima.join(", ")}`);
+    ok("pixel art, lo sbadato: Mizi dice perché («resta vuoto», «un altro colore») e poi offre l'aiuto, sempre con frasi del copione", detto.includes("Ti aiuto io: tocca il quadretto che si illumina.") && (detto.includes("Questo quadretto resta vuoto.") || detto.includes("Qui ci va un altro colore.")) && detto.every((t) => frasiP.has(t)), detto.filter((t) => !frasiP.has(t)).join(" | "));
+
+    // «Ancora»: foglio vuoto e i tre disegni non ancora usciti (sette nel mazzo, quattro a partita).
+    await pg.locator("[data-ancora]").first().tap();
+    await pg.locator("[data-festa]").waitFor({ state: "detached", timeout: 5000 }).catch(() => {});
+    const ripartito = await stato(pg);
+    const dopo = [];
+    let roundPrima = 0;
+    for (let passi = 0; passi < 600; passi++) {
+      const s = await stato(pg);
+      if (s.festa) break;
+      if (s.partita !== "gioca") { await pg.waitForTimeout(150); continue; }
+      if (dopo[dopo.length - 1] !== s.quadro) {
+        dopo.push(s.quadro);
+        if (s.round !== roundPrima + 1) unoSolo = false;
+        roundPrima = s.round;
+      }
+      // Partita onesta e svelta: il colore giusto e il quadretto giusto, ogni volta con tre tocchi insieme.
+      await pg.evaluate(() => {
+        const p = document.querySelector("[data-prossimo]");
+        if (!p) return;
+        document.querySelector(`[data-colore="${p.getAttribute("data-prossimo")}"]`).click();
+        p.click(); p.click(); p.click();
+      });
+      await pg.waitForTimeout(20);
+    }
+    const nuovi = dopo.filter((q) => !prima.includes(q));
+    ok("pixel art: «Ancora» riparte dal foglio vuoto e porta i tre disegni non ancora usciti", ripartito.round === 1 && ripartito.dipinte === 0 && dopo.length === 4 && nuovi.length === 3, `prima: ${prima.join(", ")} · dopo: ${dopo.join(", ")}`);
+    ok("pixel art: tre tocchi nello stesso istante su ogni quadretto non saltano un disegno", unoSolo && roundPrima === 4 && errori() === 0, `ultimo disegno: ${roundPrima} di 4`);
+    await ctx.close();
+  }
+
+  // 3) Sei anni: il codice dice quanti quadretti di fila, da sinistra, e i numeri
+  //    di ogni riga fanno sempre la larghezza del foglio. Il bianco, una volta
+  //    messo, si distingue dal quadretto vuoto.
+  {
+    const { ctx, pg } = await apriPixel({ width: 390, height: 664 }, 6);
+    const modo = await pg.locator("[data-pixel-art]").getAttribute("data-modo");
+    const conto = await pg.evaluate(() => {
+      const numeri = (document.querySelector("[data-codice] [role=img]")?.getAttribute("aria-label") ?? "").match(/\d+/g) ?? [];
+      const colonne = new Set([...document.querySelectorAll("[data-cella]")].map((c) => c.getAttribute("data-cella")[0])).size;
+      const vuoto = getComputedStyle(document.querySelector('[data-cella][data-stato="vuota"]')).backgroundColor;
+      return { somma: numeri.reduce((a, n) => a + Number(n), 0), colonne, vuoto };
+    });
+    ok("pixel art a 6 anni: il codice conta i quadretti di fila e la somma fa la riga intera; il quadretto vuoto non è bianco", modo === "conta" && conto.somma === conto.colonne && conto.colonne === 8 && conto.vuoto !== "rgb(255, 255, 255)" && conto.vuoto !== "rgba(0, 0, 0, 0)", `modo ${modo}, somma ${conto.somma} su ${conto.colonne}, vuoto ${conto.vuoto}`);
+    await ctx.close();
+  }
+}
+
 await b.close();
 if (servito) process.kill(-servito.pid);
 process.exit(chiudi("giochi") ? 0 : 1);

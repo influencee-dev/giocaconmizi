@@ -494,3 +494,32 @@ a[role="button"],
     animation: none;
   }
 }
+
+/* Pixel art (28/12/2026). Il quadretto vuoto è grigio chiaro con un puntino:
+   così anche il bianco, una volta messo, si vede. Quello appena colorato fa un
+   saltello; quello dell'aiuto pulsa tre volte e poi resta col bordo viola. */
+.pixel-vuoto {
+  background-color: #e9edf3;
+  background-image: radial-gradient(circle, #c3cbd8 0 11%, transparent 13%);
+}
+.pixel-dipinto {
+  animation: pixel-dipinto 0.26s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+@keyframes pixel-dipinto {
+  0% { transform: scale(0.55); }
+  100% { transform: scale(1); }
+}
+.pixel-aiuto {
+  z-index: 1;
+  outline: 3px dashed var(--color-viola-forte);
+  outline-offset: 1px;
+  box-shadow: 0 0 0 5px #fff;
+  background-color: #f1e9ff;
+  animation: pulsa-aiuto 0.7s ease-in-out 3;
+}
+@media (prefers-reduced-motion: reduce) {
+  .pixel-dipinto,
+  .pixel-aiuto {
+    animation: none;
+  }
+}

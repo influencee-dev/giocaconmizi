@@ -11,17 +11,17 @@ description: "Pixel art online gratis per bambini da 4 a 9 anni: colora la grigl
 
 # Pixel art
 
-Una griglia da colorare seguendo un codice. Fino ai sei anni le istruzioni dicono quante celle colorare in ogni riga; dai sette in poi diventano coordinate vere — B3, C5 — come nella battaglia navale o in un foglio di calcolo. Alla fine compare la figura: un cuore, una stella, un pesce, Mizi, un albero.
+Un foglio a quadretti da colorare seguendo un codice, una riga alla volta. A quattro e cinque anni il codice è la riga in piccolo, da copiare su un foglio con pochi quadretti grandi; a sei anni dice quanti quadretti di fila colorare, contando da sinistra; dai sette diventa coordinate vere (B3, C5), come nella battaglia navale. Alla fine compare la figura: un cuore, un sole, una farfalla, un razzo, Mizi.
 
 ## Cosa impara
 - Capisce che una posizione si può scrivere, e che scrivendola si può descrivere un'immagine intera
-- Legge una legenda e la applica con precisione
-- Scopre che le immagini sui suoi schermi sono fatte di quadratini colorati
+- Legge un codice e lo applica con precisione, una riga dopo l'altra
+- Scopre che le immagini sui suoi schermi sono fatte di quadretti colorati
 
 ## Come giocare insieme
 - Leggete la coordinata ad alta voce prima di toccare: "B, che è la seconda colonna; 3, che è la terza riga".
-- Provate a inventare un disegno vostro e a dettarne il codice all'altro.
-- Se colora una cella per sbaglio, basta ritoccarla per cancellarla.
+- Provate a inventare un disegno vostro su un foglio a quadretti e a dettarne il codice all'altro.
+- Se tocca il quadretto sbagliato non succede niente: Mizi dice perché e, dopo tre tentativi, illumina quello giusto.
 
 ## Domande frequenti
 
@@ -29,10 +29,13 @@ Una griglia da colorare seguendo un codice. Fino ai sei anni le istruzioni dicon
 Un'immagine costruita colorando singoli quadretti. È il modo più diretto per far capire come un computer memorizza un'immagine.
 
 **Da che età si usano le coordinate?**
-Dai sette anni. Prima si lavora riga per riga, che è più semplice.
+Dai sette anni. A quattro e cinque anni si copia la riga in piccolo, a sei si contano i quadretti di fila.
 
-**Serve saper contare?**
-Sì, fino a dieci. Per questo il gioco parte dai quattro anni e non prima.
+**Serve saper contare o leggere?**
+A quattro e cinque anni no: basta guardare la riga piccola e rifarla, e Mizi spiega tutto a voce. Dai sei anni serve contare fino a otto.
+
+**I disegni sono sempre gli stessi?**
+No. I più piccoli hanno sette disegni e ogni partita ne propone quattro; dai sei anni i disegni sono otto, cinque a partita. Toccando «Ancora» arrivano prima quelli non ancora fatti.
 
 **È gratis?**
 Sì, senza pubblicità.
