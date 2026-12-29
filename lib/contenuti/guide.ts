@@ -695,13 +695,13 @@ const GUIDE_BREVI: Guida[] = [
     titolo: "Inglese per bambini: a che et\u00e0 iniziare e come farlo bene",
     titoloBreve: "L'inglese",
     descrizione:
-      "Da che et\u00e0 un bambino pu\u00f2 imparare l'inglese, perch\u00e9 prima si inizia meglio \u00e8 (ma solo in un modo), cosa funziona a casa e i falsi miti da lasciar perdere.",
+      "Da che et\u00e0 un bambino pu\u00f2 imparare l'inglese, perch\u00e9 prima si inizia meglio \u00e8 (ma solo in un modo), cosa funziona a casa, cinque giochi da dieci minuti, quante ore si fanno a scuola e i falsi miti da lasciar perdere.",
     rispostaBreve:
       "Non \u00e8 mai troppo presto: l'orecchio per i suoni di una lingua si forma nei primi anni, quindi canzoncine e cartoni in inglese vanno bene gi\u00e0 a 2-3 anni. Fino ai 7-8 anni l'inglese si assorbe ascoltando e giocando, non si studia: niente regole, niente traduzioni, niente correzioni. La grammatica arriva dopo, a scuola, su un orecchio gi\u00e0 allenato.",
     etaMin: 3,
     etaMax: 10,
-    minutiLettura: 6,
-    aggiornata: "2026-09-28",
+    minutiLettura: 8,
+    aggiornata: "2026-12-29",
     skill: "inglese",
     sezioni: [
       {
@@ -724,6 +724,21 @@ const GUIDE_BREVI: Guida[] = [
           "Dai 2 ai 5 anni: canzoncine inglesi (le stesse, tante volte: la ripetizione \u00e8 il motore), cartoni brevi in inglese \u2014 se un cartone lo guarda comunque, tanto vale che parli inglese \u2014 e giochi di parole singole: colori, animali, numeri. Dieci minuti al giorno cos\u00ec valgono pi\u00f9 di un'ora di corso a settimana.",
           "Dai 6 agli 8: giochi dove sente la parola e tocca la figura giusta, prime frasi fatte (\u00abHow are you?\u00bb come rituale del mattino), libri illustrati semplicissimi. Il bambino capisce molto pi\u00f9 di quello che dice: \u00e8 normale, la comprensione arriva sempre prima della produzione, come in italiano.",
           "Dai 9 in su: cartoni e video in inglese coi sottotitoli, primi videogiochi in inglese, e \u2014 se la passione c'\u00e8 \u2014 un corso fatto bene o uno scambio con bambini stranieri. Qui la grammatica della scuola inizia ad avere senso, perch\u00e9 si aggancia a suoni gi\u00e0 sentiti mille volte.",
+        ],
+      },
+      {
+        titolo: "Cinque giochi in inglese da dieci minuti",
+        paragrafi: [
+          "Il primo è «Simon says»: chi guida dice «Simon says touch your nose» e tutti si toccano il naso; se l'ordine arriva senza «Simon says», chi si muove ha sbagliato. Bastano sei o sette parole del corpo (nose, head, hands, feet, eyes, ears) e due verbi (touch, clap), e dopo qualche giro il bambino vuole guidare lui. Il secondo è la caccia ai colori: «Find something red!», e si corre a toccare una cosa rossa in casa. Un colore nuovo al giorno, e in una settimana li sa quasi tutti.",
+          "Il terzo è contare quello che c'è già: gli scalini salendo, i bottoni della giacca, i piatti mentre si apparecchia. One, two, three fino a dieci, sempre nello stesso momento della giornata. Il quarto sono le canzoni con i gesti, come «Head, shoulders, knees and toes»: il corpo aiuta la memoria, e la stessa canzone ripetuta per due settimane insegna più di dieci canzoni sentite una volta.",
+          "Il quinto è la frase fissa: una sola, sempre uguale, attaccata a un momento preciso. «Good morning!» al risveglio, «Good night!» prima di dormire, «Thank you!» a tavola. Dopo un mese ne aggiungete un'altra. Sono giochi che non chiedono materiali né un inglese perfetto: chiedono solo di essere rifatti spesso, pochi minuti per volta.",
+        ],
+      },
+      {
+        titolo: "L'inglese a scuola: quante ore e cosa aspettarsi",
+        paragrafi: [
+          "In Italia l'inglese è materia obbligatoria dalla prima elementare: un'ora a settimana in prima, due in seconda e tre dalla terza alla quinta. Alla scuola dell'infanzia non è obbligatorio, ma molte scuole lo propongono con canzoni e giochi. Il traguardo fissato dalle Indicazioni nazionali per la fine della quinta è il livello A1 del Quadro europeo delle lingue: capire frasi semplici e di uso quotidiano, presentarsi, fare e ricevere domande facili.",
+          "Un'ora o tre a settimana, però, sono poche per farsi l'orecchio: per questo i dieci minuti al giorno a casa contano tanto. Non serve ripetere la lezione né anticipare il programma: basta che l'inglese si senta anche fuori dall'aula, con le canzoni, i cartoni e i giochi di sopra. Chi arriva in classe con i suoni già familiari segue la maestra con meno fatica.",
         ],
       },
       {
@@ -761,8 +776,23 @@ const GUIDE_BREVI: Guida[] = [
         risposta:
           "No: la finestra migliore per la pronuncia \u00e8 la prima infanzia, ma la capacit\u00e0 di imparare una lingua resta altissima per tutta l'infanzia e oltre. Si parte oggi, con ascolto quotidiano e zero ansia.",
       },
+      {
+        domanda: "Quante ore di inglese si fanno alla scuola primaria?",
+        risposta:
+          "Un'ora a settimana in prima, due in seconda e tre dalla terza alla quinta. L'obiettivo di fine quinta è il livello A1: capire e usare frasi semplici di tutti i giorni.",
+      },
+      {
+        domanda: "Da quali parole in inglese si comincia?",
+        risposta:
+          "Da quelle che il bambino può vedere e toccare: i colori, i numeri fino a dieci, gli animali, le parti del corpo e i saluti. Poche per volta, sempre con la figura o l'oggetto davanti, senza tradurre.",
+      },
     ],
     giochi: ["prime-parole-inglese", "il-suono-dell-animale", "memory-animali"],
+    strumenti: [
+      { testo: "Prime parole in inglese", href: "/giochi/prime-parole-inglese", nota: "Il gioco dai 5 anni: si ascolta la parola e si tocca la figura giusta, con animali, colori e numeri." },
+      { testo: "Quanto tempo davanti allo schermo", href: "/guide/tempo-davanti-allo-schermo", nota: "Per decidere quanto spazio dare ai cartoni in inglese, età per età." },
+      { testo: "Memoria e concentrazione", href: "/guide/memoria-e-concentrazione", nota: "Perché ripetere poco e spesso funziona, e i giochi per allenarla." },
+    ],
     foto: {
       scena:
         "Cucina la sera. Una bambina di circa 6 anni canta e balla con una mamma mentre preparano insieme una pizza, con farina sulle mani e risate. Un vecchio stereo o una piccola cassa sullo sfondo. Mizi è seduta sul bancone accanto al mattarello. Nessuna bandiera e nessuna scritta.",
