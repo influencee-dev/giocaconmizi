@@ -21,6 +21,12 @@ export interface Categoria {
   nome: string;
   /** "ludoteca" — al singolare, nelle frasi. */
   singolare: string;
+  /**
+   * Come si contano i posti quando il nome della categoria non è un plurale che
+   * regge un numero: «3 teatri e cinema per bambini», non «3 teatro e cinema per
+   * bambini». Senza, vale il nome in minuscolo («4 ludoteche»).
+   */
+  contati?: string;
   /** H1 della pagina categoria. */
   titolo: string;
   /** Sottotitolo della pagina categoria. */
@@ -98,6 +104,7 @@ export const CATEGORIE: Categoria[] = [
     slug: "laser-game",
     nome: "Laser game, bowling e sport",
     singolare: "centro di gioco e sport",
+    contati: "posti tra laser game, bowling e sport",
     titolo: "Laser game, bowling e sport per bambini",
     sottotitolo: "Le feste movimentate per i più grandi: laser game, bowling, kart e centri sportivi, città per città.",
     rispostaBreve:
@@ -121,6 +128,7 @@ export const CATEGORIE: Categoria[] = [
     slug: "musei-per-bambini",
     nome: "Musei e scienza per bambini",
     singolare: "museo",
+    contati: "musei e posti di scienza per bambini",
     titolo: "Musei e scienza per bambini",
     sottotitolo: "Il compleanno al museo e nei parchi scientifici: feste diverse dal solito, città per città.",
     rispostaBreve:
@@ -260,6 +268,7 @@ export const CATEGORIE: Categoria[] = [
     slug: "animatori-per-feste",
     nome: "Animatori e feste a domicilio",
     singolare: "servizio di animazione",
+    contati: "servizi di animazione e feste a domicilio",
     titolo: "Animatori per feste di bambini e feste a domicilio",
     sottotitolo: "Animatori, maghi, gonfiabili a noleggio e organizzatori che portano la festa a casa vostra o nella sala che scegliete.",
     rispostaBreve:
@@ -306,6 +315,7 @@ export const CATEGORIE: Categoria[] = [
     slug: "corsi-per-bambini",
     nome: "Corsi e sport per bambini",
     singolare: "corso per bambini",
+    contati: "posti con corsi e sport per bambini",
     titolo: "Corsi e attività sportive per bambini",
     sottotitolo: "Musica, danza, nuoto, inglese, arti marziali e sport di squadra: i corsi per bambini città per città.",
     rispostaBreve:
@@ -329,6 +339,7 @@ export const CATEGORIE: Categoria[] = [
     slug: "teatro-per-bambini",
     nome: "Teatro e cinema per bambini",
     singolare: "teatro per bambini",
+    contati: "teatri e cinema per bambini",
     titolo: "Teatro, burattini e cinema per bambini",
     sottotitolo: "Spettacoli per famiglie, burattini, cinema e rassegne per bambini, città per città.",
     rispostaBreve:
@@ -352,6 +363,7 @@ export const CATEGORIE: Categoria[] = [
     slug: "allestimenti-feste",
     nome: "Torte, palloncini e allestimenti",
     singolare: "fornitore per feste",
+    contati: "fornitori di torte, palloncini e allestimenti",
     titolo: "Torte, palloncini e allestimenti per le feste dei bambini",
     sottotitolo: "Pasticcerie per torte di compleanno, palloncini, allestimenti e decorazioni per la festa, città per città.",
     rispostaBreve:
@@ -407,7 +419,7 @@ export const REGIONE: Record<string, string> = {
   livorno: "Toscana", cagliari: "Sardegna", foggia: "Puglia", salerno: "Campania", latina: "Lazio",
   monza: "Lombardia", bergamo: "Lombardia", vicenza: "Veneto", trento: "Trentino-Alto Adige",
   bolzano: "Trentino-Alto Adige", novara: "Piemonte", arezzo: "Toscana", udine: "Friuli Venezia Giulia",
-  cesena: "Emilia-Romagna", lecce: "Puglia", treviso: "Veneto", como: "Lombardia", varese: "Lombardia", lucca: "Toscana", grosseto: "Toscana", siracusa: "Sicilia", cremona: "Lombardia", cosenza: "Calabria", caserta: "Campania", pozzuoli: "Campania", viterbo: "Lazio", trapani: "Sicilia", savona: "Liguria", "busto-arsizio": "Lombardia", carpi: "Emilia-Romagna", imola: "Emilia-Romagna", pordenone: "Friuli Venezia Giulia", "sesto-san-giovanni": "Lombardia", altamura: "Puglia", aprilia: "Lazio", vigevano: "Lombardia", benevento: "Campania", fiumicino: "Lazio", forli: "Emilia-Romagna", ancona: "Marche", "la-spezia": "Liguria", catanzaro: "Calabria", pisa: "Toscana", asti: "Piemonte", pavia: "Lombardia", ragusa: "Sicilia", casoria: "Campania", pomezia: "Lazio", rovigo: "Veneto", collegno: "Piemonte", biella: "Piemonte", gorizia: "Friuli Venezia Giulia", "villafranca-di-verona": "Veneto", lissone: "Lombardia", "campi-bisenzio": "Toscana", ercolano: "Campania","san-dona-di-piave": "Veneto", montebelluna: "Veneto", treviglio: "Lombardia", rovereto: "Trentino-Alto Adige", "cernusco-sul-naviglio": "Lombardia", rozzano: "Lombardia", bollate: "Lombardia", "castel-san-pietro-terme": "Emilia-Romagna", mirandola: "Emilia-Romagna", abbiategrasso: "Lombardia", "civitanova-marche": "Marche", "pomigliano-d-arco": "Campania", faenza: "Emilia-Romagna", siena: "Toscana", valsamoggia: "Emilia-Romagna", segrate: "Lombardia", monfalcone: "Friuli Venezia Giulia", "bassano-del-grappa": "Veneto",
+  cesena: "Emilia-Romagna", lecce: "Puglia", treviso: "Veneto", como: "Lombardia", varese: "Lombardia", lucca: "Toscana", grosseto: "Toscana", siracusa: "Sicilia", cremona: "Lombardia", cosenza: "Calabria", caserta: "Campania", pozzuoli: "Campania", viterbo: "Lazio", trapani: "Sicilia", savona: "Liguria", "busto-arsizio": "Lombardia", carpi: "Emilia-Romagna", imola: "Emilia-Romagna", pordenone: "Friuli Venezia Giulia", "sesto-san-giovanni": "Lombardia", altamura: "Puglia", aprilia: "Lazio", vigevano: "Lombardia", benevento: "Campania", fiumicino: "Lazio", forli: "Emilia-Romagna", ancona: "Marche", "la-spezia": "Liguria", catanzaro: "Calabria", pisa: "Toscana", asti: "Piemonte", pavia: "Lombardia", ragusa: "Sicilia", casoria: "Campania", pomezia: "Lazio", rovigo: "Veneto", collegno: "Piemonte", biella: "Piemonte", gorizia: "Friuli Venezia Giulia", "villafranca-di-verona": "Veneto", lissone: "Lombardia", "campi-bisenzio": "Toscana", ercolano: "Campania","san-dona-di-piave": "Veneto", montebelluna: "Veneto", treviglio: "Lombardia", rovereto: "Trentino-Alto Adige", "cernusco-sul-naviglio": "Lombardia", rozzano: "Lombardia", bollate: "Lombardia", "castel-san-pietro-terme": "Emilia-Romagna", mirandola: "Emilia-Romagna", abbiategrasso: "Lombardia", "civitanova-marche": "Marche", "pomigliano-d-arco": "Campania", faenza: "Emilia-Romagna", siena: "Toscana", valsamoggia: "Emilia-Romagna", segrate: "Lombardia", monfalcone: "Friuli Venezia Giulia", "bassano-del-grappa": "Veneto", thiene: "Veneto", fano: "Marche", pesaro: "Marche",
 };
 
 export interface Scheda {
@@ -541,9 +553,9 @@ export const CATEGORIE_ATTIVE = CATEGORIE.filter((c) => schedeDi(c.slug).length 
 /** «A, B e C»: un elenco scritto come si dice. */
 const elencoNomi = (nomi: string[]) => (nomi.length > 1 ? `${nomi.slice(0, -1).join(", ")} e ${nomi.at(-1)}` : (nomi[0] ?? ""));
 
-/** «4 ludoteche», ma «3 posti della categoria «Teatro e cinema per bambini»»: i nomi doppi non si contano. */
-const quanti = (cat: Categoria, n: number) =>
-  / e /.test(cat.nome) ? `${n} posti della categoria «${cat.nome}»` : `${n} ${cat.nome.toLowerCase()}`;
+/** «4 ludoteche», «3 teatri e cinema per bambini»: il numero con il nome che lo regge. */
+export const comeSiContano = (cat: Categoria) => cat.contati ?? cat.nome.toLowerCase();
+export const quanti = (cat: Categoria, n: number) => `${n} ${comeSiContano(cat)}`;
 
 /**
  * La risposta breve del listing, costruita dai dati veri della città: i nomi dei

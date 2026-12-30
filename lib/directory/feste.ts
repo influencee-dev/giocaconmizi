@@ -196,6 +196,26 @@
 // Teatro del Piccione (siti illeggibili), MiraLAB, Orto Botanico di Padova, Planetario di Bari (ancora senza anno),
 // Museo Egizio, Pilotta, Teatro Massimo di Palermo (solo scuole), Museo Civico di Bari, Kids Festival di Lecce (è un
 // festival diffuso, non un posto). Città senza posti nuovi: Livorno, Bari, Salerno, Lecce, Siracusa, Latina, Taranto.
+// Il 30/12/2026 aperte Thiene (Giocalandia, regolamento 2026/27; Castello di Thiene, festa: false), Fano (Museo del
+// Balì a Colli al Metauro, con i compleanni 7-12 anni; Teatro della Fortuna, «Per i più piccoli» 2026/27) e Pesaro
+// (Pesaro Musei, «Compleanni al museo»: sede ed età non scritte, segnale di ottobre 2026; «Andar per fiabe» dei Teatri
+// di Pesaro, date 2027). 10 posti nuovi: Cosenza (Parco degli Elfi a Marano Principato, chiuso fino a primavera 2027;
+// Teatro dell'Acquario, stagione 2026-2027: una data scritta «14 marzo 2026» è un refuso, non riportata), Savona
+// (Amatori Nuoto, feste in piscina), Salerno (Isola Verde Acquapark a Pontecagnano, festa: false), Pavia (Campus
+// Aquae: le feste sono nominate, senza una pagina sua), Lecce (Centro Nuoto Lecce), La Spezia (Circolo Velico), Bari
+// (Teatro Abeliano), Livorno (Nuovo Teatro delle Commedie: anno scritto «.27»), Foggia (Piccolo Teatro Impertinente:
+// date solo nelle locandine). Prezzi non scritti dove non avevano l'anno accanto. Di riserva: Compagnia dell'Arte a
+// Salerno («C'era una volta 15», date 2027: titoli con personaggi protetti, il Teatro delle Arti non ha un sito),
+// Teatro D'Annunzio di Latina (libretto 2026/27 con i ragazzi sul sito del Comune, che rispondeva 503), Acquario e
+// Teatro della Regina a Cattolica (solidi, manca un locale con le feste), Wonderwood Spina Verde a Como, Fattoria
+// Centofiori a Modena, Parco di Pinocchio a Collodi per Lucca, AsinOlla a Pietra Ligure (30 km da Savona), Bubble
+// Park di Cartoceto per Fano (feste sì, nessun anno). ATTENZIONE: bubblepark.it è quel parco di Cartoceto (PU), non
+// uno a Fonte Nuova: la pista «Bubble Park a Fonte Nuova» va ricontrollata. Scartati: Rovigo (Rhodigium Nuoto,
+// agriturismo Il Bosco, Corte Carezzabella: nessun anno), Schio, Teatro Comunale di Thiene (ancora niente per bambini
+// sul sito del Comune), piscina di Lerici, Val di Vara (50 km), Museo dei Bambini di Lecce (nessuna data), Teatro
+// Ghirelli di Salerno, Teatro Massimo di Siracusa (fermo al 2024-25), Teatro Giordano di Foggia, Teatro Orfeo di
+// Taranto, Politeama di Catanzaro, Mercadante di Altamura, Chiabrera di Savona, Faraggiana di Novara. Il dominio del
+// Castello Svevo di Cosenza ospita ora altro: non linkare. I siti dei locali ora si aprono dalla sessione.
 // Il 15/12/2026 aperte Abbiategrasso (I Leprotti, Biblioteca civica Romeo Brambilla) e
 // Civitanova Marche (Youngo Cuore Adriatico, Biblioteca Silvio Zavatti; Disco Bowling non
 // ricontrollato, non inserito); 5 posti nuovi a Lecce, Cremona (Teatro Ponchielli: ora c'è una
@@ -1020,7 +1040,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "bari",
     citta: "Bari",
-    aggiornata: "2026-12-19",
+    aggiornata: "2026-12-30",
     rispostaBreve:
       "A Bari le feste di compleanno per bambini si fanno nelle ludoteche e sale feste della citt\u00e0 \u2014 da Poggiofranco a via Amendola \u2014 e nei comuni alle porte, come Valenzano: i pacchetti comprendono in genere animazione, buffet a fasce di prezzo e spesso anche addobbi e pulizie. Molte strutture seguono anche battesimi e feste a tema: chiedete un preventivo scritto con l'elenco di cosa \u00e8 incluso.",
     intro:
@@ -1058,6 +1078,7 @@ export const CITTA_FESTE: CittaFeste[] = [
       { nome: "Teatro Casa di Pulcinella", zona: "Bari, Arena della Vittoria", tipo: "teatro di burattini per bambini", descrizione: "Teatro stabile di burattini e marionette fondato nel 1988 dalla compagnia Granteatrino, dentro l'Arena della Vittoria, a Bari. Ha una stagione per famiglie con spettacoli il sabato e la domenica, in genere alle 18, divisi per età dai 3 ai 10 anni: in cartellone per l'autunno 2026 ci sono «Il brutto anatroccolo», «Melina» e spettacoli di Natale fino al 20 dicembre 2026. Nella stagione 2026/27 il biglietto della maggior parte degli spettacoli costa 8 euro. Fa anche spettacoli per le scuole e, su richiesta, uno spettacolo dedicato al festeggiato per i compleanni.", sito: "https://casadipulcinella.it/" },
       { nome: "Teatro Kismet", zona: "Bari, strada San Giorgio Martire 22/F", tipo: "teatro con rassegna per famiglie", descrizione: "Teatro dei Teatri di Bari in strada San Giorgio Martire 22/F. La stagione 2026/27 ha un filone pomeridiano, «Famiglie a teatro», con dieci spettacoli da novembre ad aprile, ognuno con l'età consigliata (dai 3 agli 8 anni); tra questi «Ninì e la balena» il 13 dicembre 2026 e «Grammatica della fantasia» il 24 gennaio 2027. I biglietti si comprano al botteghino o online.", sito: "https://www.teatridibari.it/", festa: false },
       { nome: "Teatro Petruzzelli – Concerti per famiglie", zona: "Bari, centro, Teatro Petruzzelli", tipo: "teatro con concerti per famiglie", descrizione: "Il teatro d'opera di Bari ha una rassegna di concerti per famiglie, di circa un'ora alle 18, con musica classica e colonne sonore di film per ragazzi: nel 2026 sono stati otto, sei con l'orchestra e due con il coro, e il biglietto costava 1 euro fino ai 13 anni e 5 euro per gli altri. Per il 2027 è annunciata una data il 10 gennaio. Nel 2026 ha messo in scena anche un'opera per ragazzi.", sito: "https://www.fondazionepetruzzelli.it/", festa: false },
+      { nome: "Nuovo Teatro Abeliano – A teatro con mamma e papà", zona: "Bari, via Padre Massimiliano Kolbe 3 (Japigia)", tipo: "teatro con rassegna per famiglie", descrizione: "Il teatro del Gruppo Abeliano, a Japigia. «A teatro con mamma e papà» è la sua rassegna di teatro ragazzi, con gli spettacoli pensati per tutta la famiglia. Da gennaio ad aprile 2027 ha sei appuntamenti, tutti di domenica alle 18: il 10 gennaio 2027 uno spettacolo sulla Befana, poi il 28 febbraio, il 7 e il 21 marzo, il 4 e il 18 aprile 2027, con fiabe classiche come quella della principessa e del ranocchio e quella di Pinocchio. Si può fare l'abbonamento a tutti e sei gli spettacoli oppure comprare il biglietto singolo. Il botteghino è aperto dal martedì al venerdì dalle 18 alle 19.30 e nei giorni di spettacolo; i biglietti si comprano anche online. L'età consigliata non è scritta: per i più piccoli conviene chiederla al botteghino.", sito: "https://www.nuovoteatroabeliano.com/rassegna-mammapapa/", festa: false },
     ],
     faq: [
       {
@@ -1986,7 +2007,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "livorno",
     citta: "Livorno",
-    aggiornata: "2026-12-20",
+    aggiornata: "2026-12-30",
     rispostaBreve: "A Livorno una festa di compleanno per bambini si fa volentieri all'Acquario, con formule per 4-6 e 7-12 anni e un'attività guidata di un'ora e mezza, o al Museo di Storia Naturale del Mediterraneo, con un laboratorio scientifico per gruppi fino a 30 persone. Per giocare e muoversi c'è il fun center di Porta a Mare con sale feste e playground, e sulle colline una fattoria didattica affitta aula, giardino e parco giochi. Al museo le feste si fanno solo il giovedì e la domenica da settembre a maggio: fissate la data con anticipo.",
     intro: "Livorno offre alle famiglie un mix raro: feste educative tra acquario e museo di scienze naturali, un grande centro di divertimento al porto e spazi verdi in collina. Che il festeggiato ami il mare, gli esperimenti o correre all'aria aperta, c'è un posto adatto a ogni età e a ogni stagione.",
     locali: [
@@ -2020,6 +2041,7 @@ export const CITTA_FESTE: CittaFeste[] = [
       },
       { nome: "Ludoteca La Ruzzeria", zona: "Livorno, via Stenone 14", tipo: "ludoteca", descrizione: "Una delle tre ludoteche del servizio ludotecario del Comune di Livorno, per i bambini dai 3 ai 14 anni (sotto gli 8 anni con un adulto), con la tessera del servizio. Ogni mese pubblica un programma di laboratori creativi, giochi da tavolo e giochi tra genitori e bambini, come il programma di marzo 2026.", sito: "https://comune.livorno.it/it/vivere/la-ruzzeria", festa: false },
       { nome: "Teatro Goldoni – laboratori per bambini e ragazzi", zona: "Livorno, via Goldoni 83", tipo: "teatro con laboratori per bambini e ragazzi", descrizione: "Il teatro storico di Livorno, con la stagione di opera, prosa e concerti. Ogni anno organizza laboratori di teatro per i 6-10 anni e per i ragazzi dagli 11 ai 14, il lunedì e il giovedì pomeriggio: quelli del 2026/27 sono partiti il 28 settembre 2026. Ha anche un coro di voci bianche.", sito: "https://www.goldoniteatro.it/", festa: false },
+      { nome: "Nuovo Teatro delle Commedie – Teatro ragazzi", zona: "Livorno, via Giuseppe Maria Terreni 5", tipo: "teatro con rassegna per famiglie", descrizione: "Un teatro in centro a Livorno con una rassegna di teatro ragazzi la domenica alle 17. Nella stagione in corso ci sono spettacoli il 10, il 17, il 24 e il 31 gennaio 2027 e il 7 febbraio 2027: quello del 10 gennaio, la storia di due sorelle che litigano, è dai 4 anni in su; quello del 24 gennaio è una fiaba classica raccontata da una sola attrice, per i bambini dai 5 ai 10 anni. C'è un biglietto ridotto per i bambini fino a 12 anni e un abbonamento famiglia, per un adulto con un bambino. La prenotazione o la prevendita sono sempre consigliate, per telefono o per email.", sito: "https://nuovoteatrodellecommedie.it/", festa: false },
     ],
     faq: [
       {
@@ -2087,7 +2109,7 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "foggia",
     citta: "Foggia",
-    aggiornata: "2026-12-12",
+    aggiornata: "2026-12-30",
     rispostaBreve: "A Foggia la festa di compleanno per bambini si fa soprattutto nelle ludoteche con sala feste di città, oppure in spazi con giardino come l'Officina del Gioco, che ha 1000 mq all'aperto con gonfiabili e aree salto. Ogni ludoteca ha le sue regole (in una l'area giochi è fino ai 9 anni): chiedete subito quanti bambini comprende la formula e prenotate con largo anticipo.",
     intro: "Foggia ha una rete vivace di ludoteche di quartiere che d'inverno diventano il punto di riferimento per i compleanni dei più piccoli. Con la bella stagione, invece, si cercano spazi con giardino dove i bambini possano correre e saltare all'aperto.",
     locali: [
@@ -2096,6 +2118,7 @@ export const CITTA_FESTE: CittaFeste[] = [
       { nome: "L'Officina del Gioco (As.So.Ri.)", zona: "Foggia, via Benedetto Biagi", tipo: "ludoteca e sala feste", descrizione: "Ludoteca con un giardino di 1000 mq all'aperto con giochi, aree salto e gonfiabili, dove si organizzano feste personalizzate con allestimento e catering. Per i più grandi c'è un formato a parte con arena laser, sfide di ballo e calcetto al coperto.", sito: "https://asdassoriets.it/officina-del-gioco/" },
       { nome: "Biblioteca dei Ragazzi – la Magna Capitana", zona: "Foggia, biblioteca regionale la Magna Capitana (viale Michelangelo 1)", tipo: "biblioteca per bambini e ragazzi", descrizione: "La Biblioteca dei Ragazzi è la sezione per bambini e ragazzi della biblioteca regionale la Magna Capitana di Foggia, che ha riaperto la sede di viale Michelangelo il 1° settembre 2026. I bambini e i genitori scelgono i libri dagli scaffali insieme a un bibliotecario, e la prenotazione è obbligatoria. Durante l'anno ci sono letture e laboratori gratuiti con prenotazione: nell'estate 2026, per esempio, la rassegna «Aperto per ferie» dal 20 giugno al 18 luglio, e alla riapertura di settembre 2026 le storie del «Carretto delle storie» e le letture in più lingue del progetto MammaLingua. La biblioteca organizza anche il Buck Festival di letteratura per ragazzi, la cui 16ª edizione era in preparazione nel giugno 2026.", sito: "https://lamagnacapitana.regione.puglia.it/SebinaOpac/.do?sysb=ragazzi", festa: false },
       { nome: "Teatro dei Limoni", zona: "Foggia, via Giardino 21", tipo: "teatro con rassegna per famiglie", descrizione: "Teatro indipendente di Foggia con una stagione serale e una per le famiglie: nella stagione 2026/27 ci sono fiabe e storie per i più piccoli, come «La gatta con gli stivali» dal 5 all'8 dicembre 2026 e «Viaggio nel paese delle meraviglie» dal 2 al 6 gennaio 2027. Tiene anche laboratori di teatro per i 6-10 e gli 11-13 anni. Agli spettacoli si entra con la tessera annuale da socio.", sito: "https://www.teatrodeilimoni.it/", festa: false },
+      { nome: "Piccolo Teatro Impertinente", zona: "Foggia, via Castiglione 49", tipo: "teatro con rassegna per famiglie", descrizione: "Il teatro della Piccola Compagnia Impertinente. La stagione di teatro per le famiglie 2026/27 ha spettacoli nel fine settimana per età diverse: il 20 e 21 febbraio 2027 uno di teatro di carta adatto già da 1 anno, il 20 e 21 marzo 2027 uno sulla scienza dai 6 anni, il 17 e 18 aprile 2027 uno spettacolo-laboratorio dagli 8 anni; a dicembre e per l'Epifania c'è stato uno spettacolo-laboratorio dai 4 anni. Dopo lo spettacolo c'è la merenda offerta. La compagnia tiene anche il laboratorio di teatro «I bambini fanno storie», stagione 2026/27: per i 3-5 anni il giovedì dalle 16 alle 17.30, per i 6-11 anni un pomeriggio a settimana dalle 17 alle 19 oppure il sabato mattina dalle 10 alle 12. Orari degli spettacoli e prezzi si chiedono al teatro.", sito: "https://piccolacompagniaimpertinente.com/", festa: false },
     ],
     faq: [
       { domanda: "Dove fare una festa di compleanno per bambini a Foggia?", risposta: "Le scelte più comuni sono le ludoteche con sala feste in città, ad esempio in via Paolo Telesforo e in viale Manfredi. Se la festa è nella bella stagione, l'Officina del Gioco in via Benedetto Biagi ha un ampio giardino con gonfiabili." },
@@ -2130,12 +2153,13 @@ export const CITTA_FESTE: CittaFeste[] = [
   {
     slug: "salerno",
     citta: "Salerno",
-    aggiornata: "2026-10-28",
+    aggiornata: "2026-12-30",
     rispostaBreve: "A Salerno la festa di compleanno per bambini si fa soprattutto in ludoteche con sala feste e playground al coperto, tra il centro e la zona orientale della città. Il Dipark, per esempio, ha un playground diviso in due aree separate (1–4 e 5–11 anni) e cinque sale attrezzate per le feste, e Marachella in centro ha un parco giochi coperto e una sala per le feste a tema. Prenota con qualche settimana di anticipo, soprattutto per il weekend, e chiedi sempre cosa è compreso nella formula.",
     intro: "Salerno è una città a misura di famiglia, dove tra il lungomare e i quartieri più nuovi non mancano spazi coperti pensati per far giocare i bambini anche quando il tempo non aiuta. Ecco i posti da cui partire per una festa al coperto, dai più piccoli fino ai ragazzi.",
     locali: [
       { nome: "Dipark", zona: "Salerno, zona orientale", tipo: "ludoteca e sala feste", descrizione: "Centro gioco al coperto in viale Antonio Bandiera, a Salerno, su due piani climatizzati per 1200 mq. Ha un playground su tre livelli con scivoli, reti, tunnel e pareti di roccia, con aree separate per 1-4 e 5-11 anni, uno spazio relax per i genitori, una caffetteria e due parcheggi, uno gratuito. È aperto tutti i pomeriggi senza prenotazione, con tariffa a tempo. Per i compleanni ci sono sale dedicate, animazione, spettacoli dal vivo e oltre 20 feste a tema, e c'è anche una sala spettacoli.", sito: "https://www.dipark.it/" },
       { nome: "Marachella", zona: "Salerno, centro", tipo: "ludoteca e sala feste", descrizione: "Nido e ludoteca nel centro di Salerno con un parco giochi al coperto interamente rivestito per la sicurezza dei più piccoli e una sala feste per compleanni e feste a tema. Il servizio di ludoteca accoglie bambini dai 5 ai 12 anni.", sito: "https://www.marachellaludoteca.it" },
+      { nome: "Isola Verde Acquapark", zona: "Pontecagnano Faiano, via Lago Trasimeno, a pochi chilometri da Salerno", tipo: "parco acquatico", descrizione: "Un parco acquatico a Pontecagnano Faiano. Per i più piccoli ci sono la nave dei pirati, il vulcano, il fungo e il castello dei bambini, e dal 2025 un'area tutta per loro con scivoli, giochi d'acqua, piscine basse, pavimento antiscivolo e punti d'ombra. Per i grandi ci sono gli scivoli veloci e quello a più piste; per riposarsi il fiume lento, gli idromassaggi e l'acquagym. Nel 2026 il parco ha rinnovato due dei suoi scivoli. Ci sono self-service, bar, animazione, parcheggio custodito, spogliatoi, docce e infermeria. La cuffia è obbligatoria, non si prenota (i gruppi avvisano una settimana prima) e in caso di maltempo il biglietto non viene rimborsato. È un parco estivo: date di apertura, orari e tariffe della stagione si controllano sul sito prima di partire.", sito: "https://www.acquaparkisolaverde.it/", festa: false },
     ],
     faq: [
       { domanda: "Che tipo di locale scelgo in base all'età?", risposta: "Per i bambini fino a 10–11 anni le ludoteche con playground sono la scelta più comoda: al Dipark, per esempio, piccoli e grandi giocano in aree separate. Marachella accoglie in ludoteca i bambini dai 5 ai 12 anni: chiedete sempre fino a che età è pensata la formula festa." },

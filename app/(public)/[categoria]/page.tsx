@@ -3,7 +3,7 @@ import { titoloPagina } from "@/lib/seo/seo";
 import Link from "next/link";
 import { IconaLucide } from "@/components/directory/IconaLucide";
 import { notFound } from "next/navigation";
-import { CATEGORIE_ATTIVE, REGIONE, categoria, cittaDi, datiCard, haListing, percorsoScheda, schedeDi, vociRicerca } from "@/lib/directory/directory";
+import { CATEGORIE_ATTIVE, REGIONE, categoria, cittaDi, comeSiContano, datiCard, haListing, percorsoScheda, schedeDi, vociRicerca } from "@/lib/directory/directory";
 import { RicercaCosaDove } from "@/components/directory/RicercaCosaDove";
 import { CardRicerca } from "@/components/directory/CardRicerca";
 import { Contenitore, Faq, TitoloSezione } from "@/components/ui";
@@ -64,7 +64,7 @@ export default async function CategoriaPage({ params }: { params: Promise<{ cate
     ...cat.faq,
     {
       domanda: `Come trovo ${cercata} vicino a me?`,
-      risposta: `Scegli la tua città in questa pagina: ${citta.length === 1 ? "c'è" : "ci sono"} ${citta.length} città con ${cat.nome.toLowerCase()}, da ${citta
+      risposta: `Scegli la tua città in questa pagina: ${citta.length === 1 ? "c'è" : "ci sono"} ${citta.length} città con ${comeSiContano(cat)}, da ${citta
         .slice(0, 4)
         .map((c) => c.citta)
         .join(", ")}${citta.length > 4 ? " in giù" : ""}. Per ogni posto trovi la zona, cosa offre ai bambini e il link al sito ufficiale. Se la tua città non c'è ancora, guarda quella più vicina.`,

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Condividi } from "@/components/ui/Condividi";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { SCHEDE, datiCard, haListing, percorsoScheda, scheda, schedeDi } from "@/lib/directory/directory";
+import { SCHEDE, datiCard, haListing, percorsoScheda, scheda, schedeDi, comeSiContano } from "@/lib/directory/directory";
 import { chiaveScheda, conModifiche, pubblicate, type DatiModifica } from "@/lib/directory/directory-db";
 import { url, riassunto, titoloScheda } from "@/lib/seo/seo";
 import { Contenitore, Faq, TitoloSezione } from "@/components/ui";
@@ -319,7 +319,7 @@ export default async function SchedaPage({ params }: P) {
         {simili.length > 0 && (
           <section className="mt-12">
             <TitoloSezione>
-              Altre {cat.nome.toLowerCase()} a {s.citta}
+              Gli altri posti a {s.citta}: {comeSiContano(cat)}
             </TitoloSezione>
             <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {simili.map((x) => (

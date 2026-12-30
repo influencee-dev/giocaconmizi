@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { CATEGORIE_ATTIVE, LISTING, categoria, datiCard, faqFesteListing, haListing, listingVicini, percorsoScheda, rispostaListing, schedeDi, vociRicerca } from "@/lib/directory/directory";
+import { CATEGORIE_ATTIVE, LISTING, categoria, datiCard, faqFesteListing, haListing, listingVicini, percorsoScheda, quanti, rispostaListing, schedeDi, vociRicerca } from "@/lib/directory/directory";
 import { RicercaCosaDove } from "@/components/directory/RicercaCosaDove";
 import { cittaFeste } from "@/lib/directory/feste";
 import { conModifiche, pubblicate } from "@/lib/directory/directory-db";
@@ -59,10 +59,10 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
             `${d.cat.nome} a ${d.nomeCitta}`,
           ),
     description: d.cat.giornata
-      ? `${d.schede.length} ${d.cat.nome.toLowerCase()} a ${d.nomeCitta} e dintorni: cosa c'è per i bambini, quando aprono e cosa controllare prima di partire.`
+      ? `${quanti(d.cat, d.schede.length)} a ${d.nomeCitta} e dintorni: cosa c'è per i bambini, quando aprono e cosa controllare prima di partire.`
       : d.schede.some((s) => s.festa)
-        ? `${d.schede.length} ${d.cat.nome.toLowerCase()} a ${d.nomeCitta}, zona per zona: tipo di spazio, feste di compleanno e consigli prima di prenotare.`
-        : `${d.schede.length} ${d.cat.nome.toLowerCase()} a ${d.nomeCitta}: cosa si fa con i bambini, per quali età e cosa controllare prima di andare.`,
+        ? `${quanti(d.cat, d.schede.length)} a ${d.nomeCitta}, zona per zona: tipo di spazio, feste di compleanno e consigli prima di prenotare.`
+        : `${quanti(d.cat, d.schede.length)} a ${d.nomeCitta}: cosa si fa con i bambini, per quali età e cosa controllare prima di andare.`,
     alternates: { canonical: `/${d.cat.slug}/${d.citta}` },
   };
 }
