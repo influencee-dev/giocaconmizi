@@ -1,4 +1,46 @@
 {
   "_leggimi": "Il registro della cura settimanale della visibilità nelle risposte AI (docs/metodo-visibilita-ai.md §7). Una riga a settimana, la più recente in fondo: numeri del giro, tema curato, cosa è stato fatto. Serve a scegliere il tema della settimana dopo e a vedere se la cura ha funzionato.",
-  "cure": []
+  "cure": [
+    {
+      "data": "2026-12-30",
+      "motore": "openai",
+      "modello": "gpt-5.5",
+      "giro": "content/seo/giri-ai/2026-12-30-openai.json",
+      "risposte": 75,
+      "errori": 0,
+      "numeri": {
+        "visibilita": 0,
+        "presenza": 0,
+        "quotaVoce": 0,
+        "posizione": null,
+        "quotaCitazioni": 0
+      },
+      "nota": "Primo giro: nessun confronto con una settimana prima. Numeri calcolati con l'elenco dei concorrenti del 17/12 (7 marchi); dal giro dopo l'elenco ne ha 16. Tutti e nove i temi «assenti». Alle due domande sul marchio ChatGPT non trova il sito (0 citazioni di giocamizi.it su 6): nei log il lettore di ricerca di ChatGPT apre solo robots.txt.",
+      "tema": {
+        "id": "giochi-educativi",
+        "quadrante": "assenti",
+        "visibilita": 0,
+        "quotaCitazioni": 0,
+        "risposte": 12,
+        "perche": "tutti i temi nel quadrante peggiore e nessuno mai curato: vale l'ordine di domande-ai.json"
+      },
+      "cura": {
+        "A": "/giochi: risposta in apertura («In breve», col nome Giocamizi, età, numero di giochi, gratis, senza pubblicità né registrazione, LIM), tabella «quanti giochi per ogni età» con i link alle pagine per età, link alle pagine sorelle (per insegnanti, tabelline, coding, seconda elementare, chi siamo), sei FAQ uguali nel JSON-LD (FAQPage). Numeri calcolati dal registro dei giochi.",
+        "B": "Documento su Drive «2026-12-30 · Visibilità AI · siti da contattare» (2 Aree → Sito e SEO): i siti più citati nel tema, con pagina citata, contatto ufficiale e bozza. Niente spedito.",
+        "C": "Classificati i 10 domini «da guardare»: 9 concorrenti (Boopaboo, Oomiland, Smarties, Oplaland, Number Jungle, Cose per Crescere, Risorse Didattiche, OneDayQuiz, Canva), 1 istituzione (napolianewcity.it, sito turistico del Comune di Napoli)."
+      },
+      "pagine": [
+        "/giochi"
+      ],
+      "lettoriAI": {
+        "campione": "ultime 24 ore dei log di Vercel, 76 righe",
+        "apple": 43,
+        "bytedance": 14,
+        "meta-ai": 11,
+        "chatgpt-ricerca": 7,
+        "openai-addestramento": 1,
+        "utente": 0
+      }
+    }
+  ]
 }

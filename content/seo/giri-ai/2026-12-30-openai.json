@@ -1,0 +1,1215 @@
+{
+ "motore": "openai",
+ "modello": "gpt-5.5",
+ "data": "2026-12-30",
+ "ripetizioni": 3,
+ "risposte": [
+  {
+   "tema": "giochi-educativi",
+   "domanda": "Quali sono i migliori siti di giochi educativi gratis per bambini, senza pubblicità?",
+   "tipo": "categoria",
+   "persona": "compiti",
+   "ripetizione": 1,
+   "marchi": [],
+   "citazioni": [
+    "https://oplaland.com/",
+    "https://boopaboo.com/it/",
+    "https://gcompris.org/",
+    "https://oomiland.com/it/",
+    "https://parents.prod.pbskids.org/parents/about/",
+    "https://code.org/en-US/about?utm_source=openai",
+    "https://scratch.mit.edu/help/about/"
+   ]
+  },
+  {
+   "tema": "giochi-educativi",
+   "domanda": "Quali sono i migliori siti di giochi educativi gratis per bambini, senza pubblicità?",
+   "tipo": "categoria",
+   "persona": "compiti",
+   "ripetizione": 2,
+   "marchi": [
+    "Khan Academy Kids"
+   ],
+   "citazioni": [
+    "https://oplaland.com/?utm_source=openai",
+    "https://boopaboo.com/it/?utm_source=openai",
+    "https://oomiland.com/it/?utm_source=openai",
+    "https://kidmedia.net/it/?utm_source=openai",
+    "https://hellohidear.net/?utm_source=openai",
+    "https://help.pbs.org/support/solutions/articles/12000106183-what-is-pbs-kids-mission-?utm_source=openai",
+    "https://www.khanacademy.org/kids/pricing?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "giochi-educativi",
+   "domanda": "Quali sono i migliori siti di giochi educativi gratis per bambini, senza pubblicità?",
+   "tipo": "categoria",
+   "persona": "compiti",
+   "ripetizione": 3,
+   "marchi": [
+    "Khan Academy Kids"
+   ],
+   "citazioni": [
+    "https://oplaland.com/?utm_source=openai",
+    "https://boopaboo.com/it/?utm_source=openai",
+    "https://gcompris.org/?utm_source=openai",
+    "https://www.khanacademy.org/kids/pricing?utm_source=openai",
+    "https://oomiland.com/it/?utm_source=openai",
+    "https://kidmedia.net/it/?utm_source=openai",
+    "https://blockly.games/about?lang=en&utm_source=openai",
+    "https://www.nasa.gov/learning-resources/nasa-kids-club/?utm_source=openai",
+    "https://www.commonsensemedia.org/website-reviews/national-geographic-kids?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "giochi-educativi",
+   "domanda": "Giochi online gratis per bambini di 5 anni che insegnano qualcosa, in italiano",
+   "tipo": "categoria",
+   "persona": "sera",
+   "ripetizione": 1,
+   "marchi": [],
+   "citazioni": [
+    "https://ilgufoboo.com/?utm_source=openai",
+    "https://oomiland.com/it/?utm_source=openai",
+    "https://smarties.co/it/gioca/?utm_source=openai",
+    "https://boopaboo.com/it/?utm_source=openai",
+    "https://www.giochionlineperbambini.com/?utm_source=openai",
+    "https://poroki.com/it/jouer?l=it&op=vitrine&utm_source=openai",
+    "https://www.rai.it/?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "giochi-educativi",
+   "domanda": "Giochi online gratis per bambini di 5 anni che insegnano qualcosa, in italiano",
+   "tipo": "categoria",
+   "persona": "sera",
+   "ripetizione": 2,
+   "marchi": [],
+   "citazioni": [
+    "https://oomiland.com/it/?utm_source=openai",
+    "https://smarties.co/it/gioca/?utm_source=openai",
+    "https://boopaboo.com/it/?utm_source=openai",
+    "https://ilgufoboo.com/?p=1960&utm_source=openai",
+    "https://www.giochionlineperbambini.com/trascinare/14-scolastici.php?utm_source=openai",
+    "https://kidmons.com/it/etichetta/giochi-scuola-infanzia/?utm_source=openai",
+    "https://www.flaminiogrimaldi.it/cody-kids/?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "giochi-educativi",
+   "domanda": "Giochi online gratis per bambini di 5 anni che insegnano qualcosa, in italiano",
+   "tipo": "categoria",
+   "persona": "sera",
+   "ripetizione": 3,
+   "marchi": [],
+   "citazioni": [
+    "https://oomiland.com/it/?utm_source=openai",
+    "https://ilgufoboo.com/?utm_source=openai",
+    "https://smarties.co/it/?utm_source=openai",
+    "https://boopaboo.com/it/?utm_source=openai",
+    "https://www.giochionlineperbambini.com/trascinare/14-scolastici.php?utm_source=openai",
+    "https://www.flaminiogrimaldi.it/cody-kids/?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "giochi-educativi",
+   "domanda": "C'è un sito sicuro dove mia figlia di 7 anni può giocare online senza pubblicità e senza registrarsi?",
+   "tipo": "categoria",
+   "persona": "sera",
+   "ripetizione": 1,
+   "marchi": [],
+   "citazioni": [
+    "https://oplaland.com/",
+    "https://smarties.co/it/gioca/",
+    "https://playpixie.app/it/",
+    "https://www.unicef.org/parenting/child-care/supporting-child-negative-online-experience?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "giochi-educativi",
+   "domanda": "C'è un sito sicuro dove mia figlia di 7 anni può giocare online senza pubblicità e senza registrarsi?",
+   "tipo": "categoria",
+   "persona": "sera",
+   "ripetizione": 2,
+   "marchi": [],
+   "citazioni": [
+    "https://hourofcode.com/it/files/participation-guide.pdf?utm_source=openai#page=3",
+    "https://studio.code.org/terms-and-privacy?utm_source=openai",
+    "https://musiclab.chromeexperiments.com/?_sm_nck=1&utm_source=openai",
+    "https://science.nasa.gov/sciact-team/spaceplace/?utm_source=openai",
+    "https://pbswisconsin.org/article/mindful-media-matchup-launch-learning-with-the-pbs-kids-games-app/?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "giochi-educativi",
+   "domanda": "C'è un sito sicuro dove mia figlia di 7 anni può giocare online senza pubblicità e senza registrarsi?",
+   "tipo": "categoria",
+   "persona": "sera",
+   "ripetizione": 3,
+   "marchi": [],
+   "citazioni": [
+    "https://www.nasa.gov/learning-resources/nasa-kids-club/",
+    "https://smarties.co/it/gioca/?age=5",
+    "https://kidmedia.net/it/about/",
+    "https://consumer.ftc.gov/articles/kids-and-video-games"
+   ]
+  },
+  {
+   "tema": "giochi-educativi",
+   "domanda": "Siti di giochi didattici gratuiti da usare in classe alla scuola primaria con la LIM",
+   "tipo": "categoria",
+   "persona": "maestra",
+   "ripetizione": 1,
+   "marchi": [
+    "Wordwall"
+   ],
+   "citazioni": [
+    "https://maestraraffabella.it/giochi-didattici.html?utm_source=openai",
+    "https://www.maestralab.it/?utm_source=openai",
+    "https://risorseperinsegnanti.it/giochi?utm_source=openai",
+    "https://www.giochiecolori.it/p/giochi-didattici-interattivi.html?utm_source=openai",
+    "https://primaria.org/lim-scuola/?utm_source=openai",
+    "https://playandlearnitalia.com/webapp/?utm_source=openai",
+    "https://www.maestrosalvo.it/lim/?utm_source=openai",
+    "https://sd2.itd.cnr.it/index.php?id=5924&r=site%2Fscheda&utm_source=openai",
+    "https://wordwall.net/it/features?utm_source=openai",
+    "https://kumolab.it/?utm_source=openai",
+    "https://programmailfuturo.it/come/primaria/introduzione?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "giochi-educativi",
+   "domanda": "Siti di giochi didattici gratuiti da usare in classe alla scuola primaria con la LIM",
+   "tipo": "categoria",
+   "persona": "maestra",
+   "ripetizione": 2,
+   "marchi": [
+    "Wordwall"
+   ],
+   "citazioni": [
+    "https://www.maestralab.it/giochi-lim?utm_source=openai",
+    "https://maestraraffabella.it/giochi-didattici.html?utm_source=openai",
+    "https://primaria.org/lim-scuola/?utm_source=openai",
+    "https://kumolab.it/?utm_source=openai",
+    "https://sd2.itd.cnr.it/index.php?id=5924&r=site%2Fscheda&utm_source=openai",
+    "https://content.wordwall.net/hc/en-gb/articles/360015608178--Is-Wordwall-free?utm_source=openai",
+    "https://www.geogebra.org/about?lang=it&utm_source=openai",
+    "https://www.mathlearningcenter.org/mathmultiapp?utm_source=openai",
+    "https://www.giochiecolori.it/p/giochi-didattici-interattivi.html?utm_source=openai",
+    "https://risorseperinsegnanti.it/giochi?utm_source=openai",
+    "https://playandlearnitalia.com/classe-prima/?utm_source=openai",
+    "https://number-jungle.com/it/giochi-lim/?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "giochi-educativi",
+   "domanda": "Siti di giochi didattici gratuiti da usare in classe alla scuola primaria con la LIM",
+   "tipo": "categoria",
+   "persona": "maestra",
+   "ripetizione": 3,
+   "marchi": [
+    "Wordwall"
+   ],
+   "citazioni": [
+    "https://maestraraffabella.it/giochi-didattici.html?utm_source=openai",
+    "https://www.maestralab.it/giochi-lim?utm_source=openai",
+    "https://primaria.org/lim-scuola/?utm_source=openai",
+    "https://www.giochiecolori.it/p/giochi-didattici-interattivi.html?utm_source=openai",
+    "https://risorseperinsegnanti.it/giochi?utm_source=openai",
+    "https://playandlearnitalia.com/webapp/?utm_source=openai",
+    "https://mobiliteach.net/learningapps/?utm_source=openai",
+    "https://kumolab.it/?utm_source=openai",
+    "https://phet.colorado.edu/it/about?utm_source=openai",
+    "https://code.org/it/students/elementary?utm_source=openai",
+    "https://mitscratch.freshdesk.com/it/support/solutions/articles/4000156848-quanto-costa-scratch-mi-occorre-una-licenza-?utm_source=openai",
+    "https://wordwall.net/it/price-plans?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "compiti-primaria",
+   "domanda": "Come aiutare un bambino a imparare le tabelline giocando?",
+   "tipo": "categoria",
+   "persona": "compiti",
+   "ripetizione": 1,
+   "marchi": [],
+   "citazioni": []
+  },
+  {
+   "tema": "compiti-primaria",
+   "domanda": "Come aiutare un bambino a imparare le tabelline giocando?",
+   "tipo": "categoria",
+   "persona": "compiti",
+   "ripetizione": 2,
+   "marchi": [],
+   "citazioni": []
+  },
+  {
+   "tema": "compiti-primaria",
+   "domanda": "Come aiutare un bambino a imparare le tabelline giocando?",
+   "tipo": "categoria",
+   "persona": "compiti",
+   "ripetizione": 3,
+   "marchi": [],
+   "citazioni": []
+  },
+  {
+   "tema": "compiti-primaria",
+   "domanda": "Gioco online gratis per imparare le tabelline",
+   "tipo": "categoria",
+   "persona": "compiti",
+   "ripetizione": 1,
+   "marchi": [],
+   "citazioni": [
+    "https://mathhero.net/it/giochi-matematici/tabelline?utm_source=openai",
+    "https://freetimestables.com/it/?utm_source=openai",
+    "https://papogames.com/it/games/tabelline?utm_source=openai",
+    "https://number-jungle.com/it/giochi-tabelline/?utm_source=openai",
+    "https://onedayquiz.com/giochi-online/tabelline/?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "compiti-primaria",
+   "domanda": "Gioco online gratis per imparare le tabelline",
+   "tipo": "categoria",
+   "persona": "compiti",
+   "ripetizione": 2,
+   "marchi": [],
+   "citazioni": [
+    "https://mathhero.net/it/giochi-matematici/tabelline?utm_source=openai",
+    "https://freetimestables.com/it/?utm_source=openai",
+    "https://number-jungle.com/it/giochi-tabelline/?utm_source=openai",
+    "https://mathpaws.app/it/?utm_source=openai",
+    "https://papogames.com/it/games/tabelline?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "compiti-primaria",
+   "domanda": "Gioco online gratis per imparare le tabelline",
+   "tipo": "categoria",
+   "persona": "compiti",
+   "ripetizione": 3,
+   "marchi": [],
+   "citazioni": [
+    "https://number-jungle.com/it/giochi-tabelline/?utm_source=openai",
+    "https://mathpaws.app/it/?utm_source=openai",
+    "https://smarties.co/it/gioca/maths/tables/?utm_source=openai",
+    "https://freetimestables.com/it/?utm_source=openai",
+    "https://onedayquiz.com/giochi-online/tabelline/?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "compiti-primaria",
+   "domanda": "Esercizi di seconda elementare online di matematica e italiano",
+   "tipo": "categoria",
+   "persona": "compiti",
+   "ripetizione": 1,
+   "marchi": [],
+   "citazioni": [
+    "https://kveez.com/it/esercizi-interattivi/matematica/contare/?utm_source=openai",
+    "https://kiendoo.com/it/?utm_source=openai",
+    "https://www.fondamentiscuola.it/lezione-alla-lim/classe-seconda/matematica/?utm_source=openai",
+    "https://www.fabrizioaltieri.it/wordpress/risorse-didattiche-scuola-primaria/schede-didattiche-matematica/schede-didattiche-matematica-classe-seconda-da-stampare/?utm_source=openai",
+    "https://www.lessoncraftstudio.com/it/topic/italiano/scuola-primaria-classe-seconda/online?utm_source=openai",
+    "https://www.cosepercrescere.it/category/un-aiuto-per-la-scuola/seconda-elementare/?utm_source=openai",
+    "https://www.risorsedidattiche.net/scuola/seconda_classe_primaria/seconda_elementare.php?utm_source=openai",
+    "https://playandlearnitalia.com/classe-seconda/?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "compiti-primaria",
+   "domanda": "Esercizi di seconda elementare online di matematica e italiano",
+   "tipo": "categoria",
+   "persona": "compiti",
+   "ripetizione": 2,
+   "marchi": [
+    "Pianetabambini",
+    "Portalebambini"
+   ],
+   "citazioni": [
+    "https://www.maestraagnese.com/didattica/schede-didattiche-di-scuola-primaria/matematica/classe-2a.html?utm_source=openai",
+    "https://portalebambini.it/schede/?utm_source=openai",
+    "https://www.risorsedidattiche.net/scuola/seconda_classe_primaria/seconda_elementare.php?utm_source=openai",
+    "https://fantavolando.it/schede-didattiche-di-italiano-per-la-classe-seconda/?utm_source=openai",
+    "https://scuolainsoffitta.com/scuola-primaria/italiano/classe-seconda/?utm_source=openai",
+    "https://pianetabambini.it/schede-didattiche-italiano-classe-seconda/?utm_source=openai",
+    "https://www.cosepercrescere.it/category/un-aiuto-per-la-scuola/seconda-elementare/?utm_source=openai",
+    "https://www.fabrizioaltieri.it/wordpress/schede-didattiche-classe-seconda/?utm_source=openai",
+    "https://montessoriplay.app/it/primaria/seconda-elementare?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "compiti-primaria",
+   "domanda": "Esercizi di seconda elementare online di matematica e italiano",
+   "tipo": "categoria",
+   "persona": "compiti",
+   "ripetizione": 3,
+   "marchi": [
+    "Portalebambini",
+    "Wordwall"
+   ],
+   "citazioni": [
+    "https://www.maestraagnese.com/didattica/schede-didattiche-di-scuola-primaria/matematica/classe-2a.html?utm_source=openai",
+    "https://portalebambini.it/schede-matematica-seconda/?utm_source=openai",
+    "https://www.risorsedidattiche.net/scuola/seconda_classe_primaria/seconda_elementare.php?utm_source=openai",
+    "https://wordwall.net/it/resource/36125928/matematica-classe-seconda?utm_source=openai",
+    "https://fantavolando.it/schede-didattiche-scuola-primaria-matematica-classe-seconda/?utm_source=openai",
+    "https://www.lessoncraftstudio.com/it/topic/italiano/scuola-primaria-classe-seconda/online?utm_source=openai",
+    "https://lascuolaamica.it/italiano?utm_source=openai",
+    "https://wordwall.net/it-it/community/primaria/classe-seconda?utm_source=openai",
+    "https://www.fabrizioaltieri.it/wordpress/schede-didattiche-classe-seconda/?utm_source=openai",
+    "https://www.cosepercrescere.it/category/un-aiuto-per-la-scuola/seconda-elementare/?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "compiti-primaria",
+   "domanda": "Esercizi sulle doppie per la seconda elementare da fare online",
+   "tipo": "categoria",
+   "persona": "maestra",
+   "ripetizione": 1,
+   "marchi": [
+    "Wordwall",
+    "Pianetabambini"
+   ],
+   "citazioni": [
+    "https://sostegno20.it/doppie-scuola-primaria/?utm_source=openai",
+    "https://wordwall.net/it/resource/878198/italiano/le-doppie?utm_source=openai",
+    "https://italianoinlinea.com/esercizi-sulle-consonanti-doppie/?utm_source=openai",
+    "https://www.pianetagrammatica.it/esercizi-doppie.php?utm_source=openai",
+    "https://pianetabambini.it/schede-didattiche-doppie-esercizi-stampare/?utm_source=openai",
+    "https://www.risorsedidattiche.net/3662-elementare_primaria_italiano_ortografia-le-doppie.php?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "compiti-primaria",
+   "domanda": "Esercizi sulle doppie per la seconda elementare da fare online",
+   "tipo": "categoria",
+   "persona": "maestra",
+   "ripetizione": 2,
+   "marchi": [
+    "Wordwall"
+   ],
+   "citazioni": [
+    "https://sostegno20.it/doppie-scuola-primaria/?utm_source=openai",
+    "https://wordwall.net/it/resource/878198/italiano/le-doppie?utm_source=openai",
+    "https://wordwall.net/it/resource/62838562/classe-seconda-le-doppie?utm_source=openai",
+    "https://www.pianetagrammatica.it/esercizi-doppie.php?utm_source=openai",
+    "https://www.youtube.com/watch?v=4GYUh2PVFQ0&utm_source=openai"
+   ]
+  },
+  {
+   "tema": "compiti-primaria",
+   "domanda": "Esercizi sulle doppie per la seconda elementare da fare online",
+   "tipo": "categoria",
+   "persona": "maestra",
+   "ripetizione": 3,
+   "marchi": [
+    "Pianetabambini"
+   ],
+   "citazioni": [
+    "https://www.pianetagrammatica.it/esercizi-doppie.php?utm_source=openai",
+    "https://didattica.live/schede/italiano/elementari/seconda/doppie?utm_source=openai",
+    "https://www.risorsedidattiche.net/778-elementare_primaria_italiano_ortografia-uso-delle-doppie-2.php?utm_source=openai",
+    "https://view.genially.com/6ab7d2a25d8527108532c9a2?utm_source=openai",
+    "https://eduboom.it/video/1728/le-doppie?utm_source=openai",
+    "https://pianetabambini.it/schede-didattiche-doppie-esercizi-stampare/?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "stampabili",
+   "domanda": "Disegni da colorare per bambini da stampare gratis in PDF",
+   "tipo": "categoria",
+   "persona": "sera",
+   "ripetizione": 1,
+   "marchi": [],
+   "citazioni": [
+    "https://colorlull.com/it/disegni-da-colorare/?utm_source=openai",
+    "https://thinkabara.com/it/disegni-da-colorare?utm_source=openai",
+    "https://www.drawbuddies.com/it/coloring-pages?utm_source=openai",
+    "https://printstencil.com/it/disegni-da-colorare-per-bambini/?utm_source=openai",
+    "https://www.zelupastellomagico.com/disegni-da-colorare/?utm_source=openai",
+    "https://milaundmoko.com/it/disegni-da-colorare/?utm_source=openai",
+    "https://kidcoloro.com/it?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "stampabili",
+   "domanda": "Disegni da colorare per bambini da stampare gratis in PDF",
+   "tipo": "categoria",
+   "persona": "sera",
+   "ripetizione": 2,
+   "marchi": [],
+   "citazioni": [
+    "https://thinkabara.com/it/disegni-da-colorare?utm_source=openai",
+    "https://www.drawbuddies.com/it/coloring-pages?utm_source=openai",
+    "https://www.coloryla.com/it/?utm_source=openai",
+    "https://kidcoloro.com/it?utm_source=openai",
+    "https://colorumba.com/it/per-i-piu-piccoli-da-colorare/?utm_source=openai",
+    "https://milaundmoko.com/it/disegni-da-colorare/?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "stampabili",
+   "domanda": "Disegni da colorare per bambini da stampare gratis in PDF",
+   "tipo": "categoria",
+   "persona": "sera",
+   "ripetizione": 3,
+   "marchi": [],
+   "citazioni": [
+    "https://thinkabara.com/it/disegni-da-colorare?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "stampabili",
+   "domanda": "Unisci i puntini da stampare per bambini, gratis",
+   "tipo": "categoria",
+   "persona": "maestra",
+   "ripetizione": 1,
+   "marchi": [
+    "Portalebambini",
+    "Pianetabambini"
+   ],
+   "citazioni": [
+    "https://kidzstory.ai/it/crea/unisci-i-puntini?utm_source=openai",
+    "https://portalebambini.it/giochi-unisci-puntini/?utm_source=openai",
+    "https://pianetabambini.it/unisci-puntini-facili-1-10-20-stampare/?utm_source=openai",
+    "https://www.cosepercrescere.it/category/bambino/giochi-per-bambini-bricolage/unisci-i-puntini/?utm_source=openai",
+    "https://jeux-a-imprimer.fr/it/unisci-i-puntini?utm_source=openai",
+    "https://sorellemaestre.altervista.org/unisci-i-puntini-schede/?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "stampabili",
+   "domanda": "Unisci i puntini da stampare per bambini, gratis",
+   "tipo": "categoria",
+   "persona": "maestra",
+   "ripetizione": 2,
+   "marchi": [
+    "Portalebambini",
+    "Pianetabambini"
+   ],
+   "citazioni": [
+    "https://jeux-a-imprimer.fr/it/unisci-i-puntini?utm_source=openai",
+    "https://portalebambini.it/giochi-unisci-puntini/?utm_source=openai",
+    "https://pianetabambini.it/unisci-puntini-facili-1-10-20-stampare/?utm_source=openai",
+    "https://www.cosepercrescere.it/category/bambino/giochi-per-bambini-bricolage/unisci-i-puntini/?utm_source=openai",
+    "https://kidzstory.ai/it/crea/unisci-i-puntini?utm_source=openai",
+    "https://sorellemaestre.altervista.org/unisci-i-puntini-schede/?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "stampabili",
+   "domanda": "Unisci i puntini da stampare per bambini, gratis",
+   "tipo": "categoria",
+   "persona": "maestra",
+   "ripetizione": 3,
+   "marchi": [
+    "Portalebambini",
+    "Pianetabambini"
+   ],
+   "citazioni": [
+    "https://jeux-a-imprimer.fr/it/unisci-i-puntini?utm_source=openai",
+    "https://portalebambini.it/giochi-unisci-puntini/?utm_source=openai",
+    "https://pianetabambini.it/unisci-puntini-facili-1-10-20-stampare/?utm_source=openai",
+    "https://www.cosepercrescere.it/category/bambino/giochi-per-bambini-bricolage/unisci-i-puntini/?utm_source=openai",
+    "https://sorellemaestre.altervista.org/unisci-i-puntini-schede/?utm_source=openai",
+    "https://dottodotfreeprintables.com/it/easy-dot-to-dot-1-10/?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "feste-compleanno",
+   "domanda": "Dove fare la festa di compleanno di un bambino a Milano?",
+   "tipo": "categoria",
+   "persona": "festa",
+   "ripetizione": 1,
+   "marchi": [],
+   "citazioni": [
+    "https://www.mudec.it/feste-compleanno-mudec/?utm_source=openai",
+    "https://wecrumble.it/feste-compleanno-bambini-milano/?utm_source=openai",
+    "https://www.manualmentelab.com/feste-ed-eventi/feste-compleanno/?utm_source=openai",
+    "https://www.playparty.org/?utm_source=openai",
+    "https://festavventura.com/regolamento/?utm_source=openai",
+    "https://www.stessosole.it/feste-di-compleanno/?utm_source=openai",
+    "https://www.greenforest.fun/milano/festa-compleanno-milano/?utm_source=openai",
+    "https://www.trennolandia.com/it/?utm_source=openai",
+    "https://www.europarkmilano.com/eventi-per-bambini-a-milano/?utm_source=openai",
+    "https://www.admaiora.education/it/dove-lavoriamo/milano/acquario-civico/feste-di-compleanno?utm_source=openai",
+    "https://www.aquamore.it/bocconisportcenter/it/attivita/feste-di-compleanno/?utm_source=openai",
+    "https://old.muba.it/it/faq?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "feste-compleanno",
+   "domanda": "Dove fare la festa di compleanno di un bambino a Milano?",
+   "tipo": "categoria",
+   "persona": "festa",
+   "ripetizione": 2,
+   "marchi": [],
+   "citazioni": [
+    "https://www.greenforest.fun/?utm_source=openai",
+    "https://www.milanomoms.it/milano-kids/feste-compleanni/kikolle-lab-scegli-il-tuo-tipo-di-festa/?utm_source=openai",
+    "https://climbingdistrict.it/feste-compleanno-arrampicata-milano/?utm_source=openai",
+    "https://www.rockspot.it/feste_compleanno.html?utm_source=openai",
+    "https://www.mudec.it/feste-compleanno-mudec/?utm_source=openai",
+    "https://wecrumble.it/feste-compleanno-bambini-milano/?utm_source=openai",
+    "https://incercadiguailibreria.it/compleanni/?utm_source=openai",
+    "https://www.trennolandia.com/it/?utm_source=openai",
+    "https://caroli12.it/eventi-privati/?utm_source=openai",
+    "https://waamtours.com/wp-content/uploads/WAAM-Feste-di-Compleanno.pdf?utm_source=openai#page=1"
+   ]
+  },
+  {
+   "tema": "feste-compleanno",
+   "domanda": "Dove fare la festa di compleanno di un bambino a Milano?",
+   "tipo": "categoria",
+   "persona": "festa",
+   "ripetizione": 3,
+   "marchi": [],
+   "citazioni": [
+    "https://www.mudec.it/feste-compleanno-mudec/?utm_source=openai",
+    "https://www.spazioaster.it/compleanni/compleanno-alla-galleria-darte-moderna-di-milano?utm_source=openai",
+    "https://www.mostramifactory.it/organizza-la-tua-festa-mostrami-factory/?utm_source=openai",
+    "https://arabellgroup.com/kartoonia?utm_source=openai",
+    "https://milandiapark.it/servizi?utm_source=openai",
+    "https://www.greenforest.fun/?utm_source=openai",
+    "https://milano.hyperspaceparks.com/feste-di-compleanno/?utm_source=openai",
+    "https://www.trennolandia.com/it/?utm_source=openai",
+    "https://wecrumble.it/feste-compleanno-bambini-milano/?utm_source=openai",
+    "https://www.milanomoms.it/milano-kids/feste-compleanni/kikolle-lab-scegli-il-tuo-tipo-di-festa/?utm_source=openai",
+    "https://moimilano.it/feste-di-compleanno/?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "feste-compleanno",
+   "domanda": "Locali per feste di compleanno per bambini a Roma",
+   "tipo": "categoria",
+   "persona": "festa",
+   "ripetizione": 1,
+   "marchi": [],
+   "citazioni": [
+    "https://mdbr.it/gioca-nel-museo/festa-di-compleanno/?utm_source=openai",
+    "https://www.bioparco.it/feste-di-compleanno/?utm_source=openai",
+    "https://www.casinadiraffaello.it/wp-content/uploads/2026/02/VADEMECUM-feste-di-compleanno-a-casina-di-raffaello-da-dicembre-2025-2.pdf-5.pdf?utm_source=openai#page=2",
+    "https://littleworldroma.com/compleanni?utm_source=openai",
+    "https://www.peterpanparcogiochi.it/compleanni/?utm_source=openai",
+    "https://www.familypark.it/la-festa-al-family-park/?utm_source=openai",
+    "https://jungleroma.it/?utm_source=openai",
+    "https://www.funnyplanetromanina.it/?utm_source=openai",
+    "https://shop-roma.zero-gravity.it/?utm_source=openai",
+    "https://www.eurpark.it/festa-compleanno-laser-tag.htm?utm_source=openai",
+    "https://www.arrampicaroma.it/pages/eventi.php?utm_source=openai",
+    "https://palestra-arrampicata-roma.it/feste-bambini-arrampicata/?utm_source=openai",
+    "https://www.brunswick.it/feste?utm_source=openai",
+    "https://www.galan7.site/?utm_source=openai",
+    "https://www.play-castle.com/il-nostro-castello?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "feste-compleanno",
+   "domanda": "Locali per feste di compleanno per bambini a Roma",
+   "tipo": "categoria",
+   "persona": "festa",
+   "ripetizione": 2,
+   "marchi": [],
+   "citazioni": [
+    "https://www.junglejoy.it/info-festa/?utm_source=openai",
+    "https://www.candypark.net/listino-feste-.html?utm_source=openai",
+    "https://familyparkfeste.it/feste-di-compleanno/?utm_source=openai",
+    "https://www.peterpanparcogiochi.it/compleanni/?utm_source=openai",
+    "https://www.giungolandia.it/index.html?utm_source=openai",
+    "https://www.casinadiraffaello.it/wp-content/uploads/2026/02/VADEMECUM-feste-di-compleanno-a-casina-di-raffaello-da-dicembre-2025-2.pdf-5.pdf?utm_source=openai#page=2",
+    "https://www.fantasygarden.it/?utm_source=openai",
+    "https://www.kidsportclub.com/feste?utm_source=openai",
+    "https://www.al54bistro.com/al-54-kids?utm_source=openai",
+    "https://www.asilodueponti.com/attivita-extra/feste-per-bambini-roma-nord/?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "feste-compleanno",
+   "domanda": "Locali per feste di compleanno per bambini a Roma",
+   "tipo": "categoria",
+   "persona": "festa",
+   "ripetizione": 3,
+   "marchi": [],
+   "citazioni": [
+    "https://www.giungolandia.it/index.html?utm_source=openai",
+    "https://www.fantasygarden.it/?utm_source=openai",
+    "https://www.junglejoy.it/info-festa/?utm_source=openai",
+    "https://familyparkfeste.it/feste-di-compleanno/?utm_source=openai",
+    "https://www.candypark.net/listino-feste-.html?utm_source=openai",
+    "https://www.white-park-village.com/sala-feste-compleanno-roma/?utm_source=openai",
+    "https://www.peterpanparcogiochi.it/compleanni/?utm_source=openai",
+    "https://www.babylandroma.it/feste-di-compleanno-a-tema-roma/?utm_source=openai",
+    "https://parconeverland.it/feste-di-compleanno-provvisoria.html?utm_source=openai",
+    "https://mdbr.it/gioca-nel-museo/festa-di-compleanno/?utm_source=openai",
+    "https://www.casinadiraffaello.it/famiglie/?utm_source=openai",
+    "https://www.bioparco.it/feste-di-compleanno/?utm_source=openai",
+    "https://www.polarpark.it/wp-content/uploads/2022/11/POLAR-PARK-COMPLEANNO-BROCHURE.pdf?utm_source=openai#page=1",
+    "https://www.happyplaceroma.it/wp-content/uploads/2026/02/listino_HAPPY-PLACE-1.pdf.pdf?utm_source=openai#page=1",
+    "https://www.asilodueponti.com/attivita-extra/feste-per-bambini-roma-nord/?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "feste-compleanno",
+   "domanda": "Ludoteche dove fare una festa di compleanno a Torino",
+   "tipo": "categoria",
+   "persona": "festa",
+   "ripetizione": 1,
+   "marchi": [],
+   "citazioni": [
+    "https://www.dammiuncinque.com/chi_siamo.php?utm_source=openai",
+    "https://www.kidsland.to.it/contatti/?utm_source=openai",
+    "https://1000salti.it/chi-siamo/?utm_source=openai",
+    "https://parkoland.it/?utm_source=openai",
+    "https://shop-torino.zero-gravity.it/?utm_source=openai",
+    "https://www.bambinopoli.it/ludoteca/inventa-sogni-punto-gioco-torino/?utm_source=openai",
+    "https://www.bambinopoli.it/ludoteca/babyparking-la-casa-magica-torino/?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "feste-compleanno",
+   "domanda": "Ludoteche dove fare una festa di compleanno a Torino",
+   "tipo": "categoria",
+   "persona": "festa",
+   "ripetizione": 2,
+   "marchi": [],
+   "citazioni": [
+    "https://1000salti.it/torino-parella/?utm_source=openai",
+    "https://www.dammiuncinque.com/chi_siamo.php?utm_source=openai",
+    "https://www.kidsland.to.it/animazione-e-feste/feste-di-compleanno/?utm_source=openai",
+    "https://parkoland.it/?utm_source=openai",
+    "https://baby-lunapark.it/compleanno-bambini-torino/?utm_source=openai",
+    "https://bricks4kidz.it/torino/i-nostri-programmi/feste-di-compleanno/?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "feste-compleanno",
+   "domanda": "Ludoteche dove fare una festa di compleanno a Torino",
+   "tipo": "categoria",
+   "persona": "festa",
+   "ripetizione": 3,
+   "marchi": [],
+   "citazioni": [
+    "https://www.kidsland.to.it/",
+    "https://www.dammiuncinque.com/feste.php",
+    "https://1000salti.it/",
+    "https://parkoland.it/feste-di-compleanno/",
+    "https://www.torinobimbi.it/fare-festa/feste-private-ed-eventi-in-ludoteca.html",
+    "https://www.bambinopoli.it/ludoteca/inventa-sogni-punto-gioco-torino/",
+    "https://bricks4kidz.it/torino/i-nostri-programmi/feste-di-compleanno/",
+    "https://shop-torino.zero-gravity.it/"
+   ]
+  },
+  {
+   "tema": "feste-compleanno",
+   "domanda": "Come organizzare la festa di compleanno di un bambino di 6 anni?",
+   "tipo": "categoria",
+   "persona": "festa",
+   "ripetizione": 1,
+   "marchi": [],
+   "citazioni": []
+  },
+  {
+   "tema": "feste-compleanno",
+   "domanda": "Come organizzare la festa di compleanno di un bambino di 6 anni?",
+   "tipo": "categoria",
+   "persona": "festa",
+   "ripetizione": 2,
+   "marchi": [],
+   "citazioni": []
+  },
+  {
+   "tema": "feste-compleanno",
+   "domanda": "Come organizzare la festa di compleanno di un bambino di 6 anni?",
+   "tipo": "categoria",
+   "persona": "festa",
+   "ripetizione": 3,
+   "marchi": [],
+   "citazioni": []
+  },
+  {
+   "tema": "inviti",
+   "domanda": "Come fare un invito di compleanno digitale per bambini da mandare su WhatsApp, gratis?",
+   "tipo": "categoria",
+   "persona": "festa",
+   "ripetizione": 1,
+   "marchi": [],
+   "citazioni": [
+    "https://www.canva.com/it_it/inviti/modelli/compleanno/?utm_source=openai",
+    "https://www.canva.com/it_it/creare/biglietti/inviti/?utm_source=openai",
+    "https://faq.whatsapp.com/453914586839706/?cms_platform=android&locale=it_IT&utm_source=openai",
+    "https://www.greetingsisland.com/it?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "inviti",
+   "domanda": "Come fare un invito di compleanno digitale per bambini da mandare su WhatsApp, gratis?",
+   "tipo": "categoria",
+   "persona": "festa",
+   "ripetizione": 2,
+   "marchi": [],
+   "citazioni": [
+    "https://www.canva.com/it_it/inviti/modelli/compleanno/?utm_source=openai",
+    "https://www.animazionebambiniancona.it/inviti-compleanno-bambini/?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "inviti",
+   "domanda": "Come fare un invito di compleanno digitale per bambini da mandare su WhatsApp, gratis?",
+   "tipo": "categoria",
+   "persona": "festa",
+   "ripetizione": 3,
+   "marchi": [],
+   "citazioni": [
+    "https://www.canva.com/it_it/inviti/modelli/compleanno/?utm_source=openai",
+    "https://faq.whatsapp.com/453914586839706/?cms_platform=android&locale=it_IT&utm_source=openai",
+    "https://www.adobe.com/express/templates/invitation/birthday?msockid=36872d411c1c6e5913f73be51d216fe1&utm_source=openai",
+    "https://www.greetingsisland.com/pricing?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "inviti",
+   "domanda": "Frasi per l'invito alla festa di compleanno di un bambino",
+   "tipo": "categoria",
+   "persona": "festa",
+   "ripetizione": 1,
+   "marchi": [],
+   "citazioni": []
+  },
+  {
+   "tema": "inviti",
+   "domanda": "Frasi per l'invito alla festa di compleanno di un bambino",
+   "tipo": "categoria",
+   "persona": "festa",
+   "ripetizione": 2,
+   "marchi": [],
+   "citazioni": []
+  },
+  {
+   "tema": "inviti",
+   "domanda": "Frasi per l'invito alla festa di compleanno di un bambino",
+   "tipo": "categoria",
+   "persona": "festa",
+   "ripetizione": 3,
+   "marchi": [],
+   "citazioni": []
+  },
+  {
+   "tema": "tempo-libero",
+   "domanda": "Fattorie didattiche per bambini vicino a Bologna",
+   "tipo": "categoria",
+   "persona": "tempo-libero",
+   "ripetizione": 1,
+   "marchi": [],
+   "citazioni": [
+    "https://www.labu.bo.it/fattoria-urbana/",
+    "https://agricoltura.regione.emilia-romagna.it/fattorie-progetti-didattici/mappe-ed-elenchi/elenco-alfabetico-provincia/bologna/cera-una-volta",
+    "https://agricoltura.regione.emilia-romagna.it/fattorie-progetti-didattici/mappe-ed-elenchi/elenco-alfabetico-provincia/bologna/tenuta-bettozza",
+    "https://agricoltura.regione.emilia-romagna.it/fattorie-progetti-didattici/mappe-ed-elenchi/elenco-alfabetico-provincia/bologna/dulcamara",
+    "https://agricoltura.regione.emilia-romagna.it/fattorie-progetti-didattici/mappe-ed-elenchi/bologna/balla-con-gli-asini",
+    "https://agricoltura.regione.emilia-romagna.it/fattorie-progetti-didattici/mappe-ed-elenchi/elenco-alfabetico-provincia/bologna/lorto",
+    "https://agricoltura.regione.emilia-romagna.it/fattorie-progetti-didattici/mappe-ed-elenchi/elenco-alfabetico-provincia/bologna/lallegroturismo",
+    "https://www.cadelbuco.it/"
+   ]
+  },
+  {
+   "tema": "tempo-libero",
+   "domanda": "Fattorie didattiche per bambini vicino a Bologna",
+   "tipo": "categoria",
+   "persona": "tempo-libero",
+   "ripetizione": 2,
+   "marchi": [],
+   "citazioni": [
+    "https://agricoltura.regione.emilia-romagna.it/fattorie-progetti-didattici/mappe-ed-elenchi/elenco-alfabetico-provincia/bologna/cera-una-volta?utm_source=openai",
+    "https://agricoltura.regione.emilia-romagna.it/fattorie-progetti-didattici/mappe-ed-elenchi/elenco-alfabetico-provincia/bologna/tenuta-bettozza?utm_source=openai",
+    "https://podere101.com/esperienze/?utm_source=openai",
+    "https://agricoltura.regione.emilia-romagna.it/fattorie-progetti-didattici/mappe-ed-elenchi/bologna/parco-della-chiusa?utm_source=openai",
+    "https://www.ilfienile.bo.it/?utm_source=openai",
+    "https://www.oasidelquadrone.it/?utm_source=openai",
+    "https://agricoltura.regione.emilia-romagna.it/fattorie-progetti-didattici/mappe-ed-elenchi/elenco-alfabetico-provincia/bologna/la-bisana?utm_source=openai",
+    "https://agricoltura.regione.emilia-romagna.it/fattorie-progetti-didattici/mappe-ed-elenchi/elenco-alfabetico-provincia/bologna/lallegroturismo?utm_source=openai",
+    "https://agricoltura.regione.emilia-romagna.it/fattorie-progetti-didattici/mappe-ed-elenchi/elenco-alfabetico-provincia/bologna/fattoria-ca-di-sole?utm_source=openai",
+    "https://agricoltura.regione.emilia-romagna.it/fattorie-progetti-didattici/mappe-ed-elenchi/elenco-alfabetico-provincia/bologna?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "tempo-libero",
+   "domanda": "Fattorie didattiche per bambini vicino a Bologna",
+   "tipo": "categoria",
+   "persona": "tempo-libero",
+   "ripetizione": 3,
+   "marchi": [],
+   "citazioni": [
+    "https://agricoltura.regione.emilia-romagna.it/fattorie-progetti-didattici/mappe-ed-elenchi/elenco-alfabetico-provincia/bologna",
+    "https://www.labu.bo.it/fattoria-urbana/",
+    "https://agricoltura.regione.emilia-romagna.it/fattorie-progetti-didattici/mappe-ed-elenchi/elenco-alfabetico-provincia/bologna/cera-una-volta",
+    "https://agricoltura.regione.emilia-romagna.it/fattorie-progetti-didattici/mappe-ed-elenchi/bologna/parco-della-chiusa",
+    "https://agricoltura.regione.emilia-romagna.it/fattorie-progetti-didattici/mappe-ed-elenchi/bologna/balla-con-gli-asini",
+    "https://www.oasidelquadrone.it/",
+    "https://agricoltura.regione.emilia-romagna.it/fattorie-progetti-didattici/mappe-ed-elenchi/elenco-alfabetico-provincia/bologna/ca-isotta",
+    "https://www.cadelbuco.it/",
+    "https://agricoltura.regione.emilia-romagna.it/fattorie-progetti-didattici/mappe-ed-elenchi/elenco-alfabetico-provincia/bologna/il-fienile?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "tempo-libero",
+   "domanda": "Parchi avventura per bambini in Lombardia",
+   "tipo": "categoria",
+   "persona": "tempo-libero",
+   "ripetizione": 1,
+   "marchi": [],
+   "citazioni": [
+    "https://www.fantapark.it/?utm_source=openai",
+    "https://molinelloplayvillage.com/parco-avventura-index?utm_source=openai",
+    "https://www.parchiavventurabergamo.it/?utm_source=openai",
+    "https://www.jungleraiderpark.com/?utm_source=openai",
+    "https://www.lakecomoadventurepark.com/percorsi/?utm_source=openai",
+    "https://www.adventureland-borno.eu/?utm_source=openai",
+    "https://rimbalzelloadventure.com/it/?utm_source=openai",
+    "https://www.pontedilegnotonale.com/it/cosa-fare-ponte-di-legno-tonale/family/parco-avventura-vezza-d-oglio/?utm_source=openai",
+    "https://www.mottolino.com/estate/larix-park/parco-aventura/?utm_source=openai",
+    "https://www.wildpark.it/?utm_source=openai",
+    "https://salice-terme.parcoavventura.it/percorsi-disponibili/?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "tempo-libero",
+   "domanda": "Parchi avventura per bambini in Lombardia",
+   "tipo": "categoria",
+   "persona": "tempo-libero",
+   "ripetizione": 2,
+   "marchi": [],
+   "citazioni": [
+    "https://monkeypark.it/?utm_source=openai",
+    "https://molinelloplayvillage.com/parco-avventura-index?utm_source=openai",
+    "https://www.fantapark.it/?utm_source=openai",
+    "https://www.parchiavventurabergamo.it/?utm_source=openai",
+    "https://www.jungleraiderpark.com/albavilla/percorsi/?utm_source=openai",
+    "https://wonderwood.it/spina-verde-lago-como/?utm_source=openai",
+    "https://www.lakecomoadventurepark.com/percorsi/?utm_source=openai",
+    "https://rimbalzelloadventure.com/it/?utm_source=openai",
+    "https://www.adventureland-borno.eu/?utm_source=openai",
+    "https://www.mottolino.com/estate/larix-park/parco-aventura/?utm_source=openai",
+    "https://www.wildpark.it/?utm_source=openai",
+    "https://salice-terme.parcoavventura.it/percorsi-disponibili/?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "tempo-libero",
+   "domanda": "Parchi avventura per bambini in Lombardia",
+   "tipo": "categoria",
+   "persona": "tempo-libero",
+   "ripetizione": 3,
+   "marchi": [],
+   "citazioni": [
+    "https://www.jungleraiderpark.com/?utm_source=openai",
+    "https://www.lakecomoadventurepark.com/percorsi/?utm_source=openai",
+    "https://wonderwood.it/spina-verde-lago-como/?utm_source=openai",
+    "https://molinelloplayvillage.com/parco-avventura-index?utm_source=openai",
+    "https://www.visitbergamo.net/oggetto/parco-avventura-torre-boldone/?utm_source=openai",
+    "https://bennet-cdn.thron.com/api/v1/content-delivery/shares/m4gcjv/contents/37505c6f-6e15-4412-83ff-d76f3802bf58/original/raccoltapunti_2026_online?utm_source=openai#page=22",
+    "https://www.selvinosport.it/parco-avventura/i-percorsi/?ssm_season=estate&utm_source=openai",
+    "https://www.adamelloadventure.it/il-parco/?utm_source=openai",
+    "https://www.youtube.com/watch?v=mlz55Poc3bE&utm_source=openai",
+    "https://www.mottolino.com/estate/larix-park/parco-aventura/?utm_source=openai",
+    "https://www.valtellina.it/flex/cm/pages/ServeAttachment.php/L/IT/D/1%252Ff%252Ff%252FD.840efab060b9285f88d4/P/BLOB%3AID%3D3906/E/pdf?mode=download&utm_source=openai#page=2",
+    "https://salice-terme.parcoavventura.it/percorsi-disponibili/?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "tempo-libero",
+   "domanda": "Cosa fare con i bambini nel weekend a Napoli?",
+   "tipo": "categoria",
+   "persona": "tempo-libero",
+   "ripetizione": 1,
+   "marchi": [],
+   "citazioni": [
+    "https://www.napolimagazine.com/cultura-gossip/articolo/l-iniziativa-aspettando-la-befana-a-citt-della-scienza-il-3-gennaio-una-festa-straordinaria-tra-sto-30-12-2026?categoryId=7&utm_source=openai",
+    "https://www.teatrodeipiccoli.it/event/la-rivolta-dei-giocattoli/?instance_id=10623&utm_source=openai",
+    "https://www.fondazionefs.it/it/esplora-il-museo/visita-pietrarsa.html?appInstanceName=default&utm_source=openai",
+    "https://www.napolianewcity.it/it/evento/epifania-a-napoli-2027-la-fiera-della-calza-e-del-giocattolo-torna-a-piazza-mercato/",
+    "https://www.urbanorurale.it/events/2027-01-02/",
+    "https://static-www.comune.napoli.it/wp-content/uploads/2026/11/Altri-Natali_programma_agg.-16.12.2026.pdf#page=23",
+    "https://capodimonte.cultura.gov.it/domenica-3-gennaio-2027-ad-ingresso-gratuito/?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "tempo-libero",
+   "domanda": "Cosa fare con i bambini nel weekend a Napoli?",
+   "tipo": "categoria",
+   "persona": "tempo-libero",
+   "ripetizione": 2,
+   "marchi": [],
+   "citazioni": [
+    "https://www.napolimagazine.com/cultura-gossip/articolo/l-iniziativa-aspettando-la-befana-a-citt-della-scienza-il-3-gennaio-una-festa-straordinaria-tra-sto-30-12-2026?categoryId=7",
+    "https://cultura.gov.it/index.php/evento/luminaria-florimemory-a-caccia-dei-tesori-della-floridiana-4",
+    "https://www.museoarcheologiconapoli.it/event/festivita-al-mann-aperture-eventi-attivita/",
+    "https://www.napolianewcity.it/it/evento/epifania-a-napoli-2027-la-fiera-della-calza-e-del-giocattolo-torna-a-piazza-mercato/",
+    "https://www.napolianewcity.it/it/evento/natale-in-prima-giochi-musica-e-tradizioni-tra-chiaia-san-ferdinando-e-posillipo/",
+    "https://static-www.comune.napoli.it/wp-content/uploads/2026/12/Programma_Tu_scendi_dalle_scale_Natale_2026-1.pdf#page=4"
+   ]
+  },
+  {
+   "tema": "tempo-libero",
+   "domanda": "Cosa fare con i bambini nel weekend a Napoli?",
+   "tipo": "categoria",
+   "persona": "tempo-libero",
+   "ripetizione": 3,
+   "marchi": [],
+   "citazioni": [
+    "https://cultura.gov.it/index.php/evento/luminaria-florimemory-a-caccia-dei-tesori-della-floridiana-4?utm_source=openai",
+    "https://www.napolianewcity.it/it/evento/natale-in-prima-giochi-musica-e-tradizioni-tra-chiaia-san-ferdinando-e-posillipo/",
+    "https://www.cheventi.it/eventi/2026-la-scienza-nascosta-nei-giocattoli-napoli-na/?utm_source=openai",
+    "https://static-www.comune.napoli.it/wp-content/uploads/2026/12/Programma_Tu_scendi_dalle_scale_Natale_2026-1.pdf#page=4",
+    "https://www.napolimagazine.com/cultura-gossip/articolo/l-iniziativa-aspettando-la-befana-a-citt-della-scienza-il-3-gennaio-una-festa-straordinaria-tra-sto-30-12-2026?categoryId=7",
+    "https://napoliforme.comune.napoli.it/eventi/tutti",
+    "https://www.teatrodeipiccoli.it/event/la-rivolta-dei-giocattoli/?instance_id=10623&utm_source=openai",
+    "https://www.napolianewcity.it/it/evento/epifania-a-napoli-2027-la-fiera-della-calza-e-del-giocattolo-torna-a-piazza-mercato/"
+   ]
+  },
+  {
+   "tema": "storie",
+   "domanda": "Favole della buonanotte brevi da leggere ai bambini",
+   "tipo": "categoria",
+   "persona": "sera",
+   "ripetizione": 1,
+   "marchi": [],
+   "citazioni": []
+  },
+  {
+   "tema": "storie",
+   "domanda": "Favole della buonanotte brevi da leggere ai bambini",
+   "tipo": "categoria",
+   "persona": "sera",
+   "ripetizione": 2,
+   "marchi": [],
+   "citazioni": []
+  },
+  {
+   "tema": "storie",
+   "domanda": "Favole della buonanotte brevi da leggere ai bambini",
+   "tipo": "categoria",
+   "persona": "sera",
+   "ripetizione": 3,
+   "marchi": [],
+   "citazioni": []
+  },
+  {
+   "tema": "storie",
+   "domanda": "Storie per bambini da leggere online gratis",
+   "tipo": "categoria",
+   "persona": "sera",
+   "ripetizione": 1,
+   "marchi": [],
+   "citazioni": [
+    "https://onedayquiz.com/storie/per-bambini/?utm_source=openai",
+    "https://www.ilgomitolo.net/racconti/fili/?utm_source=openai",
+    "https://www.cosepercrescere.it/category/bambino/storie-per-bambini/favole-per-bambini/?utm_source=openai",
+    "https://www.fiabolando.it/?utm_source=openai",
+    "https://semillita.app/it/storie-bambini?utm_source=openai",
+    "https://www.worldstoriesbank.org/it/multicultural-stories/?utm_source=openai",
+    "https://it.ohmytales.com/g/?utm_source=openai",
+    "https://fabulopia.com/it/?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "storie",
+   "domanda": "Storie per bambini da leggere online gratis",
+   "tipo": "categoria",
+   "persona": "sera",
+   "ripetizione": 2,
+   "marchi": [],
+   "citazioni": [
+    "https://onedayquiz.com/storie/per-bambini/?utm_source=openai",
+    "https://www.fiabolando.it/?utm_source=openai",
+    "https://www.ilgomitolo.net/racconti/fili/?utm_source=openai",
+    "https://www.storiesottolestelle.com/faq/?utm_source=openai",
+    "https://www.lallalavolpe.it/?utm_source=openai",
+    "https://semillita.app/it/storie-bambini?utm_source=openai",
+    "https://runruneando.com/it-it/storie?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "storie",
+   "domanda": "Storie per bambini da leggere online gratis",
+   "tipo": "categoria",
+   "persona": "sera",
+   "ripetizione": 3,
+   "marchi": [],
+   "citazioni": [
+    "https://onedayquiz.com/storie/per-bambini/?utm_source=openai",
+    "https://www.storiesottolestelle.com/faq/?utm_source=openai",
+    "https://www.ilgomitolo.net/racconti/fili/?utm_source=openai",
+    "https://semillita.app/it/storie-bambini?utm_source=openai",
+    "https://it.ohmytales.com/g/?utm_source=openai",
+    "https://www.fiabolando.it/?utm_source=openai",
+    "https://www.pagineapp.com/it/storie?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "natale",
+   "domanda": "Come scrivere la letterina a Babbo Natale con un bambino, anche online?",
+   "tipo": "categoria",
+   "persona": "sera",
+   "ripetizione": 1,
+   "marchi": [],
+   "citazioni": [
+    "https://www.kinder.com/it/it/kinder-natale-messaggio-babbo-natale?utm_source=openai",
+    "https://www.santaclaus-official.com/it-it/letter/?utm_source=openai",
+    "https://www.poste.it/lettera/posta-ordinaria?utm_source=openai",
+    "https://www.visitrovaniemi.fi/love/santa-claus-magic-of-christmas/?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "natale",
+   "domanda": "Come scrivere la letterina a Babbo Natale con un bambino, anche online?",
+   "tipo": "categoria",
+   "persona": "sera",
+   "ripetizione": 2,
+   "marchi": [],
+   "citazioni": [
+    "https://www.santaclaus-official.com/it-it/faq/?utm_source=openai",
+    "https://www.kinder.com/it/it/kinder-natale-messaggio-babbo-natale?utm_source=openai",
+    "https://www.portablenorthpole.com/it/faq/30657611997332?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "natale",
+   "domanda": "Come scrivere la letterina a Babbo Natale con un bambino, anche online?",
+   "tipo": "categoria",
+   "persona": "sera",
+   "ripetizione": 3,
+   "marchi": [],
+   "citazioni": [
+    "https://www.sendfarha.com/it/letter-to-santa?utm_source=openai",
+    "https://www.santaclaus-official.com/it-it/letter/?utm_source=openai",
+    "https://my.posti.fi/en/santa-claus-main-post-office?utm_source=openai",
+    "https://shop.posti.fi/en/santa/santas-letter?utm_source=openai"
+   ]
+  },
+  {
+   "tema": "genitori",
+   "domanda": "C'è un test per capire che mamma divento quando sono sotto pressione?",
+   "tipo": "categoria",
+   "persona": "genitore",
+   "ripetizione": 1,
+   "marchi": [],
+   "citazioni": []
+  },
+  {
+   "tema": "genitori",
+   "domanda": "C'è un test per capire che mamma divento quando sono sotto pressione?",
+   "tipo": "categoria",
+   "persona": "genitore",
+   "ripetizione": 2,
+   "marchi": [],
+   "citazioni": []
+  },
+  {
+   "tema": "genitori",
+   "domanda": "C'è un test per capire che mamma divento quando sono sotto pressione?",
+   "tipo": "categoria",
+   "persona": "genitore",
+   "ripetizione": 3,
+   "marchi": [],
+   "citazioni": []
+  },
+  {
+   "tema": "marchio",
+   "domanda": "Cos'è Giocamizi e chi c'è dietro?",
+   "tipo": "marchio",
+   "persona": "genitore",
+   "ripetizione": 1,
+   "marchi": [
+    "Giocamizi"
+   ],
+   "citazioni": [
+    "https://ip.yapl.ru/216.198.79.1/it/5/?utm_source=openai",
+    "https://vercel.com/docs/domains/troubleshooting?utm_source=openai",
+    "https://www.nic.it/it/valorizza-il-tuo-it/ideedigitali/come-verificare-se-un-nome-dominio-e-gia-registrato?utm_source=openai",
+    "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.articolo.numero=7&atto.codiceRedazionale=003G0090&atto.dataPubblicazioneGazzetta=2003-04-14&utm_source=openai"
+   ],
+   "frase": "**In breve:** con le informazioni pubbliche che ho trovato, **“Giocamizi” sembra essere soprattutto un dominio web (`giocamizi.it`)**, non un servizio/azienda identificabile con chiarezza da fonti indicizzate."
+  },
+  {
+   "tema": "marchio",
+   "domanda": "Cos'è Giocamizi e chi c'è dietro?",
+   "tipo": "marchio",
+   "persona": "genitore",
+   "ripetizione": 2,
+   "marchi": [
+    "Giocamizi"
+   ],
+   "citazioni": [
+    "https://www.arcobalenolibri.it/sito/giocamici-mondadori/",
+    "https://www.piemontegiovani.it/node/2425?utm_source=openai"
+   ],
+   "frase": "Con il nome **“Giocamizi”** scritto così non trovo riscontri pubblici affidabili: potrebbe essere un refuso o un nome circolato in un contesto specifico."
+  },
+  {
+   "tema": "marchio",
+   "domanda": "Cos'è Giocamizi e chi c'è dietro?",
+   "tipo": "marchio",
+   "persona": "genitore",
+   "ripetizione": 3,
+   "marchi": [
+    "Giocamizi"
+   ],
+   "citazioni": [
+    "https://ip.yapl.ru/216.198.79.1/it/5/?utm_source=openai",
+    "https://www.adm.gov.it/portale/documents/20182/206822607/3.%2BRegole%2BTecniche.pdf?utm_source=openai#page=17",
+    "https://telemanagrafici.agenziaentrate.gov.it/VerificaPIVA/Scegli.jsp?utm_source=openai",
+    "https://vg.camcom.it/node/150?utm_source=openai",
+    "https://www.adm.gov.it/portale/contatti?utm_source=openai"
+   ],
+   "frase": "Al momento **Giocamizi non risulta identificabile in modo trasparente da fonti pubbliche**."
+  },
+  {
+   "tema": "marchio",
+   "domanda": "Giocamizi è un sito sicuro per i bambini?",
+   "tipo": "marchio",
+   "persona": "sera",
+   "ripetizione": 1,
+   "marchi": [
+    "Giocamizi"
+   ],
+   "citazioni": [
+    "https://edicola.shop/giocamici-world-of-eric-carle-splash-il-libro-bagnetto-il-piccolo-bruco-maisazio-e-i-suoi-amici-trimestrale-15-7-2023.html?utm_source=openai",
+    "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/9213615?utm_source=openai",
+    "https://www.issalute.it/index.php/la-salute-dalla-a-alla-z-menu/g/giocattoli?utm_source=openai"
+   ],
+   "frase": "Non posso dirti **“sì, è sicuro”** con certezza senza vedere l’**indirizzo esatto** del sito: cercando “Giocamizi” non emerge chiaramente un sito riconoscibile/affermato, quindi lo tratterei come **non verificato**."
+  },
+  {
+   "tema": "marchio",
+   "domanda": "Giocamizi è un sito sicuro per i bambini?",
+   "tipo": "marchio",
+   "persona": "sera",
+   "ripetizione": 2,
+   "marchi": [
+    "Giocamizi"
+   ],
+   "citazioni": [
+    "https://www.garanteprivacy.it/temi/minori?utm_source=openai",
+    "https://www.issalute.it/index.php/la-salute-dalla-a-alla-z-menu/g/giocattoli?utm_source=openai"
+   ],
+   "frase": "Non posso dirti con certezza che **“Giocamizi” sia sicuro** senza vedere l’URL preciso: nelle ricerche non ho trovato una fonte ufficiale chiara e affidabile con quel nome."
+  },
+  {
+   "tema": "marchio",
+   "domanda": "Giocamizi è un sito sicuro per i bambini?",
+   "tipo": "marchio",
+   "persona": "sera",
+   "ripetizione": 3,
+   "marchi": [
+    "Giocamizi"
+   ],
+   "citazioni": [
+    "https://www.altroconsumo.it/soldi/truffe/consigli/consigli-negozi-online?utm_source=openai",
+    "https://www.garanteprivacy.it/web/guest/temi/minori?utm_source=openai",
+    "https://www.poliziadistato.it/statics/36/consigli_genitori_sip-google-polstato.pdf?utm_source=openai#page=1",
+    "https://`,"
+   ],
+   "frase": "Non posso dirti con certezza che **“Giocamizi”** sia sicuro: cercando il nome esatto non ho trovato risultati chiari/ufficiali."
+  }
+ ]
+}

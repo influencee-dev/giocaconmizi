@@ -1,6 +1,6 @@
 {
   "_leggimi": "Le domande che si fanno alle AI (ChatGPT, Gemini, Perplexity, Google AI Overviews) per misurare se e come citano Giocamizi. Metodo in docs/metodo-visibilita-ai.md, misura con `npm run seo:ai`. Una domanda è scritta come la scriverebbe una mamma o una maestra, non come una parola chiave. «tipo»: «categoria» = la domanda non nomina Giocamizi (conta per visibilità e quota di voce); «marchio» = la nomina (dice solo cosa sanno di noi, non entra nella visibilità). «persona» è chi la fa (elenco in «persone»). Le domande non si cambiano da un mese all'altro senza motivo: i numeri si confrontano solo sulle stesse domande. Una domanda nuova si aggiunge in fondo al suo tema con «dal»; una che si toglie prende «tolta» con la data e resta qui.",
-  "aggiornato": "2026-12-17",
+  "aggiornato": "2026-12-30",
   "marchio": {
     "nome": "Giocamizi",
     "alias": ["Giocamizi", "Gioca con Mizi", "giocamizi.it", "Gioca Mizi"],
@@ -15,12 +15,21 @@
       { "nome": "Mammafelice", "alias": ["Mammafelice", "Mamma Felice", "mammafelice.it"], "domini": ["mammafelice.it"] },
       { "nome": "Focus Junior", "alias": ["Focus Junior", "focusjunior.it"], "domini": ["focusjunior.it"] },
       { "nome": "Wordwall", "alias": ["Wordwall", "wordwall.net"], "domini": ["wordwall.net"] },
-      { "nome": "Khan Academy Kids", "alias": ["Khan Academy Kids", "Khan Academy"], "domini": ["khanacademy.org"] }
+      { "nome": "Khan Academy Kids", "alias": ["Khan Academy Kids", "Khan Academy"], "domini": ["khanacademy.org"] },
+      { "nome": "Boopaboo", "alias": ["Boopaboo", "boopaboo.com"], "domini": ["boopaboo.com"], "dal": "2026-12-30" },
+      { "nome": "Oomiland", "alias": ["Oomiland", "oomiland.com"], "domini": ["oomiland.com"], "dal": "2026-12-30" },
+      { "nome": "Smarties", "alias": ["Smarties", "smarties.co"], "domini": ["smarties.co"], "dal": "2026-12-30" },
+      { "nome": "Oplaland", "alias": ["Oplaland", "oplaland.com"], "domini": ["oplaland.com"], "dal": "2026-12-30" },
+      { "nome": "Number Jungle", "alias": ["Number Jungle", "Giungla dei numeri", "number-jungle.com"], "domini": ["number-jungle.com"], "dal": "2026-12-30" },
+      { "nome": "Cose per Crescere", "alias": ["Cose per Crescere", "Cosepercrescere", "cosepercrescere.it"], "domini": ["cosepercrescere.it"], "dal": "2026-12-30" },
+      { "nome": "Risorse Didattiche", "alias": ["Risorsedidattiche", "risorsedidattiche.net"], "domini": ["risorsedidattiche.net"], "dal": "2026-12-30" },
+      { "nome": "OneDayQuiz", "alias": ["OneDayQuiz", "One Day Quiz", "onedayquiz.com"], "domini": ["onedayquiz.com"], "dal": "2026-12-30" },
+      { "nome": "Canva", "alias": ["Canva", "canva.com"], "domini": ["canva.com"], "dal": "2026-12-30" }
     ]
   },
   "categorie_fonti": {
     "_nota": "Come Profound divide le fonti citate: nostre, concorrenti, istituzioni, social e community, media ed editori, il resto. Un dominio si riconosce se finisce con una delle voci.",
-    "istituzioni": ["gov.it", "istruzione.it", "miur.gov.it", "wikipedia.org", "treccani.it", "salute.gov.it", "comune.", "regione.", "europa.eu", "unicef.it", "who.int"],
+    "istituzioni": ["gov.it", "istruzione.it", "miur.gov.it", "wikipedia.org", "treccani.it", "salute.gov.it", "comune.", "regione.", "napolianewcity.it", "europa.eu", "unicef.it", "who.int"],
     "social": ["reddit.com", "youtube.com", "facebook.com", "instagram.com", "tiktok.com", "pinterest.com", "pinterest.it", "quora.com", "alfemminile.com", "forum."],
     "media": ["corriere.it", "repubblica.it", "ilsole24ore.com", "fanpage.it", "vanityfair.it", "donnamoderna.com", "greenme.it", "ilpost.it", "lastampa.it", "ansa.it", "uppa.it", "dilei.it", "tuttogreen.it", "mammaholic.it", "zainoo.com"]
   },
