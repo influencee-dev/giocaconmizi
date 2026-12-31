@@ -15,7 +15,8 @@ import { useRound } from "./nucleo";
  * prima causa di frustrazione. Il bambino tocca i pezzi nell'ordine giusto e
  * quelli scelti salgono nella riga in alto; "Togli l'ultimo" annulla.
  *
- * Copre sillabe, sequenze di storie, puzzle e composizione di mosse.
+ * Copre sillabe, sequenze di storie, numeri in ordine e composizione di mosse
+ * (il puzzle ha il suo motore dal 31/12/2026: Puzzle.tsx).
  *
  * Dal 27/11/2026 sta sul nucleo comune (nucleo.ts), dopo il giro di tutti i
  * giochi: prima due dita nello stesso istante su due pezzi ne facevano sparire
@@ -48,12 +49,6 @@ export interface RoundOrdina {
   centro?: ReactNode;
   /** Detta a voce quando il round è risolto (es. la parola composta). */
   vocePremio?: string;
-  /**
-   * Per i puzzle: i pezzi scelti si impilano dall'alto, uno sotto l'altro e
-   * senza spazi, sopra questa guida in trasparenza. Così il disegno si
-   * ricompone davvero sotto gli occhi.
-   */
-  pila?: ReactNode;
 }
 
 export interface OrdinaProps extends GameProps {
@@ -164,8 +159,6 @@ export function Ordina({ titolo, round, onProgress, onComplete, demo = false }: 
   }, [demo, finito, inPausa, corrente.soluzione, scelti.length, prendi]);
 
   const risolto = inPausa || finito;
-  const inPila = corrente.pila !== undefined;
-  const quanti = corrente.soluzione.length;
 
   return (
     <GameShell
@@ -180,24 +173,7 @@ export function Ordina({ titolo, round, onProgress, onComplete, demo = false }: 
       <div data-ordina {...partita.attributi} className="flex h-full w-full max-w-2xl flex-col items-center justify-center gap-6 basso:gap-3">
         {corrente.centro && <div className="flex items-center justify-center">{corrente.centro}</div>}
 
-        {/* La soluzione in costruzione: una riga, oppure una pila sopra la guida (puzzle) */}
-        {inPila ? (
-          <div
-            data-soluzione
-            className={`relative h-44 w-44 overflow-hidden rounded-morbido border-4 border-dashed basso:h-40 basso:w-40 ${
-              risolto ? "border-verde bg-white" : "border-crema-scuro bg-white/70"
-            }`}
-          >
-            <div className="absolute inset-0 opacity-25" aria-hidden>{corrente.pila}</div>
-            <div className="absolute inset-0 flex flex-col">
-              {scelti.map((pezzo, i) => (
-                <div key={`${pezzo.id}-${i}`} className="w-full" style={{ height: `${100 / quanti}%` }}>
-                  {pezzo.contenuto}
-                </div>
-              ))}
-            </div>
-          </div>
-        ) : (
+        {/* La soluzione in costruzione */}
           <div
             data-soluzione
             className={`flex min-h-24 w-full flex-wrap items-center justify-center gap-2 rounded-morbido border-4 border-dashed p-3 basso:min-h-20 basso:p-2 ${
@@ -212,7 +188,6 @@ export function Ordina({ titolo, round, onProgress, onComplete, demo = false }: 
               ))
             )}
           </div>
-        )}
 
         {/* Pezzi ancora da usare */}
         <div className="flex w-full flex-wrap items-center justify-center gap-3 basso:gap-2">
@@ -228,11 +203,7 @@ export function Ordina({ titolo, round, onProgress, onComplete, demo = false }: 
                 pezzo.id === idAiuto ? "opzione-aiuto border-giallo bg-giallo/20" : "border-crema-scuro bg-white"
               }`}
             >
-              {inPila ? (
-                <div className="w-36" style={{ aspectRatio: `${quanti} / 1` }}>{pezzo.contenuto}</div>
-              ) : (
-                <Tessera pezzo={pezzo} variante="libero" />
-              )}
+              <Tessera pezzo={pezzo} variante="libero" />
             </button>
           ))}
         </div>

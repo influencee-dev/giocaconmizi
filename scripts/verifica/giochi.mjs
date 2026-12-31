@@ -1541,7 +1541,8 @@ ok("og:image di una città", await ogServita("/feste/milano"));
 //    Il bambino sbadato tocca a caso (ogni tanto due pezzi insieme) e segue il
 //    pezzo che dondola quando arriva: deve arrivare alla festa.
 {
-  for (const slug of ["puzzle-facile", "numeri-in-ordine"]) {
+  // (Il puzzle ha il suo motore dal 31/12/2026: al suo posto qui gioca «Unisci le sillabe».)
+  for (const slug of ["unisci-le-sillabe", "numeri-in-ordine"]) {
     const ctx = await b.newContext({ viewport: { width: 390, height: 664 }, isMobile: true, hasTouch: true });
     await ctx.addInitScript(() => { try { localStorage.setItem("mizi.form-proposto-2", "1"); } catch {} });
     const pg = await ctx.newPage();
@@ -1743,6 +1744,179 @@ ok("og:image di una città", await ogServita("/feste/milano"));
     });
     ok("pixel art a 6 anni: il codice conta i quadretti di fila e la somma fa la riga intera; il quadretto vuoto non è bianco", modo === "conta" && conto.somma === conto.colonne && conto.colonne === 8 && conto.vuoto !== "rgb(255, 255, 255)" && conto.vuoto !== "rgba(0, 0, 0, 0)", `modo ${modo}, somma ${conto.somma} su ${conto.colonne}, vuoto ${conto.vuoto}`);
     await ctx.close();
+  }
+}
+
+// ── Puzzle facile (31/12/2026, skill game-designer-mizi) ──
+// Motore nuovo `Puzzle` sul nucleo: il posto che aspetta si illumina e si tocca
+// il pezzo che ci va; la risposta arriva subito, pezzo per pezzo. I pezzi
+// crescono con l'età (2→4 a tre anni, 4→9 a cinque); dopo due prove a vuoto
+// sullo stesso posto il pezzo giusto dondola; «Ancora» porta disegni nuovi.
+{
+  const { readFileSync } = await import("node:fs");
+  const copioneZ = JSON.parse(readFileSync("content/voce-mizi.json", "utf8"));
+  const frasiZ = new Set([...(copioneZ.frasi["puzzle-facile"] ?? []), ...(copioneZ.frasi.comuni ?? []), ...(copioneZ.frasi.nucleo ?? [])].map((f) => (typeof f === "string" ? f : f.testo)));
+  const apriPuzzle = async (vp, domanda) => {
+    const ctx = await b.newContext({ viewport: vp, isMobile: true, hasTouch: true });
+    await ctx.addInitScript(() => { window.__voceMizi = []; try { localStorage.setItem("mizi.form-proposto-2", "1"); } catch {} });
+    const pg = await ctx.newPage();
+    let rotto = 0;
+    pg.on("pageerror", () => rotto++);
+    await pg.goto(`${BASE}/giochi/puzzle-facile/gioca?${domanda}`, { waitUntil: "networkidle" });
+    await pg.locator("[data-puzzle]").waitFor({ timeout: 10000 });
+    return { ctx, pg, errori: () => rotto };
+  };
+  const statoZ = (pg) => pg.evaluate(() => {
+    const g = document.querySelector("[data-puzzle]");
+    const bottoni = [...document.querySelectorAll("[data-pezzo]")];
+    return {
+      festa: !!document.querySelector("[data-festa]"),
+      partita: g?.getAttribute("data-partita"), round: Number(g?.getAttribute("data-round")), disegno: g?.getAttribute("data-disegno"),
+      pezzi: Number(g?.getAttribute("data-pezzi")), posto: Number(g?.getAttribute("data-posto")), erroriRound: Number(g?.getAttribute("data-errori-round")),
+      liberi: bottoni.map((e) => Number(e.getAttribute("data-pezzo").slice(6))),
+      piccoli: bottoni.filter((e) => e.offsetWidth < 64 || e.offsetHeight < 64).length,
+      sotto: bottoni.filter((e) => e.getBoundingClientRect().bottom > innerHeight + 1).length,
+      largo: document.documentElement.scrollWidth > innerWidth + 1,
+      aiuto: document.querySelector('[data-aiuto-pezzo="si"]')?.getAttribute("data-pezzo") ?? null,
+    };
+  });
+  const dettoZ = (pg) => pg.evaluate(() => window.__voceMizi ?? []);
+  const fuoriCopione = (detto) => detto.filter((v) => !frasiZ.has(v.testo) || !v.registrata).map((v) => v.testo);
+  /** Gioca una partita mettendo sempre il pezzo giusto; `aOgniRound` guarda la tavola appena stesa. */
+  const giocaOnesta = async (pg, aOgniRound) => {
+    const visti = [];
+    let male = 0, ultimo = "";
+    for (let passi = 0; passi < 200; passi++) {
+      const s = await statoZ(pg);
+      if (s.festa) break;
+      if (s.partita !== "gioca") { await pg.waitForTimeout(150); continue; }
+      if (`${s.round}` !== ultimo) {
+        ultimo = `${s.round}`;
+        visti.push({ disegno: s.disegno, pezzi: s.pezzi });
+        male += s.piccoli + s.sotto + (s.largo ? 1 : 0);
+        if (aOgniRound) await aOgniRound(s);
+      }
+      await pg.locator(`[data-pezzo="pezzo-${s.posto}"]`).tap();
+      await pg.waitForTimeout(120);
+    }
+    await pg.locator("[data-festa]").waitFor({ timeout: 8000 }).catch(() => {});
+    return { visti, male, festa: await pg.locator("[data-festa]").isVisible().catch(() => false) };
+  };
+
+  // 1) Una partita onesta per ogni età, sul telefono vero (390×664) e sullo
+  //    schermo piccolo (320×568): i pezzi crescono come promesso, tutti i pezzi
+  //    sono in vista e grandi almeno 64 px, zero errori = tre stelle, e tutto
+  //    quello che Mizi dice è registrato e nel copione.
+  {
+    const attesi = { 3: [2, 3, 4, 4, 4], 4: [3, 4, 4, 6, 6], 5: [4, 6, 6, 9, 9] };
+    for (const [vp, eta] of [[{ width: 390, height: 664 }, 3], [{ width: 320, height: 568 }, 4], [{ width: 320, height: 568 }, 5], [{ width: 390, height: 664 }, 5]]) {
+      const { ctx, pg, errori } = await apriPuzzle(vp, `eta=${eta}`);
+      const uguali = [];
+      const esito = await giocaOnesta(pg, async (s) => {
+        // Nessun pezzo vuoto o uguale a un altro: la foto di ogni pezzo è diversa dalle altre.
+        if (eta !== 5 || vp.width !== 390) return;
+        const foto = [];
+        for (const k of s.liberi) foto.push((await pg.locator(`[data-pezzo="pezzo-${k}"] > div`).screenshot()).toString("base64"));
+        if (new Set(foto).size !== foto.length) uguali.push(s.disegno);
+      });
+      const stelle = Number(await pg.locator("[data-stelle]").getAttribute("data-stelle").catch(() => 0));
+      const mute = fuoriCopione(await dettoZ(pg));
+      ok(`puzzle a ${eta} anni (${vp.width}×${vp.height}): pezzi ${attesi[eta].join(", ")}, tutti in vista e da 64 px, tre stelle, voce registrata`,
+        esito.festa && esito.visti.map((v) => v.pezzi).join() === attesi[eta].join() && new Set(esito.visti.map((v) => v.disegno)).size === 5 &&
+        esito.male === 0 && stelle === 3 && mute.length === 0 && uguali.length === 0 && errori() === 0,
+        `pezzi ${esito.visti.map((v) => v.pezzi).join(",")}, fuori misura ${esito.male}, stelle ${stelle}${mute.length ? `, senza voce: ${mute.slice(0, 2).join(" | ")}` : ""}${uguali.length ? `, pezzi uguali in: ${uguali.join(", ")}` : ""}`);
+      await ctx.close();
+    }
+  }
+
+  // 2) Lo sbadato sceglie APPOSTA un pezzo sbagliato finché può: il pezzo non si
+  //    posa, dopo due prove sullo stesso posto quello giusto dondola e finché
+  //    dondola un altro tocco non conta come errore. Arriva alla festa con una stella.
+  {
+    const { ctx, pg, errori } = await apriPuzzle({ width: 390, height: 664 }, "eta=4");
+    let aiuti = 0, posati = 0, contati = 0;
+    for (let passi = 0; passi < 400; passi++) {
+      const s = await statoZ(pg);
+      if (s.festa) break;
+      if (s.partita !== "gioca") { await pg.waitForTimeout(150); continue; }
+      const sbagliato = s.liberi.find((k) => k !== s.posto);
+      if (s.aiuto) {
+        aiuti++;
+        if (sbagliato !== undefined) {
+          await pg.locator(`[data-pezzo="pezzo-${sbagliato}"]`).tap();
+          await pg.waitForTimeout(80);
+          const d = await statoZ(pg);
+          if (d.erroriRound !== s.erroriRound || d.posto !== s.posto) contati++;
+        }
+        await pg.locator(`[data-pezzo="${s.aiuto}"]`).tap();
+      } else if (sbagliato !== undefined) {
+        await pg.locator(`[data-pezzo="pezzo-${sbagliato}"]`).tap();
+        await pg.waitForTimeout(80);
+        const d = await statoZ(pg);
+        if (d.posto !== s.posto || d.liberi.length !== s.liberi.length) posati++;
+      } else {
+        await pg.locator(`[data-pezzo="pezzo-${s.posto}"]`).tap(); // l'ultimo pezzo: non si può sbagliare
+      }
+      await pg.waitForTimeout(80);
+    }
+    await pg.locator("[data-festa]").waitFor({ timeout: 8000 }).catch(() => {});
+    const stelle = Number(await pg.locator("[data-stelle]").getAttribute("data-stelle").catch(() => 0));
+    const detto = await dettoZ(pg);
+    const mute = fuoriCopione(detto);
+    ok("puzzle: lo sbadato arriva alla festa con l'aiuto; un pezzo sbagliato non si posa e con l'aiuto acceso non conta",
+      stelle === 1 && aiuti >= 10 && posati === 0 && contati === 0 && mute.length === 0 && errori() === 0 &&
+      detto.some((v) => v.testo === "Ti aiuto io: tocca il pezzo che si muove.") && detto.some((v) => v.testo === "Questo va in un altro posto. Riprova."),
+      `stelle ${stelle}, aiuti ${aiuti}, posati per sbaglio ${posati}, contati con l'aiuto ${contati}${mute.length ? `, senza voce: ${mute.slice(0, 2).join(" | ")}` : ""}`);
+    await ctx.close();
+  }
+
+  // 3) La partita dimostrativa arriva alla festa da sola.
+  {
+    const { ctx, pg, errori } = await apriPuzzle({ width: 390, height: 664 }, "demo=1&eta=3");
+    const arrivata = await pg.locator("[data-festa]").waitFor({ timeout: 60000 }).then(() => true, () => false);
+    ok("puzzle: la demo arriva alla festa", arrivata && errori() === 0);
+    await ctx.close();
+  }
+
+  // 4) Tre tocchi nello stesso istante: sul primo pezzo ne posano uno solo,
+  //    sull'ultimo non saltano un disegno. Poi «Ancora» riparte dal primo
+  //    livello e porta per primi i tre disegni non ancora usciti (sono otto).
+  {
+    const { ctx, pg, errori } = await apriPuzzle({ width: 390, height: 664 }, "eta=5");
+    const triplo = (k) => pg.evaluate((n) => { const p = document.querySelector(`[data-pezzo="pezzo-${n}"]`); p?.click(); p?.click(); p?.click(); }, k);
+    const prima = [];
+    let unoSolo = true, salti = 0;
+    for (let passi = 0; passi < 200; passi++) {
+      const s = await statoZ(pg);
+      if (s.festa) break;
+      if (s.partita !== "gioca") { await pg.waitForTimeout(150); continue; }
+      if (!prima.includes(s.disegno)) { prima.push(s.disegno); if (s.round !== prima.length) salti++; }
+      await triplo(s.posto);
+      await pg.waitForTimeout(100);
+      const d = await statoZ(pg);
+      if (d.round === s.round && d.partita === "gioca" && d.posto !== s.posto + 1) unoSolo = false;
+    }
+    await pg.locator("[data-festa]").waitFor({ timeout: 8000 }).catch(() => {});
+    ok("puzzle: tre tocchi nello stesso istante posano un pezzo solo e non saltano un disegno", unoSolo && salti === 0 && prima.length === 5 && errori() === 0, `disegni ${prima.length}, salti ${salti}`);
+    await pg.getByRole("button", { name: "Ancora", exact: true }).tap();
+    await pg.locator('[data-puzzle][data-round="1"][data-posto="0"]').waitFor({ timeout: 8000 }).catch(() => {});
+    const ripartito = await statoZ(pg);
+    const seconda = await giocaOnesta(pg);
+    const dopo = seconda.visti.map((v) => v.disegno);
+    const nuovi = dopo.filter((q) => !prima.includes(q));
+    ok("puzzle: «Ancora» riparte dal primo livello e porta i tre disegni non ancora usciti", ripartito.round === 1 && ripartito.posto === 0 && !ripartito.festa && dopo.length === 5 && nuovi.length === 3, `prima: ${prima.join(", ")} · dopo: ${dopo.join(", ")}`);
+    await ctx.close();
+  }
+
+  // 5) Le frasi del motore e dei disegni stanno identiche nel copione.
+  {
+    const motore = readFileSync("games/_engine/Puzzle.tsx", "utf8");
+    const gioco = readFileSync("games/puzzle-facile/Game.tsx", "utf8");
+    const nelMotore = [...motore.slice(motore.indexOf("FRASI_PUZZLE = {"), motore.indexOf("} as const")).matchAll(/"([^"]+)"/g)].map((m) => m[1]);
+    const nomi = [...gioco.matchAll(/nome: "([^"]+)"/g)].map((m) => `Evviva! È ${m[1]}.`);
+    const copionePuzzle = copioneZ.frasi["puzzle-facile"] ?? [];
+    const tutte = [...nelMotore, ...nomi];
+    ok("puzzle: le frasi del codice sono identiche a quelle del copione", nelMotore.length === 4 && nomi.length === 8 && tutte.length === copionePuzzle.length && tutte.every((f) => copionePuzzle.includes(f)), tutte.filter((f) => !copionePuzzle.includes(f)).join(" | "));
   }
 }
 

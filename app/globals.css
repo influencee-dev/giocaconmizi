@@ -523,3 +523,45 @@ a[role="button"],
     animation: none;
   }
 }
+
+/* Puzzle a pezzi (31/12/2026, games/_engine/Puzzle.tsx). Il posto che aspetta
+   ha un bordo viola tratteggiato che lampeggia tre volte e poi resta; il pezzo
+   appena messo fa un saltello; quello toccato a vuoto dondola e torna com'era.
+   Solo transform e opacity, niente che si ripete all'infinito. */
+.puzzle-posto {
+  outline: 3px dashed var(--color-viola-forte, #7b4fc4);
+  outline-offset: -3px;
+  background: rgba(255, 255, 255, 0.55);
+  animation: fetta-aiuto 0.7s ease-in-out 3;
+}
+.puzzle-messo {
+  animation: puzzle-messo 0.32s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+@keyframes puzzle-messo {
+  from {
+    opacity: 0.4;
+    transform: scale(1.18);
+  }
+}
+.puzzle-riprova {
+  animation: puzzle-riprova 0.36s ease-out both;
+}
+@keyframes puzzle-riprova {
+  25% {
+    transform: translateX(-6px);
+  }
+  55% {
+    transform: translateX(5px);
+  }
+}
+.puzzle-finito {
+  animation: opzione-giusta 0.42s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .puzzle-posto,
+  .puzzle-messo,
+  .puzzle-riprova,
+  .puzzle-finito {
+    animation: none;
+  }
+}

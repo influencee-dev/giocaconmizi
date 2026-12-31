@@ -51,8 +51,8 @@ I file segnati «generato» li scrive uno script: non si modificano a mano.
 - `games/_engine/`: i motori e le parti comuni.
 - `public/figure/`: i disegni fatti apposta per i giochi (WebP 384 px, regole in `LICENZA.txt` lì dentro); li mostra `games/_engine/figura.tsx`.
   - `nucleo.ts`: la logica di partita uguale per tutti (round, punti, stelle, suoni, aiuto, lodi). Un motore nuovo parte da qui.
-  - `SceltaMultipla.tsx`, `Memory.tsx`, `Ordina.tsx`, `GrigliaCoding.tsx`, `Tartaruga.tsx`, `Puntini.tsx`, `Differenze.tsx`, `PixelArt.tsx`, `CreaGioco.tsx`, `Esplora.tsx`, `Corsa.tsx`: i motori.
-  - `griglia-logica.ts` (coding su griglia), `esplora-logica.ts` (esplorazione a sale), `corsa-logica.ts` (corsa a tre strade) e `pixel-logica.ts` (pixel art: il codice di ogni riga e quale quadretto è giusto): logica pura, senza interfaccia. La usano lo schermo, la demo e le prove.
+  - `SceltaMultipla.tsx`, `Memory.tsx`, `Ordina.tsx`, `GrigliaCoding.tsx`, `Tartaruga.tsx`, `Puntini.tsx`, `Differenze.tsx`, `PixelArt.tsx`, `CreaGioco.tsx`, `Esplora.tsx`, `Corsa.tsx`, `Puzzle.tsx`: i motori.
+  - `griglia-logica.ts` (coding su griglia), `esplora-logica.ts` (esplorazione a sale), `corsa-logica.ts` (corsa a tre strade), `pixel-logica.ts` (pixel art: il codice di ogni riga e quale quadretto è giusto) e `puzzle-logica.ts` (puzzle a pezzi: le griglie per età, quale pezzo va nel posto che aspetta, quando scatta l'aiuto): logica pura, senza interfaccia. La usano lo schermo, la demo e le prove.
   - `arte.tsx`, `scena.tsx`, `casuale.ts`, `tipi.ts`: disegni, numeri a caso, il contratto comune.
 - `content/games/<slug>.md`: il testo della pagina del gioco.
 - `content/voce-mizi.json`: le frasi che Mizi dice, identiche a quelle nel codice.

@@ -1,69 +1,36 @@
 "use client";
 
-import { useMemo } from "react";
-import { Ordina, type RoundOrdina } from "@/games/_engine/Ordina";
-import { Disegno, type NomeFigura } from "@/games/_engine/arte";
-import { mescola } from "@/games/_engine/casuale";
+import { Puzzle, type DisegnoPuzzle } from "@/games/_engine/Puzzle";
+import type { NomeFigura } from "@/games/_engine/arte";
 import type { GameProps } from "@/games/_engine/tipi";
+import { scenaPuzzle, type NomeSfondo } from "./scene";
 
 /**
  * Puzzle facile (3–5 anni).
- * Il disegno è tagliato in strisce orizzontali: si toccano dall'alto verso il
- * basso per rimetterlo insieme. Le strisce passano da 4 a 6, e l'immagine
- * intera resta visibile come guida — a tre anni serve vedere il modello.
+ * Il disegno è tagliato a pezzi: il posto che aspetta si illumina e si tocca
+ * il pezzo che ci va (niente da trascinare). I pezzi passano da due a quattro
+ * a tre anni, fino a nove a cinque; il disegno intero resta in trasparenza
+ * come guida — a tre anni serve vedere il modello.
  */
 
-const IMMAGINI: { figura: NomeFigura; nome: string }[] = [
-  { figura: "razzo", nome: "il razzo" },
-  { figura: "casa", nome: "la casa" },
-  { figura: "albero", nome: "l'albero" },
-  { figura: "fiore", nome: "il fiore" },
-  { figura: "macchina", nome: "la macchina" },
-  { figura: "barca", nome: "la barca" },
+const FIGURE: { figura: NomeFigura; sfondo: NomeSfondo; nome: string }[] = [
+  { figura: "razzo", sfondo: "spazio", nome: "il razzo" },
+  { figura: "casa", sfondo: "prato", nome: "la casa" },
+  { figura: "albero", sfondo: "prato", nome: "l'albero" },
+  { figura: "fiore", sfondo: "prato", nome: "il fiore" },
+  { figura: "macchina", sfondo: "prato", nome: "la macchina" },
+  { figura: "barca", sfondo: "mare", nome: "la barca" },
+  { figura: "pesce", sfondo: "fondale", nome: "il pesce" },
+  { figura: "torta", sfondo: "festa", nome: "la torta" },
 ];
 
-/** Una striscia orizzontale del disegno, ritagliata con clipPath. */
-function Striscia({ figura, indice, totale }: { figura: NomeFigura; indice: number; totale: number }) {
-  const altezza = 100 / totale;
-  const id = `taglio-${figura}-${indice}`;
-
-  return (
-    <svg viewBox={`0 ${indice * altezza} 100 ${altezza}`} className="block h-full w-full" preserveAspectRatio="none" aria-hidden>
-      <defs>
-        <clipPath id={id}>
-          <rect x="0" y={indice * altezza} width="100" height={altezza} />
-        </clipPath>
-      </defs>
-      <g clipPath={`url(#${id})`}>
-        {/* `lato` è obbligatorio dentro un altro SVG: senza, il disegno si
-            schiacciava nella striscia e i pezzi uscivano vuoti (giro del 27/11/2026). */}
-        <Disegno id={figura} lato={100} className="" />
-      </g>
-    </svg>
-  );
-}
+/** I disegni del puzzle: otto, cinque a partita. Le lodi stanno nel copione della voce. */
+export const DISEGNI: DisegnoPuzzle[] = FIGURE.map(({ figura, sfondo, nome }) => ({
+  id: figura,
+  scena: scenaPuzzle(figura, sfondo),
+  premio: `Evviva! È ${nome}.`,
+}));
 
 export default function Game(props: GameProps) {
-  const round = useMemo<RoundOrdina[]>(() => {
-    const scelte = mescola(IMMAGINI).slice(0, 5);
-
-    return scelte.map((immagine, i) => {
-      const pezzi = i < 2 ? 4 : i < 4 ? 5 : 6;
-
-      return {
-        istruzione: "Rimetti insieme il disegno: tocca le strisce dall'alto verso il basso.",
-        soluzione: Array.from({ length: pezzi }, (_, k) => ({
-          id: `pezzo-${k}`,
-          contenuto: <Striscia figura={immagine.figura} indice={k} totale={pezzi} />,
-          descrizione: `Pezzo ${k + 1}`,
-        })),
-        vocePremio: `Evviva! È ${immagine.nome}.`,
-        // Il modello in trasparenza sta dentro il riquadro: le strisce ci si
-        // impilano sopra dall'alto e il disegno si ricompone davvero.
-        pila: <Disegno id={immagine.figura} />,
-      };
-    });
-  }, []);
-
-  return <Ordina titolo="Puzzle facile" round={round} {...props} />;
+  return <Puzzle titolo="Puzzle facile" disegni={DISEGNI} {...props} />;
 }
