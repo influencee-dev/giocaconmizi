@@ -1,5 +1,6 @@
 ---
 title: "I suoni difficili"
+titoloSeo: "Suoni difficili: parole e gioco online per bambini"
 slug: i-suoni-difficili
 ageMin: 6
 ageMax: 8
@@ -22,6 +23,26 @@ Treno, strada, fragola, spremuta: parole con due o tre consonanti una dietro l'a
 - Chiedete «con che pezzo comincia?» prima di toccare: il primo pezzo è quasi sempre quello col suono difficile.
 - Dopo la partita cercate in casa altre parole con gli stessi suoni: frigo, presa, scrivania, specchio.
 
+## Parole con i suoni difficili, gruppo per gruppo
+
+I suoni difficili sono gruppi di due o tre consonanti che si dicono una dietro l'altra. Ecco i più comuni, con qualche parola da leggere, dettare e scrivere insieme:
+
+- **BR:** brodo, braccio, brina, libro, zebra, ombra
+- **CR:** crema, croce, crosta, cristallo, lacrima
+- **DR:** drago, dritto, quadro, ladro, madre
+- **FR:** frutta, fragola, freddo, fratello, cifra
+- **GR:** grande, grillo, grotta, grano, tigre, magro
+- **PR:** prato, primo, premio, prugna, capra, sopra
+- **TR:** treno, tromba, trota, vetro, metro, litro
+- **SP:** spada, sposa, spina, specchio, vespa
+- **ST:** stella, storia, stufa, pasta, festa
+- **SC:** scarpa, scuola, scopa, scatola, tasca
+- **STR:** strada, strega, struzzo, finestra, maestra
+- **SPR:** spremuta, spruzzo, sprecare, espresso
+- **SCR:** scrivere, scrigno, scrivania, iscritto
+
+Per il dettato conviene un gruppo alla volta: prima quelli con la R (BR, CR, DR, FR, GR, PR, TR), poi quelli con la S davanti (SP, ST, SC) e per ultimi quelli da tre consonanti (STR, SPR, SCR).
+
 ## Domande frequenti
 
 **Che cosa sono i suoni difficili?**
@@ -35,3 +56,6 @@ Perché se fosse scritta basterebbe copiarla. Ascoltandola, il bambino deve trov
 
 **Mio figlio scrive «tada» invece di «strada»: è normale?**
 Sì, all'inizio è molto comune saltare una consonante del gruppo. Aiuta dire la parola lentamente e contare i suoni sulle dita, uno per uno.
+
+**Come si dividono in sillabe le parole con i suoni difficili?**
+Il gruppo di consonanti resta unito e va con la vocale che viene dopo: tre-no, li-bro, ca-pra. Anche la S davanti a una consonante resta attaccata al gruppo: pa-sta, ve-spa, fi-ne-stra, stra-da.

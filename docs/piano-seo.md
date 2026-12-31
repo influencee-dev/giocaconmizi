@@ -16,7 +16,7 @@ Stati: **fatto** · **in corso** · **da fare** · **da decidere** (serve una ri
 |---|---|---|---|
 | 1 | Titoli per Google dei giochi | tabelline 90.500, disegni da colorare 110.000, sottrazioni… | **fatto** 23/11 |
 | 2 | Natale | auguri 40.500, disegni di Natale 27.100, lavoretti 18.100 | fatto il 24-26/11/2026 (co-work), restano le guide della routine articoli |
-| 3 | Elenchi scritti nelle pagine dei giochi | tabelline dal 1 al 10 18.100, doppie 4.400+3.600+3.600, MB e MP 1.600 | fatto il 27/11/2026 (restano i suoni difficili) |
+| 3 | Elenchi scritti nelle pagine dei giochi | tabelline dal 1 al 10 18.100, doppie 4.400+3.600+3.600, MB e MP 1.600 | fatto il 27/11/2026 (i suoni difficili il 31/12/2026) |
 | 4 | Una pagina per tabellina | del 7 18.100; del 6, del 9, dell'8 12.100; del 3, del 4 9.900; del 2 6.600; del 5 2.900; del 10 880 | fatto il 30/11/2026 |
 | 5 | Le pagine delle classi tutto l'anno | esercizi seconda elementare 1.600+720, prima 1.600, terza 1.000 | **fatto** 23/11 |
 | 6 | «Vicino a me» negli hub della directory | parco avventura vicino a me 5.400, ludoteca 4.400, parco acquatico 3.600… | fatto il 26/11/2026 |
@@ -66,7 +66,9 @@ Sono anche il testo che le AI citano.
 
 Fatto il 27/11/2026: «Le tabelline dal 1 al 10» (una riga per tabellina e tre trucchi) in
 `tabelline`, «Parole con le doppie, lettera per lettera» e «Parole con due e tre doppie» in
-`le-doppie`, «Parole con MB e MP» in `mb-o-mp`. Resta `i-suoni-difficili` (gruppi BR, PR, STR).
+`le-doppie`, «Parole con MB e MP» in `mb-o-mp`. Il 31/12/2026 anche `i-suoni-difficili`: tredici gruppi
+(BR, CR, DR, FR, GR, PR, TR, SP, ST, SC, STR, SPR, SCR) con le parole, l'ordine per il dettato e la
+divisione in sillabe; titolo per Google «Suoni difficili: parole e gioco online per bambini».
 Insieme al cantiere 8 e alla ricerca «laser game» collegata a /laser-game: ricerche nel titolo
 da 47 a 50 su 81 (dal 63% al 66% del volume), presenti nella pagina da 61 a 66.
 
