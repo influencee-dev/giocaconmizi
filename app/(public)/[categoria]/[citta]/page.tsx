@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { CATEGORIE_ATTIVE, LISTING, categoria, datiCard, faqFesteListing, haListing, listingVicini, percorsoScheda, quanti, rispostaListing, schedeDi, vociRicerca } from "@/lib/directory/directory";
+import { CATEGORIE_ATTIVE, LISTING, categoria, datiCard, faqFesteListing, guideDellaCategoria, haListing, listingVicini, percorsoScheda, quanti, rispostaListing, schedeDi, vociRicerca } from "@/lib/directory/directory";
+import { arricchimentoDi } from "@/lib/directory/occasioni";
+import { fotoCategoria } from "@/lib/foto/foto";
+import { GUIDE } from "@/lib/contenuti/guide";
 import { RicercaCosaDove } from "@/components/directory/RicercaCosaDove";
 import { cittaFeste } from "@/lib/directory/feste";
 import { conModifiche, pubblicate } from "@/lib/directory/directory-db";
@@ -48,18 +51,21 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
     // Dalla forma più ricca alla più corta: vince la prima che sta in 65 caratteri (lib/seo/seo.ts).
     title: d.cat.giornata
       ? titoloCheSta(
+          `${d.cat.nome} a ${d.nomeCitta} e dintorni: ${d.schede.length} posti per i bambini`,
           `${d.cat.nome} a ${d.nomeCitta} e dintorni: dove portare i bambini`,
           `${d.cat.nome} a ${d.nomeCitta} e dintorni: cosa c'è per i bambini`,
           `${d.cat.nome} a ${d.nomeCitta} e dintorni`,
         )
       : d.schede.some((s) => s.festa)
         ? titoloCheSta(
+            `${d.cat.nome} a ${d.nomeCitta}: ${d.schede.length} posti per bambini e feste`,
             `${d.cat.nome} a ${d.nomeCitta}: dove portare i bambini e fare la festa`,
             `${d.cat.nome} a ${d.nomeCitta}: dove fare la festa`,
             `${d.cat.nome} a ${d.nomeCitta}`,
           )
         : // Nessuna scheda della pagina risulta fare feste: il titolo non le promette.
           titoloCheSta(
+            `${d.cat.nome} a ${d.nomeCitta}: ${d.schede.length} posti per i bambini`,
             `${d.cat.nome} a ${d.nomeCitta}: dove portare i bambini`,
             `${d.cat.nome} a ${d.nomeCitta}: cosa c'è per i bambini`,
             `${d.cat.nome} a ${d.nomeCitta}`,
@@ -75,6 +81,16 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
             : "Per quali età e cosa controllare prima di andare."),
     ),
     alternates: { canonical: `/${d.cat.slug}/${d.citta}` },
+    // L'anteprima social è la foto della categoria (lib/foto/foto.ts → fotoCategoria).
+    ...(fotoCategoria(d.cat.slug)
+      ? {
+          openGraph: {
+            url: `/${d.cat.slug}/${d.citta}`,
+            type: "website" as const,
+            images: [{ url: fotoCategoria(d.cat.slug)!.src, width: fotoCategoria(d.cat.slug)!.larghezza, height: fotoCategoria(d.cat.slug)!.altezza }],
+          },
+        }
+      : {}),
   };
 }
 
@@ -86,6 +102,21 @@ export default async function ListingPage({ params }: P) {
   const schede = d.schede.map((s) => conModifiche(s, p)).filter((s): s is NonNullable<typeof s> => s !== null);
   const altre = CATEGORIE_ATTIVE.filter((c) => c.slug !== cat.slug && haListing(c.slug, citta));
   const vicine = listingVicini(cat.slug, citta);
+  // In testa all'elenco, i numeri di questa pagina (1/1/2027): quanti posti, quanti fanno feste,
+  // quanti scrivono sul sito ufficiale che fanno laboratori. La risposta lunga resta sotto.
+  const conFesta = schede.filter((s) => s.festa).length;
+  const conLaboratori = schede.filter((s) => arricchimentoDi(s.cittaSlug, s.slug).laboratori).length;
+  const inNumeri = [
+    `${quanti(cat, schede.length)} a ${nomeCitta}${cat.giornata ? " e dintorni" : ""}, ogni posto controllato da Giocamizi sul suo sito ufficiale.`,
+    !cat.giornata && conFesta > 0 ? (conFesta === schede.length ? "In ogni posto si può fare la festa di compleanno." : `${conFesta === 1 ? "In un posto" : `In ${conFesta} posti`} si può fare anche la festa di compleanno.`) : "",
+    conLaboratori > 0 ? `${conLaboratori === 1 ? "Un posto scrive" : `${conLaboratori} posti scrivono`} sul sito ufficiale che fa${conLaboratori === 1 ? "" : "nno"} laboratori per bambini.` : "",
+  ]
+    .filter(Boolean)
+    .join(" ");
+  const foto = fotoCategoria(cat.slug);
+  const guide = guideDellaCategoria(cat.slug)
+    .map((slug) => GUIDE.find((g) => g.slug === slug))
+    .filter((g): g is NonNullable<typeof g> => g !== undefined);
   const faq = [
     ...cat.faq.slice(1, 3),
     {
@@ -110,14 +141,24 @@ export default async function ListingPage({ params }: P) {
       <JsonLd
         data={{
           "@context": "https://schema.org",
-          "@type": "ItemList",
+          "@type": "CollectionPage",
           name: `${cat.nome} a ${nomeCitta}`,
-          itemListElement: schede.map((s, i) => ({
-            "@type": "ListItem",
-            position: i + 1,
-            url: url(percorsoScheda(s)),
-            name: s.nome,
-          })),
+          url: url(`/${cat.slug}/${citta}`),
+          inLanguage: "it-IT",
+          description: inNumeri,
+          isPartOf: { "@type": "WebSite", name: "Giocamizi", url: url("/") },
+          ...(foto ? { image: url(foto.src) } : {}),
+          mainEntity: {
+            "@type": "ItemList",
+            name: `${cat.nome} a ${nomeCitta}`,
+            numberOfItems: schede.length,
+            itemListElement: schede.map((s, i) => ({
+              "@type": "ListItem",
+              position: i + 1,
+              url: url(percorsoScheda(s)),
+              name: s.nome,
+            })),
+          },
         }}
       />
 
@@ -128,6 +169,9 @@ export default async function ListingPage({ params }: P) {
       <h1 className="mt-3 text-3xl font-black tracking-tight text-notte sm:text-5xl">
         {cat.nome} a {nomeCitta} <span className="text-2xl font-extrabold text-notte-tenue sm:text-3xl">({schede.length})</span>
       </h1>
+      <p className="mt-3 max-w-3xl text-lg text-notte" data-in-numeri>
+        {inNumeri}
+      </p>
       <p className="mt-2 text-sm font-bold text-notte-tenue">
         Aggiornato a {new Date(cittaFeste(citta)?.aggiornata ?? Date.now()).toLocaleDateString("it-IT", { month: "long", year: "numeric" })} · solo posti
         verificati da Giocamizi, nessun accordo commerciale
@@ -173,6 +217,19 @@ export default async function ListingPage({ params }: P) {
           </div>
         )}
       </section>
+
+      {guide.length > 0 && (
+        <section className="mt-12">
+          <TitoloSezione>Prima di scegliere</TitoloSezione>
+          <div className="flex flex-wrap gap-2">
+            {guide.map((g) => (
+              <Link key={g.slug} href={`/guide/${g.slug}`} className="rounded-bolla bg-[#FEF3D1] px-4 py-2 font-bold text-notte hover:bg-[#FCEAB8]">
+                {g.titolo} ›
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
 
       <Faq voci={faq} />
       <CtaAttivita />

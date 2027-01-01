@@ -313,3 +313,31 @@ Ricerche segnate «fatto»: da 48 a 57 (su 94: tre sono nuove, misurate l'1/1 co
 
 **Resta**: cantiere 10 (link, il più importante: autorità 1/100), cantiere 11 (Search Console e Bing, da Giorgia), `/coding`
 senza FAQ, il peso di `/biglietti` (779 kB di HTML), la gara tra `/feste/<città>` e `/ludoteche/<città>` da rimisurare a fine gennaio.
+
+## 15. Pagine categoria · 1/1/2027
+
+Studio di GialloZafferano, Booking e matrimonio.com (dai risultati di ricerca: i tre siti non si aprono
+dalla rete delle sessioni). Si indicizzano perché ogni pagina risponde a una ricerca vera (tipo + luogo),
+ha dati propri (conteggi, zone, prezzi), sta in una gerarchia forte (categoria → regione → città, con
+breadcrumb e link fra città e categorie sorelle) e non apre pagine per ogni filtro. Nella nicchia «sale
+feste / ludoteche + città» in testa ci sono articoli-elenco e PDF di singoli locali: nessuna directory forte.
+
+Fatto l'1/1/2027:
+- **Foto di testata** per le 15 categorie: le 13 di ChatGPT del 15/11/2026 (Drive, «Categorie · Sfondi
+  fotografici», mai integrate fino a oggi) più parchi avventura e acquatici. `fotoCategoria` in
+  lib/foto/foto.ts (testo alternativo di quello che si vede), `<img>` vero nella testata con il segno AI,
+  sitemap delle immagini (`fotoDellaPagina`), og:image dell'hub e degli elenchi della categoria,
+  `primaryImageOfPage` nella CollectionPage.
+- **Hub /<categoria>**: titolo con i numeri («Ludoteche per bambini: 66 posti in 46 città»), descrizione
+  con le prime città, pillole «N posti · N città · aggiornato a», paragrafo «in numeri» (città con più
+  posti, quanti fanno feste, quanti scrivono sul sito che fanno laboratori, dai dati del crawler), indice
+  di **tutti i posti città per città** con il link a ogni scheda, guide collegate (`guideDellaCategoria`
+  in lib/directory/directory.ts), una domanda frequente con i numeri, CollectionPage con ItemList delle città.
+- **Elenchi /<categoria>/<città>**: il conteggio nel titolo («Ludoteche a Milano: 4 posti per bambini e
+  feste»), i numeri in testa all'elenco, CollectionPage con un ListItem per card, guide «Prima di scegliere».
+- La batteria seo controlla foto, anteprima, indice, numeri e CollectionPage su /ludoteche e /ludoteche/milano.
+
+Non copiato: voti e recensioni (non ne abbiamo di veri), «i 10 migliori», pagine filtro indicizzabili,
+pagine di città con un posto solo (la soglia resta 2). **Prossimo**: pagine «categoria + regione» solo
+dove ci sono almeno tre città con posti; le guide nuove sui temi delle categorie (parchi avventura, musei,
+teatro) vanno aggiunte a `guideDellaCategoria` quando la routine articoli le pubblica.

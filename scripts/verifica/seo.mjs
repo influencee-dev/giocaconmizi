@@ -452,6 +452,34 @@ ok(
     `riquadro di ${riquadro.length} caratteri`);
 }
 
+// Pagine categoria (1/1/2027, studio di Booking, matrimonio.com e GialloZafferano): ogni hub ha
+// la sua foto vera con il testo alternativo (anche nell'anteprima social e nella sitemap delle
+// immagini), i numeri della categoria, l'indice di tutti i posti con il link a ogni scheda e una
+// CollectionPage; l'elenco categoria + città dice i suoi numeri in testa e ha la CollectionPage
+// con tanti ListItem quante sono le card.
+{
+  const hub = await testo("/ludoteche");
+  const figura = (hub.split("data-foto-categoria")[1] ?? "").split("</figure>")[0];
+  const indice = (hub.split("data-tutti-i-posti")[1] ?? "").split("</section>")[0];
+  const schedeIndice = new Set([...indice.matchAll(/href="(\/ludoteche\/[a-z0-9-]+\/[a-z0-9-]+)"/g)].map((m) => m[1]));
+  const jsonHub = [...hub.matchAll(/<script type="application\/ld\+json">([^<]+)<\/script>/g)].map((m) => JSON.parse(m[1]));
+  const raccolta = jsonHub.find((j) => j["@type"] === "CollectionPage");
+  ok("pagine categoria: foto con testo alternativo, anteprima social, numeri, indice dei posti, CollectionPage",
+    /categoria-ludoteche-\d+\.webp/.test(figura) && /alt="[^"]{30,}"/.test(figura)
+      && /property="og:image" content="https:\/\/giocamizi\.it\/immagini\/categoria-ludoteche-1440\.webp"/.test(hub)
+      && /data-in-numeri/.test(hub) && /data-conteggio/.test(hub) && schedeIndice.size >= 20
+      && raccolta?.primaryImageOfPage?.contentUrl === "https://giocamizi.it/immagini/categoria-ludoteche-1440.webp"
+      && raccolta?.mainEntity?.numberOfItems >= 10,
+    `${schedeIndice.size} schede nell'indice`);
+  const elenco = await testo("/ludoteche/milano");
+  const card = new Set([...elenco.matchAll(/href="(\/ludoteche\/milano\/[a-z0-9-]+)"/g)].map((m) => m[1]));
+  const jsonElenco = [...elenco.matchAll(/<script type="application\/ld\+json">([^<]+)<\/script>/g)].map((m) => JSON.parse(m[1]));
+  const raccoltaElenco = jsonElenco.find((j) => j["@type"] === "CollectionPage");
+  ok("elenco categoria + città: numeri in testa, CollectionPage con una voce per posto",
+    /data-in-numeri/.test(elenco) && raccoltaElenco?.mainEntity?.numberOfItems === card.size && card.size >= 2,
+    `${card.size} posti, ${raccoltaElenco?.mainEntity?.numberOfItems} voci`);
+}
+
 // Eventi di Natale per regione (10/12/2026, scelta di Giorgia): la pagina eventi porta alle
 // regioni, ogni regione ha almeno tre eventi, un Event per evento, i link alle pagine città,
 // ed è nella sitemap. Una regione che non esiste dà 404.
