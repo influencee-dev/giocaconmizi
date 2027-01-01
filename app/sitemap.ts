@@ -18,6 +18,7 @@ import { PERCORSO_TUTORIAL, TUTORIAL, percorsoTutorial } from "@/lib/contenuti/t
 import { categorieAttive, listingRisorse, percorsoCategoriaRisorse, percorsoListingRisorse } from "@/lib/risorse/risorse-categorie";
 import { risorseVisibili } from "@/lib/risorse/risorse-reclamo";
 import { RAMI_SITEMAP, type RamoSitemap } from "@/lib/seo/sitemap-rami";
+import { GIOCHI_MAMME, percorsoGiocoMamme } from "@/lib/famiglia/giochi-mamme";
 import { GIORNATA } from "@/lib/famiglia/giornata-mamma";
 import { PERCORSO as TEST_GENITORI, PERCORSO_PUBBLICO as TEST_GENITORI_PUBBLICO } from "@/lib/famiglia/sotto-pressione";
 
@@ -83,6 +84,7 @@ async function vociPerRamo(): Promise<Record<RamoSitemap, MetadataRoute.Sitemap>
     "/feste": [ultimaCitta],
     "/metodo": ["content/hubs/metodo.md"],
     "/genitori/una-giornata-da-mamma": ["lib/famiglia/giornata-mamma.ts"],
+    ...Object.fromEntries(GIOCHI_MAMME.map((g) => [percorsoGiocoMamme(g), ["app/(public)/genitori/[gioco]/page.tsx"]])),
     "/perche-lo-facciamo": ["content/hubs/perche-lo-facciamo.md"],
     "/risorse-educative-bambini": ["lib/risorse/risorse-educative-dati.ts", "lib/risorse/risorse-educative.ts", "lib/risorse/risorse-categorie.ts"],
   };
@@ -117,8 +119,9 @@ async function vociPerRamo(): Promise<Record<RamoSitemap, MetadataRoute.Sitemap>
     "/per-le-mamme",
     // il test per i genitori, solo quando non è in bozza
     ...(TEST_GENITORI_PUBBLICO ? [TEST_GENITORI.percorso] : []),
-    // il gioco per le mamme
+    // i giochi per le mamme
     GIORNATA.percorso,
+    ...GIOCHI_MAMME.map(percorsoGiocoMamme),
     "/risorse-educative-bambini",
     "/natale",
     "/natale/letterina-babbo-natale",

@@ -33,6 +33,7 @@
   "app/(public)/feste/[citta]/page.tsx": "2027-01-01",
   "app/(public)/feste/page.tsx": "2027-01-01",
   "app/(public)/foglie-da-colorare/page.tsx": "2026-12-20",
+  "app/(public)/genitori/[gioco]/page.tsx": "2027-01-01",
   "app/(public)/genitori/sotto-pressione/page.tsx": "2026-11-23",
   "app/(public)/genitori/una-giornata-da-mamma/page.tsx": "2027-01-01",
   "app/(public)/giochi/[slug]/gioca/page.tsx": "2026-12-17",
