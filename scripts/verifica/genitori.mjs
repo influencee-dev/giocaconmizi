@@ -49,6 +49,34 @@ const b = await apriBrowser();
 const telefono = { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true };
 const UMANO = () => localStorage.setItem("mizi.consenso-statistiche", "no");
 
+// Il gioco per le mamme (lib/famiglia/giornata-mamma.ts): la pagina porta al gioco,
+// il gioco parte dal telefono e non manda niente fuori dal sito.
+{
+  const pagina = "/genitori/una-giornata-da-mamma";
+  const t = await fetch(BASE + pagina).then((r) => r.text());
+  ok("gioco per mamme: un solo H1, in sitemap e indicizzabile", (t.match(/<h1/g) ?? []).length === 1 && sitemap.includes(pagina) && !/content="[^"]*noindex/.test(t));
+  const mamme = await fetch(BASE + "/per-le-mamme").then((r) => r.text());
+  ok("gioco per mamme: sta in «Giochi per le mamme» di /per-le-mamme", /data-giochi-mamme/.test(mamme) && mamme.includes(`href="${pagina}"`));
+  const ctx = await b.newContext(telefono);
+  await ctx.addInitScript(UMANO);
+  const p = await ctx.newPage();
+  const errori = [];
+  const fuori = [];
+  p.on("pageerror", (e) => errori.push(e.message));
+  p.on("request", (r) => { if (r.url().startsWith("http") && !r.url().startsWith(BASE)) fuori.push(r.url()); });
+  await p.goto(`${BASE}/arcade/una-giornata-da-mamma/index.html`, { waitUntil: "load" });
+  ok("gioco per mamme: i dieci livelli sono tutti aperti", await p.evaluate(() => document.querySelectorAll("#ml2 button").length === 10 && !document.querySelector("#ml2 button:disabled")));
+  await p.tap("#y4");
+  await p.tap("#tskip");
+  await p.waitForTimeout(600);
+  ok("gioco per mamme: un livello qualsiasi parte", await p.evaluate(() => !document.getElementById("bp").hidden));
+  await p.tap("#bp");
+  ok("gioco per mamme: la pausa si apre", await p.isVisible("#pause"));
+  ok("gioco per mamme: nessun errore e niente verso altri siti", !errori.length && !fuori.length, [...errori, ...fuori].join(" "));
+  await ctx.close();
+}
+
+
 /**
  * Apre la pagina e tiene il conto di tutto ciò che parte verso la rete.
  * L'iscrizione (/api/brevo) non arriva a Brevo: risponde la prova con `esitoBrevo`
