@@ -121,7 +121,12 @@ ok("parchi: un parco acquatico non dice «fa feste di compleanno»",
 const htmlEur = await testo("/parchi-avventura/roma/eurpark-energy-adventure");
 ok("parchi: un parco avventura che fa feste lo dice", htmlEur.includes("data-fa-feste"));
 const htmlFesteRoma = await testo("/feste/roma");
-ok("parchi: nella pagina feste di Roma c'è EurPark ma non Hydromania", htmlFesteRoma.includes("EurPark") && !htmlFesteRoma.includes("Hydromania"));
+// Dall'1/1/2027 la pagina ha anche «Tutti i posti per bambini a Roma, per tipo» (data-sorelle-citta), dove
+// Hydromania compare come parco acquatico: tra le location delle feste e nei dati strutturati non deve esserci.
+const locationRoma = htmlFesteRoma.match(/Le location, zona per zona[\s\S]*?<\/section>/)?.[0] ?? "";
+const jsonLdRoma = [...htmlFesteRoma.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => m[1]).join(" ");
+ok("parchi: nella pagina feste di Roma c'è EurPark ma non Hydromania (tra le location delle feste e nei dati strutturati)",
+  locationRoma.includes("EurPark") && jsonLdRoma.includes("EurPark") && !locationRoma.includes("Hydromania") && !jsonLdRoma.includes("Hydromania"));
 const htmlListingRoma = await testo("/parchi-acquatici/roma");
 ok("parchi: il listing dei parchi acquatici non promette feste",
   htmlListingRoma.includes("Aquafelix") && htmlListingRoma.includes("MagicSplash") && !htmlListingRoma.includes("tutte organizzano anche feste"));
