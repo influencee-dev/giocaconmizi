@@ -1,0 +1,47 @@
+# Solo sul ramo di prova: le verifiche di prima del push, una batteria per macchina.
+# Nessun segreto, nessuna scrittura: non pubblica niente. Non va portato su main.
+name: Verifica del ramo
+
+on:
+  push:
+    branches: ["verifica/**"]
+
+permissions:
+  contents: read
+
+jobs:
+  codice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: node scripts/date-pagine.mjs --controlla
+  batteria:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        nome: [struttura, biglietti, giochi, sbordi, seo, admin, app, genitori]
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm run build
+      - name: Chromium
+        run: |
+          npx playwright-core install --with-deps chromium
+          echo "CHROMIUM=$(node -e "console.log(require('playwright-core').chromium.executablePath())")" >> "$GITHUB_ENV"
+      - name: Batteria ${{ matrix.nome }}
+        run: node scripts/verifica/${{ matrix.nome }}.mjs
+      - name: Copertura delle ricerche
+        if: matrix.nome == 'seo'
+        run: npm run seo:copertura
