@@ -7,7 +7,7 @@ import { GUIDE } from "@/lib/contenuti/guide";
 import { CITTA_FESTE } from "@/lib/directory/feste";
 import { CITTA_EVENTI, eventiAttivi } from "@/lib/natale/eventi-natale";
 import { percorsoRegione, regioniEventi } from "@/lib/natale/eventi-regioni";
-import { CATEGORIE_ATTIVE, LISTING, SCHEDE, percorsoScheda } from "@/lib/directory/directory";
+import { CATEGORIE_ATTIVE, LISTING, REGIONI_CATEGORIA, SCHEDE, percorsoScheda } from "@/lib/directory/directory";
 import { classi, eta, url } from "@/lib/seo/seo";
 import { NUMERI_TABELLINE, percorsoTabellina } from "@/lib/seo/tabelline";
 import { chiaveScheda, pubblicate } from "@/lib/directory/directory-db";
@@ -216,6 +216,13 @@ async function vociPerRamo(): Promise<Record<RamoSitemap, MetadataRoute.Sitemap>
       priority: 0.8,
       // La foto di testata della categoria (lib/foto/foto.ts → fotoCategoria).
       ...immagini(fotoDellaPagina(`/${c.slug}`)),
+    })),
+    // Categoria + regione (1/1/2027): solo dove la categoria ha posti in almeno tre città.
+    ...REGIONI_CATEGORIA.map((r) => ({
+      url: url(`/${r.categoria.slug}/regione/${r.regioneSlug}`),
+      lastModified: dataDi(r.citta.map((c) => CITTA_FESTE.find((f) => f.slug === c.slug)?.aggiornata ?? "").sort().at(-1)),
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
     })),
     ...LISTING.map((l) => ({
       url: url(`/${l.categoria.slug}/${l.cittaSlug}`),

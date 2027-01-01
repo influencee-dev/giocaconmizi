@@ -338,6 +338,13 @@ Fatto l'1/1/2027:
 - La batteria seo controlla foto, anteprima, indice, numeri e CollectionPage su /ludoteche e /ludoteche/milano.
 
 Non copiato: voti e recensioni (non ne abbiamo di veri), «i 10 migliori», pagine filtro indicizzabili,
-pagine di città con un posto solo (la soglia resta 2). **Prossimo**: pagine «categoria + regione» solo
-dove ci sono almeno tre città con posti; le guide nuove sui temi delle categorie (parchi avventura, musei,
+pagine di città con un posto solo (la soglia resta 2). Le guide nuove sui temi delle categorie (parchi avventura, musei,
 teatro) vanno aggiunte a `guideDellaCategoria` quando la routine articoli le pubblica.
+
+**Categoria + regione, fatto l'1/1/2027**: `/<categoria>/regione/<regione>` («Ludoteche in Lombardia»), solo
+dove la categoria ha posti in almeno tre città della regione (`REGIONI_CATEGORIA` e `MIN_CITTA_REGIONE` in
+lib/directory/directory.ts): 66 pagine al primo giro. Ognuna ha la risposta «In breve» con i numeri, l'indice
+delle città, una sezione per città con le card e il link all'elenco della città, i link alle altre regioni
+della categoria e alle altre categorie della regione, domande frequenti, CollectionPage con un ListItem per
+posto, og:image della categoria. Ci portano l'hub («Cerca per regione») e gli elenchi delle città («Cerca
+anche»); stanno in sitemap e in llms.txt. Una città nuova entra nella sua regione solo se è in `REGIONE`.

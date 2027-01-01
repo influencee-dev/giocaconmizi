@@ -548,6 +548,43 @@ export const LISTING = CATEGORIE.flatMap((c) =>
 export const haListing = (cat: string, citta: string) =>
   LISTING.some((l) => l.categoria.slug === cat && l.cittaSlug === citta);
 
+/** «Emilia-Romagna» → «emilia-romagna», «Valle d'Aosta» → «valle-d-aosta». */
+export const slugRegione = (regione: string) =>
+  regione.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+
+/** «in Lombardia», «nel Lazio», «nelle Marche»: la regione con la preposizione giusta. */
+export const inRegione = (regione: string) =>
+  ({ Lazio: "nel Lazio", Molise: "nel Molise", Marche: "nelle Marche" } as Record<string, string>)[regione] ?? `in ${regione}`;
+
+/**
+ * Pagine categoria + regione (1/1/2027, docs/piano-seo.md cantiere 15): esistono solo dove la
+ * categoria ha posti in almeno MIN_CITTA_REGIONE città della regione. Sotto la soglia la pagina
+ * ripeterebbe l'elenco di una città sola: una pagina sottile, che Google scarta.
+ */
+export const MIN_CITTA_REGIONE = 3;
+
+export const REGIONI_CATEGORIA = CATEGORIE.flatMap((c) => {
+  const perRegione = new Map<string, { slug: string; citta: string; n: number }[]>();
+  for (const v of cittaDi(c.slug)) {
+    const r = REGIONE[v.slug];
+    if (!r) continue;
+    perRegione.set(r, [...(perRegione.get(r) ?? []), v]);
+  }
+  return [...perRegione]
+    .filter(([, citta]) => citta.length >= MIN_CITTA_REGIONE)
+    .map(([regione, citta]) => ({
+      categoria: c,
+      regione,
+      regioneSlug: slugRegione(regione),
+      citta,
+      n: citta.reduce((t, v) => t + v.n, 0),
+    }))
+    .sort((a, b) => b.n - a.n || a.regione.localeCompare(b.regione));
+});
+
+export const regioneDiCategoria = (cat: string, regioneSlug: string) =>
+  REGIONI_CATEGORIA.find((r) => r.categoria.slug === cat && r.regioneSlug === regioneSlug);
+
 /** Le categorie con almeno una scheda: le sole che diventano pagina. */
 export const CATEGORIE_ATTIVE = CATEGORIE.filter((c) => schedeDi(c.slug).length > 0);
 

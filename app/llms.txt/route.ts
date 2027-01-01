@@ -6,7 +6,7 @@ import { CITTA_FESTE } from "@/lib/directory/feste";
 import { CITTA_EVENTI, eventiAttivi } from "@/lib/natale/eventi-natale";
 import { inRegione, percorsoRegione, regioniEventi } from "@/lib/natale/eventi-regioni";
 import { RISPOSTA_BREVE_LETTERINA, RISPOSTA_BREVE_NATALE } from "@/lib/natale/natale";
-import { CATEGORIE_ATTIVE, LISTING, SCHEDE } from "@/lib/directory/directory";
+import { CATEGORIE_ATTIVE, LISTING, REGIONI_CATEGORIA, SCHEDE, inRegione as inRegioneDirectory } from "@/lib/directory/directory";
 import { temi } from "@/lib/biglietti/biglietti";
 import { url } from "@/lib/seo/seo";
 import { contaRisorse } from "@/lib/risorse/risorse-educative";
@@ -115,6 +115,12 @@ ${CITTA_FESTE.map((c) => `- [Festa di compleanno per bambini a ${c.citta}](${url
 Categoria → città → scheda. Ogni scheda è un'attività vera; quasi tutte organizzano feste di compleanno per bambini, mentre parchi avventura e parchi acquatici sono soprattutto posti da giornata fuori (la scheda dice «fa feste» solo quando risulta):
 
 ${CATEGORIE_ATTIVE.map((c) => `- [${c.titolo}](${url(`/${c.slug}`)}): ${c.rispostaBreve}`).join("\n")}
+
+Per regione (solo dove la categoria ha posti in almeno tre città):
+
+${REGIONI_CATEGORIA.map((r) => `- [${r.categoria.nome} ${inRegioneDirectory(r.regione)}](${url(`/${r.categoria.slug}/regione/${r.regioneSlug}`)}): ${r.n} attività in ${r.citta.length} città.`).join("\n")}
+
+Per città:
 
 ${LISTING.map((l) => `- [${l.categoria.nome} a ${l.citta}](${url(`/${l.categoria.slug}/${l.cittaSlug}`)}): ${l.n} attività.`).join("\n")}
 

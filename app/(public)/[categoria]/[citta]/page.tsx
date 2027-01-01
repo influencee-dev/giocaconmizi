@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { CATEGORIE_ATTIVE, LISTING, categoria, datiCard, faqFesteListing, guideDellaCategoria, haListing, listingVicini, percorsoScheda, quanti, rispostaListing, schedeDi, vociRicerca } from "@/lib/directory/directory";
+import { CATEGORIE_ATTIVE, LISTING, REGIONE, categoria, inRegione, regioneDiCategoria, slugRegione, datiCard, faqFesteListing, guideDellaCategoria, haListing, listingVicini, percorsoScheda, quanti, rispostaListing, schedeDi, vociRicerca } from "@/lib/directory/directory";
 import { arricchimentoDi } from "@/lib/directory/occasioni";
 import { fotoCategoria } from "@/lib/foto/foto";
 import { GUIDE } from "@/lib/contenuti/guide";
@@ -102,6 +102,8 @@ export default async function ListingPage({ params }: P) {
   const schede = d.schede.map((s) => conModifiche(s, p)).filter((s): s is NonNullable<typeof s> => s !== null);
   const altre = CATEGORIE_ATTIVE.filter((c) => c.slug !== cat.slug && haListing(c.slug, citta));
   const vicine = listingVicini(cat.slug, citta);
+  // La pagina della regione, se la categoria ci ha posti in almeno tre città.
+  const regione = REGIONE[citta] ? regioneDiCategoria(cat.slug, slugRegione(REGIONE[citta])) : undefined;
   // In testa all'elenco, i numeri di questa pagina (1/1/2027): quanti posti, quanti fanno feste,
   // quanti scrivono sul sito ufficiale che fanno laboratori. La risposta lunga resta sotto.
   const conFesta = schede.filter((s) => s.festa).length;
@@ -201,6 +203,11 @@ export default async function ListingPage({ params }: P) {
           <Link href={`/feste/${citta}`} className="rounded-bolla border-2 border-crema-scuro bg-white px-4 py-2 font-bold text-notte hover:border-viola">
             Feste di compleanno a {nomeCitta}
           </Link>
+          {regione && (
+            <Link href={`/${cat.slug}/regione/${regione.regioneSlug}`} className="rounded-bolla border-2 border-viola bg-white px-4 py-2 font-bold text-notte hover:bg-[#F0E8FA]" data-link-regione>
+              {`${cat.nome} ${inRegione(regione.regione)}`}
+            </Link>
+          )}
           {altre.map((c) => (
             <Link key={c.slug} href={`/${c.slug}/${citta}`} className="rounded-bolla border-2 border-crema-scuro bg-white px-4 py-2 font-bold text-notte hover:border-viola">
               {c.nome} a {nomeCitta}

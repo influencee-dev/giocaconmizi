@@ -4,7 +4,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { IconaLucide } from "@/components/directory/IconaLucide";
 import { notFound } from "next/navigation";
-import { CATEGORIE_ATTIVE, REGIONE, categoria, cittaDi, comeSiContano, datiCard, haListing, guideDellaCategoria, percorsoScheda, quanti, schedeDi, vociRicerca } from "@/lib/directory/directory";
+import { CATEGORIE_ATTIVE, REGIONE, categoria, cittaDi, comeSiContano, datiCard, haListing, guideDellaCategoria, inRegione, percorsoScheda, regioneDiCategoria, slugRegione, quanti, schedeDi, vociRicerca } from "@/lib/directory/directory";
 import { RicercaCosaDove } from "@/components/directory/RicercaCosaDove";
 import { CardRicerca } from "@/components/directory/CardRicerca";
 import { Contenitore, Faq, TitoloSezione } from "@/components/ui";
@@ -275,7 +275,15 @@ export default async function CategoriaPage({ params }: { params: Promise<{ cate
             <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3 lg:grid-cols-4">
               {regioni.map((r) => (
                 <div key={r} className="rounded-xl border-2 border-crema-scuro bg-white px-4 py-3">
-                  <p className="font-extrabold text-notte">{r}</p>
+                  <p className="font-extrabold text-notte">
+                    {regioneDiCategoria(cat.slug, slugRegione(r)) ? (
+                      <Link href={`/${cat.slug}/regione/${slugRegione(r)}`} className="hover:text-viola hover:underline" data-link-regione>
+                        {`${cat.nome} ${inRegione(r)}`}
+                      </Link>
+                    ) : (
+                      r
+                    )}
+                  </p>
                   <p className="mt-1 flex flex-wrap gap-x-2 text-sm font-bold">
                     {citta.filter((c) => REGIONE[c.slug] === r).map((c) => (
                       <Link key={c.slug} href={hrefCitta(c.slug)} className="text-viola hover:underline">

@@ -480,6 +480,28 @@ ok(
     `${card.size} posti, ${raccoltaElenco?.mainEntity?.numberOfItems} voci`);
 }
 
+// Pagine categoria + regione (1/1/2027, cantiere 15): esistono solo con posti in almeno tre città
+// della regione; l'hub e gli elenchi delle città ci portano; la pagina ha una sezione per città,
+// una CollectionPage con tanti ListItem quante sono le card, e sta nella sitemap. Una regione
+// sotto la soglia (ludoteche in Sardegna: nessuna città) e una che non esiste danno 404.
+{
+  const reg = await testo("/ludoteche/regione/lombardia");
+  const card = new Set([...reg.matchAll(/href="(\/ludoteche\/[a-z0-9-]+\/[a-z0-9-]+)"/g)].map((m) => m[1]).filter((h) => !h.startsWith("/ludoteche/regione/")));
+  const citta = [...reg.matchAll(/data-citta="([a-z-]+)"/g)].length;
+  const json = [...reg.matchAll(/<script type="application\/ld\+json">([^<]+)<\/script>/g)].map((m) => JSON.parse(m[1]));
+  const raccolta = json.find((j) => j["@type"] === "CollectionPage");
+  const hub = await testo("/ludoteche");
+  const elenco = await testo("/ludoteche/milano");
+  const mappa = await testo("/sitemap.xml");
+  const assente = await fetch(`${BASE}/ludoteche/regione/sardegna`).then((r) => r.status);
+  const finta = await fetch(`${BASE}/ludoteche/regione/atlantide`).then((r) => r.status);
+  ok("categoria + regione: sezioni per città, CollectionPage, link da hub ed elenco, sitemap, 404 sotto soglia",
+    /<title>Ludoteche in Lombardia/.test(reg) && citta >= 3 && raccolta?.mainEntity?.numberOfItems >= citta
+      && /href="\/ludoteche\/regione\/lombardia"/.test(hub) && /href="\/ludoteche\/regione\/lombardia"/.test(elenco)
+      && mappa.includes("https://giocamizi.it/ludoteche/regione/lombardia") && assente === 404 && finta === 404,
+    `${citta} città, ${card.size} link a schede, ${raccolta?.mainEntity?.numberOfItems} voci, sardegna ${assente}, atlantide ${finta}`);
+}
+
 // Eventi di Natale per regione (10/12/2026, scelta di Giorgia): la pagina eventi porta alle
 // regioni, ogni regione ha almeno tre eventi, un Event per evento, i link alle pagine città,
 // ed è nella sitemap. Una regione che non esiste dà 404.
