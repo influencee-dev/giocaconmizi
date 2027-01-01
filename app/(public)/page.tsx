@@ -123,7 +123,7 @@ export default function Home() {
             "@type": "Organization",
             name: "Partidea SRL",
             vatID: "IT04405500408",
-            address: { "@type": "PostalAddress", streetAddress: "Via Antonio Beltramelli 13", postalCode: "47923", addressLocality: "Rimini", addressCountry: "IT" },
+            address: { "@type": "PostalAddress", streetAddress: "Via Augusto Righi 15", postalCode: "47924", addressLocality: "Rimini", addressCountry: "IT" },
           },
           knowsAbout: ["giochi educativi per bambini", "feste di compleanno per bambini", "apprendimento attraverso il gioco"],
         }}
