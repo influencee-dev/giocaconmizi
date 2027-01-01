@@ -1,5 +1,6 @@
 ---
 title: "Maggiore, minore o uguale?"
+titoloSeo: "Maggiore, minore o uguale: gioco ed esercizi online"
 slug: maggiore-minore-uguale
 ageMin: 6
 ageMax: 8
@@ -11,6 +12,13 @@ description: "Gioco gratis per confrontare i numeri in prima e seconda elementar
 # Maggiore, minore o uguale?
 
 Due numeri e un posto vuoto in mezzo: 52 e 57, 34 e 18, 46 e 46. Il bambino tocca il segno giusto fra maggiore (>), minore (<) e uguale (=). I numeri arrivano fino a 20 a sei anni, fino a 60 a sette e fino a 100 dagli otto. Metà delle coppie sta nella stessa decina: lì non basta guardare le decine, bisogna confrontare le unità.
+
+## I segni maggiore, minore e uguale
+- **> si legge «maggiore di»**: il numero a sinistra è più grande. 9 > 4, nove è maggiore di quattro.
+- **< si legge «minore di»**: il numero a sinistra è più piccolo. 4 < 9, quattro è minore di nove.
+- **= si legge «uguale a»**: i due numeri sono lo stesso. 6 = 6, sei è uguale a sei.
+
+Per ricordarli molti usano il trucco del coccodrillo: il segno è la sua bocca aperta, e il coccodrillo vuole sempre mangiare il numero più grande.
 
 ## Cosa impara
 - Confronta due numeri guardando prima le decine e poi le unità

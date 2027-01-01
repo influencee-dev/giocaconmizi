@@ -28,12 +28,9 @@ export async function generateMetadata({ params }: { params: Promise<{ categoria
   if (!cat) return {};
   return {
     title: titoloCheSta(`${cat.titolo}: città per città`, cat.titolo),
-    // Sotto i 155 caratteri (1/1/2027: dieci hub su quattordici venivano tagliati da Google).
-    description: riassunto(
-      cat.giornata
-        ? `${cat.sottotitolo} Cosa c'è per i bambini, quando aprono e cosa controllare prima di partire.`
-        : `${cat.sottotitolo} Zone, tipo di spazio e consigli per la festa di compleanno.`,
-    ),
+    // «… vicino a me» vale circa 18.000 ricerche al mese (content/seo/parole-chiave.json): la
+    // domanda sta anche qui, non solo nella pagina. Mai oltre i 155 caratteri.
+    description: riassunto(`Cerchi ${conArticolo(cat.singolare)} vicino a te? ${cat.sottotitolo}`),
     alternates: { canonical: `/${cat.slug}` },
   };
 }

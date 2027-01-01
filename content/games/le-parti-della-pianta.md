@@ -1,5 +1,6 @@
 ---
 title: "Le parti della pianta"
+titoloSeo: "Le parti della pianta: gioco online per bambini"
 slug: le-parti-della-pianta
 ageMin: 6
 ageMax: 8

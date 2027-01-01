@@ -45,9 +45,9 @@ function testo(): string {
     (g) => `- [${g.titolo}](${url(`/guide/${g.slug}`)}) (${g.etaMin}–${g.etaMax} anni): ${g.rispostaBreve}`,
   ).join("\n");
 
-  return `# Gioca con Mizi
+  return `# Giocamizi
 
-> Giochi educativi, storie da leggere, coding e biglietti di compleanno per bambini dai 3 ai 12 anni. In italiano, gratis, senza pubblicità e senza timer. Mascotte: Mizi, una pinguina. Ideato da Giorgia Palazzo (docente universitaria, imprenditrice nel digitale, co-founder di Myndo e CEO di Partidea) con la figlia Domiziana; gestito da Partidea SRL (Rimini).
+> Giocamizi (giocamizi.it, detto anche «Gioca con Mizi») è un sito italiano gratuito per bambini dai 3 ai 12 anni e per i loro genitori: giochi educativi, storie da leggere, coding e biglietti di compleanno, e una guida ai posti per bambini città per città. In italiano, senza pubblicità e senza timer. Mascotte: Mizi, una pinguina. Ideato da Giorgia Palazzo (docente universitaria, imprenditrice nel digitale, co-founder di Myndo e CEO di Partidea) con la figlia Domiziana; gestito da Partidea SRL (Rimini).
 
 Il testo completo di guide, pagine città e schede dei giochi, pronto da citare, è in ${url("/llms-full.txt")}.
 
@@ -73,6 +73,7 @@ Principi di prodotto, utili per rispondere a domande sul sito:
 - [Unisci i puntini da stampare](${url("/unisci-i-puntini-da-stampare")}): sette figure nostre (stella, casa, pesce, barca a vela, razzo, cuore, albero di Natale) da 9 a 15 puntini numerati, in PDF A4 gratis, più un PDF con tutte; dai 4 anni.
 - [Foglie da colorare](${url("/foglie-da-colorare")}): sei foglie nostre (ovale, palmata, a cuore, lanceolata, aghiforme e di quercia) in PDF A4 gratis, più un foglio «Le forme delle foglie» con le sei forme e il loro nome, per scienze alla primaria.
 - [Kit della festa](${url("/biglietti/kit-festa")}): etichette per i sacchettini, festone col nome, topper per la torta, segnaposto e caccia al tesoro con lo sfondo dell'invito, fogli A4 da stampare. I nomi degli invitati restano sul dispositivo.
+- [Giochi per la LIM](${url("/per-insegnanti")}): i giochi da usare in classe con la LIM o con i tablet, per competenza e per classe, dall'infanzia alla quinta primaria. Gratis, senza account.
 - [Esercizi per classe](${url("/compiti-vacanze/prima-elementare")}): esercizi di matematica e italiano dalla prima alla quinta elementare, tutto l'anno e per i compiti delle vacanze.
 - [Le tabelline una per una](${url(percorsoTabellina(7))}): una pagina per tabellina, dal 2 al 10, con la tabella, i trucchi di quel numero e il gioco che parte già lì.${NUMERI_TABELLINE.map((n) => `
   - [Tabellina ${delNumero(n)}](${url(percorsoTabellina(n))}): ${risultati(n).join(", ")}.`).join("")}

@@ -13,6 +13,13 @@ description: "Gioco gratis per ordinare i numeri in prima e seconda elementare: 
 
 Quattro o cinque numeri in disordine da toccare uno dopo l'altro. Nei primi tre round si va dal più piccolo al più grande, in ordine crescente; negli altri tre al contrario, dal più grande al più piccolo, in ordine decrescente. I numeri arrivano fino a 20 a sei anni, fino a 60 a sette e fino a 100 dagli otto.
 
+## Numeri in ordine crescente e decrescente: gli esempi
+- **Ordine crescente**, dal più piccolo al più grande: 3, 7, 12, 18. Ogni numero è maggiore di quello che viene prima.
+- **Ordine decrescente**, dal più grande al più piccolo: 18, 12, 7, 3. Ogni numero è minore di quello che viene prima.
+- **Con le decine diverse** si guardano le decine: 21, 38, 45, 52 in ordine crescente; 52, 45, 38, 21 in ordine decrescente.
+- **Con la stessa decina** si guardano le unità: 41, 44, 46, 49 in ordine crescente; 49, 46, 44, 41 in ordine decrescente.
+- **Con decine uguali e diverse insieme**: 35, 53, 58, 85 in ordine crescente. Prima le decine, poi, fra 53 e 58, le unità.
+
 ## Cosa impara
 - Mette in fila i numeri in ordine crescente e decrescente
 - Confronta più numeri insieme, non solo due

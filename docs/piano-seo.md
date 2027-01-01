@@ -297,3 +297,19 @@ Resta (in ordine di ricerche):
 3. Autorità (cantiere 10): con 0 siti che linkano, anche le pagine giuste restano indietro; il bollino per
    i locali resta la leva più grande.
 
+## Analisi completa · 1/1/2027
+
+Rapporto: `docs/analisi-seo-geo-2027-01-01.md` (numeri con la fonte e 16 problemi classificati). Corretto nello stesso commit:
+
+- **Link interni**: ogni scheda di gioco porta ad altri quattro giochi, alla competenza, alle classi e all'età
+  (`giochiVicini` in `lib/giochi/competenze.ts`); ogni gioco riceve almeno un link da un'altra scheda.
+- **Nome del sito**: riquadro «In breve» col nome Giocamizi su tutti i giochi, su `/storie` e `/per-insegnanti`; «Gioca con
+  Mizi» resta solo come secondo nome (llms.txt, FAQ delle città, dati strutturati).
+- **`/per-insegnanti`**: via sei link a pagine 404, titolo «Giochi per la LIM», FAQ. È la pagina da proporre alle scuole (cantiere 10).
+- **Titoli**: le doppie, maggiore minore uguale, causa ed effetto, decine e unità, le parti della pianta. Scheda nuova per «Cosa manca?».
+- **Descrizioni**: entro 155 caratteri per tutti i giochi; negli hub della directory c'è «vicino a te».
+
+Ricerche segnate «fatto»: da 48 a 57 (su 94: tre sono nuove, misurate l'1/1 con Ubersuggest).
+
+**Resta**: cantiere 10 (link, il più importante: autorità 1/100), cantiere 11 (Search Console e Bing, da Giorgia), `/coding`
+senza FAQ, il peso di `/biglietti` (779 kB di HTML), la gara tra `/feste/<città>` e `/ludoteche/<città>` da rimisurare a fine gennaio.

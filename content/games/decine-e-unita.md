@@ -1,5 +1,6 @@
 ---
 title: "Decine e unità"
+titoloSeo: "Decine e unità: gioco online per prima e seconda"
 slug: decine-e-unita
 ageMin: 6
 ageMax: 8

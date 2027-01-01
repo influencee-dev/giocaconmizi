@@ -1006,7 +1006,7 @@ const GUIDE_BREVI: Guida[] = [
         titolo: "Leggere il corsivo è un'altra abilità (e si allena)",
         paragrafi: [
           "Scrivere in corsivo e leggere il corsivo sono due abilità diverse: ci sono bambini che lo scrivono e poi non riescono a rileggere il quaderno, né il biglietto della nonna. La lettura del corsivo si allena da sola, con poco: basta avere sotto gli occhi testi in corsivo, brevi e dal contenuto piacevole.",
-          "Su Gioca con Mizi le storie si possono leggere in stampato maiuscolo, minuscolo o corsivo con un tocco: la stessa storia che il bambino conosce già, nel carattere nuovo. Rileggere in corsivo una storia già letta in stampato è il gradino perfetto: il contenuto è noto, tutta l'attenzione va sulle lettere.",
+          "Su Giocamizi le storie si possono leggere in stampato maiuscolo, minuscolo o corsivo con un tocco: la stessa storia che il bambino conosce già, nel carattere nuovo. Rileggere in corsivo una storia già letta in stampato è il gradino perfetto: il contenuto è noto, tutta l'attenzione va sulle lettere.",
         ],
       },
       {
@@ -1261,7 +1261,7 @@ const GUIDE_BREVI: Guida[] = [
         titolo: "I giochi giusti per allenarsi",
         paragrafi: [
           "Tre caratteristiche aiutano: partite brevi (una sconfitta da cinque minuti si recupera subito con la rivincita, una da un'ora no), un po' di fortuna (così non è sempre colpa sua) e, per i più sensibili, i giochi cooperativi dove si vince o si perde tutti insieme contro il gioco: si allena la delusione senza un avversario da odiare.",
-          "Anche i giochi da soli contano: un puzzle che non viene, un labirinto da rifare, una differenza che non si trova. Sui giochi di Gioca con Mizi non c'è il timer né la scritta «hai perso»: un errore non chiude la partita, si riprova e basta. È una palestra tranquilla per il passo più importante, quello che viene prima di saper perdere con gli altri: sbagliare e riprovare senza crollare.",
+          "Anche i giochi da soli contano: un puzzle che non viene, un labirinto da rifare, una differenza che non si trova. Sui giochi di Giocamizi non c'è il timer né la scritta «hai perso»: un errore non chiude la partita, si riprova e basta. È una palestra tranquilla per il passo più importante, quello che viene prima di saper perdere con gli altri: sbagliare e riprovare senza crollare.",
         ],
       },
       {

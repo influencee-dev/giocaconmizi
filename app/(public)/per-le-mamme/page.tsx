@@ -10,7 +10,7 @@ import { CATEGORIE, perCategoria, type Categoria } from "@/lib/directory/rete";
 export const metadata: Metadata = {
   title: "Per le mamme: associazioni, community e locali family-friendly",
   description:
-    "La rete delle mamme di Gioca con Mizi: associazioni, community locali, gruppi d'ascolto e locali con nursery o area giochi. Inserimento gratuito, realtà verificate.",
+    "La rete delle mamme di Giocamizi: associazioni, community locali, gruppi d'ascolto e locali con nursery o area giochi. Inserimento gratuito, realtà verificate.",
   alternates: { canonical: "/per-le-mamme" },
 };
 
@@ -21,7 +21,7 @@ const COLORI_CATEGORIA: Record<Categoria, string> = {
   locale: "bg-arancione",
 };
 
-const oggetto = encodeURIComponent("Vorrei essere inserita su Gioca con Mizi");
+const oggetto = encodeURIComponent("Vorrei essere inserita su Giocamizi");
 const corpo = encodeURIComponent(
   "Ciao Giorgia!\n\nNome della realtà:\nCategoria (associazione / community di mamme / gruppo d'ascolto / locale family-friendly):\nCittà o zona:\nDue righe su cosa facciamo:\nLink (sito, social o gruppo):\nContatto pubblico da mostrare:\n\nGrazie!",
 );
@@ -34,7 +34,7 @@ export default function PerLeMammePage() {
           La rete delle mamme
         </h1>
         <p className="mt-4 max-w-2xl text-lg text-notte-tenue">
-          Gioca con Mizi è fatto da una mamma, e questo è lo spazio delle altre:
+          Giocamizi è fatto da una mamma, e questo è lo spazio delle altre:
           associazioni, community locali, gruppi d&apos;ascolto e locali dove i
           bambini sono davvero benvenuti. L&apos;inserimento è{" "}
           <strong className="text-notte">gratuito</strong>: non è pubblicità a

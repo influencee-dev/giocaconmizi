@@ -23,7 +23,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Dove si festeggia un compleanno per bambini a Cesena?", risposta: "Due formule diverse: i pacchetti compleanno del Parco Rio Marano, nel verde, con gonfiabili, reti elastiche e merenda, oppure una festa al coperto nella ludoteca Libera-mente, a Capannaguzzo, che riserva lo spazio con area gioco e angolo per torta e buffet." },
       { domanda: "E se piove?", risposta: "La ludoteca Libera-mente è al coperto, quindi va bene in ogni stagione. Il Parco Rio Marano è soprattutto all'aperto: al momento della prenotazione chiedete cosa succede in caso di maltempo." },
       { domanda: "Da che età vanno bene questi posti?", risposta: "I pacchetti compleanno del Rio Marano sono pensati dai 4 anni in su, e per i più piccoli il parco ha un'area protetta da 0 a 3 anni. Libera-mente ha giochi per tutte le età; ricordate le calze antiscivolo e, per la zona costruzioni, le scarpe." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -43,7 +43,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Dove si festeggia un compleanno per bambini a Lecce?", risposta: "Nelle sale feste appena fuori città, verso Cavallino: LuluParty, con 200 m² di sala e playground, oppure il Magic Land di Castromediano, con gioco gonfiabile e animatori. Sono a pochi minuti di macchina dal centro." },
       { domanda: "Con quanto anticipo bisogna prenotare?", risposta: "Prima che potete: il Magic Land ospita una sola festa al giorno e scrive che il calendario si riempie con mesi di anticipo. Per il sabato e la domenica muovetevi appena avete la data." },
       { domanda: "Posso portare merenda e torta da casa?", risposta: "Dipende dalla sala: al Magic Land non c'è una cucina interna e merenda e catering li sceglie la famiglia, mentre LuluParty propone a richiesta menu per bambini e adulti e la torta. Chiedetelo al momento della prenotazione, insieme a cosa comprende il prezzo." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -64,7 +64,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Dove si festeggia un compleanno per bambini a Treviso?", risposta: "Appena fuori città: al Super Park di Dosson di Casier, un parco giochi al coperto con trampolini e kart, o alla Fattoria di Geronimo di Merlengo, per una festa all'aperto con gli animali." },
       { domanda: "E se piove?", risposta: "Il Super Park è al coperto, quindi va bene tutto l'anno. Alla Fattoria di Geronimo la festa è all'aperto ma c'è uno spazio al coperto per il maltempo: chiedete al momento della prenotazione come funziona." },
       { domanda: "Si può portare la torta?", risposta: "Al Super Park sì: nello spazio riservato c'è un frigorifero per la torta, e pizza, buffet o panini si ordinano a parte. Per la fattoria chiedetelo quando prenotate, insieme a cosa comprende il prezzo." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -84,7 +84,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Dove si festeggia un compleanno per bambini a Como?", risposta: "In città al Kids Park Como, dentro il centro Driver, con sala riservata per 3 ore; poco fuori, a Binago, al Villaggio di Piedone, con un pacchetto che comprende sala, merenda e torta." },
       { domanda: "Si può portare la torta da casa?", risposta: "Al Kids Park sì, ed è l'unica cosa che si può portare da fuori: cibo e bevande si ordinano al parco. Al Villaggio di Piedone no: la torta arriva dalla pasticceria con cui lavora il parco." },
       { domanda: "Cosa serve portare?", risposta: "In tutti e due i parchi le calze antiscivolo sono obbligatorie: mettetelo nell'invito. Al Kids Park serve anche almeno un adulto che accompagni i bambini." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -105,7 +105,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Dove si festeggia un compleanno per bambini a Varese?", risposta: "Appena fuori città, a Gazzada Schianno: al Gatto e la Volpe, un parco giochi al coperto con area riservata per la festa, oppure allo SmashX3 Club Bellavista, con gonfiabili, piscina interna e animatore." },
       { domanda: "Quanti bambini servono per la festa?", risposta: "Al Gatto e la Volpe i menu della festa partono da un minimo di 10 bambini. Allo SmashX3 chiedete al momento della prenotazione, insieme a cosa comprende il pacchetto." },
       { domanda: "E se piove?", risposta: "Tutti e due vanno bene in ogni stagione: Il Gatto e la Volpe è al coperto, e lo SmashX3 ha la piscina interna e gli spazi al chiuso. D'estate allo SmashX3 si usa anche la piscina esterna." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -127,7 +127,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Dove si festeggia un compleanno per bambini a Lucca?", risposta: "In pizzeria o al ristorante con l'area giochi: da Mara Meo a Lammari, con stanza riservata e buffet, o al Ristorante La Corte di Santa Maria a Colle, con il gazebo sull'area giochi all'aperto." },
       { domanda: "Si può portare la torta?", risposta: "Da Mara Meo la torta portata da fuori deve venire da una pasticceria con lo scontrino. Alla Corte chiedetelo al momento della prenotazione, insieme a cosa comprende il buffet." },
       { domanda: "E per i ragazzi più grandi?", risposta: "Il Ristorante La Corte propone anche una pizzata serale per i ragazzi dai 12 ai 17 anni, quando la festa con i giochi non va più bene." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -148,7 +148,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Dove si festeggia a Grosseto con bambini molto piccoli?", risposta: "Da KIDS, in via Irlanda, c'è una sala Baby pensata per i bambini da 0 a 6 anni, con un'area recintata a fondo morbido; accanto la sala Kids ha giochi per tutte le età, così fratelli e cugini di età diverse giocano ognuno nel suo spazio." },
       { domanda: "C'è un parco giochi al coperto per le feste quando piove?", risposta: "Sì, il Joy Family Park: oltre 600 mq al coperto con trampolini, playground e piste per le auto radiocomandate, e una sala per i compleanni. Il prezzo dipende dai servizi scelti: chiedete un preventivo prima di fissare la data." },
       { domanda: "Si può fare una festa all'aperto vicino a Grosseto?", risposta: "L'Agriturismo Le Giare, a Roselle, organizza feste per bambini con un parco giochi con castello gonfiabile, saltarello e scivoli, e un ristorante a km zero: è una buona scelta dalla primavera all'inizio dell'autunno." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -168,7 +168,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Dove si fa una festa al coperto a Siracusa?", risposta: "Da Mama Party, in via Elorina, che ha una sala climatizzata con playground, area soft e area baby e gli animatori; oppure al Bowling Manhattan di Città Giardino, al chiuso e aperto tutti i giorni dal pomeriggio." },
       { domanda: "La torta si porta o la fornisce il locale?", risposta: "Dipende. Nel pacchetto compleanno pubblicato dal Bowling Manhattan la torta la offre il locale; Mama Party parla di baby catering ma non della torta, quindi chiedetelo quando prenotate." },
       { domanda: "Che festa scelgo per i bambini più grandi?", risposta: "Per i bambini dalla scuola elementare in su il bowling è un'alternativa diversa dal solito: al Bowling Manhattan il pacchetto comprende una partita e un birillo ricordo per il festeggiato. Per i più piccoli è più adatta la sala con area baby e animazione di Mama Party." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -188,7 +188,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "C'è un posto al coperto a Cremona per la festa di compleanno?", risposta: "Sì: Tourlé, in via Gaspare Pedone, apre il pomeriggio su prenotazione per i compleanni dei bambini, con l'area bimbi al coperto (scivoli, percorsi e vasche di palline) visibile dai tavoli." },
       { domanda: "Si può portare la torta dalla pasticceria?", risposta: "Da Tourlé sì, pagando il servizio piattini, oppure si sceglie la torta proposta dal locale. Per la festa a Ca' Bianca la merenda si concorda con la fattoria quando si organizza." },
       { domanda: "La festa in fattoria va bene anche per i più piccoli?", risposta: "La Fattoria Ca' Bianca fa laboratori per bambini dai 3 anni, con caprette e asinelli, e organizza il compleanno in fattoria su richiesta. Visto che si sta soprattutto all'aperto, chiedete cosa propongono in caso di brutto tempo." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -208,7 +208,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Meglio una festa al coperto o in fattoria a Cosenza?", risposta: "Dipende dalla stagione e dall'età: MagicLand e PlayTown sono al coperto e vanno bene tutto l'anno; Animagricola, a Rende, punta su animali e giochi all'aperto, ma ha anche uno spazio coperto per l'inverno o la pioggia." },
       { domanda: "La sala è riservata solo ai nostri invitati?", risposta: "MagicLand comprende nel pacchetto la sala in esclusiva e PlayTown riserva la struttura agli invitati per tutta la festa. Confermatelo comunque quando prenotate." },
       { domanda: "Cosa comprende di solito il pacchetto festa?", risposta: "Da MagicLand sala, area giochi, buffet, torta, palloncini e un operatore, con animazione e sweet table su richiesta; da PlayTown tre pacchetti con inviti, animazione e menù a scelta, più laboratorio e spettacolo in quelli superiori. Chiedete sempre il dettaglio aggiornato." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -229,7 +229,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Quale locale di Caserta va bene per i bambini piccoli?", risposta: "L'area kids di Sunrise Pizza è pensata per i bambini dai 2 ai 9 anni, quella di Pharina a Capodrise per i 3-9 anni, e il playground di Meraviland a Puccianiello ha pavimenti protettivi e personale che sorveglia." },
       { domanda: "Si può fare la festa di sera?", risposta: "Sì: Pharina apre la sera ed è adatta a una festa con cena e area bambini. Per gli altri locali chiedete quali fasce orarie sono libere quando prenotate." },
       { domanda: "Cosa conviene chiedere quando prenoto?", risposta: "Cosa comprende il pacchetto (animazione, menù, gadget), il numero minimo di bambini e se si può portare la torta: nessuno dei tre locali pubblica le regole sulla torta. Per intolleranze e diete, Sunrise Pizza indica opzioni senza glutine, vegetariane e vegane." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -247,7 +247,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "A Pozzuoli ci sono posti al chiuso per la festa?", risposta: "I locali di questa pagina puntano soprattutto sugli spazi all'aperto; Masseria Sardo ha anche sale interne e una terrazza. Per una festa d'inverno chiedete quali spazi coperti ci sono e cosa si fa se piove." },
       { domanda: "Si può portare la torta da casa?", risposta: "Dipende: al Parco dei Laghi cibo e bevande da fuori non sono ammessi, quindi chiedete la torta a loro. Al Giardino dell'Orco il rinfresco si concorda nel preventivo." },
       { domanda: "Cosa si fa in una festa in fattoria sul Lago d'Averno?", risposta: "Al Giardino dell'Orco giochi di campagna come la corsa nei sacchi e il tiro alla fune, una caccia al tesoro con l'erbario e le focaccine, o il percorso sulle api e sul miele; da Masseria Sardo, nei fine settimana della bella stagione, giochi e laboratori con il ludobus." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -267,7 +267,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "C'è un posto al coperto per una festa d'inverno a Viterbo?", risposta: "Sì: la sala con gonfiabili della piscina MGM, in Strada Castiglione, e la sala riservata del Toto's sono al chiuso. Il Parco Giochi Pratogiardino è all'aperto e segue orari stagionali." },
       { domanda: "Dove festeggio un bambino fra gli 8 e i 12 anni?", risposta: "Il Toto's ha una formula di compleanno dopo la scuola pensata proprio per gli 8-12 anni: sala intera, animatori, menù e torta scelti con lo staff. Per i più piccoli vanno meglio i gonfiabili di Pratogiardino e della piscina MGM." },
       { domanda: "Posso portare la torta?", risposta: "Al Toto's la torta si concorda con lo staff. Per Pratogiardino e la piscina MGM le fonti non lo dicono: chiedetelo quando prenotate." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -287,7 +287,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "C'è un posto al coperto per una festa d'inverno a Trapani?", risposta: "Sì: la Giungla Incantata Park è un parco giochi al chiuso, con sala feste. Il Parco Avventura Erice e la Tenuta Pizzolungo sono all'aperto e vanno meglio con la bella stagione." },
       { domanda: "Ci sono proposte per bambini molto piccoli?", risposta: "Alla Giungla Incantata c'è uno spazio per i bambini da 1 a 3 anni. Al Parco Avventura Erice il percorso Mini Junior è basso e si fa senza imbrago, pensato per i bimbi della scuola dell'infanzia e dei primi anni della primaria." },
       { domanda: "Posso portare la torta?", risposta: "Alla Giungla Incantata ci sono pacchetti con catering e al Parco Avventura Erice l'area feste ha un frigorifero. Se si può portare una torta propria, le fonti non lo dicono per nessuno dei tre: chiedetelo quando prenotate." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -309,7 +309,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "C'è un posto al coperto per una festa d'inverno a Savona?", risposta: "Sì, tutti e due: il Bowling Savona ha un'area riservata alle feste accanto alle piste, e la sala di Capriole sulle Nuvole è un locale chiuso in via Santa Lucia, vicino alla Darsena." },
       { domanda: "Che età serve per una festa al bowling?", risposta: "Il Bowling Savona ha piste con le sponde pensate per i bambini, ma non indica un'età minima: chiedetela quando prenotate. Per i più piccoli la sala con animazione di Capriole sulle Nuvole è spesso la scelta più semplice." },
       { domanda: "Posso portare la torta?", risposta: "Le fonti non lo dicono, né per il Bowling Savona né per Capriole sulle Nuvole: chiedetelo quando prenotate." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -328,7 +328,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "C'è un posto al coperto per una festa d'inverno a Busto Arsizio?", risposta: "Sì: da Erba Fina c'è la Serra Urbana, uno spazio al chiuso pensato anche per le feste, e a Gallarate la Ludoteca Wonderland ha la sua sala feste. Chiedete quale spazio è libero nella vostra data." },
       { domanda: "Fino a che età si può festeggiare?", risposta: "Erba Fina organizza feste in fattoria anche per i ragazzi più grandi. Per la Ludoteca Wonderland chiedete l'età consigliata quando prenotate." },
       { domanda: "Posso portare la torta?", risposta: "Le fonti non lo dicono in modo chiaro per nessuno dei due locali: chiedetelo quando prenotate." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -348,7 +348,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "C'è un posto al coperto per una festa d'inverno a Carpi?", risposta: "Sì: il BabyCSI è un centro giochi al coperto con gonfiabili e salette per le feste, e Coopernuoto organizza feste in piscina coperta la domenica mattina, da settembre a maggio." },
       { domanda: "Quanti bambini servono per prenotare?", risposta: "Al BabyCSI servono almeno 10 bambini paganti. Per la festa in piscina le fonti non indicano un minimo: chiedetelo quando prenotate." },
       { domanda: "Posso portare la torta?", risposta: "Al BabyCSI la torta è già compresa nei pacchetti. Per la festa in piscina c'è la formula con buffet: se si può portare una torta propria, chiedetelo quando prenotate." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -368,7 +368,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "C'è un posto al coperto per una festa d'inverno a Imola?", risposta: "Sì, tutti e due: Coccolandia è un parco giochi al chiuso con gonfiabile, tappeti elastici e salette per le feste, e anche la festa dei Musei civici si fa al coperto, nelle sale del museo." },
       { domanda: "Qual è la proposta giusta in base all'età?", risposta: "Coccolandia accoglie bambini da 1 a 12 anni e ha un'area baby; la festa al museo è pensata per bambini dai 6 ai 12 anni." },
       { domanda: "Posso portare la torta?", risposta: "Le fonti non lo dicono per nessuno dei due: chiedetelo quando prenotate." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -388,7 +388,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
     faq: [
       { domanda: "C'è un posto al coperto per una festa d'inverno a Pordenone?", risposta: "Sì: il New Joy Village ha ludoteche al coperto riservate al gruppo della festa, e Fable Table a Fontanafredda ha un'area giochi interna di oltre 100 metri quadri con gonfiabili." },
       { domanda: "Posso portare la torta?", risposta: "Da Fable Table sì: si può portare da casa oppure ordinarla al locale. Per il New Joy Village le fonti non lo dicono: chiedetelo quando prenotate." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -406,7 +406,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "C'è un posto al coperto per una festa d'inverno a Sesto San Giovanni?", risposta: "Sì: Il Sesto Regno ha sale feste e un'area bimbi interna con gonfiabili, scivolo e playground, e Al Villaggio mette a disposizione saletta o salone, oltre allo spazio esterno." },
       { domanda: "Posso portare la torta?", risposta: "Dipende dal pacchetto: al Sesto Regno alcune formule permettono di portare cibo confezionato, altre comprendono già la torta. Per Al Villaggio chiedetelo quando prenotate: il pacchetto «fai da te» è pensato per organizzare voi." },
       { domanda: "Fino a che età vanno bene queste feste?", risposta: "Al Sesto Regno le sale sono pensate per bambini da 0 a 12 anni, Al Villaggio per bambini da 0 a 11 anni. Per un festeggiato più grande chiedete al locale." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -425,7 +425,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "C'è un posto al coperto per una festa d'inverno ad Altamura?", risposta: "L'Agorateca ha uno spazio interno, oltre a quello esterno, dove fare letture e laboratori anche nei mesi freddi. Anche La Favola è una ludoteca: chiedete quali spazi sono al chiuso quando prenotate." },
       { domanda: "Posso portare la torta?", risposta: "All'Agorateca sì: torta e merenda le preparano i genitori. Per La Favola le fonti non lo dicono: chiedetelo quando prenotate." },
       { domanda: "Che festa scegliere per un bambino che ama libri e lavoretti?", risposta: "L'Agorateca è pensata proprio per questo: letture ad alta voce, laboratori creativi e un allestimento sul tema scelto dal festeggiato." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -443,7 +443,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "C'è un posto al coperto per una festa d'inverno ad Aprilia?", risposta: "Sì, tutti e due: CandyLand è un parco giochi al chiuso con sala feste in esclusiva, e Youngo è dentro il centro commerciale Aprilia2, con sale dedicate ai compleanni." },
       { domanda: "Cosa comprende la festa da Youngo?", risposta: "Secondo il locale ci sono uno spazio festa riservato, l'accesso alle attrazioni e l'assistenza dello staff. Prezzi e dettagli del pacchetto si chiedono quando si prenota." },
       { domanda: "Posso portare la torta?", risposta: "Le fonti non lo dicono: chiedetelo quando prenotate." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -462,7 +462,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "C'è un posto al coperto per una festa d'inverno a Vigevano?", risposta: "Sì, tutti e due: il Parco Giochi Arlecchino è coperto e riscaldato, e il Leopark ha un parco giochi indoor accanto alla sala." },
       { domanda: "Ci sono posti adatti anche ai bambini molto piccoli?", risposta: "Il Parco Giochi Arlecchino ha un'area per i bimbi fino a tre anni; il parco giochi del Leopark è pensato per bambini fino a 12 anni." },
       { domanda: "Posso portare la torta?", risposta: "Le fonti non lo dicono chiaramente: chiedetelo quando prenotate." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -481,7 +481,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "C'è un posto al coperto per una festa d'inverno a Benevento?", risposta: "Sì: la Ludoteca Un Due Tre Stella è uno spazio al chiuso pensato per i più piccoli. Alla Fattoria La Cinta molte attività si fanno all'aperto: d'inverno chiedete quali si possono fare al coperto." },
       { domanda: "Per che età vanno bene?", risposta: "La ludoteca si rivolge ai bambini fino a circa 7 anni; i laboratori in fattoria piacciono anche ai più grandi. Quando prenotate, dite l'età dei bambini." },
       { domanda: "Posso portare la torta?", risposta: "Le fonti non lo dicono: chiedetelo quando prenotate." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -501,7 +501,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "C'è un posto al coperto per una festa d'inverno a Fiumicino?", risposta: "Sì: Buffalo Kids 2.0 ha uno spazio giochi interno con gonfiabile, campetto e playground, riservato alla festa il pomeriggio. Il Parco Avventura di Fregene invece è all'aperto: va bene nella bella stagione." },
       { domanda: "Per che età vanno bene?", risposta: "Al Parco Avventura di Fregene i percorsi dipendono dall'altezza: Baby sotto i 115 cm, Junior da 115 a 139 cm. Casale Traiano propone feste per tutte le età. Per Buffalo Kids 2.0 dite l'età dei bambini quando prenotate." },
       { domanda: "Posso portare la torta?", risposta: "Al Parco Avventura di Fregene chi festeggia con le loro formule può lasciare la torta nei frigoriferi del parco, se c'è posto. Per Casale Traiano e Buffalo Kids 2.0 le fonti non lo dicono: chiedetelo quando prenotate." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -521,7 +521,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Dove si fa una festa di compleanno d'inverno a Forlì?", risposta: "Al coperto da Happyland, il parco giochi dietro il Palafiera di via Punta di Ferro, con gonfiabili e attrazioni per bambini fino a 10 anni. Gommolandia invece è all'aperto: va bene nella bella stagione." },
       { domanda: "Per che età vanno bene?", risposta: "Happyland è pensato per bambini da 0 a 10 anni e ha uno spazio per i più piccoli. Per Gommolandia le fonti non danno un'età precisa: chiedete quando prenotate." },
       { domanda: "Quanto costa?", risposta: "Happyland indica sul suo sito un prezzo per ogni bambino invitato, con un minimo di bambini; Gommolandia fa sconti per i compleanni. I prezzi cambiano: chiedete sempre un preventivo scritto." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -541,7 +541,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Dove si fa una festa di compleanno per bambini ad Ancona?", risposta: "In una sala feste con gonfiabili come Magic Land alla Baraccola Nord, oppure in un parco giochi al coperto come Playland in via Achille Grandi. Sono tutti e due al chiuso." },
       { domanda: "Per che età vanno bene?", risposta: "Playland accoglie bambini da 0 a 13 anni. Magic Land è pensata per le feste dei bambini, con area morbida per i più piccoli: dite l'età quando prenotate." },
       { domanda: "Cosa comprende la festa?", risposta: "Magic Land propone pacchetti con allestimento, animazione e merenda a buffet. Per Playland le guide parlano di animazione e catering: fatevi dire per iscritto cosa è compreso, torta inclusa." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -564,7 +564,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Vanno bene anche d'inverno?", risposta: "Sì: tutti e due sono al chiuso. L'area giochi del Padre Dionisio è riscaldata e le sale di Patapan sono riscaldate e climatizzate." },
       { domanda: "Quanto costa la festa?", risposta: "Il sito del Padre Dionisio Sporting Club indica feste a partire da 220 euro (prezzo letto a novembre 2026). Per Patapan il prezzo si chiede al parco. In ogni caso fatevi scrivere cosa è compreso: numero di bambini, merenda, torta e durata." },
       { domanda: "Fino a che età si può giocare?", risposta: "Al Padre Dionisio i giochi sono riservati a chi non ha ancora compiuto 13 anni. Da Patapan serve sempre un adulto che accompagna: dite l'età dei bambini quando prenotate." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -583,7 +583,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Quanto costa la festa?", risposta: "Nessuno dei due pubblica i prezzi sul sito: si chiedono al locale. Fatevi scrivere cosa è compreso: quanti bambini, quanto dura, se ci sono merenda, torta e animazione." },
       { domanda: "E se gli invitati hanno età diverse?", risposta: "Ditelo quando prenotate. Da A Casa di Topolino il laser game è indicato dagli 8 anni in su, mentre il playground è per i più piccoli. Alla Bacchetta Magica la ludoteca è pensata per i bambini fino a 5 o 6 anni." },
       { domanda: "Vanno bene anche d'inverno o se piove?", risposta: "Sì: tutti e due sono al chiuso." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -605,7 +605,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Quanto costa la festa?", risposta: "Il sito del Piccolo Mondo indica pacchetti a partire da 300 euro per 20 bambini, con saletta a tema e ingresso al parco (prezzo letto a novembre 2026). Per l'Isola delle Meraviglie il prezzo si chiede al parco. Fatevi sempre scrivere cosa è compreso." },
       { domanda: "Quale va bene d'inverno?", risposta: "L'Isola delle Meraviglie è tutta al chiuso. Il Piccolo Mondo d'inverno apre nei pomeriggi di sabato, domenica e festivi e fa le feste nelle sale: chiedete quali attrazioni sono aperte nel giorno che vi interessa." },
       { domanda: "Fino a che età si può giocare?", risposta: "L'Isola delle Meraviglie è pensata per bambini fino a 12 anni, con un'area a parte per i più piccoli. Al Piccolo Mondo le piscine estive hanno l'acqua bassa, adatta ai bambini piccoli." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -626,7 +626,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Quanto costa la festa?", risposta: "Happy Games indica sul sito 24 euro a invitato con almeno 10 persone, più 13 euro a testa se si aggiunge la pizza (prezzi letti a novembre 2026); serve anche la tessera del circolo, 10 euro l'anno. Kids' Republic non pubblica i prezzi: si chiedono alla ludoteca." },
       { domanda: "Quale va bene per i più piccoli?", risposta: "Kids' Republic è una ludoteca, con playground e gonfiabili. Da Happy Games le feste sono dai 4 anni in su, e sotto i 6 anni in arena entra anche un adulto." },
       { domanda: "Vanno bene anche d'inverno o se piove?", risposta: "Sì: tutti e due sono al chiuso." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -649,7 +649,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Quanto costa la festa?", risposta: "SpazioGioco indica sul sito 100 euro per l'affitto della sala, 80 per i soci, più una caparra di 30 euro che viene restituita (prezzi letti a novembre 2026). Il Parco Giochi Minerva non pubblica i prezzi: si chiedono al parco." },
       { domanda: "E d'inverno?", risposta: "D'inverno resta SpazioGioco, che è al chiuso. Il Parco Giochi Minerva è all'aperto e apre da marzo a ottobre." },
       { domanda: "Quanti invitati posso portare da SpazioGioco?", risposta: "Al massimo 25 persone in tutto, contando anche gli adulti. La sala è pensata per bambini fino a 6 anni e si affitta solo la domenica." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -669,7 +669,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Quanto costa la festa?", risposta: "Nessuna delle due pubblica i prezzi: si chiedono alla ludoteca. Fatevi scrivere cosa è compreso: quanti bambini, quanto dura, se ci sono animazione, merenda e torta." },
       { domanda: "Posso organizzare tutto da me?", risposta: "Da Batti Cinque sì: oltre alla festa organizzata dallo staff si può affittare solo lo spazio e portare allestimento e giochi." },
       { domanda: "C'è uno spazio all'aperto?", risposta: "Batti Cinque ha un'area esterna che usa per gli eventi: chiedete se è disponibile nel giorno della vostra festa." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -687,7 +687,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Quanto costa la festa?", risposta: "Nessuno dei due pubblica i prezzi. Funjungle propone un pacchetto a prezzo unico con menù, due animatori, allestimento e ingresso ai giochi: chiedete la cifra per il vostro numero di invitati." },
       { domanda: "Si può fare una festa con il calcio?", risposta: "Sì: da Funjungle, che sta dentro un centro con i campi di calcetto, al pacchetto festa si può aggiungere una partita con telecronaca e video." },
       { domanda: "Vanno bene anche d'inverno o se piove?", risposta: "Sì: tutti e due sono al chiuso." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -705,7 +705,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Quanto costa la festa?", risposta: "Junior Park pubblica sul suo sito i menù a prezzo fisso, con sala e animazione comprese: guardate lì le cifre in vigore. PlayZone non pubblica i prezzi: si chiedono alla struttura." },
       { domanda: "Si può portare la torta o il cibo da casa?", risposta: "Da Junior Park il sito dice che non si può portare cibo da fuori, e chiede di segnalare prima allergie e intolleranze. Per PlayZone chiedete alla struttura." },
       { domanda: "Vanno bene anche d'inverno o se piove?", risposta: "Sì: tutti e due sono al chiuso." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -726,7 +726,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Quanto costa la festa?", risposta: "Nessuno dei due pubblica i prezzi. Chiedete un preventivo scritto per il vostro numero di invitati e fatevi dire che cosa è compreso." },
       { domanda: "C'è l'animazione?", risposta: "Il Bosco delle Meraviglie propone pacchetti fino a tre ore con un'animatrice, con giochi, laboratori creativi e fiabe animate. Per Ludosfera chiedete alla struttura." },
       { domanda: "Vanno bene anche d'inverno o se piove?", risposta: "Sì: tutti e due sono al chiuso." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -746,7 +746,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Quanto costa la festa?", risposta: "Nessuno dei due pubblica i prezzi: si chiedono alla struttura, con il numero degli invitati." },
       { domanda: "Che cosa è compreso?", risposta: "Da Mi Ci Porti il sito elenca sala riservata, frigo per le bevande, addobbi, tavoli e sedie, inviti, musica e pulizia. Per Allegropolis chiedete che cosa comprende il pacchetto." },
       { domanda: "Vanno bene anche d'inverno o se piove?", risposta: "Sì: tutti e due sono al chiuso." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -766,7 +766,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Quanto costa la festa?", risposta: "Nessuno dei due pubblica prezzi con l'anno: chiedeteli al momento della prenotazione, con il numero degli invitati." },
       { domanda: "Che cosa è compreso da Cappuccetto Giallo?", risposta: "Secondo il sito, la festa del pomeriggio dura due ore e mezza e comprende inviti digitali, torta decorata, merenda, bevande e un laboratorio di animazione a scelta. Dai 6 anni c'è anche la festa serale, dalle 19 alle 22." },
       { domanda: "Vanno bene anche d'inverno?", risposta: "Sì: lo spazio di Cappuccetto Giallo è al chiuso e la piscina Rivetti ha la vasca coperta." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -786,7 +786,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Quanto costa la festa?", risposta: "Nessuno dei due pubblica un prezzo con l'anno: chiedetelo alla segreteria della piscina o alle casse del cinema, con il numero degli invitati." },
       { domanda: "Si può portare la torta?", risposta: "In piscina sì, purché sia confezionata. Al cinema il pacchetto comprende pop-corn e bibita: per la torta chiedete al momento della prenotazione." },
       { domanda: "Per che età va bene?", risposta: "La festa in piscina va bene per chi si diverte in acqua con i gonfiabili. Il cinema è più adatto ai bambini che riescono a stare seduti per tutto il film: scegliete un film per la loro età." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -806,7 +806,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Quanto costa la festa?", risposta: "Nessuno dei due pubblica un prezzo con l'anno: chiedetelo al momento della prenotazione, con il numero degli invitati. Da Aquamore l'area dello Spray Park si blocca con una caparra." },
       { domanda: "Serve la tessera per entrare al Dinosauro?", risposta: "Per giocare negli altri giorni sì: secondo il sito l'ingresso è riservato ai soci con la tessera dell'anno. Gli invitati a una festa entrano senza." },
       { domanda: "Vanno bene anche d'inverno?", risposta: "Sì: la ludoteca ha aree al coperto e lo Spray Park di Aquamore è al chiuso." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -824,7 +824,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Dove si fa una festa di compleanno per bambini a Lissone?", risposta: "A Funnyland, il parco con i gonfiabili di via Bottego, nei pomeriggi feriali o nel weekend. Il parco è all'aperto e apre da marzo a ottobre." },
       { domanda: "Quanto costa la festa?", risposta: "Il sito non pubblica un prezzo chiaro con l'anno: per la stagione 2026 chiedeva un acconto di 50 euro per prenotare. Il prezzo va chiesto al parco, con il numero degli invitati." },
       { domanda: "Si può festeggiare d'inverno?", risposta: "A Funnyland no: il parco è all'aperto e chiude da ottobre a marzo. D'inverno conviene guardare le città vicine, come Monza." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -842,7 +842,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Dove si fa una festa di compleanno per bambini a Campi Bisenzio?", risposta: "All'Hidron di via di Gramignano, in piscina, con giochi in acqua guidati e formule diverse per età." },
       { domanda: "Quanto costa la festa all'Hidron?", risposta: "Nel listino invernale 2026-2027 la formula EASY costa 20 euro a bambino il venerdì e 25 nel weekend; le altre formule si chiedono al centro. Si prenota con un acconto di 50 euro." },
       { domanda: "C'è una festa per i più piccoli?", risposta: "Sì: la formula MAGIC è pensata per i 3-6 anni, il giovedì, con uno spettacolo di magia." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -860,7 +860,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Dove si fa una festa di compleanno per bambini a Ercolano?", risposta: "Alla Fabbrica del Divertimento, in via Madonnelle, con un laboratorio a scelta di arte, musica o natura." },
       { domanda: "Quanto costa la festa?", risposta: "Il sito non pubblica prezzi con l'anno: chiedeteli al centro, con il numero degli invitati." },
       { domanda: "Va bene anche se piove?", risposta: "Sì: oltre all'area verde c'è una sala eventi climatizzata al coperto." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -878,7 +878,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Dove si fa una festa di compleanno per bambini a San Donà di Piave?", risposta: "Al Fantasypark di via Armellina, un parco giochi al coperto con le sale per le feste, oppure al MUB, il Museo della Bonifica di viale Primavera, con il compleanno tra le vetrine per i bambini dai 6 agli 11 anni." },
       { domanda: "Quanto costa la festa?", risposta: "Nessuno dei due pubblica sul sito un prezzo con l'anno: chiedetelo quando prenotate, con il numero degli invitati. Al Fantasypark il prezzo cambia con il pacchetto scelto." },
       { domanda: "Vanno bene anche d'inverno?", risposta: "Sì: il Fantasypark è al coperto e il compleanno al MUB si fa dentro il museo." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -896,7 +896,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Dove si fa una festa di compleanno per bambini a Montebelluna?", risposta: "Al Museo di Storia Naturale e Archeologia di Villa Biagi, in via Piave, oppure al MeVe, il Memoriale Veneto della Grande Guerra a Villa Correr Pisani: tutti e due organizzano compleanni con un educatore e una sala per la torta." },
       { domanda: "Per che età vanno bene?", risposta: "Al Museo di Storia Naturale e Archeologia le feste sono per i bambini dai 4 ai 12 anni; quelle del MeVe sono pensate per la scuola primaria. In tutti e due i casi il gruppo arriva fino a 20 bambini." },
       { domanda: "Quanto costa la festa?", risposta: "Nessuno dei due musei pubblica sul sito un prezzo con l'anno: chiedetelo quando prenotate, con il numero degli invitati." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -913,7 +913,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Dove si fa una festa di compleanno per bambini a Treviglio?", risposta: "A Cascina Pezzoli, la fattoria didattica di via Milano: visita agli animali, giro sul pony, giochi e piccoli laboratori, con i porticati e le sale riscaldate." },
       { domanda: "La festa in fattoria si può fare anche d'inverno?", risposta: "Sì: secondo il sito della fattoria le feste si tengono sotto i porticati o nelle sale riscaldate." },
       { domanda: "Quanto costa la festa?", risposta: "La fattoria non pubblica sul sito un prezzo con l'anno: chiedetelo quando prenotate, con il numero degli invitati." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -933,7 +933,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Dove si fa una festa di compleanno per bambini a Rovereto?", risposta: "Alla Casetta al Bosco della Città, in località Vallunga, che la Fondazione Museo Civico di Rovereto mette a disposizione per i compleanni, con la tettoia, la sala interna e il prato recintato." },
       { domanda: "Quanto costa la festa?", risposta: "La Fondazione non pubblica sul sito un prezzo con l'anno: chiedetelo quando prenotate la Casetta, con il numero degli invitati." },
       { domanda: "Ci sono spettacoli per bambini a Rovereto?", risposta: "Sì: il Festival dei Piccoli di Elementare Teatro ha spettacoli per famiglie la domenica pomeriggio, alla Sala Filarmonica e al Teatro Zandonai." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -950,7 +950,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Dove si fa una festa di compleanno per bambini a Cernusco sul Naviglio?", risposta: "Da Enjoy Sport, in via Buonarroti 44: la festa in piscina la domenica pomeriggio oppure quella a tema al chiuso il sabato e la domenica, con animatori, merenda e torta." },
       { domanda: "Quanto costa la festa?", risposta: "Il centro non pubblica un prezzo con l'anno sul sito: chiedetelo quando prenotate, con il numero degli invitati (servono almeno 12 bambini)." },
       { domanda: "Si può portare la torta?", risposta: "Sì, ma secondo il sito deve essere di pasticceria, con l'elenco degli ingredienti; altro cibo da fuori non si può portare." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -968,7 +968,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Dove si fa una festa di compleanno per bambini a Rozzano?", risposta: "Al Targetti Sporting Club, in via Bruno Buozzi 107: «Acquafesta» è il compleanno in piscina del sabato pomeriggio, per i 4-14 anni, con animatori e merenda." },
       { domanda: "Quanto costa la festa?", risposta: "Il centro non pubblica un prezzo con l'anno sul sito: chiedetelo quando prenotate, con il numero degli invitati." },
       { domanda: "Ci sono letture per bambini a Rozzano?", risposta: "Sì: la Biblioteca dei ragazzi della Cascina Grande, in viale Togliatti 105, propone letture, laboratori e corsi; l'iscrizione è libera e gratuita." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -986,7 +986,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Dove si fa una festa di compleanno per bambini a Bollate?", risposta: "Da Riccio nel Parco, in via Dei Dossi 14: ludoteca in fattoria con uno spazio coperto, saletta riservata e animazione su richiesta; d'estate anche all'aperto." },
       { domanda: "Quanto costa la festa?", risposta: "Riccio nel Parco pubblica sul sito il listino in vigore da gennaio 2026: controllatelo lì e chiedete conferma quando prenotate, con il numero degli invitati." },
       { domanda: "Cosa si può fare con i bambini a Bollate?", risposta: "Oltre alla ludoteca in fattoria, Villa Arconati a Castellazzo propone visite guidate per famiglie con bambini dai 4 ai 10 anni e, d'estate, serate nel giardino." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -1003,7 +1003,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Dove si fa una festa di compleanno per bambini a Castel San Pietro Terme?", risposta: "Alla Ludoteca Spassatempo, in via Caduti di Cefalonia 259: lo spazio si prenota il venerdì, il sabato e la domenica pomeriggio, ma solo per i bambini iscritti alla ludoteca." },
       { domanda: "Quanto costa la festa?", risposta: "Il Comune non pubblica un prezzo con l'anno per le feste in ludoteca: chiedetelo quando prenotate, insieme alle condizioni di iscrizione." },
       { domanda: "Ci sono letture per bambini a Castel San Pietro Terme?", risposta: "Sì: la biblioteca comunale e la sede di Osteria Grande propongono le letture gratuite di Nati per Leggere, divise per età, e laboratori per la fascia 6-10 anni." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -1020,7 +1020,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Dove si fa una festa di compleanno per bambini a Mirandola?", risposta: "In piscina con Coopernuoto, in via Dorando Pietri 9: la domenica, da settembre a maggio, nell'impianto coperto, con o senza buffet in sala." },
       { domanda: "Quanto costa la festa?", risposta: "Il prezzo è nel volantino dei compleanni sul sito di Coopernuoto: controllate quello della stagione in corso e chiedete conferma quando prenotate." },
       { domanda: "Cosa si può fare con i bambini a Mirandola in primavera?", risposta: "Il Barchessone Vecchio, a San Martino Spino, apre il sabato e la domenica pomeriggio della bella stagione con laboratori per famiglie, burattini e camminate nelle valli." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -1037,7 +1037,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Dove si fa una festa di compleanno per bambini ad Abbiategrasso?", risposta: "Ai Leprotti, agriturismo con fattoria didattica nel Parco del Ticino: sale interne, giardino, bosco e laghetto, con giochi e laboratori sulla natura su richiesta." },
       { domanda: "Quanto costa la festa?", risposta: "I Leprotti non pubblicano un listino con l'anno per i compleanni: chiedetelo quando prenotate, con il numero degli invitati." },
       { domanda: "Ci sono letture per bambini ad Abbiategrasso?", risposta: "Sì: la Biblioteca Kids della biblioteca civica, nel Castello Visconteo, propone laboratori gratuiti, e ci sono gli incontri di Nati per Leggere per i più piccoli." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -1056,7 +1056,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Dove si fa una festa di compleanno per bambini a Civitanova Marche?", risposta: "Da Youngo, nel centro commerciale Cuore Adriatico: pacchetti festa con la sala, animazione e torta personalizzata su richiesta, prenotabili online." },
       { domanda: "Quanto costa la festa?", risposta: "Il prezzo cambia con il pacchetto e con il giorno (feriale, weekend o festivo): controllate la brochure aggiornata sul sito di Youngo prima di prenotare." },
       { domanda: "Ci sono letture per bambini a Civitanova Marche?", risposta: "Sì: la biblioteca Silvio Zavatti, in viale Vittorio Veneto 124, propone letture animate per i 3-6 e i 7-10 anni, con prenotazione per telefono." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -1073,7 +1073,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Dove si fa una festa di compleanno per bambini a Pomigliano d'Arco?", risposta: "Al Regno del Divertimento, in via Carlo Poerio 19: sala in esclusiva con due animatori, un assistente, l'invito a tema e la torta." },
       { domanda: "Quanto costa la festa?", risposta: "Il locale non pubblica un listino aggiornato con l'anno: chiedete il prezzo quando prenotate, con il numero degli invitati." },
       { domanda: "Ci sono laboratori per bambini a Pomigliano d'Arco?", risposta: "Sì: la libreria Mondadori di via Ercole Cantone ospita durante l'anno laboratori con letture e attività creative; le date sono nella pagina eventi del negozio." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -1092,7 +1092,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Dove si fa una festa di compleanno per bambini a Faenza?", risposta: "Al MIC, il Museo Internazionale delle Ceramiche di viale Baccarini 19: ha una sala didattica, una sala per disegno e pittura e il laboratorio dove i bambini lavorano l'argilla." },
       { domanda: "Quanto costa la festa al museo?", risposta: "Il museo non pubblica un listino con l'anno: costi e modalità si chiedono al MIC quando prenotate, con il numero dei bambini." },
       { domanda: "Ci sono spettacoli per bambini a Faenza?", risposta: "Sì: la stagione del Teatro Masini ha spettacoli per famiglie la domenica alle 11; nel 2026/27, per i lavori al Masini, alcuni sono al Teatro Sarti." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -1109,7 +1109,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Dove si fa una festa di compleanno per bambini a Siena?", risposta: "Al Museo di Storia Naturale dell'Accademia dei Fisiocritici, in piazzetta Silvio Gigli 2, che ospita feste di compleanno per bambini: modalità e costi si chiedono al museo." },
       { domanda: "Quanto costa la festa al museo?", risposta: "Il museo non pubblica un listino per le feste: chiedete il prezzo quando prenotate, con il numero dei bambini e la loro età." },
       { domanda: "Ci sono laboratori per bambini a Siena durante le vacanze di Natale?", risposta: "Il Santa Maria della Scala, con il Museo d'arte per bambini, dal 23 dicembre al 6 gennaio è aperto tutti i giorni tranne il 25, e per la mostra su Santa Caterina, fino al 30 marzo 2027, propone laboratori didattici per bambini e adulti." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -1126,7 +1126,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Dove si fa una festa di compleanno per bambini a Valsamoggia?", risposta: "Al museo della Rocca dei Bentivoglio, a Bazzano: il festeggiato sceglie un laboratorio guidato dagli operatori del museo e c'è una saletta per la merenda." },
       { domanda: "Quanto costa la festa al museo?", risposta: "Il museo non pubblica un listino con l'anno: costi e date si chiedono quando prenotate, con il numero dei bambini." },
       { domanda: "C'è qualcosa per i bambini sotto i tre anni?", risposta: "Sì: a Crespellano la ludoteca L'Oasi dell'Infanzia accoglie i bambini fino a tre anni, con laboratori sensoriali, musica e feste di stagione." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -1143,7 +1143,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Dove si fa una festa di compleanno per bambini a Segrate?", risposta: "Alla Happy Day Ludoteca, in via Tiepolo 23: oggi apre solo per le feste di compleanno, con animazione e merenda comprese nella formula." },
       { domanda: "Quanto costa una festa di compleanno a Segrate?", risposta: "Alla Happy Day Ludoteca il listino 2026/2027 va da 315 euro, fino a 10 bambini dal lunedì al giovedì, a 535 euro, fino a 30 bambini nel fine settimana. Chiedete conferma del prezzo quando prenotate." },
       { domanda: "Ci sono spettacoli per bambini a Segrate?", risposta: "Sì: Superbimbi, la stagione per famiglie del Teatro Toscanini di Cascina Commenda, la domenica alle 16.30, con spettacoli a 8 euro e laboratori gratuiti su prenotazione fino al 21 marzo 2027." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -1160,7 +1160,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Dove si fa una festa di compleanno per bambini a Monfalcone?", risposta: "Al cinema Kinemax: al primo piano c'è lo SpazioKinemax, una sala per le feste, e c'è la formula del compleanno con film, pop corn e bibita." },
       { domanda: "Quanto costa la festa al cinema?", risposta: "Il cinema non pubblica un listino con l'anno: prezzo e orari si chiedono alle casse o per telefono, con il numero dei bambini." },
       { domanda: "Ci sono spettacoli per bambini a Monfalcone?", risposta: "Sì: al Teatro Comunale c'è Piccolipalchi, con due spettacoli la domenica alle 17, il 24 gennaio e il 21 febbraio 2027, dai 4 e dai 5 anni." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -1177,7 +1177,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Dove si fa una festa di compleanno per bambini a Bassano del Grappa?", risposta: "Da Giocalandia, in via San Francesco 30 a Cassola, alle porte di Bassano: un parco giochi al coperto con aree feste riservate e pacchetti per 10, 20 o 25 bambini." },
       { domanda: "Quanto costa la festa da Giocalandia?", risposta: "Dipende dal pacchetto e dal numero di bambini: il prezzo aggiornato si chiede al parco quando prenotate, insieme alla data, perché si fanno al massimo tre feste al giorno." },
       { domanda: "Cosa c'è per i bambini alla biblioteca di Bassano?", risposta: "La Biblioteca Civica ha una sezione per bambini e una per ragazzi; nell'autunno 2026 ha fatto letture e laboratori gratuiti per gli 8-14 anni e ha un gruppo di lettura per le medie fino a giugno 2027." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -1194,7 +1194,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Dove si fa una festa di compleanno per bambini a Thiene?", risposta: "Da Giocalandia, in via Marco Corner 1A: un parco giochi al coperto con sale riservate e pacchetti su misura con ingressi, catering, decorazioni e animazione." },
       { domanda: "Quanto costa la festa da Giocalandia?", risposta: "Il sito non pubblica un listino: il prezzo dipende dal pacchetto e dal numero di bambini e si chiede al parco quando prenotate. Si fanno al massimo due feste al giorno, quindi conviene muoversi per tempo." },
       { domanda: "Il Castello di Thiene è adatto ai bambini?", risposta: "Sì: il percorso è interattivo, con app e realtà aumentata, e nella visita in autonomia i bambini sotto i 12 anni entrano gratis. È aperto il sabato e la domenica; fino all'8 marzo 2027 dalle 10 alle 16." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -1211,7 +1211,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Dove si fa una festa di compleanno per bambini vicino a Fano?", risposta: "Al Museo del Balì di Colli al Metauro, a circa 15 chilometri: il compleanno «Scienza in festa» è per i bambini dai 7 ai 12 anni, il sabato pomeriggio da ottobre a maggio, per 25 bambini al massimo." },
       { domanda: "Cosa comprende il compleanno al Museo del Balì?", risposta: "Un gioco a squadre con un animatore tra le postazioni del museo e uno spettacolo al planetario, per circa tre ore. La merenda a buffet è su richiesta e la torta si porta da casa. Il prezzo si chiede alla segreteria quando prenotate." },
       { domanda: "Ci sono spettacoli per bambini a Fano?", risposta: "Sì: il Teatro della Fortuna ha nella stagione 2026/27 la sezione «Per i più piccoli», con tre spettacoli; uno è domenica 9 maggio 2027 alle 17." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -1228,7 +1228,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Dove si fa una festa di compleanno per bambini a Pesaro?", risposta: "Ai musei civici: con i «Compleanni al museo» di Pesaro Musei i bambini fanno una visita animata, una caccia al tesoro e un laboratorio creativo, poi c'è il momento della torta. La festa dura fino a tre ore." },
       { domanda: "Cosa si porta alla festa al museo?", risposta: "Merenda, torta e tovaglie le porta la famiglia. Fino a 10 bambini c'è un operatore, da 11 a 20 ce ne sono due. Sede, età e costo si chiedono ai servizi museali quando prenotate." },
       { domanda: "Ci sono spettacoli per bambini a Pesaro?", risposta: "Sì: la rassegna «Andar per fiabe» dei Teatri di Pesaro ha spettacoli il 3 e 4 aprile, il 17 e 18 aprile e l'8 maggio 2027; quello di aprile è dai 4 anni, con posto unico da 5 a 8 euro." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -1245,7 +1245,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Dove si fa una festa di compleanno per bambini a Pescara?", risposta: "Al Museo delle Genti d'Abruzzo, in via delle Caserme 24: il «Compleanno al Museo» è per i bambini dai cinque anni e ha un laboratorio a tema, da scegliere tra sei." },
       { domanda: "Quanto costa il compleanno al museo?", risposta: "Il sito del museo non lo scrive: durata, numero di bambini e prezzo si chiedono ai servizi educativi quando prenotate." },
       { domanda: "Ci sono spettacoli per bambini a Pescara?", risposta: "Sì: il Florian Metateatro ha la rassegna per famiglie 2026-2027, la domenica alle 17 tra il Florian Espace e l'Auditorium Flaiano, fino a marzo 2027. Nella stagione 2026/27 il posto unico costa 7 euro." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -1262,7 +1262,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Dove si fa una festa di compleanno per bambini a Sassari?", risposta: "Al Cityplex Moderno, in viale Umberto I 18: il «Compleanno al cinema» unisce la visione di un film e la festa in sala, con buffet e torta, per almeno 15 persone." },
       { domanda: "Cosa comprende il compleanno al cinema?", risposta: "Un biglietto a testa, un buffet salato con pop-corn e bibite, i tavoli apparecchiati e una torta da un chilo. Cibo e bevande da fuori non si possono portare e la supervisione dei bambini resta agli adulti che organizzano. Il prezzo si chiede al cinema." },
       { domanda: "Ci sono spettacoli per bambini a Sassari?", risposta: "Sì: al Teatro Astra la compagnia La Botte e il Cilindro organizza «Famiglie a Teatro», stagione 2026/2027 con diciassette titoli dai 3 anni in su. Gli spettacoli cominciano alle 18." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -1280,7 +1280,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Dove si fa una festa di compleanno per bambini a Cuneo?", risposta: "Alla Casa del Fiume, in piazzale Walther Cavallera 19, nel Parco fluviale Gesso e Stura: la festa «Cuccioli in festa» è per i bambini da 4 a 11 anni, con giochi o laboratori sugli animali del parco." },
       { domanda: "Come funziona il compleanno alla Casa del Fiume?", risposta: "I locali si usano il pomeriggio, dal lunedì al sabato, per tre ore al massimo e fino a 20 partecipanti; un accompagnatore naturalistico conduce circa un'ora e mezza di attività. Cibo e bevande li porta la famiglia. Si prenota almeno 15 giorni prima e il prezzo si chiede al Parco." },
       { domanda: "Ci sono spettacoli per bambini a Cuneo?", risposta: "Sì: all'Officina Santachiara Dispari Teatro ha le «Domeniche a teatro» dal 3 gennaio al 21 marzo 2027, la domenica alle 17:30, e «Teatro a quattro gambe» per i bambini da 0 a 6 anni, dal 2 gennaio al 10 aprile 2027." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -1298,7 +1298,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Dove si fa una festa di compleanno per bambini a Terni?", risposta: "Al CAOS, il Centro Arti Opificio Siri: l'offerta didattica 2025/2026 descrive due «Compleanni al museo» per bambini dai 6 agli 8 anni, uno al museo archeologico e uno al museo d'arte moderna, di due ore, con un itinerario a tema e un laboratorio." },
       { domanda: "Quanto costa il compleanno al museo?", risposta: "Nel listino 2025/2026 del CAOS: 120 euro fino a 10 partecipanti e 220 euro fino a 20, più 5 euro per ogni bambino in più. Chiedete ai servizi educativi se per quest'anno è confermato." },
       { domanda: "Cosa fare a Terni con i bambini un pomeriggio?", risposta: "In biblioteca: la bct ha la sala Zerosei per i bambini fino a sei anni e Tweenager per i 7-14 anni, con laboratori in calendario a gennaio 2027. Oppure alla Cascata delle Marmore: a gennaio e febbraio 2027 l'acqua viene rilasciata nei feriali dalle 12 alle 13 e nel fine settimana anche dalle 15 alle 16." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -1315,7 +1315,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Dove si fa una festa di compleanno per bambini a Mantova?", risposta: "A JoPark, a Pegognaga, in provincia: il biglietto per i compleanni comprende l'ingresso al parco, un'area riservata dove allestire il proprio buffet e la possibilità di lasciare la torta in frigo. Il parco è all'aperto e stagionale: nel 2026 è rimasto aperto dal 14 marzo al 1° novembre e la riapertura è annunciata per marzo 2027." },
       { domanda: "Quanto costa la festa a JoPark?", risposta: "Il prezzo non è scritto in una tabella: pagano sia gli adulti sia i bambini, il costo a testa scende sopra le 20 persone e il preventivo si calcola sul sito del parco scegliendo la giornata e il numero dei partecipanti." },
       { domanda: "Ci sono spettacoli per bambini a Mantova?", risposta: "Sì: Madama DoRe, il ciclo di spettacoli musicali di Oficina OCM. Nel 2027 restano tre domeniche al Teatro Bibiena, alle 16.30: 17 gennaio, 21 febbraio e 14 marzo. Per la stagione 2026/27 il biglietto dei bambini costa 6 euro e fino a 3 anni si entra gratis." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
   {
@@ -1334,7 +1334,7 @@ export const CITTA_FESTE_SECONDA_META: CittaFeste[] = [
       { domanda: "Dove si festeggia un compleanno per bambini a Lecco?", risposta: "Tra i posti che abbiamo verificato, allo Spazio Teatro Invito: la pagina della rassegna per famiglie invita a festeggiare il compleanno a teatro, riservando i posti in anticipo, e il festeggiato entra gratis. Il sito non parla di sala per il buffet o di animazione: è un compleanno davanti a uno spettacolo." },
       { domanda: "Quanto costa il teatro per bambini a Lecco?", risposta: "Allo Spazio Teatro Invito, per la stagione 2026/27, il biglietto costa 8 euro dai 3 anni in su; ci sono carnet da 5 ingressi a 35 euro e da 10 ingressi a 60 euro." },
       { domanda: "Cosa fare a Lecco con i bambini quando piove?", risposta: "Il Planetario Civico, a Palazzo Belgiojoso, ha il Sabato dei Bambini, consigliato dai 4 ai 7 anni: a gennaio 2027 è sabato 23 alle 15. Al Museo della Seta Abegg di Garlate ci sono le domeniche di «Bambini Al Museo», con visita e laboratorio: il 24 gennaio 2027 alle 15, su prenotazione." },
-      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Gioca con Mizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
+      { domanda: "Come raccolgo le conferme?", risposta: "Scadenza chiara nell'invito e conferma a un tocco: con l'invito digitale di Giocamizi la conferma parte da WhatsApp già scritta, e sul biglietto stampato c'è il QR «Inquadra e conferma»." },
     ],
   },
 ];

@@ -28,7 +28,7 @@ import {
 
 export const revalidate = 600;
 
-const TITOLO = "Risorse educative per bambini e insegnanti | Gioca con Mizi";
+const TITOLO = "Risorse educative per bambini e insegnanti | Giocamizi";
 const DESCRIZIONE =
   "Scuole paritarie, cooperative, blog per genitori, schede per insegnanti, coding e fiabe: la guida alle risorse educative per bambini da 3 a 12 anni, divisa per categoria e provincia.";
 const H1 = "Risorse educative per bambini, famiglie e insegnanti";
@@ -157,7 +157,7 @@ export default async function RisorseEducativePage() {
       <Faq voci={[...FAQ_RISORSE]} />
 
       <section className="mt-12">
-        <TitoloSezione>Continua con Gioca con Mizi</TitoloSezione>
+        <TitoloSezione>Continua con Giocamizi</TitoloSezione>
         <ul className="flex flex-col gap-2 text-lg text-notte-tenue">
           <li>
             <Link href="/giochi" className="font-bold text-notte underline decoration-viola decoration-2 underline-offset-4">

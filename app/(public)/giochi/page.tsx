@@ -13,7 +13,7 @@ import { JsonLd, jsonLdBreadcrumb, jsonLdElenco, jsonLdFaq } from "@/components/
 export const metadata: Metadata = {
   title: "Tutti i giochi educativi",
   description:
-    "Tutti i giochi educativi di Gioca con Mizi: colori, forme, numeri, lettere, logica, coding. Gratis, senza pubblicità, dai 3 ai 12 anni.",
+    "Tutti i giochi educativi di Giocamizi: colori, forme, numeri, lettere, logica, coding. Gratis, senza pubblicità, dai 3 ai 12 anni.",
   alternates: { canonical: "/giochi" },
 };
 
@@ -69,7 +69,7 @@ export default function GiochiPage() {
       <JsonLd data={jsonLdBreadcrumb([{ nome: "Giochi", percorso: "/giochi" }])} />
       <JsonLd
         data={jsonLdElenco(
-          "Tutti i giochi educativi — Gioca con Mizi",
+          "Tutti i giochi educativi — Giocamizi",
           games.map((g) => ({ nome: g.title, percorso: `/giochi/${g.slug}` })),
         )}
       />
