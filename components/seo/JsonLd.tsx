@@ -57,7 +57,7 @@ export function jsonLdOrganizzazione() {
       "@type": "Organization",
       name: SOCIETA.ragioneSociale,
       vatID: `IT${SOCIETA.piva}`,
-      address: { "@type": "PostalAddress", streetAddress: "Via Antonio Beltramelli 13", postalCode: "47923", addressLocality: "Rimini", addressRegion: "RN", addressCountry: "IT" },
+      address: { "@type": "PostalAddress", streetAddress: "Via Augusto Righi 15", postalCode: "47924", addressLocality: "Rimini", addressRegion: "RN", addressCountry: "IT" },
     },
     sameAs: ["https://www.instagram.com/giocamizi/"],
   };
