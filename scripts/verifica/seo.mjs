@@ -357,6 +357,17 @@ ok(
     mappa.includes("/foglie-da-colorare</loc>") && gioco.includes('href="/foglie-da-colorare"') && disegni.includes('href="/foglie-da-colorare"'));
 }
 
+// Pagine sorelle (1/1/2027): la pagina feste di una città porta ai listing e alle schede
+// della stessa città, per tipo di posto; ogni link deve rispondere 200.
+{
+  const milano = await testo("/feste/milano");
+  const sezione = (milano.split("data-sorelle-citta")[1] ?? "").split("</section>")[0];
+  const link = [...new Set([...sezione.matchAll(/href="(\/[a-z-]+\/milano(?:\/[a-z0-9-]+)?)"/g)].map((m) => m[1]))];
+  const nonVanno = [];
+  for (const l of link) if ((await fetch(`${BASE}${l}`)).status !== 200) nonVanno.push(l);
+  ok("pagine sorelle: la pagina feste porta ai posti della stessa città, per tipo", link.length >= 3 && nonVanno.length === 0,
+    `${link.length} link${nonVanno.length ? `, rotti: ${nonVanno.join(", ")}` : ""}`);
+}
 // Battesimi, comunioni e cresime (12/12/2026): le schede il cui sito ne parla lo dicono, col link
 // alla pagina del sito; la pagina feste della città le raccoglie. Le escluse a mano non compaiono.
 {

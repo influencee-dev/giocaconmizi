@@ -3,7 +3,7 @@ import Link from "next/link";
 import { CtaAttivita } from "@/components/directory/Briciole";
 import { notFound } from "next/navigation";
 import { CITTA_FESTE, cittaFeste, localiDaFesta } from "@/lib/directory/feste";
-import { SCHEDE, categoriaDi, percorsoScheda, slugify } from "@/lib/directory/directory";
+import { CATEGORIE_ATTIVE, SCHEDE, categoriaDi, haListing, percorsoScheda, schedeDi, slugify } from "@/lib/directory/directory";
 import { pubblicate } from "@/lib/directory/directory-db";
 import { Contenitore, Faq, TitoloSezione } from "@/components/ui";
 import { ReelInstagram } from "@/components/feste/ReelInstagram";
@@ -80,6 +80,14 @@ export default async function FestaCittaPage({
   const p = await pubblicate();
   // Solo i posti che fanno feste (lib/directory/feste.ts, campo `festa`): i parchi da giornata fuori stanno nella directory.
   const locali = localiDaFesta(voce).filter((l) => p.get(`${voce.slug}/${slugify(l.nome)}`)?.tipo !== "rimuovi");
+
+  // Le pagine sorelle: per ogni categoria della directory i posti di questa città, con il link
+  // al listing (se c'è) o alla scheda. Qui entrano anche i posti che non fanno feste.
+  const nellaCitta = CATEGORIE_ATTIVE.map((cat) => ({
+    cat,
+    schede: schedeDi(cat.slug, voce.slug).filter((x) => p.get(`${voce.slug}/${x.slug}`)?.tipo !== "rimuovi"),
+    listing: haListing(cat.slug, voce.slug),
+  })).filter((x) => x.schede.length > 0);
 
   return (
     <Contenitore className="py-10">
@@ -202,6 +210,33 @@ export default async function FestaCittaPage({
           </section>
         );
       })()}
+
+      {nellaCitta.length > 0 && (
+        <section className="mt-12" data-sorelle-citta={nellaCitta.length}>
+          <TitoloSezione>Tutti i posti per bambini a {voce.citta}, per tipo</TitoloSezione>
+          <p className="max-w-2xl text-notte-tenue">
+            Anche quelli dove si va senza una festa: teatri, musei, fattorie didattiche, parchi e corsi che abbiamo verificato a {voce.citta} e dintorni.
+          </p>
+          <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {nellaCitta.map(({ cat, schede, listing }) => (
+              <Link
+                key={cat.slug}
+                href={listing ? `/${cat.slug}/${voce.slug}` : percorsoScheda(schede[0])}
+                data-tap
+                className="flex flex-col gap-1 rounded-[1.4rem] border border-notte/10 bg-white p-4 transition-colors hover:border-viola"
+              >
+                <span className="font-extrabold text-notte">
+                  {cat.nome} a {voce.citta}
+                </span>
+                <span className="text-sm text-notte-tenue">
+                  {schede.slice(0, 3).map((x) => x.nome).join(", ")}
+                  {schede.length === 4 ? " e un altro" : schede.length > 4 ? ` e altri ${schede.length - 3}` : ""}
+                </span>
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
 
       <section className="mt-12">
         <TitoloSezione>Prima della festa, da qui</TitoloSezione>
