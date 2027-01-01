@@ -492,7 +492,7 @@ ok(
   const raccolta = json.find((j) => j["@type"] === "CollectionPage");
   const hub = await testo("/ludoteche");
   const elenco = await testo("/ludoteche/milano");
-  const mappa = await testo("/sitemap.xml");
+  const mappa = await testo("/sitemap/directory.xml");
   const assente = await fetch(`${BASE}/ludoteche/regione/sardegna`).then((r) => r.status);
   const finta = await fetch(`${BASE}/ludoteche/regione/atlantide`).then((r) => r.status);
   ok("categoria + regione: sezioni per città, CollectionPage, link da hub ed elenco, sitemap, 404 sotto soglia",
