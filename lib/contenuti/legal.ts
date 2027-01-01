@@ -27,7 +27,7 @@ export const TITOLARE = {
 } as const;
 
 /** Data dell'ultima revisione delle informative (si aggiorna a ogni modifica). */
-export const AGGIORNATA = "29 novembre 2026";
+export const AGGIORNATA = "1 gennaio 2027";
 
 export interface VoceRegistro {
   nome: string;
@@ -132,6 +132,16 @@ export const REGISTRO: VoceRegistro[] = [
     necessario: true,
     chi: "noi",
     quando: "A ogni visita dal telefono",
+  },
+  {
+    nome: "giocamizi-giornata-mamma · giocamizi-giornata-opzioni",
+    tipo: "localStorage",
+    scopo:
+      "Il gioco per adulti «Una giornata da mamma»: ricorda i livelli finiti, i minuti raccolti, i disegni trovati, l'abito scelto, musica ed effetti e il nome che dai all'assistente, se lo cambi. Resta solo sul tuo dispositivo e non viene inviato a nessuno.",
+    durata: "Finché non cancelli i dati del browser",
+    necessario: true,
+    chi: "noi",
+    quando: "Quando apri il gioco la prima volta",
   },
   {
     nome: "giocamizi-percorso-genitori",

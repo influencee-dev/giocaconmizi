@@ -16,6 +16,8 @@ const eslintConfig = [
       "next-env.d.ts",
       // Musiche e grafiche di lavoro: non è codice del sito.
       "assets/**",
+      // Il gioco per le mamme: pagina a sé, JavaScript semplice servito com'è.
+      "public/arcade/**",
     ],
   },
   ...compat.extends("next/core-web-vitals", "next/typescript"),
