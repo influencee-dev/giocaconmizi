@@ -1,0 +1,28 @@
+# Temporaneo: verifica completa della bozza «Una giornata da mamma», il ramo si elimina dopo.
+name: Prova verifica
+on:
+  push:
+    branches: ["claude/prova-verifica-giornata"]
+permissions:
+  contents: read
+jobs:
+  verifica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        prova: [struttura, biglietti, giochi, sbordi, seo, admin, app, genitori]
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm run typecheck && npm run lint
+      - run: npm run build
+      - run: |
+          export CHROMIUM=$(which google-chrome)
+          GIOCAMIZI_ADMIN_PROVA=prova-pannello-locale-0000 npx next start -p 3100 >/dev/null 2>&1 &
+          sleep 8
+          CHROMIUM=$(which google-chrome) node scripts/verifica/${{ matrix.prova }}.mjs
