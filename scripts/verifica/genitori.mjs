@@ -76,6 +76,38 @@ const UMANO = () => localStorage.setItem("mizi.consenso-statistiche", "no");
   await ctx.close();
 }
 
+// Gli altri giochi per le mamme (lib/famiglia/giochi-mamme.ts): una pagina ciascuno,
+// uno schermo di gioco solo, aperto sul gioco giusto dall'àncora.
+{
+  const mamme = await fetch(BASE + "/per-le-mamme").then((r) => r.text());
+  ok("giochi per mamme: un indirizzo inventato in /genitori risponde 404", (await fetch(BASE + "/genitori/gioco-che-non-esiste")).status === 404);
+  const GIOCHI = [
+    { slug: "christmas-edition", avvio: ["#b-xgo"] },
+    { slug: "la-corsa-verso-casa", avvio: ["#b-cgo"] },
+    { slug: "giorgia-vs-the-world", avvio: ["#b-start", "#b-sel", "#l4", "#tskip"] },
+  ];
+  for (const { slug, avvio } of GIOCHI) {
+    const pagina = `/genitori/${slug}`;
+    const t = await fetch(BASE + pagina).then((r) => r.text());
+    ok(`${slug}: un solo H1, in sitemap, indicizzabile e in «Giochi per le mamme»`, (t.match(/<h1/g) ?? []).length === 1 && sitemap.includes(pagina) && !/content="[^"]*noindex/.test(t) && mamme.includes(`href="${pagina}"`));
+    const ctx = await b.newContext(telefono);
+    await ctx.addInitScript(UMANO);
+    const p = await ctx.newPage();
+    const errori = [];
+    const fuori = [];
+    p.on("pageerror", (e) => errori.push(e.message));
+    p.on("request", (r) => { if (r.url().startsWith("http") && !r.url().startsWith(BASE)) fuori.push(r.url()); });
+    await p.goto(BASE + pagina, { waitUntil: "load" });
+    await p.goto(BASE + (await p.getAttribute("[data-gioca-mamme]", "href")), { waitUntil: "load" });
+    for (const tasto of avvio) await p.tap(tasto);
+    await p.waitForTimeout(600);
+    ok(`${slug}: dal telefono la partita parte`, await p.evaluate(() => !document.getElementById("bp").hidden));
+    await p.tap("#bp");
+    ok(`${slug}: la pausa si apre`, await p.isVisible("#pause"));
+    ok(`${slug}: nessun errore e niente verso altri siti`, !errori.length && !fuori.length, [...errori, ...fuori].join(" "));
+    await ctx.close();
+  }
+}
 
 /**
  * Apre la pagina e tiene il conto di tutto ciò che parte verso la rete.
