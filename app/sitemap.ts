@@ -214,6 +214,8 @@ async function vociPerRamo(): Promise<Record<RamoSitemap, MetadataRoute.Sitemap>
       lastModified: dataDi(ultimaCitta),
       changeFrequency: "weekly" as const,
       priority: 0.8,
+      // La foto di testata della categoria (lib/foto/foto.ts → fotoCategoria).
+      ...immagini(fotoDellaPagina(`/${c.slug}`)),
     })),
     ...LISTING.map((l) => ({
       url: url(`/${l.categoria.slug}/${l.cittaSlug}`),

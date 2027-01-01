@@ -555,6 +555,28 @@ export const CATEGORIE_ATTIVE = CATEGORIE.filter((c) => schedeDi(c.slug).length 
 const elencoNomi = (nomi: string[]) => (nomi.length > 1 ? `${nomi.slice(0, -1).join(", ")} e ${nomi.at(-1)}` : (nomi[0] ?? ""));
 
 /** «4 ludoteche», «3 teatri e cinema per bambini»: il numero con il nome che lo regge. */
+/**
+ * Le guide che servono davvero a chi guarda questa categoria. Le guide nuove le scrive la
+ * routine degli articoli: quando ne esce una su un tema qui sotto, si aggiunge il suo slug.
+ */
+const GUIDE_CATEGORIA: Record<string, string[]> = {
+  "sale-feste": ["sala-feste-bambini", "festa-di-compleanno-semplice"],
+  ludoteche: ["sala-feste-bambini", "festa-di-compleanno-semplice"],
+  "parchi-giochi-al-coperto": ["sala-feste-bambini", "festa-di-compleanno-semplice"],
+  "animatori-per-feste": ["festa-di-compleanno-semplice", "sala-feste-bambini"],
+  "allestimenti-feste": ["festa-di-compleanno-semplice", "sala-feste-bambini"],
+  "ristoranti-per-bambini": ["festa-di-compleanno-semplice", "sala-feste-bambini"],
+  "fattorie-didattiche": ["fattorie-didattiche-bambini", "laboratori-per-bambini-weekend"],
+  "parchi-all-aperto": ["fattorie-didattiche-bambini", "laboratori-per-bambini-weekend"],
+  "associazioni-per-bambini": ["laboratori-per-bambini-weekend", "festa-di-compleanno-semplice"],
+  "corsi-per-bambini": ["laboratori-per-bambini-weekend", "festa-di-compleanno-semplice"],
+  "musei-per-bambini": ["laboratori-per-bambini-weekend", "fattorie-didattiche-bambini"],
+  "teatro-per-bambini": ["laboratori-per-bambini-weekend", "festa-di-compleanno-semplice"],
+};
+
+/** Gli slug delle guide (lib/contenuti/guide.ts) da proporre nelle pagine di una categoria. */
+export const guideDellaCategoria = (slug: string) => GUIDE_CATEGORIA[slug] ?? ["festa-di-compleanno-semplice"];
+
 export const comeSiContano = (cat: Categoria) => cat.contati ?? cat.nome.toLowerCase();
 export const quanti = (cat: Categoria, n: number) => `${n} ${comeSiContano(cat)}`;
 
