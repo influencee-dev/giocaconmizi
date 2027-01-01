@@ -235,10 +235,26 @@ trova le parole battesimo, comunione, cresima; `scripts/crawler/cerimonie.ts` ne
 `lib/directory/cerimonie.json` (36 schede il 12/12, 4 escluse a mano dopo aver letto la frase).
 La scheda dice «Sul loro sito parlano anche di …» con il link alla pagina; la pagina feste della città
 ha la sezione «Battesimi, comunioni e cresime a <città>». Ricerche: ristorante per battesimo 1.300,
-location battesimo 260, location comunione 110 (Ubersuggest, 7/12). Si rigenera dopo ogni giro del
-crawler (il lunedì): `git fetch origin dati-crawler && git show FETCH_HEAD:schede.json > /tmp/schede.json
-&& npx tsx scripts/crawler/cerimonie.ts /tmp/schede.json`. Prossimo passo: le pagine per occasione
-(«location comunione a <città>») solo dove i posti sono almeno tre.
+location battesimo 260, location comunione 110 (Ubersuggest, 7/12). Dal 1/1/2027 i dati stanno in `lib/directory/occasioni.json` con le altre occasioni (sotto).
+
+## Arricchimento delle schede dal crawler · 1/1/2027
+
+Perché: Google indicizza poco anche perché le schede si somigliano (piano «Portale feste ed
+esperienze», 7/12: «schede povere per le risposte AI»). Il crawler leggeva già i siti ufficiali ogni
+lunedì, ma nel sito arrivavano solo battesimi, comunioni e cresime, fermi al 12/12.
+`scripts/crawler/occasioni.ts` porta in `lib/directory/occasioni.json`, per ogni scheda il cui sito
+risponde: feste di compleanno (solo dove le nostre fonti dicono già che fa feste, e solo se la frase
+dice davvero «compleanno»), laboratori (solo se la frase parla anche di bambini, famiglie, scuole o
+didattica), battesimi, comunioni, cresime, ognuno con la pagina che lo dice, e la data della lettura.
+Sera e Natale no: troppo rumorosi. Si aggiunge e non si toglie (un sito che un lunedì non risponde
+tiene quello che aveva). La scheda ha il riquadro «Cosa dice il loro sito» con i link e «Sito
+ufficiale letto da Giocamizi il …»; le domande frequenti prendono quelle su cerimonie e laboratori.
+Primo giro col giro del 28/12 (446 schede lette: 193 compleanno, 150 laboratori, 34 battesimi).
+**Ogni lunedì** (il crawler gira alle 3 di notte) il co-work rigenera:
+`git fetch origin dati-crawler && git show FETCH_HEAD:schede.json > /tmp/schede.json && npx tsx
+scripts/crawler/occasioni.ts /tmp/schede.json`, poi le verifiche e il push. Prossimi passi: le
+pagine per occasione («location comunione a <città>») solo dove i posti sono almeno tre; i siti che
+non rispondono da due giri vanno riletti a mano (forse chiusi).
 
 ## 14. Analisi SEO della directory · 1/1/2027
 

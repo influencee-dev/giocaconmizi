@@ -1,22 +1,17 @@
 /**
  * Battesimi, comunioni e cresime nelle schede (12/12/2026): quali posti ne parlano
- * sul proprio sito, con la pagina che lo dice. I dati li prepara
- * scripts/crawler/cerimonie.ts dai risultati del crawler; il sito scrive solo
- * «sul loro sito parlano anche di…», mai che il posto offre un servizio.
+ * sul proprio sito, con la pagina che lo dice. Dal 1/1/2027 i dati stanno in
+ * lib/directory/occasioni.json con le altre occasioni (scripts/crawler/occasioni.ts);
+ * il sito scrive solo «sul loro sito parlano anche di…», mai che il posto offre un servizio.
  */
-import dati from "./cerimonie.json";
+import { arricchimentoDi } from "./occasioni";
 
 export type Cerimonia = "battesimo" | "comunione" | "cresima";
 export const NOMI_CERIMONIE: Record<Cerimonia, string> = { battesimo: "battesimi", comunione: "comunioni", cresima: "cresime" };
-const ORDINE: Cerimonia[] = ["battesimo", "comunione", "cresima"];
-
-const TUTTE = dati as Record<string, Partial<Record<Cerimonia, string>>>;
 
 /** Le cerimonie di una scheda, in ordine, con la pagina del sito che le cita. */
 export function cerimonieDi(cittaSlug: string, slug: string): { cerimonia: Cerimonia; pagina: string }[] {
-  const voce = TUTTE[`${cittaSlug}/${slug}`];
-  if (!voce) return [];
-  return ORDINE.filter((c) => voce[c]).map((c) => ({ cerimonia: c, pagina: voce[c]! }));
+  return arricchimentoDi(cittaSlug, slug).cerimonie;
 }
 
 /** «battesimi, comunioni e cresime». */

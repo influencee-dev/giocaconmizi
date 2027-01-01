@@ -15,7 +15,8 @@ import { Contatore } from "@/components/directory/Contatore";
 import { Globe, Instagram, MessageCircle, Phone } from "lucide-react";
 import { Etichetta } from "@/components/directory/Etichetta";
 import { ESPERIENZE } from "@/lib/directory/esperienze";
-import { cerimonieDi, elencoCerimonie } from "@/lib/directory/cerimonie";
+import { elencoCerimonie } from "@/lib/directory/cerimonie";
+import { arricchimentoDi, dataLetta } from "@/lib/directory/occasioni";
 import { daChiedere as domandeDaChiedere, eSchedaEstesa, jsonLdEstesa, testoPrezzo, type Prezzo } from "@/lib/directory/scheda-campi";
 import { IconaLucide } from "@/components/directory/IconaLucide";
 import { BlocchiDettaglio, DaChiedere, DatiChiave, PrezziPacchetti, PuntiForza, VideoAttivita } from "@/components/directory/SchedaDettagli";
@@ -152,17 +153,32 @@ export default async function SchedaPage({ params }: P) {
     .slice(0, 3);
   // Due domande di QUESTO posto (dai dati della scheda), poi due della categoria: prima le
   // 600 schede avevano le stesse domande della loro categoria, parola per parola (1/1/2027).
+  // Cosa dice il sito ufficiale, letto dal crawler (lib/directory/occasioni.ts): ogni voce ha la sua pagina.
+  const arr = arricchimentoDi(s.cittaSlug, s.slug);
+  const cerimonie = elencoCerimonie(arr.cerimonie.map((c) => c.cerimonia));
   const faq = [
     {
       domanda: `Si può fare la festa di compleanno da ${s.nome}?`,
       risposta: faFeste
-        ? `Sì: dalle fonti che abbiamo letto ${s.nome} organizza feste di compleanno per bambini. Pacchetti, età, numero di invitati e prezzi si chiedono direttamente: fatevi dare un preventivo scritto con tutto quello che è incluso.`
+        ? `Sì: dalle fonti che abbiamo letto ${s.nome} organizza feste di compleanno per bambini${arr.compleanno ? ", e lo scrive anche sul suo sito ufficiale (la pagina è nella scheda)" : ""}. Pacchetti, età, numero di invitati e prezzi si chiedono direttamente: fatevi dare un preventivo scritto con tutto quello che è incluso.`
         : `Dalle fonti che abbiamo letto non risulta che ${s.nome} organizzi feste di compleanno: è un posto per un'uscita con i bambini. Le location per la festa a ${s.citta} sono nella pagina delle feste di compleanno in città.`,
     },
     {
       domanda: `Dove si trova ${s.nome}?`,
       risposta: `${s.nome} è a ${s.citta}${s.zona && s.zona !== s.citta ? ` (${s.zona})` : ""}. Prima di andare controllate indirizzo, giorni e orari sul sito ufficiale${s.sito ? ", che trovate nella scheda" : ""}.`,
     },
+    ...(arr.cerimonie.length
+      ? [{
+          domanda: `Da ${s.nome} si possono festeggiare ${cerimonie}?`,
+          risposta: `Sul sito ufficiale di ${s.nome} si parla di ${cerimonie}: la pagina che lo dice è nella scheda. Chiedete direttamente cosa propongono per la cerimonia (sala, menù, numero di invitati) e un preventivo scritto.`,
+        }]
+      : []),
+    ...(arr.laboratori
+      ? [{
+          domanda: `${s.nome} fa laboratori per bambini?`,
+          risposta: `Sul sito ufficiale di ${s.nome} si parla di laboratori: la pagina che lo dice è nella scheda. Date, età e prenotazione cambiano di stagione in stagione: controllatele lì prima di andare.`,
+        }]
+      : []),
     ...cat.faq.slice(0, 2),
   ];
   const card = datiCard(s);
@@ -276,15 +292,35 @@ export default async function SchedaPage({ params }: P) {
                   : `${(valori.descrizione as string | undefined) ?? s.descrizione} ${s.nome} si trova a ${s.zona}.`
               }
             />
-            {cerimonieDi(s.cittaSlug, s.slug).length > 0 && (
-              <p data-cerimonie className="rounded-xl bg-crema px-4 py-3 text-notte">
-                Sul loro sito parlano anche di{" "}
-                <strong>{elencoCerimonie(cerimonieDi(s.cittaSlug, s.slug).map((c) => c.cerimonia))}</strong>
-                : chiedete a loro cosa propongono per la cerimonia.{" "}
-                <a href={cerimonieDi(s.cittaSlug, s.slug)[0].pagina} target="_blank" rel="nofollow noopener" className="font-bold text-viola underline underline-offset-2">
-                  Dove lo dicono ↗
-                </a>
-              </p>
+            {arr.letto && (
+              <section data-occasioni className="rounded-[1.4rem] bg-crema px-5 py-4 text-notte">
+                <h2 className="text-lg font-extrabold">Cosa dice il loro sito</h2>
+                {(faFeste && arr.compleanno) || arr.laboratori || arr.cerimonie.length > 0 ? (
+                  <ul className="mt-2 flex flex-col gap-2">
+                    {faFeste && arr.compleanno && (
+                      <li data-occasione="compleanno">
+                        <strong>Feste di compleanno</strong>: ne parlano sul sito ufficiale.{" "}
+                        <a href={arr.compleanno} target="_blank" rel="nofollow noopener" className="font-bold text-viola underline underline-offset-2">Dove lo dicono ↗</a>
+                      </li>
+                    )}
+                    {arr.laboratori && (
+                      <li data-occasione="laboratori">
+                        <strong>Laboratori</strong>: ne parlano sul sito ufficiale; date ed età si controllano lì.{" "}
+                        <a href={arr.laboratori} target="_blank" rel="nofollow noopener" className="font-bold text-viola underline underline-offset-2">Dove lo dicono ↗</a>
+                      </li>
+                    )}
+                    {arr.cerimonie.length > 0 && (
+                      <li data-cerimonie data-occasione="cerimonie">
+                        <strong>{cerimonie.charAt(0).toUpperCase() + cerimonie.slice(1)}</strong>: ne parlano sul sito ufficiale; chiedete a loro cosa propongono per la cerimonia.{" "}
+                        <a href={arr.cerimonie[0].pagina} target="_blank" rel="nofollow noopener" className="font-bold text-viola underline underline-offset-2">Dove lo dicono ↗</a>
+                      </li>
+                    )}
+                  </ul>
+                ) : null}
+                <p className="mt-2 text-sm font-semibold text-notte-tenue">
+                  Sito ufficiale letto da Giocamizi il {dataLetta()}. Orari, prezzi e date si controllano sempre lì.
+                </p>
+              </section>
             )}
             <section data-cosa-offre>
               <TitoloSezione>Cosa offre</TitoloSezione>

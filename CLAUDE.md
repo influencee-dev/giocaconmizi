@@ -347,7 +347,9 @@ Napoli, Torino: la seconda apre la pagina categoria + città, quella che la gent
 di aggiungerlo). Se in un giorno non si arriva a 8, si scrive perché.
 CONTATTI E MAIL DI OGNI ATTIVITÀ: vedi la sezione «Registro contatti
 attività» qui sotto. Si fa nello stesso giro, per ogni scheda nuova.
-Il lunedì controlla anche che i quattro documenti base di 3 Risorse siano
+Il lunedì rigenera l'arricchimento delle schede dal giro notturno del crawler
+(`scripts/crawler/occasioni.ts`, docs/piano-seo.md «Arricchimento delle schede») e controlla
+anche che i quattro documenti base di 3 Risorse siano
 ancora veri: se no, versione nuova con la data. Alla fine lascia una nota
 («AAAA-MM-GG 07:00 · Claude · Miglioramento», docs/bacheca.md).
 Report breve (≤5 righe) salvo novità da mostrare. Diario della rotazione:

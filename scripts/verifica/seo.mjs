@@ -409,6 +409,21 @@ ok(
     `scheda: ${linkScheda}`);
 }
 
+// Arricchimento dal crawler (1/1/2027, lib/directory/occasioni.ts): la scheda dice di cosa parla
+// il sito ufficiale (compleanno, laboratori, cerimonie), ogni voce col link alla pagina che lo
+// dice, e la data della lettura; le domande frequenti lo riprendono. Una scheda il cui sito non
+// è stato letto (Kikolle Lab: il sito blocca i lettori automatici) non mostra il riquadro.
+{
+  const magia = await testo("/sale-feste/milano/effetto-magia");
+  const riquadro = (magia.split("data-occasioni")[1] ?? "").split("</section>")[0];
+  const kikolle = await testo("/ludoteche/milano/kikolle-lab");
+  ok("arricchimento: la scheda dice cosa c'è sul sito ufficiale, col link e la data della lettura",
+    /data-occasione="compleanno"/.test(riquadro) && /data-occasione="laboratori"/.test(riquadro)
+      && /href="https:\/\/www\.effettomagia\.it\/eventi-a-tema-milano\/"/.test(riquadro) && /letto da Giocamizi il \d+ [a-z]+ 20\d\d/.test(riquadro)
+      && magia.includes("Effetto Magia fa laboratori per bambini?") && !kikolle.includes("data-occasioni"),
+    `riquadro di ${riquadro.length} caratteri`);
+}
+
 // Eventi di Natale per regione (10/12/2026, scelta di Giorgia): la pagina eventi porta alle
 // regioni, ogni regione ha almeno tre eventi, un Event per evento, i link alle pagine città,
 // ed è nella sitemap. Una regione che non esiste dà 404.
