@@ -1,5 +1,5 @@
 {
- "letto": "2026-12-28",
+ "letto": "2027-01-01",
  "schede": {
   "abbiategrasso/biblioteca-civica-romeo-brambilla": {
    "anno": 2027
@@ -13,10 +13,13 @@
    "anno": 2026
   },
   "altamura/agorateca": {
-   "compleanno": "https://www.agorateca.it/",
+   "compleanno": "https://www.agorateca.it/?view=article&id=985:un-natale-tutto-da-leggere&catid=2",
    "anno": 2027
   },
   "altamura/mudima-museo-diocesano": {
+   "anno": 2027
+  },
+  "altamura/museo-delluomo-di-altamura-palazzo-baldassarre": {
    "anno": 2027
   },
   "ancona/magic-land": {
@@ -58,7 +61,7 @@
    "anno": 2027
   },
   "arezzo/palazzetto-del-nuoto-centro-sport-chimera": {
-   "anno": 2026
+   "anno": 2027
   },
   "arezzo/spazio-seme": {
    "compleanno": "https://www.spazioseme.com/cosa-facciamo/eventi/",
@@ -94,6 +97,15 @@
   },
   "bari/teatro-petruzzelli-concerti-per-famiglie": {
    "anno": 2027
+  },
+  "bassano-del-grappa/biblioteca-civica-di-bassano-del-grappa": {
+   "laboratori": "https://www.museibassano.it/it/eventi",
+   "anno": 2027
+  },
+  "bassano-del-grappa/giocalandia-bassano-del-grappa": {
+   "compleanno": "https://www.giocalandia.it/feste-di-compleanno-bassanodelgrappa",
+   "laboratori": "https://www.giocalandia.it/feste-di-compleanno-bassanodelgrappa",
+   "anno": 2026
   },
   "benevento/fattoria-la-cinta": {
    "laboratori": "https://fattorialacinta.it/",
@@ -169,6 +181,10 @@
    "compleanno": "https://magicworldaps.it/",
    "anno": 2025
   },
+  "bologna/museo-del-cielo-e-della-terra": {
+   "laboratori": "https://museocieloeterra.org/eventi/",
+   "anno": 2027
+  },
   "bologna/opificio-golinelli": {
    "laboratori": "https://www.fondazionegolinelli.it/",
    "anno": 2027
@@ -183,7 +199,7 @@
   "bolzano/kuni-kids-park": {
    "compleanno": "https://www.kibaproject.it/it/",
    "laboratori": "https://www.kibaproject.it/it/",
-   "anno": 2026
+   "anno": 2027
   },
   "bolzano/ludoteca-il-bruco": {
    "compleanno": "https://www.ludotecailbruco.it/",
@@ -197,6 +213,9 @@
    "anno": 2027
   },
   "bolzano/museo-di-scienze-naturali-alto-adige": {
+   "anno": 2027
+  },
+  "bolzano/teatro-cristallo": {
    "anno": 2027
   },
   "brescia/ambienteparco": {
@@ -219,7 +238,7 @@
   },
   "brescia/teatro-telaio": {
    "laboratori": "https://www.teatrotelaio.it/",
-   "anno": 2026
+   "anno": 2027
   },
   "busto-arsizio/biblioteca-comunale-g-b-roggia": {
    "laboratori": "https://www.comune.bustoarsizio.va.it/it/vivere/708894",
@@ -231,7 +250,7 @@
    "anno": 2027
   },
   "busto-arsizio/parco-alto-milanese": {
-   "anno": 2026
+   "anno": 2027
   },
   "cagliari/cada-die-teatro-la-vetreria": {
    "anno": 2027
@@ -242,6 +261,9 @@
   "cagliari/il-castello-incantato": {
    "compleanno": "https://ilcastelloincantatocagliari.it/",
    "anno": 2026
+  },
+  "cagliari/il-planetario-de-lunione-sarda": {
+   "anno": 2027
   },
   "cagliari/museo-archeologico-nazionale-di-cagliari": {},
   "cagliari/teatro-delle-saline": {
@@ -261,7 +283,7 @@
   },
   "carpi/babycsi": {
    "compleanno": "https://www.babycsi.it/wp/compleanno/",
-   "anno": 2026
+   "anno": 2027
   },
   "carpi/castello-dei-ragazzi": {
    "anno": 2025
@@ -299,10 +321,10 @@
   },
   "castel-san-pietro-terme/biblioteca-comunale": {
    "laboratori": "https://www.comune.castelsanpietroterme.bo.it/vivere-il-comune/eventi",
-   "anno": 2026
+   "anno": 2027
   },
   "castel-san-pietro-terme/ludoteca-spassatempo": {
-   "anno": 2026
+   "anno": 2027
   },
   "catania/funny-island": {
    "compleanno": "https://www.funny-island.com/"
@@ -316,7 +338,7 @@
   },
   "catania/monti-rossi-etna-adventure-park": {
    "laboratori": "https://montirossietnaadventurepark.understory.io/",
-   "anno": 2026
+   "anno": 2027
   },
   "catania/nila-party-family": {
    "battesimo": "https://nilapartyfamily.it/servizi-sala-feste-nila-party-family/",
@@ -357,6 +379,12 @@
    "laboratori": "https://www.libera-mente-aps.it/",
    "anno": 2026
   },
+  "cesena/malatestiana-ragazzi": {
+   "laboratori": "https://sititematici.comune.cesena.fc.it/malatestiana/ragazzi"
+  },
+  "cesena/museo-della-marineria-di-cesenatico": {
+   "anno": 2027
+  },
   "cesena/parco-rio-marano": {
    "battesimo": "https://www.riomaranocesena.it/",
    "comunione": "https://www.riomaranocesena.it/",
@@ -383,6 +411,9 @@
   "collegno/allegropolis": {
    "battesimo": "https://www.allegropolis.it/",
    "compleanno": "https://www.allegropolis.it/"
+  },
+  "collegno/biblioteca-civica-di-collegno": {
+   "anno": 2027
   },
   "collegno/lavanderia-a-vapore": {
    "anno": 2027
@@ -411,20 +442,38 @@
   "cosenza/magicland": {
    "compleanno": "https://www.magiclandcosenza.it/",
    "laboratori": "https://www.magiclandcosenza.it/",
-   "anno": 2026
+   "anno": 2027
   },
+  "cosenza/parco-degli-elfi": {
+   "compleanno": "https://www.parcodeglielfi.it/",
+   "anno": 2027
+  },
+  "cosenza/teatro-dellacquario-famiglie-a-teatro": {},
   "cremona/fattoria-ca-bianca": {
    "compleanno": "https://cabianca.eu/",
    "laboratori": "https://cabianca.eu/",
    "anno": 2027
   },
   "cremona/museo-archeologico-san-lorenzo": {
-   "anno": 2027
+   "anno": 2027,
+   "laboratori": "https://musei.comune.cremona.it/it"
   },
   "cremona/museo-di-storia-naturale-e-piccola-biblioteca": {
    "anno": 2027
   },
   "cremona/teatro-ponchielli": {
+   "anno": 2027
+  },
+  "cuneo/casa-del-fiume-parco-fluviale-gesso-e-stura": {
+   "compleanno": "https://www.parcofluvialegessostura.it/eventi-e-eventi/compleanni/",
+   "anno": 2026
+  },
+  "cuneo/officina-santachiara-dispari-teatro": {
+   "laboratori": "https://www.dispariteatro.it/officina-santachiara/",
+   "anno": 2027
+  },
+  "cuneo/rondo-dei-talenti": {
+   "laboratori": "https://rondodeitalenti.it/",
    "anno": 2027
   },
   "ercolano/la-fabbrica-del-divertimento": {
@@ -447,9 +496,19 @@
   "faenza/teatro-masini-spettacoli-per-famiglie": {
    "anno": 2027
   },
+  "fano/teatro-della-fortuna-per-i-piu-piccoli": {
+   "anno": 2027
+  },
   "ferrara/baby-park-happy-days": {
    "comunione": "https://babyparkhappydays.it/",
    "compleanno": "https://babyparkhappydays.it/"
+  },
+  "ferrara/nuova-terraviva": {
+   "compleanno": "https://www.nuovaterraviva.org/spazi-per-i-tuoi-eventi/",
+   "battesimo": "https://www.nuovaterraviva.org/spazi-per-i-tuoi-eventi/",
+   "comunione": "https://www.nuovaterraviva.org/spazi-per-i-tuoi-eventi/",
+   "cresima": "https://www.nuovaterraviva.org/spazi-per-i-tuoi-eventi/",
+   "anno": 2026
   },
   "ferrara/palazzo-dei-diamanti": {
    "laboratori": "https://www.palazzodiamanti.it/",
@@ -474,6 +533,10 @@
    "anno": 2026
   },
   "firenze/mus-e-musei-civici-fiorentini": {
+   "anno": 2027
+  },
+  "firenze/museo-degli-innocenti-bottega-dei-ragazzi": {
+   "laboratori": "https://www.museodeglinnocenti.it/bottegadeiragazzi/",
    "anno": 2027
   },
   "firenze/museo-stibbert": {
@@ -502,24 +565,25 @@
    "anno": 2027
   },
   "fiumicino/museo-delle-navi-di-fiumicino": {
-   "anno": 2026
+   "anno": 2027
   },
   "fiumicino/parco-avventura-fregene": {
    "compleanno": "https://www.parcoavventurafregene.it/",
    "laboratori": "https://www.parcoavventurafregene.it/feste/",
-   "anno": 2026
+   "anno": 2027
   },
   "fiumicino/porti-imperiali-di-claudio-e-traiano": {
    "anno": 2027
   },
   "foggia/biblioteca-dei-ragazzi-la-magna-capitana": {
    "laboratori": "https://lamagnacapitana.regione.puglia.it/SebinaOpac/news/il-natale-e-in-citta/5370?sysb=ragazzi",
-   "anno": 2026
+   "anno": 2027
   },
   "foggia/lofficina-del-gioco-as-so-ri": {},
   "foggia/ludoteca-i-sogni-di-luca": {
    "laboratori": "https://ludotecaisognidiluca.it/"
   },
+  "foggia/piccolo-teatro-impertinente": {},
   "foggia/teatro-dei-limoni": {
    "anno": 2027
   },
@@ -543,6 +607,10 @@
    "compleanno": "https://www.compleannogenova.it/",
    "anno": 2026
   },
+  "genova/castello-dalbertis-museo-delle-culture-del-mondo": {
+   "compleanno": "https://www.museidigenova.it/it/festeggia-al-museo",
+   "anno": 2027
+  },
   "genova/galata-museo-del-mare": {
    "compleanno": "https://www.galatamuseodelmare.it/eventi/",
    "laboratori": "https://www.galatamuseodelmare.it/",
@@ -560,6 +628,9 @@
    "laboratori": "https://teatrodellatosse.it/",
    "anno": 2027
   },
+  "genova/teatro-garage-sala-diana": {
+   "anno": 2027
+  },
   "gorizia/cta-gorizia-pomeriggi-dinverno": {
    "anno": 2027
   },
@@ -568,7 +639,7 @@
   },
   "gorizia/piscina-comunale-di-gorizia": {
    "compleanno": "https://www.gorizianuoto.it/feste-di-compleanno/",
-   "anno": 2026
+   "anno": 2027
   },
   "gorizia/teatro-verdi": {
    "anno": 2027
@@ -640,9 +711,13 @@
   "latina/la-petite": {
    "compleanno": "https://www.lapetite.it/"
   },
+  "lecce/centro-nuoto-lecce": {
+   "laboratori": "https://centronuotolecce.it/",
+   "anno": 2026
+  },
   "lecce/luluparty": {
    "compleanno": "https://luluparty.it/",
-   "anno": 2026
+   "anno": 2027
   },
   "lecce/magic-land": {
    "compleanno": "https://www.puerta.it/sala-compleanni-feste-bambini/",
@@ -651,8 +726,22 @@
   "lecce/teatro-koreja": {
    "anno": 2027
   },
+  "lecco/civico-museo-della-seta-abegg": {
+   "laboratori": "https://www.museosetagarlate.it/eventi-per-tutti/bambini-al-museo/",
+   "anno": 2027
+  },
+  "lecco/planetario-civico-di-lecco": {
+   "anno": 2027
+  },
+  "lecco/spazio-teatro-invito": {},
+  "lissone/biblioteca-civica-di-lissone": {
+   "anno": 2027
+  },
   "lissone/funnyland": {
    "compleanno": "https://www.funnyland.eu/",
+   "anno": 2027
+  },
+  "lissone/mac-museo-darte-contemporanea": {
    "anno": 2027
   },
   "livorno/acquario-di-livorno": {
@@ -670,23 +759,30 @@
   "livorno/museo-di-storia-naturale-del-mediterraneo": {
    "anno": 2027
   },
+  "livorno/nuovo-teatro-delle-commedie-teatro-ragazzi": {
+   "anno": 2026
+  },
   "livorno/teatro-goldoni-laboratori-per-bambini-e-ragazzi": {
    "laboratori": "https://www.goldoniteatro.it/",
    "anno": 2027
   },
   "livorno/wappy-livorno": {
    "compleanno": "https://wappy.fun/livorno/",
-   "anno": 2026
+   "anno": 2027
   },
   "lucca/mara-meo": {
    "battesimo": "https://www.marameo-lucca.it/locale-feste",
    "comunione": "https://www.marameo-lucca.it/locale-feste",
    "compleanno": "https://www.marameo-lucca.it/",
-   "anno": 2026
+   "anno": 2027
   },
   "lucca/orto-botanico-di-lucca": {
    "laboratori": "https://ortobotanicodilucca.it/eventi/",
-   "anno": 2026
+   "anno": 2027
+  },
+  "lucca/parco-di-pinocchio": {
+   "compleanno": "https://www.pinocchio.it/it/compleanni",
+   "laboratori": "https://www.pinocchio.it/it/compleanni"
   },
   "lucca/puccini-museum": {
    "anno": 2027
@@ -702,6 +798,12 @@
    "anno": 2027
   },
   "lucca/villa-reale-di-marlia": {
+   "anno": 2027
+  },
+  "mantova/jopark": {
+   "compleanno": "https://www.jopark.it/prodotto/festa-di-compleanno/"
+  },
+  "mantova/madama-dore-al-teatro-bibiena": {
    "anno": 2027
   },
   "messina/baby-planet-mister-alex": {
@@ -720,10 +822,12 @@
   "messina/underworld-lasergame": {
    "compleanno": "https://www.lasergamemessina.it/",
    "laboratori": "https://www.lasergamemessina.it/compleanni-eventi/",
-   "anno": 2026
+   "anno": 2027
   },
   "milano/acquatica-park": {
-   "comunione": "https://www.acquaticapark.it/it/informazioni/feste"
+   "comunione": "https://www.acquaticapark.it/it/informazioni/feste",
+   "compleanno": "https://www.acquaticapark.it/it/informazioni/feste",
+   "anno": 2026
   },
   "milano/adi-design-museum": {
    "laboratori": "https://www.adidesignmuseum.org/servizi/organizza-il-tuo-evento/",
@@ -764,6 +868,9 @@
    "anno": 2027
   },
   "milano/museo-nazionale-scienza-e-tecnologia-leonardo-da-vinci": {},
+  "milano/quattrox4-scuola-di-circo": {
+   "anno": 2026
+  },
   "milano/spazio-rev": {
    "compleanno": "https://www.spaziorev.com/spazio-bambini-milano/",
    "laboratori": "https://www.spaziorev.com/spazio-bambini-milano/",
@@ -788,6 +895,10 @@
    "compleanno": "https://www.coopernuoto.it/mirandola/"
   },
   "modena/civico-planetario-f-martino": {},
+  "modena/fattoria-centofiori": {
+   "compleanno": "https://www.fattoriacentofiori.it/didattica/",
+   "laboratori": "https://www.fattoriacentofiori.it/didattica/"
+  },
   "modena/ippodromo-ghirlandina": {
    "compleanno": "https://ippodromoghirlandina.it/",
    "anno": 2026
@@ -806,6 +917,8 @@
   "modena/teatro-storchi": {
    "anno": 2027
   },
+  "monfalcone/kinemax-monfalcone": {},
+  "monfalcone/teatro-comunale-di-monfalcone-piccolipalchi": {},
   "montebelluna/biblioteca-comunale-di-montebelluna": {
    "anno": 2027
   },
@@ -851,8 +964,19 @@
   "napoli/acquaflash": {
    "anno": 2026
   },
+  "napoli/citta-della-scienza": {
+   "anno": 2027
+  },
+  "napoli/complesso-la-fenice": {},
   "napoli/edenlandia": {
    "anno": 2026
+  },
+  "napoli/lo-zoo-di-napoli": {
+   "battesimo": "https://www.lozoodinapoli.com/modulo-prenotazione-feste/",
+   "comunione": "https://www.lozoodinapoli.com/modulo-prenotazione-feste/"
+  },
+  "napoli/museo-madre": {
+   "anno": 2027
   },
   "napoli/museo-nazionale-ferroviario-di-pietrarsa": {
    "anno": 2027
@@ -871,7 +995,7 @@
    "laboratori": "https://www.agoranovara.com/"
   },
   "novara/biblioteca-civica-carlo-negroni-sezione-0-18": {
-   "anno": 2026
+   "anno": 2027
   },
   "novara/museo-faraggiana-ferrandi": {
    "anno": 2027
@@ -893,10 +1017,15 @@
    "compleanno": "https://www.blankspacepadova.it/feste-di-compleanno-a-blank-space/",
    "laboratori": "https://www.blankspacepadova.it/feste-di-compleanno-a-blank-space/"
   },
+  "padova/butterfly-arc-casa-delle-farfalle": {
+   "compleanno": "https://www.butterflyarc.it/compleanni-info-e-prezzi/",
+   "laboratori": "https://www.butterflyarc.it/compleanni-info-e-prezzi/",
+   "anno": 2027
+  },
   "padova/gio-party": {
    "battesimo": "https://gioparty.com/",
    "compleanno": "https://gioparty.com/",
-   "anno": 2026
+   "anno": 2027
   },
   "padova/la-valle-incantata": {
    "compleanno": "https://valleincantata.it/",
@@ -951,6 +1080,7 @@
   "parma/teatro-regio-regio-young": {
    "anno": 2027
   },
+  "pavia/campus-aquae": {},
   "pavia/kosmos-museo-di-storia-naturale": {
    "laboratori": "https://museokosmos.eu/",
    "anno": 2027
@@ -980,7 +1110,7 @@
    "compleanno": "https://etoilebaby.it/"
   },
   "perugia/festeperugia-all-music-hall": {
-   "anno": 2026
+   "anno": 2027
   },
   "perugia/fontemaggiore-teatro-brecht": {
    "laboratori": "https://fontemaggiore.it/",
@@ -1001,6 +1131,18 @@
   },
   "perugia/tieffeu-teatro-di-figura": {
    "laboratori": "https://www.tieffeu.com/"
+  },
+  "pesaro/teatro-sperimentale-di-pesaro-andar-per-fiabe": {
+   "anno": 2027
+  },
+  "pescara/florian-metateatro": {
+   "laboratori": "https://www.florianteatro.it/teatro-ragazzi/tutti-a-teatro-2026-2027/",
+   "anno": 2027
+  },
+  "pescara/museo-delle-genti-dabruzzo": {
+   "compleanno": "https://www.gentidabruzzo.com/per-le-famiglie/",
+   "laboratori": "https://www.gentidabruzzo.com/per-le-famiglie/",
+   "anno": 2027
   },
   "piacenza/bosco-gerolo-valtrebbia": {
    "battesimo": "https://www.boscogerolovaltrebbia.it/",
@@ -1027,6 +1169,9 @@
    "laboratori": "https://www.isoladellemeraviglie.it/eventi/",
    "anno": 2027
   },
+  "pisa/museo-di-storia-naturale-delluniversita-di-pisa": {
+   "anno": 2027
+  },
   "pisa/palazzo-blu": {
    "laboratori": "https://palazzoblu.it/",
    "anno": 2027
@@ -1037,11 +1182,11 @@
   },
   "pisa/scuola-di-musica-giuseppe-bonamici": {
    "laboratori": "https://www.scuolabonamici.it/corsi/laboratorio-di-voci-bianche/",
-   "anno": 2026
+   "anno": 2027
   },
   "pomezia/junior-park": {
    "compleanno": "https://www.junior-park.it/pomezia",
-   "anno": 2026
+   "anno": 2027
   },
   "pomezia/playzone-pomezia": {
    "battesimo": "https://www.playzonepomezia.com/",
@@ -1086,17 +1231,17 @@
    "anno": 2026
   },
   "pozzuoli/parco-dei-laghi": {
-   "anno": 2026
+   "anno": 2027
   },
   "prato/centro-pecci": {
-   "laboratori": "https://www.centropecci.it/",
+   "laboratori": "https://www.centropecci.it/programma/",
    "anno": 2027
   },
   "prato/happy-party-space": {
    "battesimo": "https://www.happypartyplanner.it/",
    "comunione": "https://www.happypartyplanner.it/",
    "cresima": "https://www.happypartyplanner.it/",
-   "anno": 2026
+   "anno": 2027
   },
   "prato/il-paese-dei-saltasu": {
    "compleanno": "https://www.ilpaesedeisaltasu.it/il-paese-dei-saltasu.php"
@@ -1124,7 +1269,7 @@
   },
   "ravenna/lisola-di-sophie": {
    "compleanno": "https://lisoladisophie.it/",
-   "anno": 2026
+   "anno": 2027
   },
   "ravenna/mirabilandia": {
    "compleanno": "https://www.mirabilandia.it/",
@@ -1132,7 +1277,7 @@
   },
   "ravenna/neverland-park": {
    "compleanno": "https://www.neverlandparkravenna.it/",
-   "anno": 2026
+   "anno": 2027
   },
   "ravenna/planetario-di-ravenna": {
    "anno": 2027
@@ -1142,11 +1287,14 @@
   },
   "reggio-calabria/funny-club": {
    "laboratori": "https://ludotecafunnyclub.it/",
-   "anno": 2026
+   "anno": 2027
   },
   "reggio-calabria/museo-archeologico-nazionale-di-reggio-calabria": {
    "laboratori": "https://museoarcheologicoreggiocalabria.cultura.gov.it/",
    "anno": 2027
+  },
+  "reggio-calabria/parco-ecolandia": {
+   "anno": 2026
   },
   "reggio-calabria/planetario-pythagoras": {
    "anno": 2026
@@ -1158,7 +1306,7 @@
   },
   "reggio-emilia/bowling-2000-laser-game-revolution": {
    "compleanno": "https://www.bowling2000.it/",
-   "anno": 2026
+   "anno": 2027
   },
   "reggio-emilia/centro-internazionale-loris-malaguzzi": {
    "anno": 2027
@@ -1224,6 +1372,9 @@
    "laboratori": "https://magicland.it/it/eventi",
    "anno": 2027
   },
+  "roma/museo-civico-di-zoologia": {
+   "anno": 2027
+  },
   "roma/nella-vecchia-fattoria": {
    "battesimo": "https://www.asilodueponti.com/attivita-extra/feste-per-bambini-roma-nord/",
    "comunione": "https://www.asilodueponti.com/attivita-extra/feste-per-bambini-roma-nord/",
@@ -1243,6 +1394,10 @@
   "roma/teatro-verde": {
    "compleanno": "https://www.teatroverde.it/",
    "laboratori": "https://www.teatroverde.it/",
+   "anno": 2027
+  },
+  "rovereto/acropark-alpe-cimbra": {
+   "compleanno": "https://www.acropark.it/",
    "anno": 2027
   },
   "rovereto/centro-natatorio-leno-2001": {
@@ -1291,10 +1446,13 @@
    "laboratori": "https://www.dipark.it/",
    "anno": 2027
   },
+  "salerno/isola-verde-acquapark": {
+   "anno": 2026
+  },
   "salerno/marachella": {
    "compleanno": "https://www.marachellaludoteca.it/it/sala-feste",
    "laboratori": "https://www.marachellaludoteca.it/",
-   "anno": 2026
+   "anno": 2027
   },
   "san-dona-di-piave/biblioteca-dei-ragazzi": {},
   "san-dona-di-piave/fantasypark": {
@@ -1302,6 +1460,16 @@
    "anno": 2026
   },
   "san-dona-di-piave/mub-museo-della-bonifica": {},
+  "sassari/cityplex-moderno": {
+   "compleanno": "https://www.cityplexmoderno.it/p/c7516a6f1c0113f51cf82196",
+   "anno": 2027
+  },
+  "sassari/teatro-astra-di-sassari-famiglie-a-teatro": {
+   "anno": 2027
+  },
+  "savona/amatori-nuoto-savona": {
+   "anno": 2026
+  },
   "savona/bowling-savona": {
    "compleanno": "https://www.bowlingsavona.it/qparty.asp"
   },
@@ -1313,7 +1481,7 @@
   },
   "savona/museo-archeologico-di-savona": {
    "laboratori": "https://www.museoarcheosavona.it/eventi/",
-   "anno": 2026
+   "anno": 2027
   },
   "savona/museo-della-ceramica-di-savona": {
    "laboratori": "https://www.museodellaceramica.savona.it/it/Agenda",
@@ -1324,6 +1492,14 @@
   },
   "savona/teatro-dei-cattivi-maestri": {
    "laboratori": "https://www.cattivimaestri.it/"
+  },
+  "segrate/happy-day-ludoteca": {
+   "compleanno": "https://www.happydayludoteca.it/",
+   "anno": 2027
+  },
+  "segrate/teatro-toscanini-superbimbi": {
+   "laboratori": "https://comune.segrate.mi.it/novita/notizie/dettaglio/Superbimbi-la-stagione-2026-2027-di-spettacoli-e-laboratori-per-i-piccoli-e-le-loro-famiglie/",
+   "anno": 2027
   },
   "sesto-san-giovanni/al-villaggio": {
    "battesimo": "https://www.alvillaggioasd.it/feste-bambini/",
@@ -1342,6 +1518,7 @@
    "laboratori": "https://www.fisiocritici.it/",
    "anno": 2026
   },
+  "siracusa/aretusa-park": {},
   "siracusa/bowling-manhattan": {},
   "siracusa/mama-party": {
    "battesimo": "https://www.mamapartysiracusa.it/",
@@ -1358,6 +1535,16 @@
    "compleanno": "https://mamainfanzia.it/sala-eventi"
   },
   "taranto/teatro-crest-auditorium-tata": {
+   "anno": 2026
+  },
+  "terni/cascata-delle-marmore": {
+   "laboratori": "https://cascatadellemarmore.info/",
+   "anno": 2027
+  },
+  "thiene/castello-di-thiene": {},
+  "thiene/giocalandia-thiene": {
+   "compleanno": "https://www.giocalandia.it/feste-di-compleanno-thiene",
+   "laboratori": "https://www.giocalandia.it/feste-di-compleanno-thiene",
    "anno": 2026
   },
   "torino/1000-salti": {
@@ -1394,6 +1581,10 @@
   "torino/munlab-ecomuseo-dellargilla": {
    "laboratori": "https://www.munlabtorino.it/",
    "anno": 2026
+  },
+  "torino/museo-del-risparmio": {
+   "laboratori": "https://www.museodelrisparmio.it/mdr-a-misura-di-famiglia-2/",
+   "anno": 2027
   },
   "torino/parco-avventura-tre-querce": {
    "compleanno": "https://www.p3q.it/",
@@ -1434,6 +1625,7 @@
    "laboratori": "https://www.centrosantachiara.it/",
    "anno": 2027
   },
+  "trento/teatro-san-marco": {},
   "treviglio/cascina-pezzoli": {
    "laboratori": "https://www.cascinapezzoli.it/natale-in-fattoria/",
    "anno": 2026
@@ -1471,14 +1663,16 @@
   "trieste/museo-civico-di-storia-naturale-di-trieste": {
    "anno": 2026
   },
-  "trieste/teatro-la-contrada": {},
+  "trieste/teatro-la-contrada": {
+   "anno": 2027
+  },
   "trieste/villa-rinascita-parrocchia-san-marco": {
    "compleanno": "https://feste.parrocchiasanmarco.trieste.it/"
   },
   "udine/bianconiglio-playland-cafe": {
    "comunione": "https://www.bianconiglio-playland.it/",
    "compleanno": "https://www.bianconiglio-playland.it/",
-   "anno": 2025
+   "anno": 2027
   },
   "udine/biblioteca-joppi-sezione-ragazzi": {
    "anno": 2027
@@ -1542,7 +1736,7 @@
   "venezia/il-selgaro": {
    "battesimo": "https://www.ilselgaro.com/eventi-e-ricevimenti/",
    "cresima": "https://www.ilselgaro.com/eventi-e-ricevimenti/",
-   "compleanno": "https://www.ilselgaro.com/eventi-e-ricevimenti/",
+   "compleanno": "https://www.ilselgaro.com/",
    "anno": 2026
   },
   "venezia/joy-zone-jump": {
@@ -1558,14 +1752,14 @@
   },
   "venezia/museo-di-storia-naturale-giancarlo-ligabue": {
    "laboratori": "https://msn.visitmuve.it/",
-   "anno": 2026
+   "anno": 2027
   },
   "verona/121-bimbi": {
    "compleanno": "https://www.csssport.com/121bimbi"
   },
   "verona/bowling-verona": {
    "compleanno": "https://www.bowlingverona.com/",
-   "anno": 2026
+   "anno": 2027
   },
   "verona/childrens-museum-verona": {
    "compleanno": "https://www.cmverona.it/famiglie/compleanno/",
@@ -1573,6 +1767,10 @@
   },
   "verona/fondazione-aida-teatro-stimate": {
    "laboratori": "https://www.fondazioneaida.it/",
+   "anno": 2027
+  },
+  "verona/king-rock": {},
+  "verona/parco-natura-viva": {
    "anno": 2027
   },
   "vicenza/gallerie-ditalia-vicenza": {},
@@ -1596,11 +1794,11 @@
   },
   "vigevano/leopark": {
    "compleanno": "https://www.leopark.it/",
-   "anno": 2026
+   "anno": 2027
   },
   "vigevano/museo-archeologico-della-lomellina": {
    "laboratori": "https://museilombardia.cultura.gov.it/eventi-musei/novembre-2026-al-manlo/",
-   "anno": 2026
+   "anno": 2027
   },
   "vigevano/parco-giochi-arlecchino": {
    "compleanno": "https://www.parcogiochiarlecchino.it/",
@@ -1619,7 +1817,7 @@
    "anno": 2026
   },
   "villafranca-di-verona/museo-nicolis": {
-   "anno": 2026
+   "anno": 2027
   },
   "viterbo/mgm-pool": {
    "compleanno": "https://www.piscinamgm.it/",
@@ -1631,7 +1829,7 @@
   },
   "viterbo/parco-giochi-pratogiardino": {
    "compleanno": "https://parcogiochiviterbo.it/",
-   "anno": 2026
+   "anno": 2027
   },
   "viterbo/teatro-dellunione-teatro-ragazzi": {
    "anno": 2027

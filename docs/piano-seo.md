@@ -249,7 +249,7 @@ didattica), battesimi, comunioni, cresime, ognuno con la pagina che lo dice, e l
 Sera e Natale no: troppo rumorosi. Si aggiunge e non si toglie (un sito che un lunedì non risponde
 tiene quello che aveva). La scheda ha il riquadro «Cosa dice il loro sito» con i link e «Sito
 ufficiale letto da Giocamizi il …»; le domande frequenti prendono quelle su cerimonie e laboratori.
-Primo giro col giro del 28/12 (446 schede lette: 193 compleanno, 150 laboratori, 34 battesimi).
+Primo giro: 28/12 e 1/1/2027 insieme (507 schede su 600 lette; 208 compleanno, 169 laboratori, 36 battesimi, 35 comunioni, 18 cresime; 32 schede non hanno sito).
 **Ogni lunedì** (il crawler gira alle 3 di notte) il co-work rigenera:
 `git fetch origin dati-crawler && git show FETCH_HEAD:schede.json > /tmp/schede.json && npx tsx
 scripts/crawler/occasioni.ts /tmp/schede.json`, poi le verifiche e il push. Prossimi passi: le
