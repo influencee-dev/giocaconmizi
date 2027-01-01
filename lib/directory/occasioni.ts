@@ -18,10 +18,10 @@ const TUTTE = (dati as { letto: string; schede: Record<string, Voce> }).schede;
 export const LETTO = (dati as { letto: string }).letto;
 
 const MESI = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"];
-/** «28 dicembre 2026». */
+/** «28 dicembre 2026», «1° gennaio 2027». */
 export function dataLetta(iso = LETTO): string {
   const [a, m, g] = iso.split("-").map(Number);
-  return `${g} ${MESI[m - 1]} ${a}`;
+  return `${g === 1 ? "1°" : g} ${MESI[m - 1]} ${a}`;
 }
 
 export type Arricchimento = {

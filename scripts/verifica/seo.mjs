@@ -447,7 +447,7 @@ ok(
   const kikolle = await testo("/ludoteche/milano/kikolle-lab");
   ok("arricchimento: la scheda dice cosa c'è sul sito ufficiale, col link e la data della lettura",
     /data-occasione="compleanno"/.test(riquadro) && /data-occasione="laboratori"/.test(riquadro)
-      && /href="https:\/\/www\.effettomagia\.it\/eventi-a-tema-milano\/"/.test(riquadro) && /letto da Giocamizi il \d+ [a-z]+ 20\d\d/.test(riquadro)
+      && /href="https:\/\/www\.effettomagia\.it\/eventi-a-tema-milano\/"/.test(riquadro) && /letto da Giocamizi il \d+°? [a-z]+ 20\d\d/.test(riquadro)
       && magia.includes("Effetto Magia fa laboratori per bambini?") && !kikolle.includes("data-occasioni"),
     `riquadro di ${riquadro.length} caratteri`);
 }
