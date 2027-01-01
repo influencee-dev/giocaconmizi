@@ -318,7 +318,7 @@ export default async function SchedaPage({ params }: P) {
                   </ul>
                 ) : null}
                 <p className="mt-2 text-sm font-semibold text-notte-tenue">
-                  Sito ufficiale letto da Giocamizi il {dataLetta()}. Orari, prezzi e date si controllano sempre lì.
+                  {`Sito ufficiale letto da Giocamizi il ${dataLetta()}. Orari, prezzi e date si controllano sempre lì.`}
                 </p>
               </section>
             )}
