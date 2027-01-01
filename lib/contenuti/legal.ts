@@ -13,7 +13,7 @@
 /** Dati societari del gestore (D.Lgs. 70/2003 art. 7, art. 2250 c.c.). */
 export const SOCIETA = {
   ragioneSociale: "Partidea SRL",
-  sede: "Via Antonio Beltramelli 13, 47923 Rimini (RN)",
+  sede: "Via Augusto Righi 15, 47924 Rimini (RN)",
   piva: "04405500408",
   rea: "RN-411743",
   capitale: "€ 1.000",
