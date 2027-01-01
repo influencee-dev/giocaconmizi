@@ -144,6 +144,16 @@ export const REGISTRO: VoceRegistro[] = [
     quando: "Quando apri il gioco la prima volta",
   },
   {
+    nome: "giocamizi-arcade-boss · giocamizi-arcade-natale · giocamizi-arcade-opzioni",
+    tipo: "localStorage",
+    scopo:
+      "I giochi per adulti «Giorgia vs the World», «Christmas Edition» e «La corsa verso casa»: ricordano record, livelli finiti, abito scelto, difficoltà, musica ed effetti. Resta solo sul tuo dispositivo e non viene inviato a nessuno.",
+    durata: "Finché non cancelli i dati del browser",
+    necessario: true,
+    chi: "noi",
+    quando: "Quando giochi la prima volta",
+  },
+  {
     nome: "giocamizi-percorso-genitori",
     tipo: "sessionStorage",
     scopo:
