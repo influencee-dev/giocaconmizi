@@ -1,7 +1,7 @@
 import { TestataPagina } from "@/components/vetrina";
 import type { Metadata } from "next";
 import Link from "next/link";
-import { InvitoGiornata } from "@/components/genitori/InvitoGiornata";
+import { GiochiPerMamme } from "@/components/genitori/GiochiPerMamme";
 import { InvitoTest } from "@/components/genitori/InvitoTest";
 import { Contenitore, TitoloSezione } from "@/components/ui";
 import { FacciaMizi } from "@/games/_engine/arte";
@@ -43,8 +43,9 @@ export default function PerLeMammePage() {
         </p>
       </TestataPagina>
 
+      <GiochiPerMamme className="mt-8" />
+
       <InvitoTest className="mt-6" />
-      <InvitoGiornata className="mt-4" />
 
       {/* Invito a farsi inserire */}
       <div className="mt-6 flex items-start gap-4 rounded-[1.4rem] border border-notte/10 bg-white p-5">

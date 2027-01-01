@@ -42,10 +42,14 @@ p{margin:6px 0;max-width:34em;text-align:center}
 #bp{position:absolute;z-index:3;left:50%;transform:translateX(-50%);top:92px;min-width:64px;min-height:44px;font-size:15px;color:#ffe9c9}#bp{background:#150530cc;min-height:38px;top:14px}
 
 
+@media(max-width:900px) and (min-width:641px){#cab{grid-template-columns:1fr 1fr}}
+#xmas{background:#1c1e5c;gap:12px;justify-content:safe center}#xmas img{width:auto;max-width:100%;max-height:36vh;max-height:36dvh;image-rendering:pixelated;border:4px solid #fff}@media(max-height:640px) and (min-width:641px){#xmas h1 br{display:none}#xmas h1{font-size:40px}#xmas img{max-height:32vh}}@media(max-height:480px){#xmas img{display:none}}
+#xmas h1{color:#fff;text-shadow:3px 3px 0 #d62034,5px 5px 0 #150530,-2px -2px 0 #150530}#xmas h1 small{color:var(--gold);font-size:.7em}#xmas .go{margin:4px 0 0}#xrec{color:var(--gold);margin:0}
 #ml2{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:10px;width:min(960px,100%)}
 #ml2 button{min-height:92px;padding:0;background-size:cover;background-position:left 60%;image-rendering:pixelated;border:4px solid #7d3fd0;display:flex;align-items:flex-end}
 #ml2 span{background:#150530e6;width:100%;text-align:left;padding:5px 10px;font-size:18px;line-height:1.15}#ml2 b{color:var(--gold);margin-right:10px}#ml2 small{display:block;font-size:15px;color:#c9a8ef}
 #mmap{padding-bottom:84px}
+#b-caso,#b-bcaso{background:var(--gold);color:#150530;font-weight:700;font-size:18px;min-height:48px;padding:6px 18px;width:min(960px,100%);flex:none}#b-caso:hover,#b-bcaso:hover{background:#ffdc7a}
 #mbar{position:fixed;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:8px;background:#1d0842;border-top:4px solid var(--violet)}
 #mbar button{background:var(--violet);color:var(--gold);min-height:50px;padding:4px;font-size:clamp(13px,3.5vw,18px);line-height:1.1;font-weight:700}#mbar button:hover{background:#7a1464}
 .ic{display:block;flex:none;background-image:url(art/cose.png);image-rendering:pixelated}
@@ -95,7 +99,7 @@ h1 small{font-size:.62em;color:#ff5fd2}
 </style></head><body>
 <div id="app">
 <div id="stage"><canvas id="c" aria-label="Campo di gioco"></canvas><button id="bp" hidden>PAUSA</button></div>
-<section class="scr" id="mmap"><h1>Una giornata da mamma</h1><a class="esci" href="/genitori/una-giornata-da-mamma">Torna a Giocamizi</a><div id="ml2"></div><div id="mbar"><button id="b-shop"></button><button id="b-alb"></button><button id="b-look">OUTFIT</button><button id="b-opt">OPZIONI</button></div></section>
+<section class="scr" id="mmap"><h1>Una giornata da mamma</h1><a class="esci" href="/genitori/una-giornata-da-mamma">Torna a Giocamizi</a><button id="b-caso">GIOCA UN LIVELLO A CASO</button><div id="ml2"></div><div id="mbar"><button id="b-shop"></button><button id="b-alb"></button><button id="b-look">OUTFIT</button><button id="b-opt">OPZIONI</button></div></section>
 <section class="scr" id="shop" hidden><h2>Il negozio dei minuti</h2><div id="swal"></div><p id="smsg"></p><div id="slist"></div><button class="go" id="b-sback">INDIETRO</button></section>
 <section class="scr" id="album" hidden><h2>I disegni dell'assistente</h2><p id="ahint"></p><div id="alist"></div><button class="go" id="b-aback">INDIETRO</button></section>
 <section class="scr" id="sel" hidden><h2>Scegli l'outfit</h2><div id="looks"></div><button class="go" id="b-sel">VAI</button></section>

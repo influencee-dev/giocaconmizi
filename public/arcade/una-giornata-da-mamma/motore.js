@@ -31,13 +31,14 @@ function sfx(k){if(!AC||!opt.sfx)return;const t=AC.currentTime;
  if(k==='bell'){tone(880,t,.6,'square',.1);tone(1320,t,.5,'triangle',.12)}
  if(k==='win')[523,659,784,1047,784,1047].forEach((f,i)=>tone(f,t+i*.11,.2,'square',.11));
 }
+
 const BS2=[48,55,52,55,45,52,48,52,53,57,53,48,55,50,55,47],LD2=[76,0,79,0,84,79,0,76,72,0,76,0,81,0,79,76,77,0,81,0,84,0,81,77,79,0,77,76,74,0,71,74];
 
 function music(){if(!AC||!opt.mus||scene!=='mam'){nextT=0;return}
  const mf=n=>440*2**((n-69)/12);if(nextT<AC.currentTime)nextT=AC.currentTime+.04;
  while(nextT<AC.currentTime+.15){const s=step%64,t=nextT,BASS=BS2,LEAD=LD2;
   tone(mf(BASS[(s>>2)%16]-(s%2?0:12)),t,.1,'sawtooth',.05);
-  const n=LEAD[s%32];if(n&&(step>>6)%4!==0)tone(mf(n),t,.14,'square',.028);
+  const n=LEAD[s%LEAD.length];if(n&&(step>>6)%4!==0)tone(mf(n),t,.14,'square',.028);
   if(s%4===0)tone(120,t,.1,'sine',.17,40);if(s%8===4)noise(t,.1,.08,4200);else if(s%2)noise(t,.03,.03,9000);
   nextT+=.108;step++}}
 /* ---------- scheletro: coordinate del disegno originale ---------- */
@@ -58,7 +59,7 @@ function drawBody(id,p,face,hs){const im=hs?small(id):IM[id],M=META[id],z=hs?.4:
  const L=p.lean*RAD,B=leg(p,J.hiB,J.knB,J.anB,p.bx,p.by),F=leg(p,J.hiF,J.knF,J.anF,p.fx,p.fy);
  const a=(l,foot)=>{const s=foot==='B';pt('th'+foot,l.h,s?J.hiB:J.hiF,l.r1);pt('ft'+foot,l.t,s?J.anB:J.anF,(s?p.br:p.fr)*RAD);pt('sh'+foot,l.k,s?J.knB:J.knF,l.r2)};
  const high=p.by<-180;if(!high)a(B,'B');a(F,'F');
- pt('to',pelT(p,PEL),PEL,L);pt(face<0&&M.hm?'hm':'he',pelT(p,J.he),J.he,L+p.head*RAD);if(high)a(B,'B');
+ if(M.ta)pt('ta',pelT(p,[104,286]),[104,286],L+Math.sin(performance.now()*.018)*.4);pt('to',pelT(p,PEL),PEL,L);pt(face<0&&M.hm?'hm':'he',pelT(p,J.he),J.he,L+p.head*RAD);if(high)a(B,'B');
  for(const s of['B','F']){const sh=J['sh'+s],el=J['el'+s],o=pelT(p,[sh[0]+p.tw*(s==='B'?1:-.55),sh[1]]),ru=L+p['u'+s]*RAD,e=add(o,sh,el,ru);pt('u'+s,o,sh,ru);pt('f'+s,e,el,L+p['f'+s]*RAD)}
 }
 

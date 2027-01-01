@@ -19,9 +19,12 @@ export default function GiornataDaMammaPage() {
     <Contenitore className="pb-12 pt-8">
       <JsonLd data={jsonLdFaq(domande)} />
       <header className="mb-8 flex flex-col gap-4">
-        <span className="w-fit rounded-full bg-crema-scuro px-3.5 py-1 text-xs font-extrabold uppercase tracking-wide text-notte">
-          Per le mamme · gratis
-        </span>
+        <Link
+          href="/per-le-mamme#giochi"
+          className="w-fit rounded-full bg-crema-scuro px-3.5 py-1 text-xs font-extrabold uppercase tracking-wide text-notte"
+        >
+          Giochi per le mamme · gratis
+        </Link>
         <h1 className="text-3xl font-extrabold text-notte sm:text-4xl">{GIORNATA.titolo}: il gioco per mamme</h1>
         <p className="max-w-2xl text-lg text-notte-tenue">
           Un gioco gratuito a livelli, in stile sala giochi anni Novanta, dalla colazione alla nanna. Si corre, si salta,
@@ -60,6 +63,7 @@ export default function GiornataDaMammaPage() {
 
       <section className="mt-12">
         <h2 className="text-2xl font-extrabold text-notte">I dieci livelli</h2>
+        <p className="mt-2 text-lg text-notte-tenue">Sono tutti aperti da subito: si giocano nell&apos;ordine che vuoi.</p>
         <ol className="mt-4 grid gap-3 sm:grid-cols-2">
           {LIVELLI_GIORNATA.map((l) => (
             <li key={l.ora} className="flex items-baseline gap-4 rounded-[1.2rem] border border-notte/10 bg-white px-5 py-4">
