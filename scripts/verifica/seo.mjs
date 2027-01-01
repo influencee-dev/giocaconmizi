@@ -384,6 +384,34 @@ ok(
     mappa.includes("/foglie-da-colorare</loc>") && gioco.includes('href="/foglie-da-colorare"') && disegni.includes('href="/foglie-da-colorare"'));
 }
 
+// Analisi SEO e GEO dell'1/1/2027. Ogni scheda di gioco porta ad altri quattro giochi e si
+// presenta col nome Giocamizi; nessun gioco resta senza link da un'altra scheda; /per-insegnanti
+// non ha link morti (ne aveva sei, verso competenze senza pagina); llms.txt dice Giocamizi.
+{
+  const schedeGiochi = locs.map((l) => new URL(l).pathname).filter((x) => /^\/giochi\/[a-z0-9-]+$/.test(x) && x !== "/giochi/album");
+  const storte = [];
+  const ricevuti = new Set();
+  for (const scheda of schedeGiochi) {
+    const html = await testo(scheda);
+    const sezione = (html.split("data-giochi-vicini")[1] ?? "").split("</section>")[0];
+    const link = [...new Set([...sezione.matchAll(/href="(\/giochi\/[a-z0-9-]+)"/g)].map((m) => m[1]))];
+    const vicini = link.filter((l) => l !== scheda);
+    vicini.forEach((l) => ricevuti.add(l));
+    const inBreve = (html.split("data-in-breve-gioco")[1] ?? "").slice(0, 1200);
+    // I giochi del Natale si propongono solo tra loro: possono essere meno di quattro.
+    const minimo = scheda.includes("natale") ? 1 : 4;
+    if (vicini.length < minimo || link.length !== vicini.length || !inBreve.includes("Giocamizi")) storte.push(`${scheda} (${vicini.length})`);
+  }
+  ok("schede dei giochi: altri giochi simili e la risposta «In breve» col nome Giocamizi", schedeGiochi.length > 40 && storte.length === 0, storte.slice(0, 4).join(" "));
+  const soli = schedeGiochi.filter((g) => !ricevuti.has(g));
+  ok("schede dei giochi: ognuna riceve un link da almeno un'altra scheda", soli.length === 0, soli.join(" "));
+  const insegnanti = (await testo("/per-insegnanti")).match(/<main[\s\S]*<\/main>/)?.[0] ?? "";
+  const morti = [];
+  for (const l of new Set([...insegnanti.matchAll(/href="(\/[^"#?]*)"/g)].map((m) => m[1]))) if ((await fetch(`${BASE}${l}`)).status !== 200) morti.push(l);
+  ok("per insegnanti: tutti i link della pagina rispondono", insegnanti.length > 0 && morti.length === 0, morti.join(" "));
+  ok("llms.txt: il sito si chiama Giocamizi", (await testo("/llms.txt")).startsWith("# Giocamizi\n"));
+}
+
 // Pagine sorelle (1/1/2027): la pagina feste di una città porta ai listing e alle schede
 // della stessa città, per tipo di posto; ogni link deve rispondere 200.
 {

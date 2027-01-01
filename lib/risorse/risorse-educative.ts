@@ -83,7 +83,7 @@ export const AVVISO_LINK =
   "Link esterno: la presenza non implica partnership, approvazione o sponsorizzazione.";
 
 export const RISPOSTA_BREVE =
-  "Gioca con Mizi raccoglie scuole paritarie, cooperative educative, blog per genitori, schede per insegnanti, progetti di coding e siti di fiabe utili ai bambini da 3 a 12 anni. Ogni realtà ha una scheda con cosa fa, per chi e il sito ufficiale; quelle sul territorio sono divise per provincia.";
+  "Giocamizi raccoglie scuole paritarie, cooperative educative, blog per genitori, schede per insegnanti, progetti di coding e siti di fiabe utili ai bambini da 3 a 12 anni. Ogni realtà ha una scheda con cosa fa, per chi e il sito ufficiale; quelle sul territorio sono divise per provincia.";
 
 export const DISCLAIMER =
   "Le informazioni arrivano dai siti ufficiali delle realtà elencate: prima di usare un servizio verifica modalità, costi, privacy e disponibilità direttamente alla fonte. Una scheda non implica collaborazione o approvazione reciproca, salvo indicazione esplicita.";
@@ -91,7 +91,7 @@ export const DISCLAIMER =
 /** Le FAQ visibili in pagina: lo stesso testo va nel JSON-LD FAQPage. */
 export const FAQ_RISORSE = [
   {
-    domanda: "Le risorse elencate sono partner di Gioca con Mizi?",
+    domanda: "Le risorse elencate sono partner di Giocamizi?",
     risposta:
       "No, salvo indicazione esplicita. Le realtà sono elencate perché utili a bambini, famiglie e insegnanti: la presenza non implica partnership, approvazione o sponsorizzazione.",
   },

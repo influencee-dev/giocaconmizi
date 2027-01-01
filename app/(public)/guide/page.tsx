@@ -24,7 +24,7 @@ export default function GuidePage() {
     <Contenitore largo className="pb-10 pt-8">
       <JsonLd
         data={jsonLdElenco(
-          "Guide per i genitori — Gioca con Mizi",
+          "Guide per i genitori — Giocamizi",
           guide.map((g) => ({ nome: g.titolo, percorso: `/guide/${g.slug}` })),
         )}
       />

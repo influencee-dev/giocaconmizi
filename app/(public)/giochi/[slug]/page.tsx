@@ -4,8 +4,11 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { games } from "@/games/registry";
 import { testoGioco } from "@/lib/contenuti/content";
-import { titoloPagina } from "@/lib/seo/seo";
-import { Contenitore, Prosa } from "@/components/ui";
+import { giochiVicini, paginaCompetenza } from "@/lib/giochi/competenze";
+import { classi, etichettaClasse, riassunto, titoloPagina } from "@/lib/seo/seo";
+import { CardGioco, Contenitore, Prosa, TitoloSezione } from "@/components/ui";
+import { InBreve } from "@/components/vetrina";
+import { IconaGioco } from "@/components/icone";
 import { FigurinaDelGioco } from "@/components/giochi/FigurinaDelGioco";
 import {
   JsonLd,
@@ -21,15 +24,26 @@ export function generateStaticParams() {
   return games.map((g) => ({ slug: g.slug }));
 }
 
+/** «dai 6 agli 8 anni»: davanti a 8 e 11 ci vuole l'apostrofo nella voce, quindi «agli». */
+function fasciaEta(min: number, max: number) {
+  const agli = (n: number) => n === 8 || n === 11;
+  return `${agli(min) ? "dagli" : "dai"} ${min} ${agli(max) ? "agli" : "ai"} ${max} anni`;
+}
+
+/** Le materie che si ritrovano nelle pagine «Esercizi di … elementare». */
+const DI_SCUOLA = ["matematica", "numeri", "tempo", "ortografia", "lettura", "comprensione", "fonetica", "alfabeto", "scienze"];
+
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { slug } = await params;
   const gioco = games.find((g) => g.slug === slug);
   if (!gioco) return {};
 
   const testo = testoGioco(slug);
-  const descrizione =
+  // Oltre i 155 caratteri Google taglia a metà parola: qui si chiude a fine frase.
+  const descrizione = riassunto(
     testo?.description ??
-    `${gioco.title}: gioco educativo gratis per bambini dai ${gioco.ageMin} ai ${gioco.ageMax} anni. Senza pubblicità e senza timer.`;
+      `${gioco.title}: gioco educativo gratis per bambini ${fasciaEta(gioco.ageMin, gioco.ageMax)}. Senza pubblicità e senza timer.`,
+  );
 
   // Il titolo per Google nomina quello che la gente cerca; il nome del gioco resta nell'H1.
   const titolo = testo?.titoloSeo ?? gioco.title;
@@ -48,6 +62,12 @@ export default async function GiocoPage({ params }: Params) {
 
   const testo = testoGioco(slug);
   const descrizione = testo?.description ?? gioco.mechanic;
+  const vicini = giochiVicini(gioco, games);
+  const competenza = paginaCompetenza(gioco.skill);
+  // Prima elementare = 6 anni … quinta = 10 (come in /compiti-vacanze/[classe]).
+  const classiDelGioco = DI_SCUOLA.includes(gioco.skill)
+    ? classi.filter((_, i) => i + 6 >= gioco.ageMin && i + 6 <= gioco.ageMax)
+    : [];
 
   return (
     <Contenitore className="py-10">
@@ -146,6 +166,15 @@ export default async function GiocoPage({ params }: Params) {
           </div>
         </aside>
 
+        {/* La risposta che si regge da sola, col nome del sito: è quella che citano le AI. */}
+        {gioco.status === "live" && (
+          <div className="mt-10 lg:col-start-1" data-in-breve-gioco>
+            <InBreve>
+              {`«${gioco.title}» è un gioco online gratuito di Giocamizi per bambini ${fasciaEta(gioco.ageMin, gioco.ageMax)}. Che cosa allena: ${gioco.subskill}. Una partita dura circa ${gioco.minutes} minuti e si gioca dal browser del telefono, del tablet o del computer, senza registrazione, senza pubblicità e senza timer.`}
+            </InBreve>
+          </div>
+        )}
+
         {testo && (
           <div className="mt-10 lg:col-start-1">
             {/* Il titolo del testo è già l'h1 della pagina: qui si toglie, una pagina ha un solo h1. */}
@@ -153,6 +182,40 @@ export default async function GiocoPage({ params }: Params) {
           </div>
         )}
       </div>
+
+      {/* Dall'1/1/2027: prima una scheda portava solo al catalogo e all'età. */}
+      <section className="mt-12" data-giochi-vicini>
+        <TitoloSezione>Altri giochi come questo</TitoloSezione>
+        <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
+          {vicini.map((g) => (
+            <CardGioco
+              key={g.slug}
+              slug={g.slug}
+              titolo={g.title}
+              descrizione={g.subskill}
+              eta={`${g.ageMin}–${g.ageMax}`}
+              minuti={g.minutes}
+              illustrazione={<IconaGioco slug={g.slug} skill={g.skill} />}
+              compatta
+            />
+          ))}
+        </div>
+        <div className="mt-5 flex flex-wrap gap-2">
+          {[
+            ...(competenza ? [{ nome: competenza.nome, percorso: competenza.percorso }] : []),
+            ...classiDelGioco.map((c) => ({ nome: `Esercizi di ${etichettaClasse(c)}`, percorso: `/compiti-vacanze/${c}` })),
+            { nome: `Giochi per bambini di ${gioco.ageMin} anni`, percorso: `/giochi/eta/${gioco.ageMin}-anni` },
+          ].map((l) => (
+            <Link
+              key={l.percorso}
+              href={l.percorso}
+              className="flex min-h-11 items-center rounded-bolla border-2 border-crema-scuro bg-white px-4 py-2 font-bold text-notte hover:border-viola"
+            >
+              {l.nome}
+            </Link>
+          ))}
+        </div>
+      </section>
     </Contenitore>
   );
 }

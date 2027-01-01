@@ -24,7 +24,7 @@ export default function FestePage() {
       <JsonLd data={jsonLdBreadcrumb([{ nome: "Feste", percorso: "/feste" }])} />
       <JsonLd
         data={jsonLdElenco(
-          "Feste di compleanno per bambini città per città — Gioca con Mizi",
+          "Feste di compleanno per bambini città per città — Giocamizi",
           CITTA_FESTE.map((c) => ({
             nome: `Festa di compleanno per bambini a ${c.citta}`,
             percorso: `/feste/${c.slug}`,

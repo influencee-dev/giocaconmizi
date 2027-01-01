@@ -130,7 +130,7 @@ export default async function ListingPage({ params }: P) {
       </h1>
       <p className="mt-2 text-sm font-bold text-notte-tenue">
         Aggiornato a {new Date(cittaFeste(citta)?.aggiornata ?? Date.now()).toLocaleDateString("it-IT", { month: "long", year: "numeric" })} · solo posti
-        verificati, nessun accordo commerciale
+        verificati da Giocamizi, nessun accordo commerciale
       </p>
 
       <div className="mt-6">

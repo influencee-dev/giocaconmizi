@@ -233,8 +233,12 @@
       "difficolta": 19,
       "sezione": "matematica",
       "pagina": "/giochi/maggiore-minore-uguale",
-      "stato": "c-e",
-      "cosa_fare": "Il titolo va già bene: servono link da altre pagine."
+      "stato": "fatto",
+      "cosa_fare": "Il titolo va già bene: servono link da altre pagine.",
+      "fatto": {
+        "data": "2027-01-01",
+        "come": "titoloSeo «Maggiore, minore o uguale: gioco ed esercizi online» e sezione sui tre segni; link dalle altre schede di matematica"
+      }
     },
     {
       "ricerca": "sottrazioni con il cambio",
@@ -303,8 +307,12 @@
       "difficolta": 17,
       "sezione": "matematica",
       "pagina": "/giochi/decine-e-unita",
-      "stato": "c-e",
-      "cosa_fare": "Titolo giusto."
+      "stato": "fatto",
+      "cosa_fare": "Titolo giusto.",
+      "fatto": {
+        "data": "2027-01-01",
+        "come": "titoloSeo «Decine e unità: gioco online per prima e seconda»"
+      }
     },
     {
       "ricerca": "maggiore minore uguale classe prima",
@@ -347,9 +355,13 @@
       "difficolta": 15,
       "sezione": "italiano",
       "pagina": "/giochi/le-doppie",
-      "stato": "c-e",
+      "stato": "fatto",
       "cosa_fare": "Aggiungere in pagina un elenco di parole con le doppie, divise per lettera.",
-      "nota": "27/11: elenco delle parole con le doppie lettera per lettera scritto nella pagina."
+      "nota": "27/11: elenco delle parole con le doppie lettera per lettera scritto nella pagina.",
+      "fatto": {
+        "data": "2027-01-01",
+        "come": "titoloSeo «Parole con le doppie: esercizi e gioco online»"
+      }
     },
     {
       "ricerca": "le parole doppie",
@@ -357,9 +369,13 @@
       "difficolta": 17,
       "sezione": "italiano",
       "pagina": "/giochi/le-doppie",
-      "stato": "c-e",
+      "stato": "fatto",
       "cosa_fare": "Stessa pagina.",
-      "nota": "27/11: elenco delle parole con le doppie scritto nella pagina."
+      "nota": "27/11: elenco delle parole con le doppie scritto nella pagina.",
+      "fatto": {
+        "data": "2027-01-01",
+        "come": "titoloSeo «Parole con le doppie: esercizi e gioco online»"
+      }
     },
     {
       "ricerca": "parole con tre doppie",
@@ -494,8 +510,12 @@
       "difficolta": 26,
       "sezione": "scienze",
       "pagina": "/giochi/le-parti-della-pianta",
-      "stato": "c-e",
-      "cosa_fare": "Titolo giusto."
+      "stato": "fatto",
+      "cosa_fare": "Titolo giusto.",
+      "fatto": {
+        "data": "2027-01-01",
+        "come": "titoloSeo «Le parti della pianta: gioco online per bambini»"
+      }
     },
     {
       "ricerca": "causa ed effetto",
@@ -503,8 +523,12 @@
       "difficolta": 24,
       "sezione": "scienze",
       "pagina": "/giochi/causa-ed-effetto",
-      "stato": "c-e",
-      "cosa_fare": "Titolo giusto."
+      "stato": "fatto",
+      "cosa_fare": "Titolo giusto.",
+      "fatto": {
+        "data": "2027-01-01",
+        "come": "titoloSeo «Causa ed effetto: gioco per la classe seconda» e sei frasi di esempio"
+      }
     },
     {
       "ricerca": "disegni da colorare",
@@ -1072,6 +1096,48 @@
       "pagina": "/ludoteche/roma",
       "stato": "c-e",
       "cosa_fare": "Misurata l'1/1/2027 (Ubersuggest). Stessa pagina modello di Milano."
+    },
+    {
+      "ricerca": "giochi lim",
+      "volume": 480,
+      "difficolta": 13,
+      "sezione": "giochi",
+      "pagina": "/per-insegnanti",
+      "stato": "fatto",
+      "cosa_fare": "La pagina per le scuole nominava la LIM solo nel testo.",
+      "fatto": {
+        "data": "2027-01-01",
+        "come": "titolo e H1 «Giochi per la LIM», risposta in apertura, quattro FAQ"
+      },
+      "nota": "Volume e difficoltà da Ubersuggest, Italia, 1/1/2027."
+    },
+    {
+      "ricerca": "causa effetto classe seconda",
+      "volume": 590,
+      "difficolta": 29,
+      "sezione": "scienze",
+      "pagina": "/giochi/causa-ed-effetto",
+      "stato": "fatto",
+      "cosa_fare": "Nominare la classe nel titolo.",
+      "fatto": {
+        "data": "2027-01-01",
+        "come": "titoloSeo con «classe seconda» e frasi di esempio"
+      },
+      "nota": "Volume e difficoltà da Ubersuggest, Italia, 1/1/2027."
+    },
+    {
+      "ricerca": "gioco di memoria online",
+      "volume": 170,
+      "difficolta": 18,
+      "sezione": "giochi",
+      "pagina": "/giochi/cosa-manca",
+      "stato": "fatto",
+      "cosa_fare": "Il gioco era online senza la scheda di testo.",
+      "fatto": {
+        "data": "2027-01-01",
+        "come": "scheda nuova content/games/cosa-manca.md con titoloSeo e FAQ"
+      },
+      "nota": "Volume e difficoltà da Ubersuggest, Italia, 1/1/2027."
     }
   ]
 }

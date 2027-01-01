@@ -8,7 +8,7 @@ import { AGGIORNATA, REGISTRO, TITOLARE } from "@/lib/contenuti/legal";
 export const metadata: Metadata = {
   title: "Cookie policy",
   description:
-    "Cosa salva Gioca con Mizi nel tuo browser: solo elementi tecnici, nessun tracciatore di terze parti, nessun cookie pubblicitario. Per questo non c'è il banner.",
+    "Cosa salva Giocamizi nel tuo browser: solo elementi tecnici, nessun tracciatore di terze parti, nessun cookie pubblicitario. Per questo non c'è il banner.",
   alternates: { canonical: "/cookie" },
 };
 

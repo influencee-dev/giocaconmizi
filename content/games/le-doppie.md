@@ -1,6 +1,6 @@
 ---
 title: "Le doppie"
-titoloSeo: "Le doppie: esercizi e gioco online per bambini"
+titoloSeo: "Parole con le doppie: esercizi e gioco online"
 slug: le-doppie
 ageMin: 6
 ageMax: 8

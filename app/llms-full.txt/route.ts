@@ -24,7 +24,7 @@ async function testo(): Promise<string> {
   const risposte = await pubblicate();
   const parti: string[] = [];
 
-  parti.push(`# Gioca con Mizi — testo completo
+  parti.push(`# Giocamizi — testo completo
 
 > Giochi educativi, storie, coding e biglietti di compleanno per bambini dai 3 ai 12 anni, in italiano, gratis, senza pubblicità e senza timer. Creato da Giorgia Palazzo. Questo file raccoglie il testo integrale delle guide per i genitori, delle pagine sulle feste di compleanno città per città e delle schede dei giochi. La mappa corta del sito è in ${url("/llms.txt")}.
 
