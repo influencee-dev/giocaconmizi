@@ -12,9 +12,9 @@ import { JsonLd, jsonLdBreadcrumb, jsonLdElenco } from "@/components/seo/JsonLd"
 import { CtaAttivita } from "@/components/directory/Briciole";
 
 export const metadata: Metadata = {
-  title: "Feste di compleanno per bambini: le location città per città",
+  title: "Feste di compleanno per bambini, città per città",
   description:
-    "Dove festeggiare il compleanno dei bambini, città per città: ludoteche, sale feste e spazi gioco raccontati dalle famiglie, con inviti gratis e consigli pratici.",
+    "Dove festeggiare il compleanno dei bambini, città per città: ludoteche, sale feste e spazi gioco verificati, con inviti gratis e consigli pratici.",
   alternates: { canonical: "/feste" },
 };
 

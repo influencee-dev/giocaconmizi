@@ -3,12 +3,12 @@ import Link from "next/link";
 import { CtaAttivita } from "@/components/directory/Briciole";
 import { notFound } from "next/navigation";
 import { CITTA_FESTE, cittaFeste, localiDaFesta } from "@/lib/directory/feste";
-import { CATEGORIE_ATTIVE, SCHEDE, categoriaDi, haListing, percorsoScheda, schedeDi, slugify } from "@/lib/directory/directory";
+import { CATEGORIE_ATTIVE, REGIONE, SCHEDE, categoriaDi, haListing, percorsoScheda, schedeDi, slugify } from "@/lib/directory/directory";
 import { pubblicate } from "@/lib/directory/directory-db";
 import { Contenitore, Faq, TitoloSezione } from "@/components/ui";
 import { ReelInstagram } from "@/components/feste/ReelInstagram";
 import { JsonLd, jsonLdBreadcrumb, jsonLdFaq } from "@/components/seo/JsonLd";
-import { site, titoloPagina } from "@/lib/seo/seo";
+import { riassunto, site, titoloCheSta, url } from "@/lib/seo/seo";
 import { cittaVicine } from "@/lib/directory/coordinate-citta";
 import { cerimonieDi, elencoCerimonie } from "@/lib/directory/cerimonie";
 
@@ -34,8 +34,16 @@ export async function generateMetadata({
   const voce = cittaFeste(citta);
   if (!voce) return {};
   return {
-    title: titoloPagina(`Festa di compleanno per bambini a ${voce.citta}: dove farla`),
-    description: `Le location per una festa di compleanno per bambini a ${voce.citta}, zona per zona: ludoteche, sale feste e spazi gioco, con consigli su inviti, conferme e budget.`,
+    title: titoloCheSta(`Festa di compleanno per bambini a ${voce.citta}: dove farla`, `Festa di compleanno per bambini a ${voce.citta}`),
+    // Con i nomi delle prime location (1/1/2027): prima era una frase uguale in 110 pagine,
+    // lunga 156-160 caratteri, e Google la tagliava.
+    description: riassunto(
+      (() => {
+        const nomi = localiDaFesta(voce).map((l) => l.nome);
+        const chi = nomi.length <= 3 ? nomi.join(", ") : `${nomi.slice(0, 3).join(", ")} e altre ${nomi.length - 3}`;
+        return `Dove fare la festa di compleanno per bambini a ${voce.citta}: ${chi}. Zone, cosa chiedere e inviti gratis.`;
+      })(),
+    ),
     alternates: { canonical: `/feste/${voce.slug}` },
   };
 }
@@ -53,8 +61,17 @@ function jsonLdLocali(voce: NonNullable<ReturnType<typeof cittaFeste>>) {
         "@type": "LocalBusiness",
         name: l.nome,
         description: `${l.tipo} — ${l.zona}`,
-        address: { "@type": "PostalAddress", addressLocality: voce.citta, addressCountry: "IT" },
-        ...(l.sito ? { url: l.sito } : {}),
+        address: {
+          "@type": "PostalAddress",
+          addressLocality: voce.citta,
+          ...(REGIONE[voce.slug] ? { addressRegion: REGIONE[voce.slug] } : {}),
+          addressCountry: "IT",
+        },
+        // La nostra scheda come indirizzo, il sito ufficiale in sameAs (1/1/2027).
+        ...(() => {
+          const s = SCHEDE.find((x) => x.cittaSlug === voce.slug && x.nome === l.nome);
+          return s ? { url: url(percorsoScheda(s)), ...(l.sito ? { sameAs: [l.sito] } : {}) } : l.sito ? { url: l.sito } : {};
+        })(),
       },
     })),
   };
@@ -113,6 +130,7 @@ export default async function FestaCittaPage({
       </h1>
       <p className="mt-2 text-sm font-bold text-notte-tenue">
         {locali.length} location per zona · aggiornata da {site.nome}
+        {voce.aggiornata ? ` a ${new Date(voce.aggiornata).toLocaleDateString("it-IT", { month: "long", year: "numeric" })}` : ""}
       </p>
 
       {/* La risposta in breve: il blocco pensato per essere citato dalle AI. */}

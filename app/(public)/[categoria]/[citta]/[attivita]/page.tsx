@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Condividi } from "@/components/ui/Condividi";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { SCHEDE, datiCard, haListing, percorsoScheda, scheda, schedeDi, comeSiContano } from "@/lib/directory/directory";
+import { REGIONE, SCHEDE, datiCard, haListing, percorsoScheda, scheda, schedeDi, comeSiContano } from "@/lib/directory/directory";
 import { chiaveScheda, conModifiche, pubblicate, type DatiModifica } from "@/lib/directory/directory-db";
 import { url, riassunto, titoloScheda } from "@/lib/seo/seo";
 import { Contenitore, Faq, TitoloSezione } from "@/components/ui";
@@ -150,7 +150,21 @@ export default async function SchedaPage({ params }: P) {
     .map((x) => conModifiche(x, p))
     .filter((x): x is NonNullable<typeof x> => x !== null)
     .slice(0, 3);
-  const faq = cat.faq.map((f) => ({ ...f }));
+  // Due domande di QUESTO posto (dai dati della scheda), poi due della categoria: prima le
+  // 600 schede avevano le stesse domande della loro categoria, parola per parola (1/1/2027).
+  const faq = [
+    {
+      domanda: `Si può fare la festa di compleanno da ${s.nome}?`,
+      risposta: faFeste
+        ? `Sì: dalle fonti che abbiamo letto ${s.nome} organizza feste di compleanno per bambini. Pacchetti, età, numero di invitati e prezzi si chiedono direttamente: fatevi dare un preventivo scritto con tutto quello che è incluso.`
+        : `Dalle fonti che abbiamo letto non risulta che ${s.nome} organizzi feste di compleanno: è un posto per un'uscita con i bambini. Le location per la festa a ${s.citta} sono nella pagina delle feste di compleanno in città.`,
+    },
+    {
+      domanda: `Dove si trova ${s.nome}?`,
+      risposta: `${s.nome} è a ${s.citta}${s.zona && s.zona !== s.citta ? ` (${s.zona})` : ""}. Prima di andare controllate indirizzo, giorni e orari sul sito ufficiale${s.sito ? ", che trovate nella scheda" : ""}.`,
+    },
+    ...cat.faq.slice(0, 2),
+  ];
   const card = datiCard(s);
   const offre = ESPERIENZE.filter((e) => card.esperienze.includes(e.id) && e.gruppo !== "Dove");
   // La scheda estesa compilata dall'attività (lib/scheda-campi.ts), se Giorgia l'ha accettata.
@@ -199,7 +213,17 @@ export default async function SchedaPage({ params }: P) {
             name: s.nome,
             description: s.descrizione,
             url: url(percorsoScheda(s)),
-            address: { "@type": "PostalAddress", ...(s.extra.indirizzo ? { streetAddress: s.extra.indirizzo } : {}), addressLocality: s.citta, addressRegion: s.zona, addressCountry: "IT" },
+            // addressRegion è la regione (prima ci finiva la zona, «via Bistolfi»): la via va in
+            // streetAddress solo se la zona comincia davvero con una via.
+            address: {
+              "@type": "PostalAddress",
+              ...(s.extra.indirizzo
+                ? { streetAddress: s.extra.indirizzo }
+                : /^(via|viale|piazza|piazzale|corso|largo|strada|vicolo|località|contrada)\s/i.test(s.zona) ? { streetAddress: s.zona.split(/[,(]/)[0].trim() } : {}),
+              addressLocality: s.citta,
+              ...(REGIONE[s.cittaSlug] ? { addressRegion: REGIONE[s.cittaSlug] } : {}),
+              addressCountry: "IT",
+            },
             ...(s.extra.telefono ? { telephone: s.extra.telefono } : {}),
             ...(sameAs.length ? { sameAs } : {}),
             ...jsonLdEstesa(cat.slug, estesa),

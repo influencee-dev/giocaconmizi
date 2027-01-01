@@ -285,6 +285,28 @@ ok(
   ok("titoli: nelle pagine con la regola nuova il nome del sito non allunga un titolo già lungo", conCoda.length <= 12, `${conCoda.length} pagine, es. ${conCoda.slice(0, 3).join(" ")}`);
   const oltre70 = teste.filter((t) => t.titolo.length > 70);
   ok("titoli: oltre i 70 caratteri resta meno del 6% delle pagine", oltre70.length < teste.length * 0.06, `${oltre70.length} su ${teste.length}`);
+
+  // Analisi SEO della directory (1/1/2027). Hub, elenchi per città e pagine feste: la descrizione
+  // sta intera nei risultati (90 pagine feste su 110 e 10 hub su 14 superavano i 155 caratteri).
+  const directory = teste.filter((t) => /^\/feste(\/|$)/.test(t.percorso) || elenchi.includes(t) || schede.includes(t));
+  const descLunghe = directory.filter((t) => t.descrizione.length > 155).map((t) => `${t.percorso} (${t.descrizione.length})`);
+  ok("directory e feste: la descrizione sta nei 155 caratteri", directory.length > 700 && descLunghe.length === 0, `${directory.length} pagine; ${descLunghe.slice(0, 3).join(" ")}`);
+  const titoliFeste = teste.filter((t) => /^\/feste\/[a-z-]+$/.test(t.percorso) && t.titolo.length > TITOLO_MAX).map((t) => `${t.percorso} (${t.titolo.length})`);
+  ok("feste per città: il titolo sta in 65 caratteri", titoliFeste.length === 0, titoliFeste.slice(0, 3).join(" "));
+}
+
+// 3-quinquies. Schede della directory: il tipo è la parola cercata («parco avventura torino»), e
+// nei dati strutturati la regione è una regione (1/1/2027: prima il titolo perdeva il tipo per
+// tenere « — Giocamizi», e in addressRegion finiva la zona, «via Bistolfi»).
+{
+  const avventura = await testo("/parchi-avventura/milano/tree-experience-milano-corvetto");
+  const titolo = avventura.match(/<title>([^<]*)<\/title>/)?.[1] ?? "";
+  ok("scheda: il tipo resta nel titolo anche quando il nome è lungo", /parco avventura/i.test(titolo), titolo);
+  const ld = [...avventura.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map((m) => JSON.parse(m[1]));
+  const posto = ld.find((d) => d.address);
+  ok("scheda: addressRegion è la regione", posto?.address?.addressRegion === "Lombardia", JSON.stringify(posto?.address ?? {}));
+  const domande = ld.find((d) => d["@type"] === "FAQPage")?.mainEntity?.map((q) => q.name) ?? [];
+  ok("scheda: le prime domande frequenti parlano di quel posto", domande.slice(0, 2).every((d) => d.includes("Tree Experience Milano Corvetto")), domande.slice(0, 2).join(" | "));
 }
 
 // 3-quater. «Leggi anche»: le guide gemelle si linkano tra loro (dal 20/11/2026).

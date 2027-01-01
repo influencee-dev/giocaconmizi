@@ -1037,6 +1037,41 @@
         "data": "2026-11-27",
         "come": "Titolo di /storie «Favole della buonanotte brevi…» e durata di lettura nella prima frase."
       }
+    },
+    {
+      "ricerca": "parco avventura torino",
+      "volume": 1900,
+      "difficolta": 15,
+      "sezione": "locali",
+      "pagina": "/parchi-avventura/torino/parco-avventura-tre-querce",
+      "stato": "da-sistemare",
+      "cosa_fare": "Misurata l'1/1/2027 (Ubersuggest, picco 3.600 ad aprile-agosto). A Torino c'è un parco avventura solo: la pagina /parchi-avventura/torino nasce con il secondo, vero e verificato (cantiere 14). Intanto risponde la scheda, con «parco avventura» e «Torino» nel titolo."
+    },
+    {
+      "ricerca": "ludoteca milano",
+      "volume": 880,
+      "difficolta": 15,
+      "sezione": "locali",
+      "pagina": "/ludoteche/milano",
+      "stato": "c-e",
+      "cosa_fare": "Misurata l'1/1/2027 (Ubersuggest). Titolo «Ludoteche a Milano: dove fare la festa»; dal 1/1/2027 i nomi dei posti nella descrizione."
+    },
+    {
+      "ricerca": "fattoria didattica roma",
+      "volume": 590,
+      "difficolta": 13,
+      "sezione": "locali",
+      "stato": "manca",
+      "cosa_fare": "Misurata l'1/1/2027 (Ubersuggest, picco 1.000 a marzo-aprile). A Roma non c'è nessuna fattoria didattica in directory: servono due schede vere per aprire /fattorie-didattiche/roma (cantiere 14)."
+    },
+    {
+      "ricerca": "ludoteca roma",
+      "volume": 390,
+      "difficolta": 15,
+      "sezione": "locali",
+      "pagina": "/ludoteche/roma",
+      "stato": "c-e",
+      "cosa_fare": "Misurata l'1/1/2027 (Ubersuggest). Stessa pagina modello di Milano."
     }
   ]
 }

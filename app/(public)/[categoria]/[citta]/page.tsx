@@ -5,7 +5,7 @@ import { CATEGORIE_ATTIVE, LISTING, categoria, datiCard, faqFesteListing, haList
 import { RicercaCosaDove } from "@/components/directory/RicercaCosaDove";
 import { cittaFeste } from "@/lib/directory/feste";
 import { conModifiche, pubblicate } from "@/lib/directory/directory-db";
-import { titoloCheSta, url } from "@/lib/seo/seo";
+import { riassunto, titoloCheSta, url } from "@/lib/seo/seo";
 import { Contenitore, Faq, TitoloSezione } from "@/components/ui";
 import { JsonLd, jsonLdBreadcrumb, jsonLdFaq } from "@/components/seo/JsonLd";
 import { Briciole, CtaAttivita, InBreve } from "@/components/directory/Briciole";
@@ -35,6 +35,12 @@ async function dati(params: P["params"]) {
   return { cat, schede, nomeCitta: schede[0].citta, citta };
 }
 
+/** «A, B, C e D» fino a quattro nomi, poi «A, B, C e altri 3 posti» (posto: va bene per ogni categoria). */
+function nomiCorti(nomi: string[]) {
+  if (nomi.length <= 4) return nomi.length > 1 ? `${nomi.slice(0, -1).join(", ")} e ${nomi.at(-1)}` : (nomi[0] ?? "");
+  return `${nomi.slice(0, 3).join(", ")} e altri ${nomi.length - 3} posti`;
+}
+
 export async function generateMetadata({ params }: P): Promise<Metadata> {
   const d = await dati(params);
   if (!d) return {};
@@ -58,11 +64,16 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
             `${d.cat.nome} a ${d.nomeCitta}: cosa c'è per i bambini`,
             `${d.cat.nome} a ${d.nomeCitta}`,
           ),
-    description: d.cat.giornata
-      ? `${quanti(d.cat, d.schede.length)} a ${d.nomeCitta} e dintorni: cosa c'è per i bambini, quando aprono e cosa controllare prima di partire.`
-      : d.schede.some((s) => s.festa)
-        ? `${quanti(d.cat, d.schede.length)} a ${d.nomeCitta}, zona per zona: tipo di spazio, feste di compleanno e consigli prima di prenotare.`
-        : `${quanti(d.cat, d.schede.length)} a ${d.nomeCitta}: cosa si fa con i bambini, per quali età e cosa controllare prima di andare.`,
+    // I nomi veri dei posti nella descrizione (1/1/2027): chi cerca «ludoteca milano» vede
+    // subito quali sono, invece di una frase uguale in 115 pagine.
+    description: riassunto(
+      `${quanti(d.cat, d.schede.length)} a ${d.nomeCitta}${d.cat.giornata ? " e dintorni" : ""}: ${nomiCorti(d.schede.map((s) => s.nome))}. ` +
+        (d.cat.giornata
+          ? "Cosa c'è per i bambini, quando aprono e cosa controllare prima di partire."
+          : d.schede.some((s) => s.festa)
+            ? "Zone, feste di compleanno e cosa chiedere prima di prenotare."
+            : "Per quali età e cosa controllare prima di andare."),
+    ),
     alternates: { canonical: `/${d.cat.slug}/${d.citta}` },
   };
 }

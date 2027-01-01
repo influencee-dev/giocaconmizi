@@ -339,7 +339,10 @@ più attività ogni giorno»): almeno 8 schede nuove al giorno, sempre vere e
 verificate. Prima le città nuove (fino a 3, con 2 locali solidi ciascuna); poi,
 per arrivare a 8, attività nuove nelle città GIÀ aperte, partendo dalle più
 grandi con meno schede e dalle categorie della directory (fattorie didattiche,
-teatro, corsi, parchi): lì i locali solidi abbondano. Stesse regole di sempre
+teatro, corsi, parchi): lì i locali solidi abbondano. Dal 1/1/2027 (analisi SEO della
+directory, docs/piano-seo.md §14) prima la SECONDA scheda dove una categoria «da giornata» ha un
+posto solo: parchi avventura a Torino e Milano, fattorie didattiche a Roma (nessuna), poi Milano,
+Napoli, Torino: la seconda apre la pagina categoria + città, quella che la gente cerca. Stesse regole di sempre
 (sito ufficiale, segnali recenti, mai inventare, nome cercato nel file prima
 di aggiungerlo). Se in un giorno non si arriva a 8, si scrive perché.
 CONTATTI E MAIL DI OGNI ATTIVITÀ: vedi la sezione «Registro contatti

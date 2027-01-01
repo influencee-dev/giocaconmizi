@@ -87,7 +87,21 @@ export function titoloPagina(titolo: string): string | { absolute: string } {
 export function titoloScheda(s: { nome: string; tipo: string; citta: string }): string | { absolute: string } {
   // «parco giochi al coperto con gonfiabili e area per i più piccoli» → «parco giochi al coperto»
   const tipoCorto = s.tipo.split(/ con |, |: | \(| e | in | per /)[0];
-  return titoloCheSta(`${s.nome}, ${s.tipo} a ${s.citta}`, `${s.nome}, ${tipoCorto} a ${s.citta}`, `${s.nome} a ${s.citta}`);
+  // Il nome dice già la città («Tree Experience Milano Corvetto»): niente «a Milano» ripetuto.
+  const citta = new RegExp(`\\b${s.citta.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i").test(s.nome) ? "" : ` a ${s.citta}`;
+  // Il nome conta già come tipo («Parco Avventura Erice», «Fattoria La Cinta»): basta nome e città.
+  const giaNelNome = s.nome.toLowerCase().includes(tipoCorto.toLowerCase());
+  const forme = giaNelNome
+    ? [`${s.nome}${citta}`]
+    : [`${s.nome}, ${s.tipo}${citta}`, `${s.nome}, ${tipoCorto}${citta}`];
+  // 1/1/2027: il tipo è la parola cercata («parco avventura torino»): prima si lascia
+  // cadere « — Giocamizi» in coda, solo dopo il tipo. Prima succedeva il contrario: 73
+  // schede su 600 non avevano il tipo nel titolo (61 lo riprendono, alle altre non sta).
+  const scelta =
+    forme.find((f) => f.length + CODA_SITO.length <= TITOLO_MAX) ??
+    forme.find((f) => f.length <= TITOLO_MAX) ??
+    `${s.nome}${citta}`;
+  return titoloPagina(scelta);
 }
 
 /**

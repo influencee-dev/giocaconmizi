@@ -27,6 +27,7 @@ Stati: **fatto** · **in corso** · **da fare** · **da decidere** (serve una ri
 | 11 | Search Console, Bing e IndexNow | tutte | in corso: IndexNow fatto il 29/11/2026; Search Console e Bing Webmaster da Giorgia |
 | 12 | Entità per le AI: chi c'è dietro Giocamizi | tutte le risposte AI | fatto il 29/11/2026 |
 | 13 | Visibilità nelle risposte AI: misura e cura ogni settimana | tutte | in corso: metodo e strumenti il 17/12/2026 (`docs/metodo-visibilita-ai.md`), routine del mercoledì «Giocamizi · Visibilità AI» |
+| 14 | Directory: titoli, descrizioni e dati strutturati; le città delle categorie «da giornata» | parco avventura torino 1.900, ludoteca milano 880, fattoria didattica roma 590, ludoteca roma 390 | in corso: analisi e correzioni l'1/1/2027; restano le schede nuove (co-work) |
 
 ## 1. Titoli per Google dei giochi · fatto il 23/11/2026
 
@@ -238,4 +239,45 @@ location battesimo 260, location comunione 110 (Ubersuggest, 7/12). Si rigenera 
 crawler (il lunedì): `git fetch origin dati-crawler && git show FETCH_HEAD:schede.json > /tmp/schede.json
 && npx tsx scripts/crawler/cerimonie.ts /tmp/schede.json`. Prossimo passo: le pagine per occasione
 («location comunione a <città>») solo dove i posti sono almeno tre.
+
+## 14. Analisi SEO della directory · 1/1/2027
+
+Misura: le 840 pagine della directory (14 hub, 115 elenchi categoria + città, 600 schede, l'hub /feste e
+110 città delle feste) lette una per una sul server locale: titolo, descrizione, H1, canonical, JSON-LD,
+parole, testo uguale fra pagine, link in entrata. Tecnica sana: tutte 200, un H1, canonical su sé stesse,
+nessun titolo o descrizione doppi, nessuna scheda orfana, testo ripetuto fra pagine sotto il 35%.
+
+Ricerche locali misurate con Ubersuggest (Italia, 1/1/2027): la gente cerca «categoria + città»
+(parco avventura torino 1.900, picco 3.600 da aprile ad agosto; ludoteca milano 880; fattoria didattica
+roma 590, picco 1.000 a marzo-aprile; ludoteca roma 390), mentre «festa compleanno bambini + città» per
+Ubersuggest vale 0 in tutte le città provate. Le pagine che contano per il traffico locale sono quindi gli
+elenchi /categoria/città e le schede. Le quattro ricerche sono in `content/seo/parole-chiave.json`.
+
+Corretto l'1/1/2027:
+- Titoli delle schede (`titoloScheda` in lib/seo/seo.ts): quando non ci sta tutto, cade prima « — Giocamizi»
+  e poi il tipo. Prima era il contrario: 73 schede su 600 non avevano il tipo nel titolo («Tree Experience
+  Milano Corvetto a Milano»), 61 lo riprendono. Niente più città ripetuta se è già nel nome.
+- Descrizioni: le 110 città delle feste (90 oltre i 155 caratteri, tutte con la stessa frase) e i 115
+  elenchi dicono i nomi dei primi posti; hub e /feste sotto i 155. Tre titoli feste oltre i 65 accorciati.
+- Dati strutturati delle schede: `addressRegion` era la zona («via Bistolfi»), ora è la regione; la via va
+  in `streetAddress` solo se la zona è una via. Le location nell'elenco delle feste puntano alla nostra
+  scheda, col sito ufficiale in `sameAs`. Sei città senza regione (Pescara, Sassari, Terni, Lecco, Cuneo,
+  Mantova): mancavano anche da «Cerca per regione»; ora la batteria admin lo controlla.
+- Domande frequenti delle schede: le prime due sono di quel posto (se fa feste, dalle fonti; dove si
+  trova), poi due della categoria. Prima 600 schede ripetevano le domande della loro categoria.
+- Pagine feste: «aggiornata da Giocamizi a <mese anno>» (un fatto datato, per le AI).
+- Batteria seo: descrizioni della directory entro 155, titoli delle feste entro 65, tipo nel titolo,
+  regione e domande proprie nella scheda.
+
+Resta (in ordine di ricerche):
+1. **Le categorie «da giornata» non hanno quasi elenchi per città**: parchi avventura 1 elenco (Firenze) e
+   14 città con una scheda sola; parchi acquatici 1 elenco (Roma) e 11 città con una; fattorie didattiche 2
+   elenchi e 18 città con una, nessuna a Roma. Un elenco nasce con la seconda scheda: il co-work delle 7:00,
+   nelle sue 8 schede al giorno, parte da qui (Torino e Milano per i parchi avventura, Roma per le fattorie
+   didattiche, poi Milano, Napoli, Torino), sempre con posti veri dal sito ufficiale. Non si abbassa la
+   soglia dei due posti: sarebbero pagine sottili.
+2. Le «In breve» degli elenchi stanno sotto le card: restano lì per chi usa la pagina da telefono; le AI
+   leggono la pagina intera. Da rivedere solo se Search Console mostra snippet sbagliati.
+3. Autorità (cantiere 10): con 0 siti che linkano, anche le pagine giuste restano indietro; il bollino per
+   i locali resta la leva più grande.
 

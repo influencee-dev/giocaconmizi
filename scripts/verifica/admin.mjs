@@ -159,6 +159,12 @@ const feste = readFileSync("lib/directory/feste.ts", "utf8") + readFileSync("lib
 const coord = readFileSync("lib/directory/coordinate-citta.ts", "utf8");
 const cittaSenza = [...feste.matchAll(/slug: ["']([a-z-]+)["']/g)].map((m) => m[1]).filter((c) => !coord.includes(`${c}:`) && !coord.includes(`"${c}":`));
 ok("mappa: ogni città ha le coordinate", cittaSenza.length === 0, cittaSenza.join(" "));
+// Ogni città ha anche la regione (REGIONE in lib/directory/directory.ts): serve a «Cerca per
+// regione» nelle pagine categoria e all'indirizzo nei dati strutturati delle schede (1/1/2027:
+// ne mancavano sei).
+const regioni = readFileSync("lib/directory/directory.ts", "utf8").match(/export const REGIONE[^{]*\{([\s\S]*?)\n\};/)?.[1] ?? "";
+const senzaRegione = [...feste.matchAll(/slug: ["']([a-z-]+)["']/g)].map((m) => m[1]).filter((c) => !regioni.includes(`${c}:`) && !regioni.includes(`"${c}":`));
+ok("directory: ogni città ha la regione", senzaRegione.length === 0, senzaRegione.join(" "));
 await page.goto(`${BASE}/admin/${CODICE_ADMIN_PROVA}/posizioni`, { waitUntil: "networkidle" });
 ok("pannello posizioni: si apre", (await page.getByRole("button", { name: "Cerca le prossime 12 posizioni" }).count()) === 1);
 

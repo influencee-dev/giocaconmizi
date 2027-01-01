@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { titoloPagina } from "@/lib/seo/seo";
+import { riassunto, titoloCheSta } from "@/lib/seo/seo";
 import Link from "next/link";
 import { IconaLucide } from "@/components/directory/IconaLucide";
 import { notFound } from "next/navigation";
@@ -27,10 +27,13 @@ export async function generateMetadata({ params }: { params: Promise<{ categoria
   const cat = categoria((await params).categoria);
   if (!cat) return {};
   return {
-    title: titoloPagina(`${cat.titolo}: città per città`),
-    description: cat.giornata
-      ? `${cat.sottotitolo} Cosa c'è per i bambini, quando aprono e cosa controllare prima di partire.`
-      : `${cat.sottotitolo} Zone, tipo di spazio e consigli per la festa di compleanno.`,
+    title: titoloCheSta(`${cat.titolo}: città per città`, cat.titolo),
+    // Sotto i 155 caratteri (1/1/2027: dieci hub su quattordici venivano tagliati da Google).
+    description: riassunto(
+      cat.giornata
+        ? `${cat.sottotitolo} Cosa c'è per i bambini, quando aprono e cosa controllare prima di partire.`
+        : `${cat.sottotitolo} Zone, tipo di spazio e consigli per la festa di compleanno.`,
+    ),
     alternates: { canonical: `/${cat.slug}` },
   };
 }
