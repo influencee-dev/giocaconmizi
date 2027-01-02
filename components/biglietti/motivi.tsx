@@ -306,6 +306,31 @@ export const MOTIVI: Record<string, Tema> = {
       </>
     ),
   },
+  carnevale: {
+    tinte: ["#E8474B", "#F9C846", "#3DB5E6"],
+    motivo: (t) => (
+      <>
+        {/* mascherina con il bastoncino */}
+        <path d="M4 15 Q4 9 11 9 Q16 9 18 12 Q20 9 25 9 Q32 9 32 15 Q32 22 25 22 Q21 22 18 18 Q15 22 11 22 Q4 22 4 15 Z" fill={c(t, 0)} />
+        <ellipse cx="11.5" cy="15" rx="3.2" ry="2.2" fill="#FFFFFF" />
+        <ellipse cx="24.5" cy="15" rx="3.2" ry="2.2" fill="#FFFFFF" />
+        <path d="M30 19 L36 32" stroke={c(t, 1)} strokeWidth="1.8" strokeLinecap="round" />
+        <circle cx="18" cy="10.5" r="1.4" fill={c(t, 1)} />
+        {/* cappello a cono con il pompon */}
+        <path d="M11 24 L17 38 H5 Z" fill={c(t, 2)} />
+        <path d="M8.4 30 H13.6" stroke="#FFFFFF" strokeWidth="1.4" strokeLinecap="round" />
+        <path d="M6.8 34 H15.2" stroke="#FFFFFF" strokeWidth="1.4" strokeLinecap="round" />
+        <circle cx="11" cy="23.5" r="2" fill={c(t, 1)} />
+        {/* stella filante e coriandoli */}
+        <path d="M21 28 Q24 24 27 28 Q30 32 33 28" fill="none" stroke={c(t, 2)} strokeWidth="1.6" strokeLinecap="round" />
+        <circle cx="24" cy="35" r="1.4" fill={c(t, 0)} />
+        <circle cx="30" cy="37" r="1.2" fill={c(t, 1)} />
+        <rect x="35" y="8" width="2.4" height="2.4" rx="0.5" fill={c(t, 2)} transform="rotate(20 36 9)" />
+        <rect x="20" y="3" width="2.4" height="2.4" rx="0.5" fill={c(t, 1)} transform="rotate(-15 21 4)" />
+        <circle cx="36" cy="21" r="1.2" fill={c(t, 0)} />
+      </>
+    ),
+  },
   /* Le cornici in più della letterina di Natale (14/11/2026): non sono temi
      del creatore di biglietti (non stanno in cards/registry.ts), solo cornici. */
   "natale-neve": {

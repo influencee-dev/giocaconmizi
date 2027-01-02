@@ -30,6 +30,8 @@ const themes: [string, string, Gender, number, number, string[]][] = [
   ["halloween", "Halloween", "n", 3, 12, ["halloween", "zucca", "fantasmi", "pipistrelli", "dolcetto o scherzetto"]],
   ["natale", "Natale", "n", 1, 12, ["natale", "albero", "neve", "renne", "feste di dicembre"]],
   ["capodanno", "Capodanno", "n", 1, 12, ["capodanno", "anno nuovo", "buon anno", "fuochi d'artificio", "mezzanotte"]],
+  // Carnevale (2/1/2027): per la festa in maschera e per i compleanni di febbraio.
+  ["carnevale", "Carnevale", "n", 1, 12, ["carnevale", "festa in maschera", "maschere", "coriandoli", "stelle filanti"]],
   ["stelle-luna", "Stelle e luna", "n", 1, 3, ["stelle", "luna", "primo compleanno", "nanna"]],
 ];
 
@@ -59,6 +61,11 @@ export const phrasesPerTema: Record<string, string[]> = {
   capodanno: [
     "Si saluta l'anno nuovo da {nome}: vieni anche tu?",
     "Coriandoli, stelle filanti e aranciata: festa di Capodanno da {nome}!",
+  ],
+  // Carnevale: la prima va bene anche senza compleanno (festa in maschera e basta).
+  carnevale: [
+    "Festa in maschera da {nome}: vieni col tuo costume!",
+    "Coriandoli e stelle filanti: {nome} compie {eta} anni, vieni in maschera?",
   ],
   unicorno: [
     "{nome} compie {eta} anni: una festa magica ti aspetta!",
@@ -311,6 +318,10 @@ export const graziePerTema: Record<string, string[]> = {
   capodanno: [
     "Grazie per aver salutato l'anno nuovo con me! {nome}",
     "Che bello cominciare l'anno insieme: grazie! {nome}",
+  ],
+  carnevale: [
+    "Grazie per la festa in maschera insieme! Un abbraccio, {nome}",
+    "Che bello il tuo costume alla mia festa: grazie! {nome}",
   ],
   "stelle-luna": [
     "Grazie per aver festeggiato con noi {nome}!",

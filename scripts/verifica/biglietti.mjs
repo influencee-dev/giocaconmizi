@@ -300,6 +300,25 @@ await page.waitForTimeout(200);
 // Frasi a tema: col tema halloween la prima frase proposta è a tema
 ok("frasi a tema (halloween)", await page.locator("button:has-text('Dolcetto o scherzetto')").count());
 
+// Carnevale (2/1/2027): sfondo nuovo, frase da festa in maschera e pagina con il titolo giusto.
+await page.goto(`${BASE}/biglietti/crea?tema=carnevale`, { waitUntil: "networkidle" });
+await page.locator("[data-vedi-tutto]").tap();
+await page.waitForTimeout(400);
+await page.getByLabel("Nome", { exact: true }).fill("Margherita");
+await page.waitForTimeout(200);
+ok("carnevale: nel creatore la prima frase è da festa in maschera",
+  (await page.locator("button:has-text('Festa in maschera da Margherita')").count()) > 0);
+{
+  const html = (await (await fetch(`${BASE}/biglietti/inviti-compleanno-carnevale`)).text()).replace(/&#x27;|&#39;/g, "'");
+  ok("carnevale: la pagina degli inviti parla della festa di Carnevale e porta al creatore col tema",
+    /<title>Inviti festa di Carnevale per bambini, gratis/.test(html) && html.includes("Inviti per la festa di Carnevale dei bambini") &&
+    html.includes("tema=carnevale") && !html.includes("{nome}"));
+  const hub = await (await fetch(`${BASE}/biglietti`)).text();
+  const quantiTemi = [...readFileSync("cards/registry.ts", "utf8").split("export const cardBackgrounds")[0].matchAll(/^  \["([a-z-]+)", "/gm)].length;
+  ok("biglietti: il numero dei temi scritto nella pagina è quello vero",
+    new RegExp(`${quantiTemi}(<!-- -->)? temi`).test(hub) && !/Ventisette temi|26 temi/.test(hub), `${quantiTemi} temi`);
+}
+
 // Dal 19/11/2026 OGNI tema ha due frasi d'invito sue: corte, col nome, senza «invitato/a».
 {
   const { readFileSync } = await import("node:fs");

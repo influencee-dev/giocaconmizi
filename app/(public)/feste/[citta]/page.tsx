@@ -10,6 +10,7 @@ import { ReelInstagram } from "@/components/feste/ReelInstagram";
 import { JsonLd, jsonLdBreadcrumb, jsonLdFaq } from "@/components/seo/JsonLd";
 import { riassunto, site, titoloCheSta, url } from "@/lib/seo/seo";
 import { cittaVicine } from "@/lib/directory/coordinate-citta";
+import { temi } from "@/lib/biglietti/biglietti";
 import { cerimonieDi, elencoCerimonie } from "@/lib/directory/cerimonie";
 
 /**
@@ -278,7 +279,7 @@ export default async function FestaCittaPage({
           >
             <span className="font-extrabold text-notte">L&apos;invito, gratis</span>
             <span className="text-sm text-notte-tenue">
-              27 temi, conferma WhatsApp a un tocco e QR sul biglietto stampato.
+              {temi.length} temi, conferma WhatsApp a un tocco e QR sul biglietto stampato.
             </span>
           </Link>
           <Link

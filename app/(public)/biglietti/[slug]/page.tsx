@@ -86,6 +86,15 @@ function descrivi(pagina: Pagina): {
   if (pagina.genere === "tema") {
     const tema = temi.find((t) => t.theme === pagina.tema);
     const nomeTema = tema?.label.toLowerCase() ?? pagina.tema;
+    // Carnevale non è solo compleanno: chi cerca l'invito vuole la festa in maschera.
+    if (pagina.tema === "carnevale" && pagina.tipo === "invito") {
+      return {
+        h1: "Inviti per la festa di Carnevale dei bambini",
+        titolo: "Inviti festa di Carnevale per bambini, gratis",
+        descrizione: "Inviti per la festa di Carnevale dei bambini da creare gratis: maschere e coriandoli, nome, giorno e ora. Da stampare o da mandare su WhatsApp.",
+        risposta: "Puoi creare gratis l'invito per la festa di Carnevale dei bambini: scegli lo sfondo con la mascherina e i coriandoli, scrivi il nome di chi invita, il giorno, l'ora e l'indirizzo, e scaricalo subito. Va bene per la festa in maschera a casa o in classe e per un compleanno che cade a Carnevale, senza registrarti e senza filigrana.",
+      };
+    }
     return {
       h1: `${maiuscola(nomi.plurale)} di compleanno tema ${nomeTema}`,
       titolo: `${maiuscola(nomi.plurale)} di compleanno ${nomeTema}`,
@@ -115,8 +124,8 @@ function descrivi(pagina: Pagina): {
   return {
     h1: `${maiuscola(nomi.plurale)} di compleanno per bambini`,
     titolo: `${maiuscola(nomi.plurale)} di compleanno per bambini`,
-    descrizione: `${maiuscola(nomi.plurale)} di compleanno per bambini da creare gratis online: 26 temi, personalizzabili con nome ed età. Senza registrazione.`,
-    risposta: `Puoi creare gratis ${nomi.plurale} di compleanno per bambini scegliendo fra ventisette temi, scriverci nome ed età e scaricarli subito. Non serve registrarsi e non c'è nessuna filigrana.`,
+    descrizione: `${maiuscola(nomi.plurale)} di compleanno per bambini da creare gratis online: ${temi.length} temi, personalizzabili con nome ed età. Senza registrazione.`,
+    risposta: `Puoi creare gratis ${nomi.plurale} di compleanno per bambini scegliendo fra ${temi.length} temi, scriverci nome ed età e scaricarli subito. Non serve registrarsi e non c'è nessuna filigrana.`,
   };
 }
 

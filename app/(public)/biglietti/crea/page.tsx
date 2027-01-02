@@ -5,6 +5,7 @@ import { Contenitore } from "@/components/ui";
 import { Editor } from "@/components/biglietti/Editor";
 import { TITOLO_CREA, TitoloCreaDinamico } from "@/components/biglietti/TitoloCrea";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { temi } from "@/lib/biglietti/biglietti";
 import { url } from "@/lib/seo/seo";
 
 export const metadata: Metadata = {
@@ -37,7 +38,7 @@ export default function CreaPage() {
           totalTime: "PT2M",
           step: [
             { "@type": "HowToStep", name: "Scegli il tipo e il formato", text: "Invito, auguri o ringraziamento; A6 per stamparlo o verticale per WhatsApp." },
-            { "@type": "HowToStep", name: "Scegli lo sfondo", text: "Ventisette temi, Halloween e Natale compresi, ognuno in versione chiara e colorata." },
+            { "@type": "HowToStep", name: "Scegli lo sfondo", text: `${temi.length} temi, Carnevale, Halloween e Natale compresi, ognuno in versione chiara e colorata.` },
             { "@type": "HowToStep", name: "Scrivi nome, età e frase", text: "Le frasi pronte si toccano e si modificano." },
             { "@type": "HowToStep", name: "Aggiungi adesivi e foto", text: "Unicorni, dinosauri e supereroi da trascinare col dito, più la foto del festeggiato." },
             { "@type": "HowToStep", name: "Scarica o manda su WhatsApp", text: "PNG da stampare, oppure l'invito digitale con il bottone di conferma su WhatsApp." },
